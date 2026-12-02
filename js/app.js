@@ -1651,7 +1651,7 @@
       ">" +
       (queue.length ? "开始复习（" + queue.length + " 张）" : "今天没有待复习的卡片") +
       "</button>" +
-      '<p class="hint">词汇/短语：按 1–4 选答案；语法：空格翻面，1–4 评分。</p>' +
+      '<p class="hint">词汇/短语：先四选一，间隔 ≥ 7 天后改成默写；语法：空格翻面，1–4 评分。</p>' +
       "</div>";
   }
 
@@ -1700,6 +1700,87 @@
       });
     picked.push({ text: card.back, correct: true });
     return shuffle(picked);
+  }
+
+  /* 间隔 ≥ 7 天的词/短语卡改填空：从「认得」推进到「写得出」 */
+  function shouldSpell(st) {
+    return !!(st && st.interval >= 7);
+  }
+
+  /* 判分归一化：忽略大小写、首尾空白、弯引号、句末标点、多余空格 */
+  function normAns(v) {
+    return String(v || "")
+      .toLowerCase()
+      .replace(/[\u2018\u2019\u02bc]/g, "'")
+      .replace(/[.,!?;:\"\u201c\u201d\u3002\uff0c]/g, "")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  /* 提示只给首字母和词数，不泄题 */
+  function spellHint(front) {
+    var t = String(front || "").trim();
+    var words = t.split(/\s+/).filter(Boolean).length;
+    var first = t.charAt(0);
+    return "首字母 " + first + " · " + words + " 个词";
+  }
+
+  function spellBody(c, s) {
+    var done = s.spell && s.spell.checked;
+    var ok = done && s.spell.ok;
+    var box =
+      '<p class="spell-prompt">写出对应的英文' +
+      '<span class="spell-hint">' + ME.esc(spellHint(c.front)) + "</span></p>" +
+      '<div class="spell-row">' +
+      '<input class="spell-input" id="spellInput" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="写出英文…" value="' +
+      ME.esc(done ? s.spell.v : "") +
+      '"' + (done ? " disabled" : "") + ">" +
+      '<button class="primary spell-check" data-action="spell-check"' +
+      (done ? " disabled" : "") +
+      ">检查</button></div>";
+    if (!done) return box;
+    return (
+      box +
+      '<div class="quiz-feedback ' + (ok ? "is-ok" : "is-no") + '">' +
+      '<p class="qf-title">' + (ok ? "✓ 写对了" : "✗ 正确写法") + "</p>" +
+      (ok ? "" : '<p class="spell-typed">你写的：' + ME.esc(s.spell.v || "（空）") + "</p>") +
+      '<p class="rc-back">' + ME.esc(c.front) + "</p>" +
+      (c.detail ? '<p class="rc-detail">' + ME.esc(c.detail) + "</p>" : "") +
+      '<p class="rc-src">“' + ME.esc(truncate(c.lineText, 90)) + "”</p></div>" +
+      '<div class="quiz-actions">' +
+      '<button class="primary" data-action="quiz-next">继续 <span class="kbd">空格</span></button>' +
+      '<button class="ghost-btn" data-action="quiz-easy">太简单</button>' +
+      "</div>"
+    );
+  }
+
+  function checkSpell() {
+    var s = ui.session;
+    if (!s || !s.spellMode || (s.spell && s.spell.checked)) return;
+    var el = document.getElementById("spellInput");
+    var v = el ? el.value : s.spell.v;
+    var c = CARD_BY_KEY[s.queue[s.idx]];
+    if (!c) return;
+    s.spell = { v: v, checked: true, ok: normAns(v) === normAns(c.front) && normAns(v) !== "" };
+    s.revealed = true;
+    renderReview();
+  }
+
+  /* 回车提交；桌面端自动聚焦，触屏端不弹键盘 */
+  function bindSpellInput() {
+    var el = document.getElementById("spellInput");
+    if (!el) return;
+    el.addEventListener("keydown", function (e) {
+      if (e.key !== "Enter") return;
+      e.preventDefault();
+      var s = ui.session;
+      if (!s || !s.spell) return;
+      if (s.spell.checked) grade(s.spell.ok ? 2 : 0);
+      else checkSpell();
+    });
+    try {
+      if (window.matchMedia && window.matchMedia("(pointer: fine)").matches) el.focus();
+    } catch (err) {}
   }
 
   function quizBody(c, s) {
@@ -1827,17 +1908,24 @@
 
     if (isQuiz && s.cardKey !== c.key) {
       s.cardKey = c.key;
-      s.opts = buildOptions(c);
       s.answer = null;
       s.revealed = false;
+      s.spellMode = shouldSpell(st);
+      if (s.spellMode) {
+        s.spell = { v: "", checked: false, ok: false };
+        s.opts = [];
+      } else {
+        s.spell = null;
+        s.opts = buildOptions(c);
+      }
     }
 
     var head =
       '<div class="rc-front-row">' +
       '<p class="rc-front serif">' +
-      ME.esc(c.front) +
+      ME.esc(s.spellMode ? c.back : c.front) +
       "</p>" +
-      (isQuiz
+      (isQuiz && !s.spellMode
         ? '<button class="speak-btn" data-action="speak" data-text="' + ME.esc(c.front) + '" title="朗读">🔊</button>'
         : "") +
       "</div>" +
@@ -1856,8 +1944,9 @@
       ' 张</span></div>' +
       '<div class="review-card">' +
       head +
-      (isQuiz ? quizBody(c, s) : grammarBody(c, s, st)) +
+      (isQuiz ? (s.spellMode ? spellBody(c, s) : quizBody(c, s)) : grammarBody(c, s, st)) +
       "</div></div>";
+    bindSpellInput();
   }
 
   function startReview() {
@@ -1874,6 +1963,8 @@
       stats: {},
       answer: null,
       opts: [],
+      spellMode: false,
+      spell: null,
       cardKey: null
     };
     if (ui.view !== "review") switchView("review");
@@ -2662,9 +2753,11 @@
       reveal();
     } else if (action === "answer") {
       answer(Number(target.getAttribute("data-o")));
+    } else if (action === "spell-check") {
+      checkSpell();
     } else if (action === "quiz-next") {
       var qs = ui.session;
-      var qok = qs && qs.answer !== null && qs.opts[qs.answer] && qs.opts[qs.answer].correct;
+      var qok = qs && (qs.spellMode ? qs.spell && qs.spell.ok : qs.answer !== null && qs.opts[qs.answer] && qs.opts[qs.answer].correct);
       grade(qok ? 2 : 0);
     } else if (action === "quiz-easy") {
       grade(3);
@@ -2831,6 +2924,13 @@
       if (!card) return;
 
       if (card.type !== "grammar") {
+        if (s.spellMode) {
+          if (s.spell && s.spell.checked && (e.code === "Space" || e.key === "Enter")) {
+            e.preventDefault();
+            grade(s.spell.ok ? 2 : 0);
+          }
+          return;
+        }
         if (s.answer === null) {
           if (/^[1-4]$/.test(e.key)) {
             e.preventDefault();
