@@ -272,12 +272,12 @@ const study = () => plain(el("view-study").innerHTML);
 
 /* 默认首页 */
 check("默认落到首页", el("view-home").innerHTML.includes("今天学什么"));
-check("首页显示全剧行数", /已掌握/.test(el("view-home").innerHTML));
+check("首页显示全剧行数", /已学/.test(el("view-home").innerHTML));
 
 /* 首屏 */
 tabClick("study");
 check("首屏渲染", study().includes("How does a bastard"));
-check("首屏含进度", study().includes("行已掌握"));
+check("首屏含进度", study().includes("行已学"));
 check("曲目子导航", el("songbar").hidden === false);
 check("下一首入口", study().includes("下一首 · Aaron Burr, Sir"));
 check("精读逐句播放键", el("view-study").innerHTML.includes('data-action="play-line"'));

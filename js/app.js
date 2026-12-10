@@ -384,7 +384,7 @@
       ME.esc(line.id) +
       '" aria-pressed="' +
       mastered +
-      '" title="标记为已掌握">✓</button>' +
+      '" title="标记这一行为已学">✓</button>' +
       "</span>" +
       "</div>" +
       (open && hasDetail ? '<div class="line-detail">' + detailHtml(line) + "</div>" : "") +
@@ -548,7 +548,7 @@
       masteredCount() +
       "</b> / " +
       ANNOTATED.length +
-      " 行已掌握</span>" +
+      " 行已学</span>" +
       "<span><b>" +
       CARDS.length +
       "</b> 张复习卡</span>" +
@@ -728,7 +728,7 @@
       '<div class="page-head">' +
       '<p class="kicker">首页</p>' +
       '<h2 class="serif">今天学什么</h2>' +
-      '<p class="lede">已掌握 <b>' + st.learned + "</b> / " + st.total +
+      '<p class="lede">已学 <b>' + st.learned + "</b> / " + st.total +
       " 行 · 待复习 <b>" + st.due + "</b> 张 · 连续 <b>" + st.streak + "</b> 天</p>" +
       "</div>" +
       '<div class="home-shows" role="tablist" aria-label="选择剧目">' + showPills + "</div>" +
@@ -806,7 +806,7 @@
     var tools =
       '<div class="lib-tools">' +
       '<div class="lib-filters">' +
-      [["all", "全部"], ["new", "未开始"], ["learning", "学习中"], ["done", "已掌握"]]
+      [["all", "全部"], ["new", "未开始"], ["learning", "学习中"], ["done", "已学完"]]
         .map(function (f) {
           return (
             '<button class="type-chip' + (filter === f[0] ? " is-on" : "") +
@@ -845,7 +845,7 @@
         var st = libStats();
         return (
           '<div class="lib-stats">' +
-          "<span>已掌握 <b>" + st.learned + "</b> / " + st.total + " 行</span>" +
+          "<span>已学 <b>" + st.learned + "</b> / " + st.total + " 行</span>" +
           "<span>今日到期 <b>" + st.due + "</b> 张</span>" +
           "<span>连续 <b>" + st.streak + "</b> 天</span>" +
           '<button class="link-btn lib-stats-go" data-action="tab" data-view="review">去复习 →</button>' +
@@ -907,7 +907,7 @@
       (function () {
         var pr = trackProgress(t);
         return hasPack(t.n) && pr.total
-          ? '<span class="track-pct" title="已掌握 ' + pr.done + " / " + pr.total + ' 行">' + pr.pct + "%</span>"
+          ? '<span class="track-pct" title="已学 ' + pr.done + " / " + pr.total + ' 行">' + pr.pct + "%</span>"
           : "";
       })() +
       '<span class="track-len">' +
@@ -1720,7 +1720,7 @@
       '<div class="stat-grid">' +
       stat("待复习", due, "今天到期") +
       stat("新卡", fresh, "尚未学") +
-      stat("已掌握", learned, "间隔 ≥ 21 天") +
+      stat("已熟练", learned, "间隔 ≥ 21 天") +
       stat("总卡片", CARDS.length, "覆盖 " + ANNOTATED.length + " 行") +
       "</div>" +
       '<div class="today-line">今日：新学 ' +
@@ -2129,7 +2129,7 @@
   function snapshotHtml() {
     var days = ME.listSnapshots ? ME.listSnapshots() : [];
     if (!days.length) {
-      return '<p class="hint">今天还没有快照——答一道题、标记一次「已掌握」就会自动生成。</p>';
+      return '<p class="hint">今天还没有快照——答一道题、标记一次「已学」就会自动生成。</p>';
     }
     return (
       '<div class="snap-list">' +
@@ -2735,7 +2735,7 @@
       ME.saveState(state);
       renderStudy();
       renderProgress();
-      toast(rec.mastered ? "已标记「已掌握」" : "已取消标记");
+      toast(rec.mastered ? "已标记「已学」" : "已取消标记");
     } else if (action === "jump-line") {
       jumpToLine(target.getAttribute("data-id"));
     } else if (action === "open-lyrics") {
