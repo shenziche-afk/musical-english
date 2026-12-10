@@ -3725,3 +3725,72 @@ button,
     display: none;
   }
 }
+
+/* ============ 首页：剧目 / 曲目选择 ============ */
+.home-shows {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 12px;
+}
+.show-pill {
+  padding: 9px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--line-2);
+  background: transparent;
+  color: var(--text-soft);
+  font-size: 14px;
+  cursor: pointer;
+  letter-spacing: 0.02em;
+}
+.show-pill:hover {
+  border-color: rgba(var(--gold-rgb), 0.5);
+  color: var(--text-bright);
+}
+.show-pill.is-on {
+  border-color: transparent;
+  background: var(--gold);
+  color: var(--on-accent);
+  font-weight: 600;
+}
+.home-pick {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 16px;
+}
+.hp-k {
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.home-select {
+  flex: 1;
+  min-width: 0;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--line-2);
+  background: var(--surface-a);
+  color: var(--text-bright);
+  font-size: 15px;
+  font-family: inherit;
+  cursor: pointer;
+}
+.home-select:focus {
+  outline: 1px solid rgba(var(--gold-rgb), 0.6);
+  outline-offset: 1px;
+}
+@media (max-width: 560px) {
+  .show-pill {
+    flex: 1;
+    text-align: center;
+    padding: 9px 10px;
+    font-size: 13px;
+  }
+  .home-select {
+    padding: 11px 12px;
+    font-size: 14px;
+  }
+}

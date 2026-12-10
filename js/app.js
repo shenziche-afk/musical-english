@@ -703,6 +703,27 @@
       );
     }).join("");
 
+    var showPills = SHOWS.map(function (sh) {
+      return (
+        '<button class="show-pill' + (sh.id === SHOW_ID ? " is-on" : "") +
+        '" data-action="switch-show" data-show="' + ME.esc(sh.id) + '">' +
+        ME.esc(sh.title) + "</button>"
+      );
+    }).join("");
+
+    var songOpts = "";
+    for (var act = 1; act <= 2; act++) {
+      var list = TRACKS.filter(function (t) { return t.act === act; });
+      if (!list.length) continue;
+      songOpts += '<optgroup label="' + (act === 1 ? "第一幕" : "第二幕") + '">';
+      list.forEach(function (t) {
+        songOpts +=
+          '<option value="' + t.n + '">' +
+          (t.n < 10 ? "0" + t.n : t.n) + ". " + ME.esc(t.title) + "</option>";
+      });
+      songOpts += "</optgroup>";
+    }
+
     box.innerHTML =
       '<div class="page-head">' +
       '<p class="kicker">首页</p>' +
@@ -710,6 +731,12 @@
       '<p class="lede">已掌握 <b>' + st.learned + "</b> / " + st.total +
       " 行 · 待复习 <b>" + st.due + "</b> 张 · 连续 <b>" + st.streak + "</b> 天</p>" +
       "</div>" +
+      '<div class="home-shows" role="tablist" aria-label="选择剧目">' + showPills + "</div>" +
+      '<label class="home-pick">' +
+      '<span class="hp-k">曲目</span>' +
+      '<select id="homeSongSelect" class="home-select" aria-label="选择曲目">' +
+      songOpts +
+      "</select></label>" +
       primary +
       '<div class="home-grid">' +
       '<button class="home-card" data-action="home-new">' +
@@ -2113,6 +2140,12 @@
       '<h2 class="serif">偏好与数据</h2>' +
       "</div>" +
       '<div class="panel">' +
+      "<h3>译文显示</h3>" +
+      "<p>默认只看英文；精读页每行右侧的「中」可以单独显示这一句。打开这里的开关，全站英文下方都带中文。</p>" +
+      '<div class="row"><button class="ghost-btn' + (state.settings.showZh ? " is-on" : "") +
+      '" data-action="toggle-zh">' + (state.settings.showZh ? "已显示中文" : "只显示英文") + "</button></div>" +
+      "</div>" +
+      '<div class="panel">' +
       "<h3>每日新卡上限</h3>" +
       '<p>每天最多引入多少张新卡。复习卡不受限制。</p>' +
       '<input id="newPerDay" type="number" min="0" max="60" step="1" value="' +
@@ -2722,6 +2755,8 @@
         ME.saveState(state);
         renderStory();
       }
+    } else if (action === "switch-show") {
+      switchShow(target.getAttribute("data-show"));
     } else if (action === "home-new") {
       ui.libFilter = "new";
       switchView("library");
@@ -2777,6 +2812,11 @@
     } else if (action === "end-review") {
       ui.session = null;
       renderReview();
+    } else if (action === "toggle-zh") {
+      state.settings.showZh = !state.settings.showZh;
+      ME.saveState(state);
+      document.body.classList.toggle("hide-zh", !state.settings.showZh);
+      renderSettings();
     } else if (action === "export") {
       exportState();
       toast("进度已导出");
@@ -2866,6 +2906,9 @@
         switchView("lyrics");
         toast("这首的精读还在制作，先看歌词");
       }
+    } else if (e.target.id === "homeSongSelect") {
+      var hn = Number(e.target.value);
+      if (hn) switchStudy(packIdFor(hn));
     } else if (e.target.id === "libSort") {
       ui.libSort = e.target.value || "act";
       renderLibrary();
@@ -2901,12 +2944,6 @@
     switchView("settings");
   });
 
-  document.getElementById("zhToggle").addEventListener("click", function () {
-    state.settings.showZh = !state.settings.showZh;
-    ME.saveState(state);
-    document.body.classList.toggle("hide-zh", !state.settings.showZh);
-    this.classList.toggle("is-on", state.settings.showZh);
-  });
 
   document.addEventListener("keydown", function (e) {
     var tag = (document.activeElement && document.activeElement.tagName) || "";
@@ -3012,6 +3049,14 @@
 
   /* ---------------- 启动 ---------------- */
 
+  function switchShow(id) {
+    if (!id || id === SHOW_ID) return;
+    try {
+      localStorage.setItem("musical-show", id);
+    } catch (e) {}
+    location.href = location.pathname + "?show=" + encodeURIComponent(id);
+  }
+
   function initShowSelect() {
     var sel = document.getElementById("showSelect");
     if (!sel) return;
@@ -3022,11 +3067,7 @@
       );
     }).join("");
     sel.addEventListener("change", function () {
-      var id = sel.value;
-      try {
-        localStorage.setItem("musical-show", id);
-      } catch (e) {}
-      location.href = location.pathname + "?show=" + encodeURIComponent(id);
+      switchShow(sel.value);
     });
   }
 
@@ -3053,7 +3094,7 @@
   }
 
   document.body.classList.toggle("hide-zh", !state.settings.showZh);
-  document.getElementById("zhToggle").classList.toggle("is-on", !!state.settings.showZh);
+  document.body.classList.toggle("hide-zh", !state.settings.showZh);
   document.getElementById("songTitle").textContent = song ? song.title : SHOW ? SHOW.title : "剧读";
   document.getElementById("songSub").textContent = song
     ? song.show.replace(": An American Musical", "") + " · " + song.writer + " · " + song.year
