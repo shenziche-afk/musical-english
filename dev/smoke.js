@@ -313,8 +313,8 @@ const lib = () => el("view-library").innerHTML;
 check("曲库渲染", lib().includes("全剧 46 首"));
 check("曲库两幕", lib().includes("Act 1") && lib().includes("Act 2"));
 check("曲库 46 行", (lib().match(/<li class="track/g) || []).length === 46);
-check("第 1 首标记精读", lib().includes('class="track-badge is-content"'));
-check("每首 pack 都有精读角标", (lib().match(/track-badge is-content/g) || []).length === allPacks.length);
+check("全有精读时不再逐行角标", !lib().includes('class="track-badge is-content"'));
+check("曲库没有含精读筛选", !lib().includes('data-filter="pack"'));
 check("时长显示", lib().includes("3:57"));
 
 act("play-track", { "data-n": "2" });

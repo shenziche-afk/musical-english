@@ -763,13 +763,15 @@
     }
     var filter = ui.libFilter || "all";
     var sort = ui.libSort || "act";
+    var allPacks = TRACKS.every(function (t) {
+      return hasPack(t.n);
+    });
     var rows = TRACKS.filter(function (t) {
       var pr = trackProgress(t);
       if (filter === "new") return pr.pct === 0;
       if (filter === "learning") return pr.pct > 0 && pr.pct < 100;
       if (filter === "done") return pr.total > 0 && pr.pct >= 100;
       if (filter === "todo") return pr.pct < 100;
-      if (filter === "pack") return hasPack(t.n);
       return true;
     });
     if (sort === "length") rows.sort(function (a, b) { return b.seconds - a.seconds; });
@@ -790,21 +792,21 @@
             (act === 1 ? "第一幕" : "第二幕") +
             " <em>Act " + act + "</em>" +
             '<span class="act-meta">' + list.length + " 首</span></h3>" +
-            '<ol class="track-list">' + list.map(trackRow).join("") + "</ol>" +
+            '<ol class="track-list">' + list.map(function (t) { return trackRow(t, allPacks); }).join("") + "</ol>" +
             "</section>"
           );
         })
         .join("");
     } else {
       body = rows.length
-        ? '<ol class="track-list">' + rows.map(trackRow).join("") + "</ol>"
+        ? '<ol class="track-list">' + rows.map(function (t) { return trackRow(t, allPacks); }).join("") + "</ol>"
         : '<p class="empty">这个筛选下没有曲目。</p>';
     }
 
     var tools =
       '<div class="lib-tools">' +
       '<div class="lib-filters">' +
-      [["all", "全部"], ["new", "未开始"], ["learning", "学习中"], ["done", "已掌握"], ["pack", "含精读"]]
+      [["all", "全部"], ["new", "未开始"], ["learning", "学习中"], ["done", "已掌握"]]
         .map(function (f) {
           return (
             '<button class="type-chip' + (filter === f[0] ? " is-on" : "") +
@@ -825,6 +827,7 @@
       return hasPack(t.n);
     }).length;
 
+
     box.innerHTML =
       '<div class="page-head">' +
       '<p class="kicker">曲库</p>' +
@@ -835,9 +838,9 @@
       " 首</h2>" +
       '<p class="lede">总时长 ' +
       ME.formatHours(TRACK_DATA.totalSeconds) +
-      "。已有逐行精读 <b>" +
-      withContent +
-      "</b> 首；点任意一行看歌词，点左侧 ▷ 播放。</p>" +
+      (allPacks
+        ? "。全部 <b>" + TRACKS.length + "</b> 首都有逐行精读；点任意一行看歌词，点左侧 ▷ 播放。</p>"
+        : "。已有逐行精读 <b>" + withContent + "</b> 首；点任意一行看歌词，点左侧 ▷ 播放。</p>") +
       (function () {
         var st = libStats();
         return (
@@ -868,7 +871,7 @@
     return { done: done, total: total, pct: total ? Math.round((done / total) * 100) : 0 };
   }
 
-  function trackRow(t) {
+  function trackRow(t, hideBadge) {
     var current = !!(audio.track && audio.track.n === t.n);
     var playing = current && audio.el && !audio.el.paused;
     var rowAction = hasPack(t.n) ? "open-song" : "open-lyrics";
@@ -900,11 +903,13 @@
       '<span class="track-len">' +
       ME.formatClock(t.seconds) +
       "</span>" +
-      (hasPack(t.n)
-        ? '<button class="track-badge is-content" data-action="open-song" data-n="' +
-          t.n +
-          '">精读</button>'
-        : '<span class="track-badge">未收录</span>') +
+      (hideBadge
+        ? ""
+        : hasPack(t.n)
+          ? '<button class="track-badge is-content" data-action="open-song" data-n="' +
+            t.n +
+            '">精读</button>'
+          : '<span class="track-badge">未收录</span>') +
       "</li>"
     );
   }
