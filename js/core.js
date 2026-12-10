@@ -19,7 +19,8 @@
       settings: { newPerDay: 12, showZh: false, rate: 1, shadowGap: 2500 },
       lyrics: {},
       bg: {},
-      daily: {}
+      daily: {},
+      recent: {}
     };
   }
 
@@ -35,6 +36,7 @@
       base.lyrics = saved.lyrics || {};
       base.bg = saved.bg || {};
       base.daily = saved.daily || {};
+      base.recent = saved.recent || {};
       base.settings = Object.assign(base.settings, saved.settings || {});
       base.v = saved.v || 1;
       /* v2：中文译文默认隐藏（老用户也切到新默认，之后仍可自己开） */

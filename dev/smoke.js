@@ -497,6 +497,12 @@ check("整首播放退出循环", el("segChip").innerHTML === "");
 /* 录音功能已移除，dock 里不应再有录/听键 */
 check("无录音键", !el("dock").innerHTML.includes('data-action="record"'));
 
+/* ---- 曲库入口：学新曲 / 复习 ---- */
+tabClick("library");
+check("曲库有学新曲入口", el("view-library").innerHTML.includes('data-filter="new"'));
+check("曲库有复习入口", el("view-library").innerHTML.includes('data-filter="learning"'));
+check("入口显示没开始首数", /\d+ 首没开始/.test(el("view-library").innerHTML));
+
 console.log("");
 if (fails.length) {
   console.error("失败 " + fails.length + " 项：");

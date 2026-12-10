@@ -653,6 +653,8 @@
     var sort = ui.libSort || "act";
     var rows = TRACKS.filter(function (t) {
       var pr = trackProgress(t);
+      if (filter === "new") return pr.pct === 0;
+      if (filter === "learning") return pr.pct > 0 && pr.pct < 100;
       if (filter === "done") return pr.total > 0 && pr.pct >= 100;
       if (filter === "todo") return pr.pct < 100;
       if (filter === "pack") return hasPack(t.n);
@@ -690,7 +692,7 @@
     var tools =
       '<div class="lib-tools">' +
       '<div class="lib-filters">' +
-      [["all", "全部"], ["todo", "未学完"], ["done", "已学完"], ["pack", "有精读"]]
+      [["all", "全部"], ["new", "没开始"], ["learning", "在学"], ["done", "已学完"], ["pack", "有精读"]]
         .map(function (f) {
           return (
             '<button class="type-chip' + (filter === f[0] ? " is-on" : "") +
@@ -710,6 +712,56 @@
     var withContent = TRACKS.filter(function (t) {
       return hasPack(t.n);
     }).length;
+
+    var fresh = TRACKS.filter(function (t) { return trackProgress(t).pct === 0; }).length;
+    var learning = TRACKS.filter(function (t) {
+      var p = trackProgress(t).pct;
+      return p > 0 && p < 100;
+    }).length;
+
+    var lastId = null;
+    var lastAt = 0;
+    Object.keys(state.recent || {}).forEach(function (k) {
+      if (SONGS[k] && state.recent[k] > lastAt) {
+        lastAt = state.recent[k];
+        lastId = k;
+      }
+    });
+    var lastTrack = null;
+    if (lastId) {
+      TRACKS.forEach(function (t) {
+        if (packIdFor(t.n) === lastId) lastTrack = t;
+      });
+    }
+    var resume = lastTrack
+      ? '<button class="resume-line" data-action="open-song" data-n="' +
+        lastTrack.n +
+        '"><span class="rl-k">继续上次</span><b>' +
+        ME.esc(lastTrack.title) +
+        "</b>" +
+        '<span class="rl-p">' +
+        trackProgress(lastTrack).pct +
+        "%</span></button>"
+      : "";
+
+    var doors =
+      '<div class="doors">' +
+      '<button class="door" data-action="lib-filter" data-filter="new"' +
+      (fresh ? "" : " disabled") +
+      ">" +
+      '<span class="door-k">学新曲</span>' +
+      '<b class="door-v">' + fresh + " 首没开始</b>" +
+      '<span class="door-h">按幕次从头学</span>' +
+      "</button>" +
+      '<button class="door" data-action="lib-filter" data-filter="learning"' +
+      (learning ? "" : " disabled") +
+      ">" +
+      '<span class="door-k">复习</span>' +
+      '<b class="door-v">' + learning + " 首在学</b>" +
+      '<span class="door-h">只看学过的</span>' +
+      "</button>" +
+      "</div>" +
+      resume;
 
     box.innerHTML =
       '<div class="page-head">' +
@@ -736,6 +788,7 @@
         );
       })() +
       "</div>" +
+      doors +
       tools +
       body;
   }
@@ -2349,6 +2402,9 @@
     ACTIVE_ID = id;
     ui.open = {};
     ui.session = null;
+    if (!state.recent) state.recent = {};
+    state.recent[id] = Date.now();
+    ME.saveState(state);
     rebuildDerived();
     syncDockToSong();
   }
