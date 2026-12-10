@@ -643,6 +643,91 @@
     return { total: total, learned: learned, due: due, streak: streak };
   }
 
+  /* ---------------- 首页 ---------------- */
+  function renderHome() {
+    var box = document.getElementById("view-home");
+    if (!box) return;
+    var st = libStats();
+    var fresh = 0;
+    var learning = [];
+    TRACKS.forEach(function (t) {
+      var p = trackProgress(t).pct;
+      if (p === 0) fresh++;
+      else learning.push(t);
+    });
+
+    var recent = Object.keys(state.recent || {})
+      .map(function (k) {
+        return { id: k, at: state.recent[k] };
+      })
+      .filter(function (r) {
+        return !!SONGS[r.id];
+      })
+      .sort(function (a, b) {
+        return b.at - a.at;
+      });
+
+    var last = null;
+    if (recent.length) {
+      TRACKS.forEach(function (t) {
+        if (packIdFor(t.n) === recent[0].id) last = t;
+      });
+    }
+
+    var firstTrack = TRACKS[0] || null;
+    var startTrack = last || firstTrack;
+    var primary = startTrack
+      ? '<button class="home-main" data-action="open-song" data-n="' + startTrack.n + '">' +
+        '<span class="hm-k">' + (last ? "继续学习" : "开始学习") + "</span>" +
+        '<b class="hm-title">' + ME.esc(startTrack.title) + "</b>" +
+        '<span class="hm-p">' +
+        (last ? trackProgress(startTrack).pct + "%" : "第 " + startTrack.n + " 首") +
+        "</span></button>"
+      : "";
+
+    var dueTxt = st.due ? st.due + " 张待复习" : "今日已清";
+
+    var recentRows = recent.slice(0, 3).map(function (r) {
+      var t = null;
+      TRACKS.forEach(function (x) {
+        if (packIdFor(x.n) === r.id) t = x;
+      });
+      if (!t) return "";
+      var p = trackProgress(t);
+      return (
+        '<button class="home-row" data-action="open-song" data-n="' + t.n + '">' +
+        '<span class="hr-n">' + (t.n < 10 ? "0" + t.n : t.n) + "</span>" +
+        '<span class="hr-title">' + ME.esc(t.title) + "</span>" +
+        '<span class="hr-p">' + p.pct + "%</span>" +
+        "</button>"
+      );
+    }).join("");
+
+    box.innerHTML =
+      '<div class="page-head">' +
+      '<p class="kicker">首页</p>' +
+      '<h2 class="serif">今天学什么</h2>' +
+      '<p class="lede">已掌握 <b>' + st.learned + "</b> / " + st.total +
+      " 行 · 待复习 <b>" + st.due + "</b> 张 · 连续 <b>" + st.streak + "</b> 天</p>" +
+      "</div>" +
+      primary +
+      '<div class="home-grid">' +
+      '<button class="home-card" data-action="home-new">' +
+      '<span class="hc-k">新曲目</span>' +
+      '<b class="hc-v">' + fresh + " 首未开始</b>" +
+      '<span class="hc-h">按幕次顺序</span>' +
+      "</button>" +
+      '<button class="home-card" data-action="home-review"' + (learning.length ? "" : " disabled") + ">" +
+      '<span class="hc-k">复习</span>' +
+      '<b class="hc-v">' + learning.length + " 首学习中</b>" +
+      '<span class="hc-h">' + (learning.length ? dueTxt : "还没有学过的曲目") + "</span>" +
+      "</button>" +
+      "</div>" +
+      (recentRows
+        ? '<section class="home-recent"><h3 class="hr-head">最近学习</h3>' + recentRows + "</section>"
+        : "");
+  }
+
   function renderLibrary() {
     var box = document.getElementById("view-library");
     if (!TRACKS.length) {
@@ -692,7 +777,7 @@
     var tools =
       '<div class="lib-tools">' +
       '<div class="lib-filters">' +
-      [["all", "全部"], ["new", "没开始"], ["learning", "在学"], ["done", "已学完"], ["pack", "有精读"]]
+      [["all", "全部"], ["new", "未开始"], ["learning", "学习中"], ["done", "已掌握"], ["pack", "含精读"]]
         .map(function (f) {
           return (
             '<button class="type-chip' + (filter === f[0] ? " is-on" : "") +
@@ -712,56 +797,6 @@
     var withContent = TRACKS.filter(function (t) {
       return hasPack(t.n);
     }).length;
-
-    var fresh = TRACKS.filter(function (t) { return trackProgress(t).pct === 0; }).length;
-    var learning = TRACKS.filter(function (t) {
-      var p = trackProgress(t).pct;
-      return p > 0 && p < 100;
-    }).length;
-
-    var lastId = null;
-    var lastAt = 0;
-    Object.keys(state.recent || {}).forEach(function (k) {
-      if (SONGS[k] && state.recent[k] > lastAt) {
-        lastAt = state.recent[k];
-        lastId = k;
-      }
-    });
-    var lastTrack = null;
-    if (lastId) {
-      TRACKS.forEach(function (t) {
-        if (packIdFor(t.n) === lastId) lastTrack = t;
-      });
-    }
-    var resume = lastTrack
-      ? '<button class="resume-line" data-action="open-song" data-n="' +
-        lastTrack.n +
-        '"><span class="rl-k">继续上次</span><b>' +
-        ME.esc(lastTrack.title) +
-        "</b>" +
-        '<span class="rl-p">' +
-        trackProgress(lastTrack).pct +
-        "%</span></button>"
-      : "";
-
-    var doors =
-      '<div class="doors">' +
-      '<button class="door" data-action="lib-filter" data-filter="new"' +
-      (fresh ? "" : " disabled") +
-      ">" +
-      '<span class="door-k">学新曲</span>' +
-      '<b class="door-v">' + fresh + " 首没开始</b>" +
-      '<span class="door-h">按幕次从头学</span>' +
-      "</button>" +
-      '<button class="door" data-action="lib-filter" data-filter="learning"' +
-      (learning ? "" : " disabled") +
-      ">" +
-      '<span class="door-k">复习</span>' +
-      '<b class="door-v">' + learning + " 首在学</b>" +
-      '<span class="door-h">只看学过的</span>' +
-      "</button>" +
-      "</div>" +
-      resume;
 
     box.innerHTML =
       '<div class="page-head">' +
@@ -788,7 +823,6 @@
         );
       })() +
       "</div>" +
-      doors +
       tools +
       body;
   }
@@ -2453,6 +2487,9 @@
       t.textContent = song.title;
       sub.textContent =
         song.show.replace(": An American Musical", "") + " · " + song.writer + " · " + song.year;
+    } else if (ui.view === "home") {
+      t.textContent = "剧读";
+      sub.textContent = (SHOW ? SHOW.title : "Musical English") + " · 学英语音乐剧";
     } else if (ui.view === "library") {
       t.textContent = "曲库";
       sub.textContent = (SHOW ? SHOW.title : "") + " · " + TRACKS.length + " 首";
@@ -2554,13 +2591,13 @@
       else loadPack(pid, go);
       return;
     }
-    switchView(view && view !== "library" ? view : "library");
+    switchView(view || "home");
     routing = false;
   }
 
   function switchView(name) {
     ui.view = name;
-    ["study", "library", "lyrics", "phrases", "story", "review", "settings"].forEach(function (v) {
+    ["home", "study", "library", "lyrics", "phrases", "story", "review", "settings"].forEach(function (v) {
       var el = document.getElementById("view-" + v);
       if (el) el.classList.toggle("is-active", v === name);
     });
@@ -2573,7 +2610,8 @@
     if (bar) bar.hidden = !inSong;
     if (inSong) updateSongbar();
 
-    if (name === "study") renderStudy();
+    if (name === "home") renderHome();
+    else if (name === "study") renderStudy();
     else if (name === "library") renderLibrary();
     else if (name === "lyrics") renderLyrics();
     else if (name === "phrases") renderPhrases();
@@ -2684,6 +2722,21 @@
         ME.saveState(state);
         renderStory();
       }
+    } else if (action === "home-new") {
+      ui.libFilter = "new";
+      switchView("library");
+    } else if (action === "home-review") {
+      var target2 = null;
+      TRACKS.forEach(function (t) {
+        if (!target2 && trackProgress(t).pct > 0) target2 = t;
+      });
+      if (!target2) {
+        toast("还没有学过的曲目");
+        return;
+      }
+      switchStudy(packIdFor(target2.n), function () {
+        switchView("review");
+      });
     } else if (action === "tab") {
       switchView(target.getAttribute("data-view"));
     } else if (action === "prev-song" || action === "next-song") {
@@ -3012,7 +3065,7 @@
   initSongSelect();
   setupAudio();
   renderDock();
-  switchView("library");
+  switchView("home");
 
   /* 地址栏里的位置：?show=poto&n=7&view=study&line=l12 */
   (function initRoute() {
@@ -3037,7 +3090,7 @@
         ui.lyricsN = n;
         switchView("lyrics");
       }
-    } else if (view && view !== "library") {
+    } else if (view) {
       switchView(view);
     }
   })();

@@ -3587,3 +3587,141 @@ button,
     display: none;
   }
 }
+
+/* ============ 首页 ============ */
+#view-home {
+  max-width: 760px;
+}
+.home-main {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  margin: 4px 0 14px;
+  padding: 18px 20px;
+  border-radius: var(--radius);
+  border: 1px solid rgba(var(--gold-rgb), 0.42);
+  background: linear-gradient(150deg, rgba(var(--gold-rgb), 0.14), var(--surface-b));
+  cursor: pointer;
+  text-align: left;
+}
+.home-main:hover {
+  border-color: rgba(var(--gold-rgb), 0.7);
+}
+.hm-k {
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  color: var(--gold);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.hm-title {
+  font-size: 19px;
+  font-weight: 600;
+  color: var(--text-bright);
+  font-family: ui-serif, Georgia, "Songti SC", serif;
+}
+.hm-p {
+  margin-left: auto;
+  color: var(--text-soft);
+  font-variant-numeric: tabular-nums;
+}
+.home-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 12px;
+  margin-bottom: 22px;
+}
+.home-card {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  text-align: left;
+  padding: 16px 18px 15px;
+  border-radius: var(--radius);
+  border: 1px solid var(--line-2);
+  background: linear-gradient(165deg, var(--surface-a), var(--surface-b));
+  cursor: pointer;
+}
+.home-card:hover {
+  border-color: rgba(var(--gold-rgb), 0.5);
+}
+.hc-k {
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  color: var(--gold);
+  text-transform: uppercase;
+}
+.hc-v {
+  font-size: 19px;
+  font-weight: 600;
+  color: var(--text-bright);
+}
+.hc-h {
+  font-size: 12.5px;
+  color: var(--text-dim);
+}
+.home-recent {
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+}
+.hr-head {
+  margin: 0 0 8px;
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  font-weight: 500;
+}
+.home-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 10px 2px;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: transparent;
+  color: var(--text-soft);
+  cursor: pointer;
+  text-align: left;
+}
+.home-row:hover .hr-title {
+  color: var(--gold);
+}
+.hr-n {
+  color: var(--text-dim);
+  font-variant-numeric: tabular-nums;
+  font-size: 13px;
+}
+.hr-title {
+  font-family: ui-serif, Georgia, "Songti SC", serif;
+  font-size: 15.5px;
+  color: var(--text-bright);
+}
+.hr-p {
+  margin-left: auto;
+  color: var(--gold);
+  font-variant-numeric: tabular-nums;
+  font-size: 13.5px;
+}
+@media (max-width: 560px) {
+  .home-main {
+    padding: 15px 16px;
+  }
+  .hm-title {
+    font-size: 17px;
+  }
+  .home-grid {
+    gap: 10px;
+  }
+  .home-card {
+    padding: 13px 14px 12px;
+  }
+  .hc-v {
+    font-size: 17px;
+  }
+  .hc-h {
+    display: none;
+  }
+}

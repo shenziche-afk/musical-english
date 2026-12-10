@@ -270,8 +270,9 @@ check("时间轴递增", times["1"][1][0] > times["1"][0][0]);
 const plain = (s) => String(s || "").replace(/<[^>]+>/g, "").replace(/\s+/g, " ");
 const study = () => plain(el("view-study").innerHTML);
 
-/* 默认曲库 */
-check("默认曲库", el("view-library").innerHTML.includes("全剧 46 首"));
+/* 默认首页 */
+check("默认落到首页", el("view-home").innerHTML.includes("今天学什么"));
+check("首页显示全剧行数", /已掌握/.test(el("view-home").innerHTML));
 
 /* 首屏 */
 tabClick("study");
@@ -497,11 +498,12 @@ check("整首播放退出循环", el("segChip").innerHTML === "");
 /* 录音功能已移除，dock 里不应再有录/听键 */
 check("无录音键", !el("dock").innerHTML.includes('data-action="record"'));
 
-/* ---- 曲库入口：学新曲 / 复习 ---- */
-tabClick("library");
-check("曲库有学新曲入口", el("view-library").innerHTML.includes('data-filter="new"'));
-check("曲库有复习入口", el("view-library").innerHTML.includes('data-filter="learning"'));
-check("入口显示没开始首数", /\d+ 首没开始/.test(el("view-library").innerHTML));
+/* ---- 首页：新曲目 / 复习 两个入口 ---- */
+tabClick("home");
+check("首页有新曲目入口", el("view-home").innerHTML.includes('data-action="home-new"'));
+check("首页有复习入口", el("view-home").innerHTML.includes('data-action="home-review"'));
+check("首页显示未开始首数", /\d+ 首未开始/.test(el("view-home").innerHTML));
+check("曲库不再有入口卡", !el("view-library").innerHTML.includes('class="door"'));
 
 console.log("");
 if (fails.length) {
