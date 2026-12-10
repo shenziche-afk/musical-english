@@ -555,7 +555,6 @@
       '<button class="link-btn" data-action="go-phrases">浏览短语库 →</button>' +
       "</div>" +
       "</div>" +
-      '<div class="hint-strip">点任意一行都有讲解 · 带「词 / 短语 / 语法」的行展开更细 · 中文默认隐藏，点右侧「中」只看这一句 · 虚线词悬停看释义</div>' +
       body;
 
     /* 行内「相关背景」只有作者手工挂的几处；这里给整首歌一个完整入口，

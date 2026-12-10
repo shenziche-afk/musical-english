@@ -705,16 +705,6 @@ main {
   text-decoration: underline;
 }
 
-.hint-strip {
-  margin: 16px 0 4px;
-  padding: 9px 13px;
-  border-radius: 8px;
-  background: rgba(255, 255, 255, 0.025);
-  border: 1px solid var(--line-soft);
-  color: var(--muted-2);
-  font-size: 12.5px;
-}
-
 .section-head {
   margin-top: 44px;
   padding-top: 26px;
@@ -3422,7 +3412,6 @@ button,
 
 /* 非内容区不参与拖选：避免标题/导语被划成一块金色 */
 .page-head,
-.hint-strip,
 .lib-stats,
 .songbar,
 .dock,
