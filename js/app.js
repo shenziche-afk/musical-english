@@ -651,8 +651,8 @@
     var fresh = 0;
     var learning = [];
     TRACKS.forEach(function (t) {
-      var p = trackProgress(t).pct;
-      if (p === 0) fresh++;
+      var s2 = trackState(t);
+      if (s2 === "new") fresh++;
       else learning.push(t);
     });
 
@@ -768,10 +768,10 @@
     });
     var rows = TRACKS.filter(function (t) {
       var pr = trackProgress(t);
-      if (filter === "new") return pr.pct === 0;
-      if (filter === "learning") return pr.pct > 0 && pr.pct < 100;
-      if (filter === "done") return pr.total > 0 && pr.pct >= 100;
-      if (filter === "todo") return pr.pct < 100;
+      var stt = trackState(t);
+      if (filter === "new") return stt === "new";
+      if (filter === "learning") return stt === "learning";
+      if (filter === "done") return stt === "done";
       return true;
     });
     if (sort === "length") rows.sort(function (a, b) { return b.seconds - a.seconds; });
@@ -855,6 +855,16 @@
       "</div>" +
       tools +
       body;
+  }
+
+  /* 一首歌的阶段：new 没开始 / learning 学习中 / done 全部行都打过勾 */
+  function trackState(t) {
+    var pr = trackProgress(t);
+    if (pr.total && pr.pct >= 100) return "done";
+    var pid = packIdFor(t.n);
+    var opened = !!(pid && state.recent && state.recent[pid]);
+    if (pr.pct > 0 || opened) return "learning";
+    return "new";
   }
 
   function trackProgress(t) {
@@ -2768,7 +2778,7 @@
     } else if (action === "home-review") {
       var target2 = null;
       TRACKS.forEach(function (t) {
-        if (!target2 && trackProgress(t).pct > 0) target2 = t;
+        if (!target2 && trackState(t) === "learning") target2 = t;
       });
       if (!target2) {
         toast("还没有学过的曲目");
