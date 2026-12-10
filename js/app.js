@@ -279,61 +279,15 @@
       .join("");
   }
 
-  function matchedCount() {
-    var ov = song ? state.lyrics[song.id] : null;
-    return ov && typeof ov.matched === "number" ? ov.matched : 0;
-  }
-
-  function currentLyrics() {
-    var ov = song ? state.lyrics[song.id] : null;
-    return ov && ov.lines && ov.lines.length ? ov.lines : null;
-  }
-
   function getRows() {
-    var ov = currentLyrics();
-    if (!ov) {
-      var rows = [];
-      song.sections.forEach(function (sec) {
-        rows.push({ kind: "section", section: sec });
-        sec.lines.forEach(function (line) {
-          rows.push({ kind: "line", line: line });
-        });
+    var rows = [];
+    song.sections.forEach(function (sec) {
+      rows.push({ kind: "section", section: sec });
+      sec.lines.forEach(function (line) {
+        rows.push({ kind: "line", line: line });
       });
-      return rows;
-    }
-    var rows2 = [
-      {
-        kind: "banner",
-        text:
-          "正在显示你导入的歌词（" +
-          ov.length +
-          " 行，其中 " +
-          matchedCount() +
-          " 行挂上了注释）。可以在设置里恢复样板歌词。"
-      }
-    ];
-    ov.forEach(function (r) {
-      var base = LINE_BY_ID[r.id];
-      var line;
-      if (base) {
-        line = Object.assign({}, base, { text: r.text });
-      } else {
-        line = {
-          id: r.id,
-          text: r.text,
-          zh: "",
-          grammar: [],
-          words: [],
-          phrases: [],
-          sound: "",
-          note: "",
-          bg: [],
-          plain: true
-        };
-      }
-      rows2.push({ kind: "line", line: line });
     });
-    return rows2;
+    return rows;
   }
 
   function isMastered(id) {
@@ -2066,25 +2020,10 @@
   }
 
   function renderSettings() {
-    var ov = currentLyrics();
-    var text = ov ? ov.map(function (r) { return r.text; }).join("\n") : "";
-
     document.getElementById("view-settings").innerHTML =
       '<div class="page-head">' +
       '<p class="kicker">设置</p>' +
-      '<h2 class="serif">歌词与数据</h2>' +
-      "</div>" +
-      '<div class="panel">' +
-      "<h3>导入你自己的歌词</h3>" +
-      "<p>每行一句贴进来。注释会按句子锚点自动挂上去；没匹配上的行会保留为「未注释」，方便先通读全曲。</p>" +
-      '<textarea id="lyricsInput" rows="9" placeholder="把歌词按行粘在这里…">' +
-      ME.esc(text) +
-      "</textarea>" +
-      '<div class="row"><button class="primary" data-action="apply-lyrics">应用歌词</button>' +
-      '<button class="ghost-btn" data-action="restore-lyrics">恢复样板歌词</button></div>' +
-      (ov
-        ? '<p class="hint">当前：' + ov.length + " 行，已匹配注释 " + matchedCount() + " 行。</p>"
-        : '<p class="hint">当前使用内置的 8 行样板歌词。</p>') +
+      '<h2 class="serif">偏好与数据</h2>' +
       "</div>" +
       '<div class="panel">' +
       "<h3>每日新卡上限</h3>" +
@@ -2373,45 +2312,6 @@
     }
   }
 
-  /* ---------------- 导入歌词 ---------------- */
-
-  function importLyrics(text) {
-    var raw = String(text)
-      .split(/\r?\n/)
-      .map(function (s) {
-        return s.trim();
-      })
-      .filter(function (s) {
-        return s.length > 0;
-      });
-    var rows = raw.map(function (t, i) {
-      return { id: "i" + (i + 1), text: t };
-    });
-    var used = {};
-    var matched = 0;
-
-    ANNOTATED.forEach(function (e) {
-      var anchor = ME.norm(e.line.anchor || e.line.text);
-      if (anchor.length < 8) return;
-      for (var i = 0; i < rows.length; i++) {
-        if (used[i]) continue;
-        var n = ME.norm(rows[i].text);
-        if (n.length < 8) continue;
-        if (n.indexOf(anchor) >= 0 || (anchor.indexOf(n) >= 0 && n.length >= anchor.length * 0.6)) {
-          rows[i].id = e.line.id;
-          used[i] = 1;
-          matched += 1;
-          break;
-        }
-      }
-    });
-
-    state.lyrics[song.id] = { lines: rows, matched: matched, at: Date.now() };
-    ME.saveState(state);
-    return { total: rows.length, matched: matched };
-  }
-
-  /* ---------------- 进度条 / 提示 ---------------- */
 
   function renderProgress() {
     var total = ANNOTATED.length || 1;
@@ -2768,21 +2668,6 @@
     } else if (action === "end-review") {
       ui.session = null;
       renderReview();
-    } else if (action === "apply-lyrics") {
-      var ta = document.getElementById("lyricsInput");
-      if (!ta || !ta.value.trim()) {
-        toast("先粘贴歌词再应用");
-        return;
-      }
-      var res = importLyrics(ta.value);
-      renderSettings();
-      renderProgress();
-      toast("已导入 " + res.total + " 行，挂上注释 " + res.matched + " 行");
-    } else if (action === "restore-lyrics") {
-      delete state.lyrics[song.id];
-      ME.saveState(state);
-      renderSettings();
-      toast("已恢复样板歌词");
     } else if (action === "export") {
       exportState();
       toast("进度已导出");

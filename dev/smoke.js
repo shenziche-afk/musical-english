@@ -1,5 +1,5 @@
 /* 剧读 · 冒烟测试
- * 用最小 DOM 桩在 Node 里跑一遍 app.js：四个视图、曲库播放、复习流程、歌词导入、
+ * 用最小 DOM 桩在 Node 里跑一遍 app.js：四个视图、曲库播放、复习流程、
  * 单句循环 / 快捷键（用 FakeAudio 的 timeupdate 模拟句尾）。
  * 运行：node musical-english/dev/smoke.js
  */
@@ -390,21 +390,9 @@ act("master", { "data-id": "l1" });
 check("掌握标记持久化", JSON.parse(store["musical-en.v1"]).lines["alexander-hamilton:l1"].mastered === true);
 check("进度条更新", el("progressFill").style.width !== "0%");
 
-/* 歌词导入 */
+/* 设置页：不再提供歌词导入 */
 tabClick("settings");
-el("lyricsInput").value =
-  "How does a bastard, orphan, son of a whore and a\n" +
-  "Scotsman, dropped in the middle of a\n" +
-  "（自定义的未匹配行）";
-act("apply-lyrics");
-const saved3 = JSON.parse(store["musical-en.v1"]);
-check("歌词已导入", saved3.lyrics["alexander-hamilton"].lines.length === 3);
-check("锚点匹配 2 行", saved3.lyrics["alexander-hamilton"].matched === 2);
-tabClick("study");
-check("导入后含自定义行", study().includes("自定义的未匹配行"));
-act("restore-lyrics");
-tabClick("study");
-check("恢复样板歌词", study().includes("How does a bastard"));
+check("设置页无歌词导入", !el("view-settings").innerHTML.includes("导入你自己的歌词"));
 
 /* 下一首自选 */
 tabClick("study");

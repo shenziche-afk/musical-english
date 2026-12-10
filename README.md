@@ -193,7 +193,7 @@ musical-english/
 └─ README.md
 ```
 
-跑测试：`node dev/smoke.js`（歌词/音频/时间轴、切曲、下一首、逐句播放、背景英文与查词、阅读题、四选一复习、歌词导入）。
+跑测试：`node dev/smoke.js`（歌词/音频/时间轴、切曲、下一首、逐句播放、背景英文与查词、阅读题、复习四选一/默写）。
 内容校验：`node dev/validate_packs.js`（所有 pack 的行数/逐行讲解/分区/背景/题目/来源）。
 接入新 pack：`node dev/integrate_packs.js`（自动更新 show.json 与 tracks.js 的 content），再跑 `python dev/build_shows.py`。
 写作规范：`content/hamilton/PACK_SPEC.md`。
