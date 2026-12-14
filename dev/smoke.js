@@ -215,8 +215,13 @@ check(
 check("46 首曲目", trackData.tracks.length === 46);
 check("总时长", trackData.totalSeconds > 8000);
 check("时长格式", ME.formatHours(trackData.totalSeconds) === "2 小时 23 分", ME.formatHours(trackData.totalSeconds));
+const hasAudio = fs.existsSync(path.join(ROOT, "audio"));
 const missing = trackData.tracks.filter((t) => !fs.existsSync(path.join(ROOT, t.file)));
-check("音频文件齐全", missing.length === 0, missing.map((t) => t.file).join(", "));
+if (hasAudio) {
+  check("音频文件齐全", missing.length === 0, missing.map((t) => t.file).join(", "));
+} else {
+  console.log("· 跳过音频检查（本次包未包含 audio/）");
+}
 check("每首 pack 都有 content", trackData.tracks.filter((t) => t.content).length === allPacks.length);
 
 /* 歌词数据 */

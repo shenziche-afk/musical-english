@@ -5,6 +5,7 @@ const fs = require("fs");
 const vm = require("vm");
 const path = require("path");
 
+const HAS_AUDIO = require("fs").existsSync(require("path").join(__dirname, "..", "audio"));
 const ROOT = path.join(__dirname, "..");
 const CONTENT = path.join(ROOT, "content");
 const CORE = new Set(["lyrics.js", "times.js", "tracks.js"]);
@@ -94,7 +95,7 @@ for (const folder of showDirs) {
     if (!track) errors.push(pt + "：n 找不到对应曲目");
     if (track && p.title !== track.title) errors.push(pt + "：title 与 tracks.js 不一致");
     if (track && p.audioSrc !== track.file) errors.push(pt + "：audioSrc 与 tracks.js 不一致");
-    if (track && !fs.existsSync(path.join(ROOT, track.file))) {
+    if (track && HAS_AUDIO && !fs.existsSync(path.join(ROOT, track.file))) {
       errors.push(pt + "：音频文件不存在");
     }
 
