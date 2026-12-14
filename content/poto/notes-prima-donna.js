@@ -2057,59 +2057,57 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
       "title": "署名 O.G. 的信件",
       "titleEn": "Letters Signed O.G.",
       "kind": "story",
-      "bodyEn": "In Leroux's novel the theatre has two new managers, and on their first night a letter is waiting for them. It is signed with two letters, O.G., and it asks for twenty thousand francs a month, a box kept empty for the writer, and a free hand in the programme. The managers read it, laugh, and put it in a drawer. More letters follow. Each one is polite, each one is precise, and each one is a little more frightening than the last. When the demands are ignored, the building answers with accidents: a singer loses her voice, a scene changes without permission, a chandelier falls. In the musical the same scene becomes comedy, because Firmin and André read their notes aloud while the box office breaks records. The joke is that the ghost is right about almost everything except the money.",
+      "bodyEn": "How would you reserve a seat for a ghost? In Leroux's novel, the new managers find a curious line in the opera house rules. It comes just after a list of important people who get private boxes for free. Someone has added another guest in red ink. The ghost wants Box Five at every performance.\n\nThe managers sell the box. The next morning they have a report on their desk. A guard had to clear the box twice in one evening.\n\nNow listen to the managers reading their mail in the musical. A ghost ought to make you scream. This one makes you open another envelope, check a number and work out how much money you owe him.",
       "glossary": [
         {
-          "w": "letter",
-          "zh": "信"
+          "w": "reserve",
+          "zh": "预留"
         },
         {
-          "w": "signed",
-          "zh": "签名的"
+          "w": "private boxes",
+          "zh": "专用包厢"
         },
         {
-          "w": "polite",
-          "zh": "客气的"
+          "w": "clear",
+          "zh": "清空"
         },
         {
-          "w": "chandelier",
-          "zh": "吊灯"
+          "w": "owe",
+          "zh": "欠"
         }
       ],
       "quiz": [
         {
-          "q": "What do the letters ask the managers for?",
+          "q": "Why does the position of the red line matter?",
           "options": [
-            "A new chandelier",
-            "Money, an empty box and a free hand",
-            "A raise for Christine",
-            "A new opera by Gluck"
+            "It marks the cheapest seats.",
+            "It places the ghost among privileged guests.",
+            "It names the guard.",
+            "It hides the price of a stamp."
           ],
           "answer": 1,
-          "explain": "信里要三样东西：每月两万法郎、给他留一个包厢、节目安排由他做主。"
+          "explain": "魅影把自己加在享有免费包厢的贵宾名单后面。"
         },
         {
-          "q": "Why does the musical turn these letters into comedy?",
+          "q": "What reaches the managers after they sell the box?",
           "options": [
-            "Because the ghost writes politely while the box office booms",
-            "Because the managers cannot read",
-            "Because Carlotta writes them",
-            "Because Raoul delivers them"
+            "A new seating plan",
+            "A letter of thanks",
+            "A report about trouble in the box",
+            "A refund from the ghost"
           ],
-          "answer": 0,
-          "explain": "台上是两位经理一本正经地念讨债信，台下票房却在破纪录——恐怖和生意同时成立，才好笑。"
+          "answer": 2,
+          "explain": "警卫两次清场，次日经理们收到了报告。"
         }
       ],
       "sources": [
         {
-          "title": "Gaston Leroux, The Phantom of the Opera (Project Gutenberg)",
-          "url": "https://www.gutenberg.org/ebooks/175"
-        },
-        {
-          "title": "The Phantom of the Opera · official site",
-          "url": "https://www.phantomoftheopera.com/"
+          "title": "勒鲁原著英译本 · 第三至四章 Box Five",
+          "url": "https://www.gutenberg.org/files/175/175-h/175-h.htm#:~:text=Box%20Five%20on%20the%20grand%20tier%20shall"
         }
-      ]
+      ],
+      "body": "第三章看红字加在谁的名字后面，第四章再看包厢卖出去的后果。听歌时留意经理们要处理的琐事，喜剧效果就藏在这些日常工作里。",
+      "quizVersion": 2
     },
     {
       "id": "prima-donna-tradition",

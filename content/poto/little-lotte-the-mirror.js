@@ -473,62 +473,60 @@ window.MUSICAL_SONGS["little-lotte-the-mirror"] = {
   "background": [
     {
       "id": "little-lotte-and-the-attic",
-      "title": "小洛蒂与阁楼",
-      "titleEn": "Little Lotte and the Attic",
+      "title": "两个孩子，同一个故事",
+      "titleEn": "Two Children, One Story",
       "kind": "story",
-      "bodyEn": "Raoul finds Christine on the roof of the opera house, with snow falling and the city far below. He begins with a book they both knew as children: Little Lotte, a girl who cannot decide whether she prefers dolls, goblins, riddles, frocks or chocolates. Raoul remembers the picnics they held in the attic, Christine's father playing the violin while the two of them read dark northern stories aloud. For a few minutes they are children again, and Christine smiles. Then the memory turns. She says the part she loved best was falling asleep and hearing the Angel of Music sing inside her head. Raoul thinks this is charming. He does not understand that she is describing her teacher. The duet ends happily, and the happiness is the trap: he has just reminded her of the exact promise the Phantom is using to keep her.",
+      "bodyEn": "Two children hear the same story. Only one of them is looking at the storyteller's daughter.\n\nIn Leroux's novel, Christine's father tells the children about Little Lotte. She has golden hair and blue eyes. She loves her doll, her red shoes and her little violin. Best of all, she loves to hear the Angel of Music at bedtime. As the story goes on, Raoul looks at Christine. Her eyes and hair match Lotte's. Christine, meanwhile, is thinking how lucky Lotte is to hear the angel.\n\nYears later, Raoul brings up Lotte in the dressing room. Listen for the two memories in their duet. He has found the girl he remembers. She thinks the angel has found her.",
       "glossary": [
         {
-          "w": "attic",
-          "zh": "阁楼"
+          "w": "storyteller",
+          "zh": "讲故事的人"
         },
         {
-          "w": "violin",
-          "zh": "小提琴"
+          "w": "bedtime",
+          "zh": "就寝时间"
+        },
+        {
+          "w": "meanwhile",
+          "zh": "与此同时"
         },
         {
           "w": "duet",
           "zh": "二重唱"
-        },
-        {
-          "w": "trap",
-          "zh": "陷阱"
         }
       ],
       "quiz": [
         {
-          "q": "What does Raoul use to begin the conversation?",
+          "q": "What draws Raoul’s eyes to Christine?",
           "options": [
-            "A letter from her father",
-            "A children's book they both knew",
-            "A piece of music he has written",
-            "A photograph of the opera house"
+            "Her violin",
+            "Her red shoes",
+            "Her doll",
+            "Her resemblance to Lotte"
           ],
-          "answer": 1,
-          "explain": "他用两人童年共读的《小洛蒂》开头，把话题带回阁楼时光。"
+          "answer": 3,
+          "explain": "克里斯汀和洛蒂一样，有金发和蓝眼睛。"
         },
         {
-          "q": "Why is the happy duet dangerous for Christine?",
+          "q": "What does Christine wish she could share with Lotte?",
           "options": [
-            "It makes her cry in public",
-            "It reminds her of the promise the Phantom is using",
-            "It makes Raoul jealous of her voice",
-            "It wakes Carlotta"
+            "Hearing the angel",
+            "Owning the same shoes",
+            "Knowing Raoul",
+            "Telling the story"
           ],
-          "answer": 1,
-          "explain": "愉快的回忆正好落在「音乐天使」那句童书上，而这正是幽灵控制她的说法。"
+          "answer": 0,
+          "explain": "她羡慕的是洛蒂能听到音乐天使。"
         }
       ],
       "sources": [
         {
-          "title": "Gaston Leroux, The Phantom of the Opera (Project Gutenberg)",
-          "url": "https://www.gutenberg.org/ebooks/175"
-        },
-        {
-          "title": "The Phantom of the Opera · official site",
-          "url": "https://www.phantomoftheopera.com/"
+          "title": "勒鲁原著英译本 · 第五章 The Enchanted Violin",
+          "url": "https://www.gutenberg.org/files/175/175-h/175-h.htm#:~:text=While%20the%20old%20man%20told%20this%20story"
         }
-      ]
+      ],
+      "body": "原著把两个孩子的注意力写在同一句里。拉乌尔看着克里斯汀，克里斯汀却在羡慕洛蒂。留意结尾两句里谁在寻找，谁被找到。",
+      "quizVersion": 2
     },
     {
       "id": "the-mirror-opens",
@@ -594,7 +592,7 @@ window.MUSICAL_SONGS["little-lotte-the-mirror"] = {
       "title": "从小说到舞台",
       "titleEn": "From Novel to Stage",
       "kind": "story",
-      "bodyEn": "In 1910 the journalist Gaston Leroux published a serialised novel about a ghost in the Paris Opéra. He had covered the opera house for years, and he filled the book with things he had actually seen: the underground water tank, the hidden passages, the rumour that Box Five was haunted, and the accident of 1896, when a counterweight fell from the great chandelier. The book sold, but nobody treated it as literature. Almost seventy years later Andrew Lloyd Webber turned it into a musical, and a small scene in a dressing room became the hinge of the evening. Christine's mirror is not decoration. It is the door between the story she tells herself and the man who is using it. The 1986 London production made that door literal, and every production since has had to solve it again.",
+      "bodyEn": "How do you put a secret passage on stage without showing it too soon?\n\nIn his 1910 novel, Gaston Leroux drew on details of the Paris opera house. There was water beneath the building. There were hidden passages. In 1896 a counterweight had fallen from the chandelier. In a book, a writer can tell us about these things one at a time.\n\nThe 1986 London musical gives us a mirror. At first it belongs in a dressing room. Christine looks into it and hears a voice she trusts. Then the mirror opens. What seemed to be a private moment becomes a way into another world. A man has been standing on the other side.",
       "glossary": [
         {
           "w": "novel",
@@ -617,10 +615,10 @@ window.MUSICAL_SONGS["little-lotte-the-mirror"] = {
         {
           "q": "What did Leroux take from the real opera house?",
           "options": [
-            "Its orchestra and its singers",
-            "Its underground water, hidden passages and the 1896 accident",
-            "Its ticket office and its prices",
-            "Its architect's drawings"
+            "The singers’ contracts, costumes and rehearsal schedules",
+            "Underground water, secret passages and an accident",
+            "The lighting plan, ticket prices and seating chart",
+            "The architect’s letters, sketches and private papers"
           ],
           "answer": 1,
           "explain": "小说里的地下水、暗道与吊灯事故，都来自他采访过的真实歌剧院。"
@@ -628,10 +626,10 @@ window.MUSICAL_SONGS["little-lotte-the-mirror"] = {
         {
           "q": "Why does the mirror matter in the stage version?",
           "options": [
-            "It only shows Christine's face",
-            "It is the door between her belief and the man using it",
-            "It hides the chandelier until the end",
-            "It is where Raoul waits for her"
+            "It lets the audience watch a rehearsal backstage.",
+            "It reveals the man behind a voice she trusts.",
+            "It shows how Raoul first entered the theatre.",
+            "It reflects the chandelier as it starts to fall."
           ],
           "answer": 1,
           "explain": "镜面是可以滑开的门：她的信念和利用这份信念的人，在这块玻璃上重合。"
@@ -646,7 +644,8 @@ window.MUSICAL_SONGS["little-lotte-the-mirror"] = {
           "title": "The Phantom of the Opera · Andrew Lloyd Webber",
           "url": "https://www.andrewlloydwebber.com/show/the-phantom-of-the-opera"
         }
-      ]
+      ],
+      "body": "读到镜子打开时，回想前一句的 voice。克里斯汀以为自己听见了谁？观众比她多看到了什么？"
     }
   ],
   "timeline": [

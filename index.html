@@ -13,12 +13,14 @@
 
 <header class="topbar">
   <div class="topbar-inner">
-    <div class="brand">
-      <div class="brand-mark">MUSICAL ENGLISH · 剧读</div>
-      <div class="brand-title serif" id="songTitle">Alexander Hamilton</div>
-      <div class="brand-sub" id="songSub">Hamilton · Lin-Manuel Miranda · 2015</div>
-    </div>
-
+    <button class="wordmark" data-action="tab" data-view="home" aria-label="剧读首页">
+      <svg width="34" height="34" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <path d="M3 30V13Q18 -5 33 13V30M7 30V14Q18 1 29 14V30M1 31H35"/>
+        <path d="M14 24V14L23 12V22M14 16L23 14"/>
+        <g fill="currentColor"><ellipse cx="11.8" cy="24.5" rx="2.2" ry="1.5"/><ellipse cx="20.8" cy="22.5" rx="2.2" ry="1.5"/></g>
+      </svg>
+      <strong class="serif">剧读</strong><span>Musical English</span>
+    </button>
     <nav class="tabs" id="tabs" aria-label="主导航">
       <button class="tab is-active" data-view="home">首页</button>
       <button class="tab" data-view="library">曲库</button>
@@ -26,7 +28,7 @@
     </nav>
 
     <div class="top-actions">
-      <button class="ghost-btn icon-btn" id="settingsBtn" title="设置" aria-label="设置">⚙</button>
+      <button class="ghost-btn icon-btn" id="settingsBtn" title="设置" aria-label="设置"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" aria-hidden="true"><path d="M9.5 2h5l.8 2.6 2 .99 2.5-.55 2.4 4.2-1.85 1.9v2l1.85 1.9-2.4 4.1-2.65-.6-1.86 1.1-.8 2.36h-5l-.8-2.36-1.86-1.1-2.65.6-2.4-4.1 1.85-1.9v-2l-1.85-1.9 2.4-4.2 2.5.55 2-.99z"/><circle cx="12" cy="12" r="3.3"/></svg></button>
     </div>
   </div>
 
@@ -73,7 +75,7 @@
 
   <footer class="legal-foot">
     <p><b>声明</b> 本站仅用于个人英语学习，请勿商用、请勿再分发。</p>
-    <p>《Hamilton》歌词、录音、剧照版权归 Lin-Manuel Miranda、Atlantic Records 及相关权利人所有，本站不主张相关权利。</p>
+    <p>歌词、录音及剧照版权归各剧目权利人所有。</p>
     <p>如有侵权，请邮件 <a href="mailto:shenziche@gmail.com">shenziche@gmail.com</a>，核实后 48 小时内下架 · <a href="NOTICE.md">完整声明</a></p>
     <p class="legal-en">For personal study only. No commercial use or redistribution. Rights holders: email shenziche@gmail.com for takedown.</p>
   </footer>

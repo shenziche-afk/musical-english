@@ -356,59 +356,57 @@ window.MUSICAL_SONGS["angel-of-music"] = {
       "title": "音乐天使的许诺",
       "titleEn": "The Promise of the Angel",
       "kind": "story",
-      "bodyEn": "Christine Daaé came to Paris from Sweden with a voice and very little else. Her father, a violinist, had told her that after he died he would send an Angel of Music to teach her to sing. He died while she was still young. In the ballet chorus at the Palais Garnier she was nobody in particular, and her only close friend was Meg, the ballet mistress's daughter. Then Carlotta, the leading soprano, lost her voice in the middle of a performance, and Christine was pushed onto the stage to finish the act. She sang, and the house stopped breathing. Afterwards Meg found her shaking in the wings and asked who her new tutor was. Christine said an angel had been teaching her, in her dressing room, behind the mirror. Meg called it a dream. That same night the mirror answered her out loud.",
+      "bodyEn": "Can a cough change the meaning of a promise? In chapter five of Gaston Leroux's novel, Christine's father tells her about an angel. No one can see him. A musician may hear him just once and play better than ever before. Other people hear the music and call it genius.\n\nChristine asks a simple question. Has her father heard the angel? He shakes his head. Then he promises to send the angel to her when he is in heaven. The very next thing we learn is that he has begun to cough.\n\nYears later, a voice offers Christine singing lessons. Imagine hearing it with that childhood story in mind. Would you need to see a face before you believed?",
       "glossary": [
         {
-          "w": "violinist",
-          "zh": "小提琴手"
+          "w": "promise",
+          "zh": "承诺"
         },
         {
-          "w": "chorus",
-          "zh": "合唱团、群舞队"
+          "w": "genius",
+          "zh": "天赋"
         },
         {
-          "w": "soprano",
-          "zh": "女高音"
+          "w": "shakes his head",
+          "zh": "摇头"
         },
         {
-          "w": "mirror",
-          "zh": "镜子"
+          "w": "cough",
+          "zh": "咳嗽"
         }
       ],
       "quiz": [
         {
-          "q": "Why was Christine sent onto the stage one night?",
+          "q": "What do listeners call the gift in the father’s tale?",
           "options": [
-            "Meg asked her to sing",
-            "Carlotta had lost her voice",
-            "Raoul had bought her a role",
-            "The managers wanted a new star"
+            "Practice",
+            "Luck",
+            "Genius",
+            "Courage"
           ],
-          "answer": 1,
-          "explain": "首席女高音卡洛塔在演出中唱不出来，克里斯汀才被临时推上台顶替。"
+          "answer": 2,
+          "explain": "故事中，旁人听见音乐，把天使的馈赠称为天赋。"
         },
         {
-          "q": "What does Christine believe about her singing teacher?",
+          "q": "Why might an unseen teacher seem believable to Christine?",
           "options": [
-            "He is a famous maestro from Rome",
-            "He is the angel her father promised",
-            "He is Meg's mother",
-            "He is a singer in the chorus"
+            "Her father showed her his face.",
+            "The angel in the story could be heard but never seen.",
+            "Meg has met him.",
+            "She saw him at a concert."
           ],
           "answer": 1,
-          "explain": "她把幕后的声音认成父亲临终许诺要派来的「音乐天使」。"
+          "explain": "父亲的故事早已为看不见的声音提供了解释。"
         }
       ],
       "sources": [
         {
-          "title": "Gaston Leroux, The Phantom of the Opera (Project Gutenberg)",
-          "url": "https://www.gutenberg.org/ebooks/175"
-        },
-        {
-          "title": "Palais Garnier · Opéra national de Paris",
-          "url": "https://www.operadeparis.fr/en/visits/palais-garnier"
+          "title": "勒鲁原著英译本 · 第五章 The Enchanted Violin",
+          "url": "https://www.gutenberg.org/files/175/175-h/175-h.htm#:~:text=Daddy%20was%20beginning%20to%20cough"
         }
-      ]
+      ],
+      "body": "翻到第五章，留意父亲许诺后的那一句咳嗽。再听克里斯汀向梅格解释老师的身份。对她来说，看不见老师恰好符合父亲讲过的故事。",
+      "quizVersion": 2
     },
     {
       "id": "the-voice-behind-the-mirror",

@@ -643,66 +643,64 @@ window.MUSICAL_SONGS["that-would-be-enough"] = {
     },
     {
       "id": "letters-burned",
-      "title": "她烧掉的信",
-      "titleEn": "The Letters She Burned",
+      "title": "只能听见一方的谈话",
+      "titleEn": "One Side of a Conversation",
       "kind": "story",
-      "bodyEn": "Eliza Hamilton destroyed the letters she had written to her husband. We do not know why. Because of that bonfire, historians know her mainly through Alexander's letters to her, and through what she did after he died. In the musical, Eliza burns his letters after the Reynolds Pamphlet; in real life, it was her own letters that vanished. What survived was her work. After 1804 she collected and organized her husband's papers, interviewed men who had served with him, and helped ensure that his biography was published. She also co-founded New York's first private orphanage, an act the musical gives her as her proudest achievement in the final song. Her long widowhood became a second career of remembering.",
+      "bodyEn": "If you wanted to know what Eliza hoped for, where would you look? You could start with the letters Alexander sent her. You would hear one side of a conversation. You might guess what she had asked him, but you would still be listening to his voice.\n\nNow follow the money. In New York, Eliza raised funds and rented space for an orphanage. Later she gave land for a school in Washington Heights. These choices tell us something about the future she wanted for children. They cannot tell us what she said to her husband in a quiet room. The musical takes us into that room and lets her sing about what she needs.",
       "glossary": [
         {
-          "w": "destroyed",
-          "zh": "销毁"
+          "w": "guess",
+          "zh": "推测"
         },
         {
-          "w": "historians",
-          "zh": "历史学家"
+          "w": "funds",
+          "zh": "资金"
         },
         {
-          "w": "vanished",
-          "zh": "消失了"
+          "w": "rented",
+          "zh": "租用"
         },
         {
           "w": "orphanage",
           "zh": "孤儿院"
-        },
-        {
-          "w": "biography",
-          "zh": "传记"
         }
       ],
       "quiz": [
         {
-          "q": "Whose letters did Eliza destroy?",
+          "q": "Why do the letters give us only one side?",
           "options": [
-            "Alexander's letters to her",
-            "Her own letters to Alexander",
-            "Washington's letters",
-            "Angelica's letters"
+            "They were written for children.",
+            "They were never sent.",
+            "We hear Alexander speaking to Eliza.",
+            "They are all about school."
           ],
-          "answer": 1,
-          "explain": "文中说 Eliza destroyed the letters she had written to her husband，即她写给汉密尔顿的信。"
+          "answer": 2,
+          "explain": "从亚历山大的信中只能间接推测伊莱莎说过什么。"
         },
         {
-          "q": "What did Eliza do after Hamilton's death?",
+          "q": "What can the donation of land help us understand?",
           "options": [
-            "She left New York forever",
-            "She collected his papers and helped found an orphanage",
-            "She ran for president",
-            "She burned every letter in the house"
+            "Which cause she chose to support",
+            "Her exact words at home",
+            "How Alexander answered her",
+            "When she wrote her first letter"
           ],
-          "answer": 1,
-          "explain": "文中说她整理丈夫的文件、采访旧部、促成传记出版，并参与创办孤儿院。"
+          "answer": 0,
+          "explain": "捐地办学是她支持儿童教育的具体证据。"
         }
       ],
       "sources": [
         {
-          "title": "U.S. National Park Service · Elizabeth Schuyler Hamilton",
+          "title": "美国国家公园管理局 · 伊莱莎传记",
           "url": "https://www.nps.gov/articles/000/elizabeth-schuyler-hamilton.htm"
         },
         {
-          "title": "U.S. National Park Service · Elizabeth Hamilton Schuyler Timeline",
-          "url": "https://www.nps.gov/hagr/learn/education/elizabeth-hamilton-schuyler-timeline.htm"
+          "title": "美国国会图书馆 · 信上被涂去的十四行",
+          "url": "https://blogs.loc.gov/loc/2018/01/technology-at-the-library-long-hidden-text-is-uncovered-in-alexander-hamilton-letter/"
         }
-      ]
+      ],
+      "body": "读人物传记时可以换一种问法。信里是谁在说话？募款和捐地又能告诉我们什么？把能查证的行动和编剧写出的私下谈话分开。",
+      "quizVersion": 2
     },
     {
       "id": "reprise",

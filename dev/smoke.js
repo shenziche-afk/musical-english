@@ -280,7 +280,8 @@ check("默认落到首页", el("view-home").innerHTML.includes("今天学什么"
 check("首页显示全剧行数", /已学/.test(el("view-home").innerHTML));
 
 /* 首屏 */
-tabClick("study");
+act("open-song", { "data-n": "1" });
+check("预载第一首也记录最近学习", !!JSON.parse(store["musical-en.v1"]).recent[song.id]);
 check("首屏渲染", study().includes("How does a bastard"));
 check("首屏含进度", study().includes("行已学"));
 check("曲目子导航", el("songbar").hidden === false);
@@ -364,6 +365,12 @@ check(
 );
 
 tabClick("story");
+check("背景显示难度和篇幅", /(?:轻松|进阶|挑战) · [0-9]+ 词/.test(el("view-story").innerHTML));
+act("guide");
+check("助读分句并显示词表", el("view-story").innerHTML.includes('class="sentence"') && el("view-story").innerHTML.includes('class="reading-words"'));
+check("中文导读可折叠", el("view-story").innerHTML.includes("中文导读"));
+act("guide");
+check("退出助读", !el("view-story").innerHTML.includes("reading-words"));
 check("背景渲染", el("view-story").innerHTML.includes("时间线"));
 check("英文背景", el("view-story").innerHTML.includes("Who He Was"));
 check("历史故事标签", el("view-story").innerHTML.includes("历史故事"));
@@ -375,9 +382,18 @@ check("阅读题", el("view-story").innerHTML.includes("读后自测"));
 act("bg-answer", { "data-card": "bio", "data-q": "0", "data-o": "0" });
 check("阅读题有解析", el("view-story").innerHTML.includes("bq-exp"));
 
+const revised = song.background.find(b => b.id === "bio");
+revised.quizVersion = 2;
+tabClick("lyrics");
+tabClick("story");
+check("改版题目不套用旧答案", !el("view-story").innerHTML.includes("bq-exp"));
+act("bg-answer", { "data-card": "bio", "data-q": "0", "data-o": "1" });
+check("改版题目可重新作答", el("view-story").innerHTML.includes("bq-exp"));
+delete revised.quizVersion;
+
 /* 复习 */
 tabClick("review");
-check("复习概览", el("view-review").innerHTML.includes("今天要复习"));
+check("复习概览", el("view-review").innerHTML.includes("本曲今日任务"));
 act("start-review");
 check("复习会开始（四选一）", el("view-review").innerHTML.includes("quiz-opt"));
 check("选项不少于四个", (el("view-review").innerHTML.match(/quiz-opt/g) || []).length >= 4);
@@ -509,6 +525,43 @@ check("首页有新曲目入口", el("view-home").innerHTML.includes('data-actio
 check("首页有复习入口", el("view-home").innerHTML.includes('data-action="home-review"'));
 check("首页显示未开始首数", /\d+ 首未开始/.test(el("view-home").innerHTML));
 check("曲库不再有入口卡", !el("view-library").innerHTML.includes('class="door"'));
+
+/* 首页续学与复习任务 */
+const home = () => plain(el("view-home").innerHTML);
+const change = (id, value) => docListeners.change.forEach(f => f({ target: { id, value } }));
+const setMode = value => docListeners.change.forEach(f => f({
+  target: { value, classList: { contains: name => name === "translation-mode" } }
+}));
+check("同一首再次打开也有最近记录", !!JSON.parse(store["musical-en.v1"]).recent[song.id]);
+check("已学行显示继续学习", home().includes("继续学习"));
+change("homeSongSelect", "3");
+tabClick("home");
+check("续学按最近时间选择第三首", el("view-home").innerHTML.includes('data-action="open-song" data-n="3"'));
+act("home-review", { "data-n": "3" });
+const left = () => plain(el("view-review").innerHTML).match(/剩余 (\d+) 张/)[1];
+const before = Number(left());
+act("answer", { "data-o": "0" });
+act("quiz-easy");
+tabClick("home");
+check("首页显示未完成任务", home().includes("剩余 " + (before - 1) + " 张") && !home().includes("今日已清"));
+act("home-review", { "data-n": "3" });
+check("中途返回复习保持队列", Number(left()) === before - 1);
+tabClick("study");
+check("首页复习指向同一曲目", study().includes("My Shot"));
+setMode("en");
+check("英文模式无译文与单句按钮", !/class="zh"|peek-zh/.test(el("view-study").innerHTML));
+tabClick("lyrics");
+check("精读切至歌词保持曲目和偏好", el("view-lyrics").innerHTML.includes("歌词 · 第 3 首") && !el("view-lyrics").innerHTML.includes("lyric-zh"));
+setMode("both");
+check("双语模式直接展示中文", el("view-lyrics").innerHTML.includes('class="lyric-zh">'));
+tabClick("study");
+setMode("peek");
+check("按句显示初始隐藏译文", el("view-study").innerHTML.includes('class="zh" hidden') && el("view-study").innerHTML.includes("peek-zh"));
+ME.savePos(1, 17);
+window.MUSICAL_CURRENT_SHOW = "poto";
+check("不同剧目的同编号音频独立保存", !ME.readPos()["1"]);
+window.MUSICAL_CURRENT_SHOW = "hamilton";
+check("保留原剧目播放位置", ME.readPos()["1"] === 17);
 
 console.log("");
 if (fails.length) {

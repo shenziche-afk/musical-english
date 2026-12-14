@@ -214,63 +214,57 @@ window.MUSICAL_SONGS["best-of-wives-and-best-of-women"] = {
       "title": "七月四日的信",
       "titleEn": "The Letter Dated July 4",
       "kind": "story",
-      "bodyEn": "A week before the duel, Hamilton sat down and wrote a letter that was not meant to be read unless he died. 'This letter, my very dear Eliza,' it begins, 'will not be delivered to you, unless I shall first have terminated my earthly career.' He explained that family love alone would have kept him from the meeting, but that avoiding it would have cost him his honor. He asked her not to grieve without consolation, and told her to 'Fly to the bosom of your God and be comforted.' The letter ends: 'Adieu best of wives and best of Women. Embrace all my darling Children for me.' The musical borrows that phrase for the title of its shortest song.",
+      "bodyEn": "There are two goodbyes on paper. Alexander dated the first letter to Eliza July 4, 1804. He wrote another late on July 10. He meant her to receive them only if he died. When he wrote the first goodbye, he could still go home and see her.\n\nThe musical takes a few words from the end of the earlier letter and puts them into a bedroom conversation. Eliza can hear him say them. She can even answer him. But she has just woken up, and to her this is an ordinary morning. Listen twice. First hear the words as a sleepy wife might hear them. Then hear them as the reader of a farewell letter.",
       "glossary": [
         {
-          "w": "earthly",
-          "zh": "尘世的、人间的"
+          "w": "dated",
+          "zh": "注明日期"
         },
         {
-          "w": "consolation",
-          "zh": "安慰"
+          "w": "receive",
+          "zh": "收到"
         },
         {
-          "w": "bosom",
-          "zh": "怀抱、胸前"
+          "w": "ordinary",
+          "zh": "平常的"
         },
         {
-          "w": "adieu",
-          "zh": "再见（法语借词）"
-        },
-        {
-          "w": "honor",
-          "zh": "荣誉、名誉"
+          "w": "farewell",
+          "zh": "告别"
         }
       ],
       "quiz": [
         {
-          "q": "When was the farewell letter dated?",
+          "q": "Which letter supplied words for the bedroom scene?",
           "options": [
-            "July 4, 1804",
-            "June 18, 1804",
-            "July 11, 1804",
-            "July 12, 1804"
+            "The one dated July 10",
+            "A reply from Eliza",
+            "The one dated July 4",
+            "A letter from a friend"
           ],
-          "answer": 0,
-          "explain": "Gilder Lehrman 收录的信件日期是 1804 年 7 月 4 日，离决斗还有一周。"
+          "answer": 2,
+          "explain": "舞台借用了七月四日那封信的结尾。"
         },
         {
-          "q": "When was the letter to be delivered?",
+          "q": "Why might the audience hear more than Eliza does?",
           "options": [
-            "Immediately",
-            "Only if Hamilton died",
-            "On Eliza's birthday",
-            "After the election"
+            "They can recognize a goodbye in an ordinary remark.",
+            "They hear a second conversation outside.",
+            "They have read her reply.",
+            "She has already read both letters."
           ],
-          "answer": 1,
-          "explain": "信的开头就说明：只有他结束尘世生命之后，这封信才会送到伊莱莎手里。"
+          "answer": 0,
+          "explain": "观众能认出告别的意味，剧中的伊莱莎却没有收到信。"
         }
       ],
       "sources": [
         {
-          "title": "Gilder Lehrman Institute · Hamilton's Farewell Letter to His Wife, July 4, 1804",
-          "url": "https://hamilton.gilderlehrman.org/supporting-document/hamiltons-farewell-letter-his-wife-july-4-1804"
-        },
-        {
-          "title": "National Park Service · Hamilton-Burr Duel",
-          "url": "https://www.nps.gov/articles/000/hamilton-burr-duel.htm"
+          "title": "美国国会图书馆 · 两封告别信",
+          "url": "https://blogs.loc.gov/loc/2020/07/hamilton-about-alexander-and-elizas-last-goodbye/"
         }
-      ]
+      ],
+      "body": "把同一句话放回两个场景。读信的人知道这是告别，刚醒的伊莱莎只是在催丈夫回床休息。观众知道的比角色多，平常话也就有了第二层意思。",
+      "quizVersion": 2
     },
     {
       "id": "the-night-before",

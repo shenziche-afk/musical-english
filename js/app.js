@@ -21,6 +21,8 @@
     });
   })();
 
+  document.documentElement && document.documentElement.setAttribute("data-show", SHOW_ID);
+
   var SONGS = window.MUSICAL_SONGS || {};
   var ACTIVE_ID = null;
   var song = null;
@@ -165,10 +167,10 @@
     playingIdx: -1,
     /* 当前这一句：{ n, i, start, end, mode }，mode = line（播完停）| loop（单句循环） */
     segment: null,
-    /* 上次播过的句子，dock 上的 🔁 / 🎤 用它做默认目标 */
+    /* 上次播过的句子，供循环键使用 */
     lastSeg: null,
     loopCount: 0,
-    /* 隐藏中文时，单独点开过的行：{ l12: true } */
+    /* 临时译文按曲目和行号区分。 */
     zh: {},
     /* 上次保存播放位置的时间，避免 timeupdate 写太勤 */
     posSavedAt: 0,
@@ -176,6 +178,7 @@
     follow: true,
     lastFollowIdx: -1,
     /* 曲库筛选 / 排序 */
+    libQuery: "",
     libFilter: "all",
     libSort: "act"
   };
@@ -303,6 +306,31 @@
 
   /* ---------------- 精读 ---------------- */
 
+  function translationMode() {
+    return state.settings.showZh ? "both" : state.settings.englishOnly ? "en" : "peek";
+  }
+
+  function translationPicker() {
+    return '<select class="translation-mode" aria-label="译文显示">' +
+      [["en", "纯英文"], ["peek", "按句显示"], ["both", "英中对照"]].map(function (opt) {
+        return '<option value="' + opt[0] + '"' + (translationMode() === opt[0] ? " selected" : "") +
+          ">" + opt[1] + "</option>";
+      }).join("") + "</select>";
+  }
+
+  function translation(n, id, text, cls) {
+    if (!text || translationMode() === "en") return "";
+    var hidden = translationMode() === "peek" && !ui.zh[n + ":" + id];
+    return '<p class="' + cls + '"' + (hidden ? " hidden" : "") + ">" + ME.esc(text) + "</p>";
+  }
+
+  function peekButton(n, id, text) {
+    if (!text || translationMode() !== "peek") return "";
+    var on = !!ui.zh[n + ":" + id];
+    return '<button class="zh-peek' + (on ? " is-on" : "") + '" data-action="peek-zh" data-id="' + id +
+      '" data-n="' + n + '" aria-label="查看本句译文" aria-pressed="' + on + '">中</button>';
+  }
+
   function lineHtml(line, n) {
     var open = !!ui.open[line.id];
     var mastered = isMastered(line.id);
@@ -339,9 +367,7 @@
       (line.speaker ? '<span class="speaker">' + ME.esc(line.speaker) + "</span>" : "") +
       hl(line.text, line.words) +
       "</p>" +
-      (line.zh
-        ? '<p class="zh' + (ui.zh[line.id] ? " is-revealed" : "") + '">' + ME.esc(line.zh) + "</p>"
-        : "") +
+      translation(song.n, line.id, line.zh, "zh") +
       '<div class="chips">' +
       chips.join("") +
       "</div>" +
@@ -375,16 +401,12 @@
         );
       })() +
       '<span class="line-ctl line-ctl-end">' +
-      (!state.settings.showZh
-        ? '<button class="zh-peek' + (ui.zh[line.id] ? " is-on" : "") +
-          '" data-action="peek-zh" data-id="' + ME.esc(line.id) +
-          '" title="显示这一行的中文">中</button>'
-        : "") +
+      peekButton(song.n, line.id, line.zh) +
       '<button class="master" data-action="master" data-id="' +
       ME.esc(line.id) +
       '" aria-pressed="' +
       mastered +
-      '" title="标记这一行为已学">✓</button>' +
+      '" aria-label="标记本行已学" title="标记本行已学">✓</button>' +
       "</span>" +
       "</div>" +
       (open && hasDetail ? '<div class="line-detail">' + detailHtml(line) + "</div>" : "") +
@@ -525,37 +547,14 @@
 
     var html =
       '<div class="song-head">' +
-      '<p class="kicker">' +
-      ME.esc(song.show) +
-      " · " +
-      ME.esc(song.writer) +
-      " · " +
-      ME.esc(song.year) +
-      " · " +
-      ME.esc(song.runtime) +
-      "</p>" +
-      '<h1 class="serif">' +
-      ME.esc(song.title) +
-      "</h1>" +
-      '<p class="tagline">' +
-      ME.esc(song.tagline) +
-      "</p>" +
-      '<p class="intro">' +
-      ME.esc(song.intro) +
-      "</p>" +
-      '<div class="head-stats">' +
-      "<span><b>" +
-      masteredCount() +
-      "</b> / " +
-      ANNOTATED.length +
-      " 行已学</span>" +
-      "<span><b>" +
-      CARDS.length +
-      "</b> 张复习卡</span>" +
-      '<button class="link-btn" data-action="go-phrases">浏览短语库 →</button>' +
-      "</div>" +
-      "</div>" +
-      body;
+      '<h1 class="serif">' + ME.esc(song.title) + '</h1>' +
+      '<details class="song-notes"' + (ui.notesOpen ? " open" : "") + '>' +
+      '<summary>曲目导读</summary><p class="tagline">' + ME.esc(song.tagline) + '</p>' +
+      '<p class="intro">' + ME.esc(song.intro) + '</p><p class="credits">' +
+      ME.esc([song.show, song.writer, song.year, song.runtime].join(" · ")) + '</p></details>' +
+      '<div class="head-stats"><span><b>' + masteredCount() + '</b> / ' + ANNOTATED.length +
+      ' 行已学</span><button class="link-btn" data-action="tab" data-view="review">' +
+      CARDS.length + ' 张复习卡</button>' + translationPicker() + '</div></div>' + body;
 
     /* 行内「相关背景」只有作者手工挂的几处；这里给整首歌一个完整入口，
      * 免得没被行内引用的背景卡只能靠人自己想到去点「背景」页。 */
@@ -572,7 +571,7 @@
               '<button class="bg-entry-btn" data-action="open-bg" data-id="' +
               ME.esc(b.id) +
               '"><span>' +
-              (b.kind === "craft" ? "创作手记" : "历史故事") +
+              (b.kind === "craft" ? "创作手记" : SHOW_ID === "poto" ? "剧目背景" : "历史故事") +
               '</span><span class="bg-entry-main"><b>' +
               ME.esc(b.title) +
               "</b>" +
@@ -597,7 +596,11 @@
 
     html += saveCardHtml();
 
-    document.getElementById("view-study").innerHTML = html;
+    var study = document.getElementById("view-study");
+    study.innerHTML = html;
+    var notes = study.querySelector(".song-notes");
+    if (notes) notes.addEventListener("toggle", function () { ui.notesOpen = notes.open; });
+    markPlayingLine();
   }
 
   /* ---------------- 曲库 ---------------- */
@@ -643,118 +646,90 @@
   }
 
   /* ---------------- 首页 ---------------- */
-  function renderHome() {
-    var box = document.getElementById("view-home");
-    if (!box) return;
-    var st = libStats();
-    var fresh = 0;
-    var learning = [];
-    TRACKS.forEach(function (t) {
-      var s2 = trackState(t);
-      if (s2 === "new") fresh++;
-      else learning.push(t);
+  function recentTracks() {
+    var recent = state.recent || {};
+    return TRACKS.filter(function (t) {
+      return t.content && (recent[t.content] || trackProgress(t).done);
+    }).sort(function (a, b) {
+      return (recent[b.content] || 0) - (recent[a.content] || 0);
     });
-
-    var recent = Object.keys(state.recent || {})
-      .map(function (k) {
-        return { id: k, at: state.recent[k] };
-      })
-      .filter(function (r) {
-        return !!SONGS[r.id];
-      })
-      .sort(function (a, b) {
-        return b.at - a.at;
-      });
-
-    var last = null;
-    if (recent.length) {
-      TRACKS.forEach(function (t) {
-        if (packIdFor(t.n) === recent[0].id) last = t;
-      });
-    }
-
-    var firstTrack = TRACKS[0] || null;
-    var startTrack = last || firstTrack;
-    var primary = startTrack
-      ? '<button class="home-main" data-action="open-song" data-n="' + startTrack.n + '">' +
-        '<span class="hm-k">' + (last ? "继续学习" : "开始学习") + "</span>" +
-        '<b class="hm-title">' + ME.esc(startTrack.title) + "</b>" +
-        '<span class="hm-p">' +
-        (last ? trackProgress(startTrack).pct + "%" : "第 " + startTrack.n + " 首") +
-        "</span></button>"
-      : "";
-
-    var dueTxt = st.due ? st.due + " 张待复习" : "今日已清";
-
-    var recentRows = recent.slice(0, 3).map(function (r) {
-      var t = null;
-      TRACKS.forEach(function (x) {
-        if (packIdFor(x.n) === r.id) t = x;
-      });
-      if (!t) return "";
-      var p = trackProgress(t);
-      return (
-        '<button class="home-row" data-action="open-song" data-n="' + t.n + '">' +
-        '<span class="hr-n">' + (t.n < 10 ? "0" + t.n : t.n) + "</span>" +
-        '<span class="hr-title">' + ME.esc(t.title) + "</span>" +
-        '<span class="hr-p">' + p.pct + "%</span>" +
-        "</button>"
-      );
-    }).join("");
-
-    var showPills = SHOWS.map(function (sh) {
-      return (
-        '<button class="show-pill' + (sh.id === SHOW_ID ? " is-on" : "") +
-        '" data-action="switch-show" data-show="' + ME.esc(sh.id) + '">' +
-        ME.esc(sh.title) + "</button>"
-      );
-    }).join("");
-
-    var songOpts = "";
-    for (var act = 1; act <= 2; act++) {
-      var list = TRACKS.filter(function (t) { return t.act === act; });
-      if (!list.length) continue;
-      songOpts += '<optgroup label="' + (act === 1 ? "第一幕" : "第二幕") + '">';
-      list.forEach(function (t) {
-        songOpts +=
-          '<option value="' + t.n + '">' +
-          (t.n < 10 ? "0" + t.n : t.n) + ". " + ME.esc(t.title) + "</option>";
-      });
-      songOpts += "</optgroup>";
-    }
-
-    box.innerHTML =
-      '<div class="page-head">' +
-      '<p class="kicker">首页</p>' +
-      '<h2 class="serif">今天学什么</h2>' +
-      '<p class="lede">已学 <b>' + st.learned + "</b> / " + st.total +
-      " 行 · 待复习 <b>" + st.due + "</b> 张 · 连续 <b>" + st.streak + "</b> 天</p>" +
-      "</div>" +
-      '<div class="home-shows" role="tablist" aria-label="选择剧目">' + showPills + "</div>" +
-      '<label class="home-pick">' +
-      '<span class="hp-k">曲目</span>' +
-      '<select id="homeSongSelect" class="home-select" aria-label="选择曲目">' +
-      songOpts +
-      "</select></label>" +
-      primary +
-      '<div class="home-grid">' +
-      '<button class="home-card" data-action="home-new">' +
-      '<span class="hc-k">新曲目</span>' +
-      '<b class="hc-v">' + fresh + " 首未开始</b>" +
-      '<span class="hc-h">按幕次顺序</span>' +
-      "</button>" +
-      '<button class="home-card" data-action="home-review"' + (learning.length ? "" : " disabled") + ">" +
-      '<span class="hc-k">复习</span>' +
-      '<b class="hc-v">' + learning.length + " 首学习中</b>" +
-      '<span class="hc-h">' + (learning.length ? dueTxt : "还没有学过的曲目") + "</span>" +
-      "</button>" +
-      "</div>" +
-      (recentRows
-        ? '<section class="home-recent"><h3 class="hr-head">最近学习</h3>' + recentRows + "</section>"
-        : "");
   }
 
-  function renderLibrary() {
+  function reviewSummary(t) {
+    if (!song || song.id !== t.content) return '<p>正在读取本曲卡片…</p>';
+    var session = ui.session;
+    var active = session && session.idx < session.queue.length;
+    var keys = active ? session.queue.slice(session.idx) : reviewQueue();
+    var fresh = 0, due = 0;
+    keys.forEach(function (key) {
+      if (ME.isNew(state.srs[key])) fresh++;
+      else if (ME.isDue(state.srs[key])) due++;
+    });
+    var repeat = keys.length - fresh - due;
+    return '<div class="task-counts"><span>新卡 <b>' + fresh + '</b></span><span>到期 <b>' + due +
+      '</b></span>' + (repeat ? '<span>重练 <b>' + repeat + '</b></span>' : '') + '</div>' +
+      '<button class="review-link" data-action="home-review" data-n="' + t.n + '">' +
+      (active ? '继续复习 · 剩余 ' : keys.length ? '开始复习 · ' : '查看本曲复习概览') +
+      (keys.length ? keys.length + ' 张' : '') + ' <span>→</span></button>';
+  }
+
+  function renderHome() {
+    var box = document.getElementById("view-home");
+    if (!box || !TRACKS.length) return;
+    var st = libStats();
+    var recent = recentTracks();
+    var t = recent[0] || TRACKS[0];
+    var p = trackProgress(t);
+    ui.lyricsN = t.n;
+    var fresh = TRACKS.filter(function (x) { return trackState(x) === "new"; });
+    var picks = recent.slice(1, 4);
+    var suggestions = !picks.length;
+    if (suggestions) picks = fresh.filter(function (x) { return x !== t; }).slice(0, 3);
+    var rows = picks.map(function (x) {
+      return '<button class="pick-row" data-action="open-song" data-n="' + x.n + '"><span>' +
+        String(x.n).padStart(2, "0") + '</span><strong>' + ME.esc(x.title) + '</strong><span>' +
+        (suggestions ? ME.formatClock(x.seconds) : trackProgress(x).pct + "%") + '</span>›</button>';
+    }).join("");
+    var shows = SHOWS.map(function (sh) {
+      return '<button class="show-pill" aria-pressed="' + (sh.id === SHOW_ID) +
+        '" data-action="switch-show" data-show="' + ME.esc(sh.id) + '">' + ME.esc(sh.title) + '</button>';
+    }).join("");
+    var options = TRACKS.map(function (x) {
+      return '<option value="' + x.n + '">' + String(x.n).padStart(2, "0") + '. ' + ME.esc(x.title) + '</option>';
+    }).join("");
+    box.innerHTML =
+      '<div class="home-heading"><h1 class="serif">今天学什么</h1>' +
+      '<div class="home-shows" role="group" aria-label="选择剧目">' + shows + '</div></div>' +
+      '<section class="playbill ' + SHOW_ID + '">' +
+      '<div class="bill-text"><div class="bill-meta">' + (t.act === 1 ? "第一幕" : "第二幕") +
+      ' <i></i> 第 ' + String(t.n).padStart(2, "0") + ' 首 <i></i> ' + ME.formatClock(t.seconds) + '</div>' +
+      '<h2 class="serif">' + ME.esc(t.title) + '</h2>' +
+      '<div class="bill-progress"><progress max="' + (p.total || 1) + '" value="' + p.done +
+      '" aria-label="本曲已学行数"></progress>已学 ' + p.done + ' / ' + p.total + ' 行</div>' +
+      '<div class="bill-actions"><button class="primary" data-action="open-song" data-n="' + t.n + '">' +
+      (p.done && p.done === p.total ? "重温精读" : recent.length ? "继续学习" : "开始学习") + '　→</button>' +
+      '<select id="homeSongSelect" aria-label="选择曲目"><option selected disabled value="">选择曲目</option>' +
+      options + '</select></div></div></section>' +
+      '<div class="home-stats"><span>全剧已学 <b>' + st.learned + '</b> / ' + st.total +
+      ' 行</span><span>连续复习 <b>' + st.streak + '</b> 天</span>' +
+      '<button data-action="home-new">' + fresh.length + ' 首未开始 ›</button></div>' +
+      '<div class="home-columns"><section class="tasks"><h2>今日复习</h2><p>' + ME.esc(t.title) +
+      '</p>' + reviewSummary(t) + '</section><section class="picks"><h2>' +
+      (suggestions ? "探索新曲" : "最近学习") +
+      '<button class="link-btn" data-action="tab" data-view="library">全部曲目 →</button></h2>' +
+      rows + '</section></div>';
+
+    // 首页只需载入最近一首，预览卡片不计入学习记录。
+    if (t.content && (!song || song.id !== t.content)) {
+      loadPack(t.content, function () {
+        if (ui.view !== "home" || (recentTracks()[0] || TRACKS[0]) !== t) return;
+        setActiveSong(t.content);
+        renderHome();
+      });
+    }
+  }
+
+  function renderLibrary(part) {
     var box = document.getElementById("view-library");
     if (!TRACKS.length) {
       box.innerHTML = '<p class="empty">没有找到曲目清单。</p>';
@@ -766,7 +741,9 @@
       return hasPack(t.n);
     });
     var rows = TRACKS.filter(function (t) {
-      var pr = trackProgress(t);
+      var query = ui.libQuery.trim().toLowerCase();
+      if (query && t.title.toLowerCase().indexOf(query) < 0 &&
+          String(t.n) !== query && String(t.n).padStart(2, "0") !== query) return false;
       var stt = trackState(t);
       if (filter === "new") return stt === "new";
       if (filter === "learning") return stt === "learning";
@@ -802,8 +779,15 @@
         : '<p class="empty">这个筛选下没有曲目。</p>';
     }
 
+    if (!rows.length) body = '<p class="empty">当前筛选下没有匹配的曲目。</p>';
+    var results = document.getElementById("libResults");
+    if (part === "results" && results) {
+      results.innerHTML = body;
+      return;
+    }
     var tools =
       '<div class="lib-tools">' +
+      '<input type="search" class="search" id="libSearch" placeholder="搜索曲名或编号" aria-label="搜索曲名或编号" value="' + ME.esc(ui.libQuery) + '">' +
       '<div class="lib-filters">' +
       [["all", "全部"], ["new", "未开始"], ["learning", "学习中"], ["done", "已学完"]]
         .map(function (f) {
@@ -838,31 +822,30 @@
       '<p class="lede">总时长 ' +
       ME.formatHours(TRACK_DATA.totalSeconds) +
       (allPacks
-        ? "。全部 <b>" + TRACKS.length + "</b> 首都有逐行精读；点任意一行看歌词，点左侧 ▷ 播放。</p>"
-        : "。已有逐行精读 <b>" + withContent + "</b> 首；点任意一行看歌词，点左侧 ▷ 播放。</p>") +
+        ? " · 点击曲名进入精读</p>"
+        : "。已有逐行精读 <b>" + withContent + "</b> 首；点击曲名进入精读。</p>") +
       (function () {
         var st = libStats();
         return (
           '<div class="lib-stats">' +
           "<span>已学 <b>" + st.learned + "</b> / " + st.total + " 行</span>" +
-          "<span>今日到期 <b>" + st.due + "</b> 张</span>" +
+          "<span>所有剧目到期 <b>" + st.due + "</b> 张</span>" +
           "<span>连续 <b>" + st.streak + "</b> 天</span>" +
-          '<button class="link-btn lib-stats-go" data-action="tab" data-view="review">去复习 →</button>' +
+          '<button class="link-btn lib-stats-go" data-action="home-review">复习最近一首 →</button>' +
           "</div>"
         );
       })() +
       "</div>" +
-      tools +
-      body;
+      tools + '<div id="libResults">' + body + '</div>';
   }
 
   /* 一首歌的阶段：new 没开始 / learning 学习中 / done 全部行都打过勾 */
   function trackState(t) {
     var pr = trackProgress(t);
-    if (pr.total && pr.pct >= 100) return "done";
+    if (pr.total && pr.done === pr.total) return "done";
     var pid = packIdFor(t.n);
     var opened = !!(pid && state.recent && state.recent[pid]);
-    if (pr.pct > 0 || opened) return "learning";
+    if (pr.done > 0 || opened) return "learning";
     return "new";
   }
 
@@ -877,7 +860,7 @@
       });
     }
     if (done > total) done = total;
-    return { done: done, total: total, pct: total ? Math.round((done / total) * 100) : 0 };
+    return { done: done, total: total, pct: !done ? 0 : done === total ? 100 : Math.max(1, Math.min(99, Math.round(done / total * 100))) };
   }
 
   function trackRow(t, hideBadge) {
@@ -945,12 +928,12 @@
     segTimer = setTimeout(function () {
       segTimer = null;
       if (!ui.segment || !audio.el || audio.el.paused) return;
-      if (audio.el.currentTime < ui.segment.end - 0.12) {
+      if (audio.el.currentTime < ui.segment.end - 0.012) {
         armSegment();
         return;
       }
       finishSegment();
-    }, Math.max(60, remain * 1000 + 40));
+    }, Math.max(12, remain * 1000 - 8));
     if (segTimer && segTimer.unref) segTimer.unref();
   }
 
@@ -985,13 +968,18 @@
 
   function segTarget() {
     if (ui.segment) return { n: ui.segment.n, i: ui.segment.i };
-    return ui.lastSeg;
+    if (!audio.track) return null;
+    var n = audio.track.n;
+    var idx = currentLineIdx(n, audio.el.currentTime);
+    if (!audio.el.paused && idx >= 0) return { n: n, i: idx };
+    if (ui.lastSeg && ui.lastSeg.n === n) return ui.lastSeg;
+    return idx >= 0 ? { n: n, i: idx } : null;
   }
 
   function toggleLoop() {
     var t = segTarget();
     if (!t) {
-      toast("先点某一句左边的 ▶");
+      toast("请先播放一句歌词");
       return;
     }
     if (ui.segment && ui.segment.mode === "loop" && ui.segment.n === t.n && ui.segment.i === t.i) {
@@ -1049,8 +1037,9 @@
   /* 精读页高亮正在播的那一行（歌词页由 updateLyricHighlight 处理） */
   function currentLineIdx(n, t) {
     var arr = TIMES[String(n)] || [];
-    for (var i = 0; i < arr.length; i++) {
-      if (arr[i] && t >= arr[i][0] && t < arr[i][1]) return i;
+    // 句尾余量仅用于单句听读。整曲按最新起点高亮，不能被上一行的尾音遮住。
+    for (var i = arr.length - 1; i >= 0; i--) {
+      if (arr[i] && t >= arr[i][0]) return t < arr[i][1] ? i : -1;
     }
     return -1;
   }
@@ -1065,10 +1054,11 @@
     else if (audio.track && audio.track.n === song.n && audio.el && !audio.el.paused) {
       idx = currentLineIdx(song.n, audio.el.currentTime);
     }
-    if (idx < 0) return;
+    if (idx < 0) { ui.lastFollowIdx = -1; return; }
     var el = document.querySelector('.line[data-line="l' + (idx + 1) + '"]');
     if (!el) return;
     el.classList.add("is-playing");
+    if (!ui.follow) ui.lastFollowIdx = idx;
     if (ui.follow && audio.el && !audio.el.paused && idx !== ui.lastFollowIdx) {
       ui.lastFollowIdx = idx;
       el.scrollIntoView({ block: "center", behavior: "smooth" });
@@ -1081,7 +1071,10 @@
     var track = trackByN(n);
     if (!t || !track || !audio.el) return;
     var start = t[0];
+    var next = lineTime(n, i + 1);
     var end = t[1];
+    // 只去掉相邻句之间的短留白补偿，保留真实的重唱。
+    if (next && end > next[0] && end - next[0] <= 0.151) end = next[0];
     clearSegmentTimer();
     ui.segment = { n: n, i: i, start: start, end: end, mode: mode || "line" };
     ui.lastSeg = { n: n, i: i };
@@ -1116,7 +1109,7 @@
 
     audio.el.addEventListener("loadedmetadata", function onMeta() {
       audio.el.removeEventListener("loadedmetadata", onMeta);
-      seekAndPlay();
+      if (audio.track === track && ui.segment && ui.segment.i === i) seekAndPlay();
     });
   }
 
@@ -1126,6 +1119,7 @@
     if (!(saved > 5)) return;
     var once = function () {
       audio.el.removeEventListener("loadedmetadata", once);
+      if (audio.track !== t || ui.segment) return;
       var dur = audio.el.duration;
       if (!isFinite(dur) || saved > dur - 8) return;
       try {
@@ -1153,6 +1147,7 @@
     updateSegChip();
     markPlayingLine();
     var same = audio.track && audio.track.n === n;
+    ui.lastSeg = null;
 
     if (same) {
       if (audio.el.paused) {
@@ -1169,7 +1164,6 @@
     audio.el.src = t.file;
     audio.el.__recovered = false;
     audio.ready = true;
-    ui.follow = true;
     ui.lastFollowIdx = -1;
     restorePos(t);
     renderDock();
@@ -1215,11 +1209,12 @@
           '<div class="lyric-line" data-idx="' + i + '">' +
           '<span class="lyric-no">' + String(i + 1).padStart(2, "0") + "</span>" +
           '<div class="lyric-body">' +
+          peekButton(n, "l" + (i + 1), pair[1]) +
           '<p class="lyric-en">' +
           (pair[2] ? '<span class="speaker">' + ME.esc(pair[2]) + "</span>" : "") +
           ME.esc(pair[0]) +
           "</p>" +
-          (pair[1] ? '<p class="lyric-zh">' + ME.esc(pair[1]) + "</p>" : "") +
+          translation(n, "l" + (i + 1), pair[1], "lyric-zh") +
           "</div>" +
           '<span class="line-ctl">' +
           '<button class="line-play" data-action="play-line" data-n="' +
@@ -1256,12 +1251,15 @@
       "</p></div>" +
       '<div class="lyric-toolbar">' +
       '<select id="lyricsSong" class="lyric-select" aria-label="选择曲目">' + groups + "</select>" +
-      '<button class="primary small" data-action="play-track" data-n="' + n + '">▶ 播放这首</button>' +
+      translationPicker() +
+      '<button class="ghost-btn" data-action="focus-lyrics" aria-pressed="' + !!ui.focusLyrics + '">' +
+      (ui.focusLyrics ? "退出沉浸" : "沉浸") + "</button>" +
       (hasPack(n)
         ? '<button class="ghost-btn" data-action="open-song" data-n="' + n + '">去精读 →</button>'
         : "") +
       "</div>" +
       '<div class="lyric-list">' + lines + "</div>";
+    if (audio.el && !audio.el.paused) updateLyricHighlight();
   }
 
   /* ---------------- 短语库 ---------------- */
@@ -1421,7 +1419,7 @@
   }
 
   function bgKey(b, qi) {
-    return (song ? song.id : "?") + ":" + b.id + ":" + qi;
+    return (song ? song.id : "?") + ":" + b.id + (b.quizVersion ? ":v" + b.quizVersion : "") + ":" + qi;
   }
 
   function bgQuizHtml(b) {
@@ -1606,11 +1604,34 @@
     });
   }
 
+  // 本站内部阅读提示，仅估算英文句法与词形负担，不映射考试等级。
+  function readingHtml(b) {
+    var text = (b.bodyEn || b.body || "").trim();
+    var words = text.match(/[A-Za-zÀ-ÿ0-9]+(?:[’'-][A-Za-zÀ-ÿ0-9]+)*/g) || [];
+    var sentences = text.replace(/\b(Mr|Mrs|Dr|St|U\.S)\./g, "$1∎")
+      .split(/(?<=[.!?])\s+(?=[A-Z“"0-9])/).map(function (s) { return s.replace(/∎/g, "."); });
+    var long = words.filter(function (w) { return w.length >= 8; }).length;
+    var score = words.length / sentences.length + 40 * long / Math.max(words.length, 1);
+    var level = score < 17 ? "轻松" : score < 23 ? "进阶" : "挑战";
+    var gloss = b.glossary || [];
+    var guide = state.settings.readGuide;
+    var body = guide ? sentences.map(function (s) {
+      return '<span class="sentence">' + linkGlossary(s, gloss) + '</span>';
+    }).join(" ") : linkGlossary(text, gloss);
+    return '<div class="reading-meta">' + level + ' · ' + words.length + ' 词 · ' + sentences.length + ' 句</div>' +
+      (guide ? '<div class="reading-words">' + gloss.map(function (g) {
+        return '<span><b>' + ME.esc(g.w) + '</b> ' + ME.esc(g.zh) + '</span>';
+      }).join("") + '</div>' : "") +
+      '<p class="bg-en" lang="en">' + body + '</p>' +
+      (guide && b.bodyEn && b.body ? '<details class="reading-note"><summary>中文导读</summary>' +
+        '<p>' + ME.esc(b.body) + '</p></details>' : "");
+  }
+
   function renderStory() {
     var bgs = song.background || [];
     var cards = bgs
       .map(function (b) {
-        var kindText = b.kind === "craft" ? "创作手记" : "历史故事";
+        var kindText = b.kind === "craft" ? "创作手记" : SHOW_ID === "poto" ? "剧目背景" : "历史故事";
         var sources =
           b.sources && b.sources.length
             ? '<div class="bg-sources"><span>参考</span>' +
@@ -1635,9 +1656,7 @@
           (b.title && b.title !== b.titleEn && /[\u4e00-\u9fff]/.test(b.title)
             ? '<p class="bg-zh">' + ME.esc(b.title) + "</p>"
             : "") +
-          '<p class="bg-en">' +
-          linkGlossary(b.bodyEn || b.body, b.glossary) +
-          "</p>" +
+          readingHtml(b) +
           bgQuizHtml(b) +
           sources +
           "</article>"
@@ -1648,13 +1667,16 @@
     var html =
       '<div class="page-head">' +
       '<p class="kicker">背景阅读</p>' +
-      '<h2 class="serif">历史事件，用故事讲清楚</h2>' +
-      '<p class="lede">场景、人物、冲突、转折、结局。划线词点一下就能查中文，读完做两道题。</p>' +
-      "</div>" +
+      '<h2 class="serif">' + (SHOW_ID === "poto" ? "从舞台到故事" : "从歌词读历史") + '</h2>' +
+      '<div class="reading-tools"><button class="ghost-btn" data-action="guide" aria-pressed="' +
+      !!state.settings.readGuide + '">分句助读</button><span>已答 ' + bgs.reduce(function (n, b) {
+        return n + b.quiz.filter(function (_, i) { return state.bg[bgKey(b, i)] !== undefined; }).length;
+      }, 0) + ' / ' + bgs.reduce(function (n, b) { return n + b.quiz.length; }, 0) + ' 题</span></div>' +
+      '<p class="lede">难度按句长和长词比例估算。开启助读可分句阅读，查看重点词义。</p></div>' +
       '<div class="bg-grid">' +
       cards +
       "</div>" +
-      '<h3 class="block-title serif">时间线</h3>' +
+      (song.timeline && song.timeline.length ? '<h3 class="block-title serif">时间线</h3>' : "") +
       '<ol class="timeline">' +
       (song.timeline || [])
         .map(function (t) {
@@ -1712,17 +1734,17 @@
       '<div class="page-head">' +
       '<p class="kicker">复习</p>' +
       '<h2 class="serif">' +
-      (queue.length ? "今天要复习 " + queue.length + " 张" : "今天的复习清空了") +
+      (queue.length ? "本曲今日任务 · " + queue.length + " 张" : "本曲暂无任务") +
       "</h2>" +
-      '<p class="lede">间隔重复：忘掉的当天再见，记住的隔几天再见。只背你在这首歌里真正遇到过的词。</p>' +
+      '<p class="lede">到期 ' + due + " 张 · 本次新学 " + (queue.length - due) + " 张。每日新卡上限由所有剧目共享。</p>" +
       "</div>" +
       '<div class="stat-grid">' +
       stat("待复习", due, "今天到期") +
-      stat("新卡", fresh, "尚未学") +
+      stat("未学新卡", fresh, "本曲剩余") +
       stat("已熟练", learned, "间隔 ≥ 21 天") +
       stat("总卡片", CARDS.length, "覆盖 " + ANNOTATED.length + " 行") +
       "</div>" +
-      '<div class="today-line">今日：新学 ' +
+      '<div class="today-line">今日合计 · 新学 ' +
       (day.new || 0) +
       " · 复习 " +
       (day.reviews || 0) +
@@ -1731,7 +1753,7 @@
       '<button class="primary" data-action="start-review"' +
       (queue.length ? "" : " disabled") +
       ">" +
-      (queue.length ? "开始复习（" + queue.length + " 张）" : "今天没有待复习的卡片") +
+      (queue.length ? "开始复习（" + queue.length + " 张）" : "本曲暂无任务") +
       "</button>" +
       '<p class="hint">词汇/短语：先四选一，间隔 ≥ 7 天后改成默写；语法：空格翻面，1–4 评分。</p>' +
       "</div>";
@@ -2038,6 +2060,7 @@
       return;
     }
     ui.session = {
+      date: ME.todayKey(),
       queue: q,
       idx: 0,
       revealed: false,
@@ -2050,7 +2073,10 @@
       cardKey: null
     };
     if (ui.view !== "review") switchView("review");
-    else renderReview();
+    else {
+      renderReview();
+      window.scrollTo({ top: 0, behavior: "instant" });
+    }
   }
 
   function reveal() {
@@ -2087,6 +2113,7 @@
     s.cardKey = null;
     if (r === 0) s.queue.push(key);
     renderReview();
+    window.scrollTo({ top: 0, behavior: "instant" });
     renderProgress();
   }
 
@@ -2155,9 +2182,8 @@
       "</div>" +
       '<div class="panel">' +
       "<h3>译文显示</h3>" +
-      "<p>默认只看英文；精读页每行右侧的「中」可以单独显示这一句。打开这里的开关，全站英文下方都带中文。</p>" +
-      '<div class="row"><button class="ghost-btn' + (state.settings.showZh ? " is-on" : "") +
-      '" data-action="toggle-zh">' + (state.settings.showZh ? "已显示中文" : "只显示英文") + "</button></div>" +
+      "<p>歌词与精读共用此设置。选择「按句显示」后，点击每句旁的「中」即可查看译文。</p>" +
+      translationPicker() +
       "</div>" +
       '<div class="panel">' +
       "<h3>每日新卡上限</h3>" +
@@ -2168,7 +2194,7 @@
       "</div>" +
       '<div class="panel">' +
       "<h3>学习数据</h3>" +
-      "<p>进度存在这台电脑的浏览器里。换设备或清浏览器数据前，先导出一份。</p>" +
+      "<p>进度保存在当前浏览器中。换设备或清浏览器数据前，先导出一份。</p>" +
       '<div class="row"><button class="primary" data-action="export">导出进度 JSON</button>' +
       '<button class="ghost-btn" data-action="import-state">导入进度</button>' +
       '<button class="ghost-btn danger" data-action="reset">清空全部进度</button></div>' +
@@ -2271,16 +2297,35 @@
       renderDock();
     });
     a.addEventListener("timeupdate", updateAudioUI);
+    a.addEventListener("loadedmetadata", function () {
+      a.playbackRate = state.settings.rate || 1;
+    });
+    // 浏览器的 timeupdate 在快节奏段落可能跳过整行。
+    var highlightTimer;
+    function syncHighlight() {
+      if (!audio.track || a.paused || ui.segment || (ui.view !== "lyrics" && ui.view !== "study")) return;
+      var idx = currentLineIdx(audio.track.n, a.currentTime);
+      if (ui.view === "study" && song && song.n === audio.track.n && ui.lastFollowIdx !== idx) markPlayingLine();
+      if (ui.view === "lyrics" && ui.lyricsN === audio.track.n && ui.playingIdx !== idx) updateLyricHighlight();
+    }
+    a.addEventListener("playing", function () {
+      clearInterval(highlightTimer);
+      highlightTimer = setInterval(syncHighlight, 45);
+      if (ui.segment) armSegment();
+    });
+    a.addEventListener("pause", function () { clearInterval(highlightTimer); });
     a.addEventListener("play", function () {
       updateAudioUI();
-      if (ui.view === "library") renderLibrary();
+      if (ui.view === "library") renderLibrary("results");
     });
     a.addEventListener("pause", function () {
       savePosNow();
       updateAudioUI();
-      if (ui.view === "library") renderLibrary();
+      if (ui.view === "library") renderLibrary("results");
     });
     a.addEventListener("ended", function () {
+      if (ui.segment && ui.segment.mode === "loop") { finishSegment(); return; }
+      ui.segment = null;
       if (audio.track) ME.clearPos(audio.track.n);
       updateAudioUI();
     });
@@ -2294,6 +2339,7 @@
     }
     a.playbackRate = state.settings.rate || 1;
     audio.el = a;
+    if (first) restorePos(first, true);
     /* ready 表示「有音源」，不再依赖 metadata 事件；否则 iOS 上 dock 会停在空状态 */
     audio.ready = !!a.src;
     if (a.readyState >= 1) audio.ready = true;
@@ -2326,16 +2372,19 @@
       (audio.el.paused ? "▶" : "❚❚") +
       "</button>" +
       '<div class="dock-track">' +
-      '<div class="dock-meta"><span>' +
+      '<div class="dock-meta"><span class="dock-title">' +
       ME.esc(audio.track ? audio.track.title : audio.name || (song && song.title) || "") +
       "</span>" +
-      (audio.track && song && audio.track.n !== song.n && SONG_VIEWS.indexOf(ui.view) >= 0
+      (audio.track && (ui.view === "lyrics" ? audio.track.n !== ui.lyricsN : song && audio.track.n !== song.n && SONG_VIEWS.indexOf(ui.view) >= 0)
         ? '<span class="dock-other" title="播放器里是另一首，点这行的 ▶ 会切回本首">其他曲目</span>'
         : "") +
       '<span id="audioTime">0:00 / 0:00</span></div>' +
       '<input id="seek" type="range" min="0" max="1000" value="0" aria-label="播放进度">' +
       "</div>" +
       '<div class="dock-modes">' +
+      (ui.view === "lyrics" || ui.view === "study"
+        ? '<button class="mode-btn follow-btn" data-action="follow" aria-label="自动跟随歌词" aria-pressed="' +
+          ui.follow + '">跟随</button>' : "") +
       '<button class="mode-btn" data-action="toggle-loop" title="单句循环（R）" aria-label="单句循环" aria-pressed="false">环</button>' +
       '<span class="seg-chip" id="segChip"></span>' +
       "</div>" +
@@ -2355,25 +2404,15 @@
   function updateLyricHighlight() {
     if (ui.view !== "lyrics") return;
     var n = ui.lyricsN;
-    var arr = TIMES[String(n)] || [];
-    var active = -1;
-    if (audio.el && audio.track && audio.track.n === n) {
-      var t = audio.el.currentTime;
-      for (var i = 0; i < arr.length; i++) {
-        if (arr[i] && t >= arr[i][0] && t < arr[i][1]) {
-          active = i;
-          break;
-        }
-      }
-    }
+    var active = ui.segment && ui.segment.n === n ? ui.segment.i :
+      audio.el && audio.track && audio.track.n === n ? currentLineIdx(n, audio.el.currentTime) : -1;
     var prev = document.querySelector(".lyric-line.is-playing");
     if (prev) prev.classList.remove("is-playing");
-    if (active < 0 && ui.segment && ui.segment.n === n) active = ui.segment.i;
     if (active >= 0) {
       var el = document.querySelector('.lyric-line[data-idx="' + active + '"]');
       if (el) {
         el.classList.add("is-playing");
-        if (active !== ui.playingIdx) {
+        if (ui.follow && !audio.el.paused && active !== ui.playingIdx) {
           el.scrollIntoView({ block: "center", behavior: "smooth" });
         }
       }
@@ -2392,8 +2431,10 @@
       var t = document.getElementById("audioTime");
       if (t) t.textContent = ME.formatClock(el.currentTime) + " / " + ME.formatClock(el.duration || 0);
       var seek = document.getElementById("seek");
+      document.body.classList.toggle("audio-started", !el.paused);
       if (seek && el.duration) {
-        if (document.activeElement !== seek) seek.value = String(Math.round((el.currentTime / el.duration) * 1000));
+        seek.value = String(Math.round((el.currentTime / el.duration) * 1000));
+        if (seek.style.setProperty) seek.style.setProperty("--played", Number(seek.value) / 10 + "%");
       }
     }
     if (audio.track && el && !el.paused) {
@@ -2453,12 +2494,11 @@
     var fill = document.getElementById("progressFill");
     if (fill) fill.style.width = Math.round((done / total) * 100) + "%";
 
-    var now = Date.now();
-    var due = CARDS.filter(function (c) {
-      return ME.isDue(state.srs[c.key], now);
-    }).length;
+    var due = ui.session && ui.session.idx < ui.session.queue.length
+      ? ui.session.queue.length - ui.session.idx : reviewQueue().length;
     var badge = document.getElementById("dueBadge");
     if (badge) {
+      badge.title = "本曲剩余任务（含新卡）";
       badge.hidden = due === 0;
       badge.textContent = String(due);
     }
@@ -2483,26 +2523,29 @@
     ACTIVE_ID = id;
     ui.open = {};
     ui.session = null;
-    if (!state.recent) state.recent = {};
-    state.recent[id] = Date.now();
-    ME.saveState(state);
+    ui.notesOpen = false;
+    ui.q = "";
+    ui.type = "全部";
+    ui.focusLine = null;
     rebuildDerived();
     syncDockToSong();
   }
 
   /* 切到某首歌时，播放条跟着换；正在播时不动，免得突然打断 */
-  function syncDockToSong() {
-    if (!song || !audio.el) return;
-    var t = trackByN(song.n);
+  function syncDockToSong(n) {
+    if (!audio.el || !audio.track) return;
+    var t = trackByN(n || (song && song.n));
     if (!t || !t.file) return;
     if (audio.track && audio.track.n === song.n) return;
     if (audio.el.paused === false) return;
+    clearSegmentTimer();
+    ui.segment = null;
+    ui.lastSeg = null;
     audio.track = t;
     audio.name = "";
     audio.el.src = t.file;
     audio.el.__recovered = false;
     audio.ready = true;
-    ui.follow = true;
     ui.lastFollowIdx = -1;
     restorePos(t, true);
     renderDock();
@@ -2527,28 +2570,10 @@
   }
 
   function updateBrand() {
-    var t = document.getElementById("songTitle");
-    var sub = document.getElementById("songSub");
-    if (!t || !sub) return;
-    if (SONG_VIEWS.indexOf(ui.view) >= 0 && song) {
-      t.textContent = song.title;
-      sub.textContent =
-        song.show.replace(": An American Musical", "") + " · " + song.writer + " · " + song.year;
-    } else if (ui.view === "home") {
-      t.textContent = "剧读";
-      sub.textContent = (SHOW ? SHOW.title : "Musical English") + " · 学英语音乐剧";
-    } else if (ui.view === "library") {
-      t.textContent = "曲库";
-      sub.textContent = (SHOW ? SHOW.title : "") + " · " + TRACKS.length + " 首";
-    } else if (ui.view === "lyrics") {
-      var d = LYRICS[String(ui.lyricsN)];
-      t.textContent = d ? d.title : "歌词";
-      sub.textContent = "英中逐行对照";
-    } else {
-      var names = { phrases: "短语库", review: "复习", settings: "设置", story: "背景阅读" };
-      t.textContent = names[ui.view] || "剧读";
-      sub.textContent = (SHOW ? SHOW.title : "Musical English") + (song ? " · 第 " + song.n + " 首" : "");
-    }
+    var names = { home: "用音乐剧学英语", library: "曲库", lyrics: "歌词", study: "精读",
+      story: "背景", phrases: "短语", review: "复习", settings: "设置" };
+    var item = ui.view === "lyrics" ? trackByN(ui.lyricsN) : SONG_VIEWS.indexOf(ui.view) >= 0 ? song : null;
+    document.title = (item ? item.title + " · " : "") + "剧读 · " + (names[ui.view] || "音乐剧英语");
   }
 
   function updateSongbar() {
@@ -2593,7 +2618,7 @@
     q.set("show", SHOW.id);
     if (ui.view === "lyrics") {
       q.set("n", String(ui.lyricsN || 1));
-      q.delete("view");
+      q.set("view", ui.view);
     } else if (SONG_VIEWS.indexOf(ui.view) >= 0 && song) {
       q.set("n", String(song.n));
       q.set("view", ui.view);
@@ -2602,9 +2627,9 @@
       q.set("view", ui.view);
     } else {
       q.delete("n");
-      q.delete("view");
+      q.set("view", ui.view);
     }
-    if (ui.focusLine) q.set("line", ui.focusLine);
+    if (ui.view === "study" && ui.focusLine) q.set("line", ui.focusLine);
     else q.delete("line");
     var url = location.pathname + "?" + q.toString();
     try {
@@ -2627,11 +2652,18 @@
     var n = Number(q.get("n")) || 0;
     var view = q.get("view") || "";
     routing = true;
+    if (view === "lyrics" && trackByN(n)) {
+      ui.lyricsN = n;
+      switchView("lyrics");
+      routing = false;
+      return;
+    }
     if (n && packIdFor(n)) {
       var pid = packIdFor(n);
       var go = function () {
         setActiveSong(pid);
         switchView(view && SONG_VIEWS.indexOf(view) >= 0 ? view : "study");
+        if (ui.view === "study" && LINE_BY_ID[q.get("line")]) jumpToLine(q.get("line"));
         routing = false;
       };
       if (SONGS[pid]) go();
@@ -2655,8 +2687,23 @@
     var inSong = SONG_VIEWS.indexOf(name) >= 0;
     var bar = document.getElementById("songbar");
     if (bar) bar.hidden = !inSong;
-    if (inSong) updateSongbar();
-
+    if (ui.session && ui.session.date !== ME.todayKey()) ui.session = null;
+    if (name !== "study") ui.focusLine = null;
+    if (!inSong) ui.lastVisit = null;
+    if (name !== "lyrics") ui.focusLyrics = false;
+    document.body.classList.toggle("focus-lyrics", !!ui.focusLyrics);
+    document.body.setAttribute("data-view", name);
+    if (inSong && song) {
+      if (!state.recent[song.id] || ui.lastVisit !== song.id) {
+        state.recent[song.id] = Date.now();
+        ui.lastVisit = song.id;
+        ME.saveState(state);
+      }
+      ui.lyricsN = song.n;
+      syncDockToSong();
+      updateSongbar();
+    }
+    if (name === "lyrics") syncDockToSong(ui.lyricsN);
     if (name === "home") renderHome();
     else if (name === "study") renderStudy();
     else if (name === "library") renderLibrary();
@@ -2666,6 +2713,7 @@
     else if (name === "review") renderReview();
     else if (name === "settings") renderSettings();
     updateBrand();
+    if (audio.el) renderDock();
     renderProgress();
     document.body.classList.remove("nav-hidden");
     try {
@@ -2673,20 +2721,21 @@
       if (sel) sel.removeAllRanges();
     } catch (e) {}
     lastScrollY = 0;
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    window.scrollTo({ top: 0, behavior: "instant" });
     var push = !!ui.routePush;
     ui.routePush = false;
     writeRoute(push ? "push" : "replace");
   }
 
   function jumpToLine(id) {
+    if (!LINE_BY_ID[id]) return;
     ui.focusLine = id;
     ui.open[id] = true;
     if (ui.view !== "study") switchView("study");
     else renderStudy();
     var el = document.querySelector('[data-line="' + id + '"]');
     if (el) {
-      el.scrollIntoView({ behavior: "smooth", block: "center" });
+      el.scrollIntoView({ behavior: "instant", block: "start" });
       el.classList.add("is-flash");
       setTimeout(function () {
         el.classList.remove("is-flash");
@@ -2699,7 +2748,7 @@
     switchView("story");
     var el = document.getElementById("bg-" + id);
     if (el) {
-      el.scrollIntoView({ behavior: "smooth", block: "center" });
+      el.scrollIntoView({ behavior: "instant", block: "start" });
       el.classList.add("is-flash");
       setTimeout(function () {
         el.classList.remove("is-flash");
@@ -2718,9 +2767,17 @@
       ui.libFilter = target.getAttribute("data-filter") || "all";
       renderLibrary();
     } else if (action === "peek-zh") {
-      var zid = target.getAttribute("data-id");
-      ui.zh[zid] = !ui.zh[zid];
-      renderStudy();
+      var zid = target.getAttribute("data-n") + ":" + target.getAttribute("data-id");
+      var revealed = ui.zh[zid] = !ui.zh[zid];
+      var row = target.closest(".line-row, .lyric-line");
+      row.querySelector(".zh, .lyric-zh").hidden = !revealed;
+      target.classList.toggle("is-on", revealed);
+      target.setAttribute("aria-pressed", String(revealed));
+    } else if (action === "focus-lyrics") {
+      ui.focusLyrics = !ui.focusLyrics;
+      document.body.classList.toggle("focus-lyrics", ui.focusLyrics);
+      target.textContent = ui.focusLyrics ? "退出沉浸" : "沉浸";
+      target.setAttribute("aria-pressed", String(ui.focusLyrics));
     } else if (action === "toggle-line") {
       var id = target.getAttribute("data-id");
       ui.open[id] = !ui.open[id];
@@ -2730,9 +2787,11 @@
       var key = masterKey(mid);
       var rec = state.lines[key] || {};
       rec.mastered = !rec.mastered;
+      rec.ts = Date.now();
       state.lines[key] = rec;
       ME.saveState(state);
       renderStudy();
+      updateSongbar();
       renderProgress();
       toast(rec.mastered ? "已标记「已学」" : "已取消标记");
     } else if (action === "jump-line") {
@@ -2747,6 +2806,11 @@
       var lI = Number(target.getAttribute("data-i"));
       if (ui.segment && ui.segment.mode === "loop" && ui.segment.n === lN && ui.segment.i === lI) stopSegment();
       else playSegment(lN, lI, "loop");
+    } else if (action === "follow") {
+      ui.follow = !ui.follow;
+      target.setAttribute("aria-pressed", String(ui.follow));
+      ui.playingIdx = ui.lastFollowIdx = -1;
+      updateAudioUI();
     } else if (action === "toggle-loop") {
       toggleLoop();
     } else if (action === "stop-seg") {
@@ -2760,10 +2824,16 @@
       else switchView("study");
     } else if (action === "open-bg") {
       openBg(target.getAttribute("data-id"));
+    } else if (action === "guide") {
+      state.settings.readGuide = !state.settings.readGuide;
+      ME.saveState(state);
+      renderStory();
     } else if (action === "bg-answer") {
       var bcard = target.getAttribute("data-card");
       var bqi = Number(target.getAttribute("data-q"));
-      var bkey = (song ? song.id : "?") + ":" + bcard + ":" + bqi;
+      var currentCard = song.background.find(function (b) { return b.id === bcard; });
+      if (!currentCard) return;
+      var bkey = bgKey(currentCard, bqi);
       if (state.bg[bkey] === undefined) {
         state.bg[bkey] = Number(target.getAttribute("data-o"));
         ME.saveState(state);
@@ -2773,18 +2843,15 @@
       switchShow(target.getAttribute("data-show"));
     } else if (action === "home-new") {
       ui.libFilter = "new";
+      ui.libQuery = "";
       switchView("library");
     } else if (action === "home-review") {
-      var target2 = null;
-      TRACKS.forEach(function (t) {
-        if (!target2 && trackState(t) === "learning") target2 = t;
-      });
-      if (!target2) {
-        toast("还没有学过的曲目");
-        return;
-      }
-      switchStudy(packIdFor(target2.n), function () {
-        switchView("review");
+      var reviewTrack = trackByN(Number(target.getAttribute("data-n"))) || recentTracks()[0] || TRACKS[0];
+      if (!reviewTrack) return;
+      switchStudy(reviewTrack.content, function () {
+        if (ui.session && ui.session.idx >= ui.session.queue.length) ui.session = null;
+        if (!ui.session && reviewQueue().length) startReview();
+        else switchView("review");
       });
     } else if (action === "tab") {
       switchView(target.getAttribute("data-view"));
@@ -2826,11 +2893,6 @@
     } else if (action === "end-review") {
       ui.session = null;
       renderReview();
-    } else if (action === "toggle-zh") {
-      state.settings.showZh = !state.settings.showZh;
-      ME.saveState(state);
-      document.body.classList.toggle("hide-zh", !state.settings.showZh);
-      renderSettings();
     } else if (action === "export") {
       exportState();
       toast("进度已导出");
@@ -2847,6 +2909,7 @@
             var data = JSON.parse(String(reader.result));
             if (!data || typeof data !== "object" || !data.srs) throw new Error("格式不对");
             state = Object.assign(ME.defaultState(), data);
+            ui.session = null; ui.zh = {};
             state.settings = Object.assign(ME.defaultState().settings, data.settings || {});
             ME.saveState(state);
             renderSettings();
@@ -2877,6 +2940,7 @@
       }
       if (!window.confirm("恢复到 " + snapDay + " 的进度？当前进度会被覆盖。")) return;
       state = Object.assign(ME.defaultState(), snap);
+      ui.session = null; ui.zh = {};
       state.settings = Object.assign(ME.defaultState().settings, snap.settings || {});
       ME.saveState(state);
       renderSettings();
@@ -2885,6 +2949,7 @@
     } else if (action === "reset") {
       if (!window.confirm("清空所有学习进度？这个操作不能撤销。")) return;
       state = ME.defaultState();
+      ui.session = null; ui.zh = {};
       ME.saveState(state);
       renderSettings();
       renderProgress();
@@ -2897,20 +2962,34 @@
   });
 
   document.addEventListener("input", function (e) {
-    if (e.target.id === "phraseSearch") {
+    if (e.target.id === "libSearch") {
+      ui.libQuery = e.target.value;
+      renderLibrary("results");
+    } else if (e.target.id === "phraseSearch") {
       ui.q = e.target.value;
       renderPhraseList();
     } else if (e.target.id === "seek" && audio.el && audio.el.duration) {
       /* 手动拖进度条就退出单句控制，交还给整首播放 */
       clearSegmentTimer();
       ui.segment = null;
+      ui.lastSeg = null;
       audio.el.currentTime = (Number(e.target.value) / 1000) * audio.el.duration;
       updateSegChip();
     }
   });
 
   document.addEventListener("change", function (e) {
-    if (e.target.id === "songSelect") {
+    if (e.target.classList && e.target.classList.contains("translation-mode")) {
+      state.settings.showZh = e.target.value === "both";
+      state.settings.englishOnly = e.target.value === "en";
+      ui.zh = {};
+      ME.saveState(state);
+      if (ui.view === "study") renderStudy();
+      else if (ui.view === "lyrics") renderLyrics();
+      else renderSettings();
+      var picker = document.querySelector(".is-active .translation-mode");
+      if (picker) picker.focus({ preventScroll: true });
+    } else if (e.target.id === "songSelect") {
       var pickN = Number(e.target.value);
       var pickId = packIdFor(pickN);
       if (pickId) {
@@ -2928,15 +3007,17 @@
       renderLibrary();
     } else if (e.target.id === "lyricsSong") {
       ui.lyricsN = Number(e.target.value);
-      renderLyrics();
-      window.scrollTo({ top: 0, behavior: "smooth" });
+      switchView("lyrics");
     } else if (e.target.id === "rateSel" && audio.el) {
       var r = Number(e.target.value);
       audio.el.playbackRate = r;
+      if (ui.segment && !audio.el.paused) armSegment();
       state.settings.rate = r;
       ME.saveState(state);
     } else if (e.target.id === "newPerDay") {
-      state.settings.newPerDay = Math.max(0, Math.min(60, Number(e.target.value) || 0));
+      state.settings.newPerDay = Math.max(0, Math.min(60, Math.floor(Number(e.target.value) || 0)));
+      e.target.value = state.settings.newPerDay;
+      ui.session = null;
       ME.saveState(state);
       toast("每日新卡上限：" + state.settings.newPerDay);
     }
@@ -3097,7 +3178,6 @@
             return (
               '<option value="' + t.n + '">' +
               String(t.n).padStart(2, "0") + ". " + ME.esc(t.title) +
-              (hasPack(t.n) ? " · 精读" : "") +
               "</option>"
             );
           })
@@ -3107,20 +3187,12 @@
       .join("");
   }
 
-  document.body.classList.toggle("hide-zh", !state.settings.showZh);
-  document.body.classList.toggle("hide-zh", !state.settings.showZh);
-  document.getElementById("songTitle").textContent = song ? song.title : SHOW ? SHOW.title : "剧读";
-  document.getElementById("songSub").textContent = song
-    ? song.show.replace(": An American Musical", "") + " · " + song.writer + " · " + song.year
-    : SHOW
-      ? SHOW.subtitle
-      : "";
-
   initShowSelect();
   initSongSelect();
   setupAudio();
-  renderDock();
-  switchView("home");
+  // 直达曲目时不预览历史歌曲，以免两个异步请求争用播放器。
+  if (!/[?&]n=[1-9]/.test(BOOT_QUERY)) switchView("home");
+  else renderDock();
 
   /* 地址栏里的位置：?show=poto&n=7&view=study&line=l12 */
   (function initRoute() {
@@ -3134,12 +3206,15 @@
     var n = Number(q.get("n")) || 0;
     var view = q.get("view") || "";
     var line = q.get("line") || "";
-    if (n) {
+    if (view === "lyrics" && trackByN(n)) {
+      ui.lyricsN = n;
+      switchView("lyrics");
+    } else if (n) {
       var pid = packIdFor(n);
       if (pid) {
         switchStudy(pid, function () {
           if (view && SONG_VIEWS.indexOf(view) >= 0 && view !== "study") switchView(view);
-          if (line) setTimeout(function () { jumpToLine(line); }, 150);
+          if (ui.view === "study" && LINE_BY_ID[line]) jumpToLine(line);
         });
       } else {
         ui.lyricsN = n;

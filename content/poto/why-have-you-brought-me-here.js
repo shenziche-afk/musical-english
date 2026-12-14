@@ -369,59 +369,57 @@ window.MUSICAL_SONGS["why-have-you-brought-me-here"] = {
       "title": "歌剧院的屋顶",
       "titleEn": "The Roof of the Opera",
       "kind": "story",
-      "bodyEn": "Above the city, the roof of the Opera House is cold and quiet. Christine has dragged Raoul up the last flight of stairs, past the dome and the gilded figure holding a lyre, and now she stands with her back to the parapet. Paris lies below them in a grid of lamps. She wants air, distance, anything that is not the underground. Raoul wants an explanation, and he wants it to be simple. Why here, of all places? He keeps his voice low, because the roof carries sound, and because he is afraid of what she will say. She answers with a warning instead of an answer: do not send me back.",
+      "bodyEn": "Christine can breathe again. High on the roof of the opera house, she can see Paris spread out below her. In chapter twelve of Leroux's novel, she and Raoul even see their reflections in pools of water stored on the roof. For a moment the reader gets to walk beside them.\n\nThen the story gives us a different view. Christine rests her head on Raoul's shoulder. A shadow moves across the roof, close enough to touch them. Neither of them sees it.\n\nThink of the roof as a seat in a theatre. You can see the two people talking. You can also see what they miss. How safe does that wide open space feel now?",
       "glossary": [
         {
-          "w": "parapet",
-          "zh": "屋顶矮墙；护栏"
+          "w": "reflections",
+          "zh": "倒影"
         },
         {
-          "w": "dome",
-          "zh": "穹顶"
+          "w": "stored",
+          "zh": "储存的"
         },
         {
-          "w": "lyre",
-          "zh": "里拉琴"
+          "w": "shadow",
+          "zh": "影子"
         },
         {
-          "w": "underground",
-          "zh": "地下"
+          "w": "neither",
+          "zh": "两者都不"
         }
       ],
       "quiz": [
         {
-          "q": "Where does this scene take place?",
+          "q": "What do the two friends see in the water?",
           "options": [
-            "In the cellar",
-            "On the roof of the Opera House",
-            "In Christine's dressing room",
-            "On stage during a rehearsal"
+            "A pair of wings",
+            "A boat",
+            "Their own reflections",
+            "An audience"
           ],
-          "answer": 1,
-          "explain": "这场戏在歌剧院屋顶：能俯瞰巴黎，也能听见风把声音带走——所以两人的话都说得格外轻。"
+          "answer": 2,
+          "explain": "水里映出了他们两个人的身影。"
         },
         {
-          "q": "What does Christine ask Raoul not to do?",
+          "q": "How does the writer make the roof feel less safe?",
           "options": [
-            "Sing too loudly",
-            "Send her back",
-            "Leave Paris",
-            "Speak to Madame Giry"
+            "He closes the door.",
+            "He lets us notice a shadow the couple misses.",
+            "He moves the couple underground.",
+            "He makes the water rise."
           ],
           "answer": 1,
-          "explain": "她怕的不是屋顶，是被送回地下；整段争辩的起点就是这句「别送我回去」。"
+          "explain": "读者看到了靠近的黑影，两人却毫无察觉。"
         }
       ],
       "sources": [
         {
-          "title": "Opéra national de Paris — Palais Garnier",
-          "url": "https://www.operadeparis.fr/en/visits/palais-garnier"
-        },
-        {
-          "title": "Andrew Lloyd Webber — The Phantom of the Opera",
-          "url": "https://www.andrewlloydwebber.com/show/the-phantom-of-the-opera"
+          "title": "勒鲁原著英译本 · 第十二章 Apollo’s Lyre",
+          "url": "https://www.gutenberg.org/files/175/175-h/175-h.htm#:~:text=Christine%20stopped%20and%20laid%20her%20head"
         }
-      ]
+      ],
+      "body": "先跟着两人看水中的倒影，再退到能看见黑影的位置。读到 neither 时停一下，想想此刻读者比两位角色多知道什么。",
+      "quizVersion": 2
     },
     {
       "id": "what-christine-saw",

@@ -1236,9 +1236,9 @@ window.MUSICAL_SONGS["alexander-hamilton"] = {
     {
       "id": "bio",
       "title": "他到底是谁",
-      "body": "1804 年 7 月的一个清晨，汉密尔顿在新泽西的一片空地上与伯尔面对面。几小时后，他死了。这场决斗结束了他极其传奇的一生。他生于尼维斯，在圣克罗伊长大，父母双亡，十几岁到北美时几乎一无所有。到三十四岁，他已经是美国首任财政部长、联邦党领袖、《联邦党人文集》的主要作者。他主张强联邦政府和国家银行——这些主张让他与杰斐逊成了终身对手。但音乐剧没有从他的死讲起，而是从他在加勒比的出生讲起，因为那一段才能解释后面的一切。",
+      "body": "1804 年 7 月，汉密尔顿与伯尔决斗，次日身亡。音乐剧把起点放在更早的加勒比海。父亲离家、母亲去世后，一个几乎一无所有的孩子如何走进权力中心？",
       "titleEn": "Who He Was",
-      "bodyEn": "On a cold morning in July 1804, Alexander Hamilton stood in a clearing in New Jersey facing Aaron Burr. Hours later he was dead. The duel ended one of the most extraordinary lives in American history. Born on Nevis and raised on St. Croix without parents, Hamilton arrived in North America as a teenager with almost nothing. By thirty-four he was the first Secretary of the Treasury, a leader of the Federalist Party, and the main author of The Federalist Papers. He fought for a strong central government and a national bank—ideas that made Thomas Jefferson his lifelong opponent. Yet the musical does not begin with his death. It begins with his birth in the Caribbean, because that is the part of his story that explains everything else.",
+      "bodyEn": "A man faces Aaron Burr in a clearing in New Jersey. It is July 1804. The man is Alexander Hamilton, and he will die the next day. A duel is a dramatic way to end a story. Where would you begin it?\n\nYou could start in Washington’s government. Hamilton was the first Secretary of the Treasury and a Federalist leader. He wanted a strong central government and a national bank. Thomas Jefferson opposed him.\n\nThe musical goes back much further. It takes us to the Caribbean, where Hamilton’s father left the family and his mother died. How did a boy with so little become so powerful? That question drives the opening song.",
       "glossary": [
         {
           "w": "secretary",
@@ -1261,24 +1261,24 @@ window.MUSICAL_SONGS["alexander-hamilton"] = {
         {
           "q": "According to the passage, Hamilton disagreed with Thomas Jefferson mainly because ______.",
           "options": [
-            "he wanted a strong central government and a national bank",
-            "he believed the U.S. should stay out of foreign wars",
-            "he opposed the idea of a national bank",
-            "he wanted to abolish the office of the Treasury"
+            "he backed a strong central government and a national bank",
+            "he wanted the states to run a separate bank in each city",
+            "he believed the country needed no central government",
+            "he thought the Treasury should answer to state governors"
           ],
           "answer": 0,
-          "explain": "文中说他主张强联邦政府、国家银行和工业化，这些主张让他与杰斐逊直接冲突。"
+          "explain": "第二段提到他主张强有力的中央政府和国家银行，杰斐逊反对这些主张。"
         },
         {
-          "q": "What can be inferred from the last sentence of the passage?",
+          "q": "Why does the musical take us back to the Caribbean?",
           "options": [
-            "The musical begins with Hamilton's birth in the Caribbean.",
-            "The musical avoids discussing Hamilton's early life.",
-            "Hamilton was born into a wealthy family.",
-            "The musical starts with his years as Treasury Secretary."
+            "To ask how a poor boy rose to power.",
+            "To explain why Burr moved to the islands.",
+            "To show where the duel took place.",
+            "To trace the founding of the national bank."
           ],
           "answer": 0,
-          "explain": "最后一句说他是美国历史上最极端的“白手起家”样本，并说音乐剧正是从这里开始——即从加勒比出身讲起。"
+          "explain": "结尾把问题从“他怎样死去”转向“他怎样走到这里”。开场回到加勒比海，让观众从他的起点寻找答案。"
         }
       ],
       "kind": "story",

@@ -105,12 +105,15 @@ for (const folder of showDirs) {
       continue;
     }
 
-    if (TIMES[String(p.n)] && TIMES[String(p.n)].length !== lyr.lines.length) {
+    if (!Array.isArray(TIMES[String(p.n)])) {
+      errors.push(pt + "：缺少时间轴");
+      continue;
+    }
+    if (TIMES[String(p.n)].length !== lyr.lines.length) {
       errors.push(pt + "：时间轴 " + TIMES[String(p.n)].length + " ≠ 歌词 " + lyr.lines.length);
     }
 
-    /* 断句是否说得通：起点 ≥ 终点是硬的错，等于（零长度）只提示。
-     * 时间轴来自 LRC，句与句之间有正常重叠，所以重叠不算问题。 */
+    // 合唱可重叠，但每一行都应有独立的起点。
     (TIMES[String(p.n)] || []).forEach((seg, i) => {
       const at = pt + "：时间轴第 " + (i + 1) + " 句";
       if (!Array.isArray(seg) || seg.length !== 2) {
@@ -123,8 +126,10 @@ for (const folder of showDirs) {
         return;
       }
       if (s < 0 || e < 0) errors.push(at + "出现负数");
-      if (s > e) errors.push(at + "起点 " + s + " > 终点 " + e);
-      else if (s === e) warnings.push(at + "起点 = 终点（" + s + "s，这句播不出声音）");
+      if (s >= e) errors.push(at + "时长必须为正数");
+      const prev = TIMES[String(p.n)][i - 1];
+      if (prev && s <= prev[0]) errors.push(at + "起点未递增");
+      if (track && e > track.seconds + 0.55) errors.push(at + "超出曲目时长");
     });
 
     const rows = [];

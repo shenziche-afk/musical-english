@@ -31,6 +31,7 @@
   --line-3: #382f26;
   --teal: #8fc0ae;
   --rust: #d78b6b;
+  --reading-font: Georgia, "Times New Roman", "Songti SC", serif;
   --shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
 }
 
@@ -59,7 +60,7 @@ body {
 }
 
 .serif {
-  font-family: Georgia, "Times New Roman", "Songti SC", "SimSun", serif;
+  font-family: var(--reading-font);
 }
 
 button {
@@ -84,14 +85,12 @@ code {
   color: var(--gold);
 }
 
-.hide-zh .zh {
-  display: none;
-}
+[hidden] { display: none !important; }
 
 /* ---------- 本曲模块 / 每日 ---------- */
 
 .songbar {
-  background: rgba(20, 16, 12, 0.92);
+  background: var(--surface-b);
   border-top: 1px solid var(--line-soft);
   border-bottom: 1px solid var(--line);
 }
@@ -123,7 +122,7 @@ code {
 
 .sb-title {
   color: var(--ink);
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: var(--reading-font);
   font-size: 14px;
   white-space: nowrap;
   overflow: hidden;
@@ -283,7 +282,7 @@ code {
 }
 
 .day-num {
-  font-family: Georgia, serif;
+  font-family: var(--reading-font);
   font-size: 54px;
   line-height: 1;
   color: var(--gold);
@@ -314,7 +313,7 @@ code {
 
 .day-intro {
   margin: 10px 0 0;
-  color: #c9bba6;
+  color: var(--text-body);
   font-size: 13.5px;
   line-height: 1.85;
   max-width: 46em;
@@ -450,7 +449,7 @@ code {
   position: sticky;
   top: 0;
   z-index: 40;
-  background: rgba(14, 12, 10, 0.88);
+  background: var(--bg);
   backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--line);
 }
@@ -670,7 +669,7 @@ main {
 
 .intro {
   margin: 14px 0 0;
-  color: #cbbda8;
+  color: var(--text-body);
   font-size: 14.5px;
   line-height: 1.85;
   max-width: 46em;
@@ -883,7 +882,7 @@ main {
 
 .en {
   margin: 0;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: var(--reading-font);
   font-size: 19.5px;
   line-height: 1.6;
   letter-spacing: 0.005em;
@@ -1058,7 +1057,7 @@ main {
 
 .line-note {
   margin: 0 0 16px;
-  color: #d6c7b1;
+  color: var(--text-soft);
   font-size: 13.5px;
   line-height: 1.8;
   border-left: 2px solid var(--gold-dim);
@@ -1083,7 +1082,7 @@ main {
 
 .g-title {
   margin: 0 0 3px;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: var(--reading-font);
   font-size: 14.5px;
   color: var(--teal);
 }
@@ -1127,7 +1126,7 @@ main {
 }
 
 .plist b {
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: var(--reading-font);
   font-size: 15px;
   font-weight: 400;
   color: var(--text-bright);
@@ -1148,7 +1147,7 @@ main {
 
 .p-ex {
   margin: 6px 0 0;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: var(--reading-font);
   font-size: 13.5px;
   line-height: 1.6;
   color: var(--text-soft);
@@ -1172,7 +1171,7 @@ main {
 }
 
 .w-head b {
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: var(--reading-font);
   font-size: 16px;
   font-weight: 400;
   color: var(--gold);
@@ -1193,7 +1192,7 @@ main {
 .w-zh {
   margin: 2px 0 0;
   font-size: 13px;
-  color: #ded1bd;
+  color: var(--text-bright);
 }
 
 .w-d {
@@ -1222,7 +1221,7 @@ main {
 .sound p {
   margin: 0;
   font-size: 12.5px;
-  color: #c9b797;
+  color: var(--text-dim);
   line-height: 1.7;
 }
 
@@ -1482,7 +1481,7 @@ main {
 
 .lyric-en {
   margin: 0;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: var(--reading-font);
   font-size: 17px;
   line-height: 1.55;
   color: var(--text-en);
@@ -1604,10 +1603,10 @@ main {
 
 .pc-ex {
   margin: 6px 0 0;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: var(--reading-font);
   font-size: 13px;
   line-height: 1.65;
-  color: #e2d6c2;
+  color: var(--text-strong);
 }
 
 .pc-ex-zh {
@@ -1715,7 +1714,7 @@ main {
 }
 
 .bg-card .bg-en {
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: var(--reading-font);
   font-size: 15.5px;
   line-height: 1.95;
   color: var(--text-soft);
@@ -1747,7 +1746,7 @@ main {
 
 .gloss {
   font-size: 11.5px;
-  color: #cdbfa8;
+  color: var(--text-body);
   border: 1px solid var(--line);
   border-radius: 99px;
   padding: 2px 9px;
@@ -1941,7 +1940,7 @@ main {
 }
 
 .char b {
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: var(--reading-font);
   font-weight: 400;
   font-size: 15px;
   color: var(--text-bright);
@@ -1979,7 +1978,7 @@ main {
 }
 
 .stat-value {
-  font-family: Georgia, serif;
+  font-family: var(--reading-font);
   font-size: 30px;
   font-weight: 400;
   color: var(--gold);
@@ -2071,8 +2070,8 @@ main {
 }
 
 .review-card {
-  background: linear-gradient(165deg, #1d1712 0%, var(--surface-b) 100%);
-  border: 1px solid #3a3027;
+  background: linear-gradient(165deg, var(--surface-a) 0%, var(--surface-b) 100%);
+  border: 1px solid var(--line-strong);
   border-radius: 18px;
   padding: 46px 40px 38px;
   text-align: center;
@@ -2254,7 +2253,7 @@ main {
 .rc-src {
   margin: 14px 0 0;
   color: var(--muted-2);
-  font-family: Georgia, serif;
+  font-family: var(--reading-font);
   font-size: 12.5px;
   font-style: italic;
 }
@@ -2268,7 +2267,7 @@ main {
 .kbd {
   display: inline-block;
   margin-left: 8px;
-  border: 1px solid rgba(26, 20, 8, 0.3);
+  border: 1px solid var(--line-strong);
   border-radius: 4px;
   padding: 0 5px;
   font-size: 11px;
@@ -2346,7 +2345,7 @@ main {
 }
 
 .sum-grid b {
-  font-family: Georgia, serif;
+  font-family: var(--reading-font);
   font-size: 24px;
   font-weight: 400;
   color: var(--ink);
@@ -2389,7 +2388,7 @@ main {
 
 .panel textarea {
   width: 100%;
-  background: #100d0a;
+  background: var(--surface-b);
   border: 1px solid var(--line);
   border-radius: 9px;
   padding: 12px 14px;
@@ -2398,7 +2397,7 @@ main {
   line-height: 1.8;
   resize: vertical;
   outline: none;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: var(--reading-font);
 }
 
 .panel textarea:focus {
@@ -2407,7 +2406,7 @@ main {
 
 .panel #newPerDay {
   width: 100px;
-  background: #100d0a;
+  background: var(--surface-b);
   border: 1px solid var(--line);
   border-radius: 8px;
   padding: 8px 10px;
@@ -2429,7 +2428,7 @@ main {
   right: 0;
   bottom: 0;
   z-index: 45;
-  background: rgba(13, 11, 9, 0.94);
+  background: var(--bg);
   backdrop-filter: blur(16px);
   border-top: 1px solid var(--line);
 }
@@ -3100,7 +3099,7 @@ main {
 
 .support h2 {
   margin: 0 0 8px;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: var(--reading-font);
   font-size: 19px;
   font-weight: 400;
   color: var(--text-bright);
@@ -3269,9 +3268,7 @@ main {
 }
 
 /* 隐藏中文时，单行「中」按钮 */
-.hide-zh .zh.is-revealed {
-  display: block;
-}
+
 
 .zh-peek {
   width: 28px;
@@ -3484,302 +3481,310 @@ button,
   .spell-check { width: 100%; }
 }
 
-/* ============ 曲库入口：学新曲 / 复习 ============ */
-.doors {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  gap: 12px;
-  margin: 22px 0 12px;
+/* 站点导航 */
+:root { --accent-line: rgba(var(--gold-rgb), .26); }
+.topbar,.dock { background: color-mix(in srgb, var(--bg) 94%, transparent); }
+.topbar-inner {
+  align-items:center; flex-wrap:nowrap; gap:20px; padding-block:12px;
 }
-.door {
-  min-width: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-  text-align: left;
-  padding: 16px 18px 15px;
-  border-radius: var(--radius);
-  border: 1px solid var(--line-2);
-  background: linear-gradient(165deg, var(--surface-a), var(--surface-b));
-  cursor: pointer;
-  transition: border-color .15s ease, background .15s ease;
+.wordmark {
+  display:flex; align-items:center; gap:10px; padding:0; color:var(--gold);
+  background:none; border:0; white-space:nowrap;
 }
-.door:hover:not(:disabled) {
-  border-color: rgba(var(--gold-rgb), 0.5);
-  background: linear-gradient(165deg, rgba(var(--gold-rgb), 0.10), var(--surface-b));
+.wordmark strong { font-size:23px; letter-spacing:.08em; font-weight:600; color:var(--ink); }
+.wordmark span { text-transform:uppercase; font-size:10px; letter-spacing:.21em; }
+.tabs { margin-left:auto; width:auto; order:0; padding:0; gap:6px; }
+.top-actions { order:0; margin:0; }
+#settingsBtn { display:grid; place-items:center; padding:0; border:none; }
+body[data-view=settings] #settingsBtn { color:var(--gold); background:var(--panel-2); }
+.tab.is-active { background:none; }
+.tab.is-active::after {
+  content:""; position:absolute; bottom:0; left:25%; width:50%; height:2px; background:var(--gold);
 }
-.door-k {
-  font-size: 12px;
-  letter-spacing: 0.16em;
-  color: var(--gold);
-  text-transform: uppercase;
+.songbar { background:var(--surface-b); }
+.songbar-meta { display:none; }
+.songbar-inner { flex-wrap:nowrap; gap:12px; }
+.song-select,.lyric-select,.translation-mode,#homeSongSelect {
+  appearance:auto; font-size:13px; color:var(--text-bright); padding:6px 9px; min-width:0;
 }
-.door-v {
-  font-size: 20px;
-  white-space: nowrap;
-  font-weight: 600;
-  color: var(--text-bright);
-  letter-spacing: 0.01em;
-}
-.door-h {
-  font-size: 12.5px;
-  color: var(--text-dim);
-}
-.door:disabled {
-  opacity: 0.45;
-  cursor: default;
-}
-.resume-line {
-  min-width: 0;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  width: 100%;
-  margin: 0 0 4px;
-  padding: 11px 14px;
-  border-radius: 12px;
-  border: 1px dashed var(--line-2);
-  background: transparent;
-  color: var(--text-soft);
-  font-size: 13.5px;
-  cursor: pointer;
-}
-.resume-line:hover {
-  border-color: rgba(var(--gold-rgb), 0.45);
-}
-.resume-line .rl-k {
-  color: var(--text-dim);
-  font-size: 12px;
-  letter-spacing: 0.1em;
-}
-.resume-line b {
-  color: var(--text-bright);
-  font-weight: 600;
-}
-.resume-line .rl-p {
-  margin-left: auto;
-  color: var(--gold);
-  font-variant-numeric: tabular-nums;
-}
-@media (max-width: 560px) {
-  .doors {
-    gap: 10px;
-    margin: 18px 0 10px;
-  }
-  .door {
-    padding: 13px 14px 12px;
-  }
-  .door-v {
-    font-size: 17px;
-  }
-  .door-h {
-    display: none;
-  }
-}
+.song-select { flex:1; max-width:340px; }
+.subtabs { overflow:visible; width:auto; margin-left:auto; }
+.songnav { margin:0; }
+.songnav-btn { width:34px; height:34px; font-size:20px; }
+body:not([data-view="settings"]) .support,
+body:not([data-view="study"]) .progressline,
+body[data-view="home"]:not(.audio-started) .dock,
+body[data-view="settings"]:not(.audio-started) .dock { display:none; }
+button:focus-visible,select:focus-visible,input:focus-visible { outline:2px solid var(--gold); outline-offset:2px; }
+.legal-foot { color:var(--muted); margin-top:36px; }
+main { padding-bottom:calc(100px + env(safe-area-inset-bottom)); }
+.view.is-active { animation:none; }
 
-/* ============ 首页 ============ */
-#view-home {
-  max-width: 760px;
+/* 首页剧目海报 */
+.home-heading,.home-shows,.bill-actions,.home-stats,.bill-progress,.bill-meta,.picks h2,.task-counts {
+  display:flex; align-items:center;
 }
-.home-main {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  width: 100%;
-  margin: 4px 0 14px;
-  padding: 18px 20px;
-  border-radius: var(--radius);
-  border: 1px solid rgba(var(--gold-rgb), 0.42);
-  background: linear-gradient(150deg, rgba(var(--gold-rgb), 0.14), var(--surface-b));
-  cursor: pointer;
-  text-align: left;
-}
-.home-main:hover {
-  border-color: rgba(var(--gold-rgb), 0.7);
-}
-.hm-k {
-  font-size: 12px;
-  letter-spacing: 0.16em;
-  color: var(--gold);
-  text-transform: uppercase;
-  white-space: nowrap;
-}
-.hm-title {
-  font-size: 19px;
-  font-weight: 600;
-  color: var(--text-bright);
-  font-family: ui-serif, Georgia, "Songti SC", serif;
-}
-.hm-p {
-  margin-left: auto;
-  color: var(--text-soft);
-  font-variant-numeric: tabular-nums;
-}
-.home-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  gap: 12px;
-  margin-bottom: 22px;
-}
-.home-card {
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-  text-align: left;
-  padding: 16px 18px 15px;
-  border-radius: var(--radius);
-  border: 1px solid var(--line-2);
-  background: linear-gradient(165deg, var(--surface-a), var(--surface-b));
-  cursor: pointer;
-}
-.home-card:hover {
-  border-color: rgba(var(--gold-rgb), 0.5);
-}
-.hc-k {
-  font-size: 12px;
-  letter-spacing: 0.16em;
-  color: var(--gold);
-  text-transform: uppercase;
-}
-.hc-v {
-  font-size: 19px;
-  font-weight: 600;
-  color: var(--text-bright);
-}
-.hc-h {
-  font-size: 12.5px;
-  color: var(--text-dim);
-}
-.home-recent {
-  border-top: 1px solid var(--line);
-  padding-top: 14px;
-}
-.hr-head {
-  margin: 0 0 8px;
-  font-size: 12px;
-  letter-spacing: 0.16em;
-  color: var(--text-dim);
-  text-transform: uppercase;
-  font-weight: 500;
-}
-.home-row {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  width: 100%;
-  padding: 10px 2px;
-  border: 0;
-  border-bottom: 1px solid var(--line);
-  background: transparent;
-  color: var(--text-soft);
-  cursor: pointer;
-  text-align: left;
-}
-.home-row:hover .hr-title {
-  color: var(--gold);
-}
-.hr-n {
-  color: var(--text-dim);
-  font-variant-numeric: tabular-nums;
-  font-size: 13px;
-}
-.hr-title {
-  font-family: ui-serif, Georgia, "Songti SC", serif;
-  font-size: 15.5px;
-  color: var(--text-bright);
-}
-.hr-p {
-  margin-left: auto;
-  color: var(--gold);
-  font-variant-numeric: tabular-nums;
-  font-size: 13.5px;
-}
-@media (max-width: 560px) {
-  .home-main {
-    padding: 15px 16px;
-  }
-  .hm-title {
-    font-size: 17px;
-  }
-  .home-grid {
-    gap: 10px;
-  }
-  .home-card {
-    padding: 13px 14px 12px;
-  }
-  .hc-v {
-    font-size: 17px;
-  }
-  .hc-h {
-    display: none;
-  }
-}
-
-/* ============ 首页：剧目 / 曲目选择 ============ */
-.home-shows {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin: 0 0 12px;
-}
+.home-heading,.picks h2 { justify-content:space-between; }
+.home-heading { margin-bottom:20px; gap:12px; }
+.home-heading h1 { font-size:29px; font-weight:500; letter-spacing:.04em; margin:0; }
+.home-shows { gap:4px; border:1px solid var(--line-strong); background:var(--bg); padding:3px; border-radius:10px; }
 .show-pill {
-  padding: 9px 16px;
-  border-radius: 999px;
-  border: 1px solid var(--line-2);
-  background: transparent;
-  color: var(--text-soft);
-  font-size: 14px;
-  cursor: pointer;
-  letter-spacing: 0.02em;
+  color:var(--muted); border:0; background:none; font-size:14px; padding:6px 16px;
+  font-family:var(--reading-font); border-radius:7px;
 }
-.show-pill:hover {
-  border-color: rgba(var(--gold-rgb), 0.5);
-  color: var(--text-bright);
+.show-pill:hover,.pick-row:hover strong { color:var(--gold); }
+.show-pill[aria-pressed=true] { background:rgba(var(--gold-rgb),.16); color:var(--gold); }
+.playbill {
+  position:relative; overflow:hidden; isolation:isolate; border:1px solid var(--accent-line);
+  background:linear-gradient(115deg,var(--panel-2),var(--surface-b));
+  border-radius:16px; display:flex; align-items:center; min-height:254px; padding:30px 4%;
 }
-.show-pill.is-on {
-  border-color: transparent;
-  background: var(--gold);
-  color: var(--on-accent);
-  font-weight: 600;
+.hamilton { --print:url("hamilton.svg"); }
+.poto { --print:url("poto.svg"); }
+.playbill::before {
+  content:""; position:absolute; inset:0 0 0 auto; width:58%; z-index:-1;
+  background:var(--print) right center / auto 100% no-repeat,radial-gradient(ellipse at 66% 70%,rgba(var(--gold-rgb),.15),transparent 70%);
+  mask-image:linear-gradient(to right,transparent,#000 35%);
 }
-.home-pick {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  margin: 0 0 16px;
+.bill-text { width:64%; }
+.bill-meta { color:var(--gold); gap:11px; font-size:13px; letter-spacing:.09em; }
+.bill-meta i { width:3px; height:3px; background:currentColor; border-radius:50%; }
+.playbill h2 {
+  margin:10px 0 14px; font-weight:400; font-size:clamp(32px,4.35vw,50px);
+  letter-spacing:-.025em; line-height:1.1; text-wrap:balance; overflow-wrap:anywhere;
 }
-.hp-k {
-  font-size: 12px;
-  letter-spacing: 0.16em;
-  color: var(--text-dim);
-  text-transform: uppercase;
-  white-space: nowrap;
+.bill-progress { font-size:13px; gap:12px; color:var(--text-body); }
+.bill-progress progress {
+  width:120px; height:4px; border:none; border-radius:2px; overflow:hidden;
+  appearance:none; background:var(--line-strong); accent-color:var(--gold);
 }
-.home-select {
-  flex: 1;
-  min-width: 0;
-  padding: 12px 14px;
-  border-radius: 12px;
-  border: 1px solid var(--line-2);
-  background: var(--surface-a);
-  color: var(--text-bright);
-  font-size: 15px;
-  font-family: inherit;
-  cursor: pointer;
+progress::-webkit-progress-bar { background:var(--line-strong); }
+progress::-webkit-progress-value { background:var(--gold); }
+.bill-actions { margin-top:24px; gap:12px; }
+.bill-actions .primary { padding:10px 21px; font-size:14px; }
+#homeSongSelect { width:112px; height:44px; background-color:var(--surface-a); border-color:var(--line-strong); }
+.home-stats {
+  gap:24px; padding:15px 3px; flex-wrap:wrap; font-size:13px; color:var(--muted);
 }
-.home-select:focus {
-  outline: 1px solid rgba(var(--gold-rgb), 0.6);
-  outline-offset: 1px;
+.home-stats b { color:var(--ink); font-weight:500; }
+.home-stats button,.review-link,.pick-row {
+  border:none; padding:0; background:none; color:var(--gold);
 }
-@media (max-width: 560px) {
-  .show-pill {
-    flex: 1;
-    text-align: center;
-    padding: 9px 10px;
-    font-size: 13px;
+.home-stats button { margin-left:auto; }
+.home-columns { display:grid; grid-template-columns:1.45fr 1fr; gap:32px; margin-top:12px; align-items:start; }
+.home-columns h2 { font-size:18px; font-weight:500; margin:0; }
+.picks { grid-area:1 / 1; min-width:0; }
+.picks h2 { padding-bottom:12px; }
+.pick-row {
+  width:100%; text-align:left; display:grid; grid-template-columns:25px 1fr auto 12px;
+  gap:12px; align-items:center; border-top:1px solid var(--line); min-height:55px;
+  color:var(--muted); font-size:20px;
+}
+.pick-row span { font-size:12px; font-variant-numeric:tabular-nums; }
+.pick-row strong { font:17px/1.35 var(--reading-font); color:var(--text-bright); padding:8px 0; }
+.tasks {
+  min-width:0; background:var(--panel); border:1px solid var(--line);
+  padding:20px 24px; border-radius:14px;
+}
+.tasks p { margin:2px 0 14px; color:var(--muted); font:16px/1.5 var(--reading-font); }
+.task-counts { gap:24px; margin-bottom:16px; color:var(--text-body); font-size:13px; }
+.task-counts b { color:var(--ink); font:24px var(--reading-font); margin-left:5px; }
+.review-link {
+  display:flex; align-items:center; justify-content:space-between;
+  width:100%; padding:9px 14px; border-radius:8px; font-size:14px;
+  border:1px solid var(--accent-line); background:rgba(var(--gold-rgb),.05);
+}
+.review-link:hover { background:rgba(var(--gold-rgb),.13); }
+
+/* 阅读与播放 */
+.song-head { display:grid; grid-template-columns:1fr auto; align-items:center; gap:10px; padding-bottom:14px; }
+.song-head h1 { margin:0; font-size:34px; overflow-wrap:anywhere; }
+.song-notes { grid-column:2; grid-row:1; }
+.song-notes[open] { grid-column:1/-1; grid-row:auto; }
+.song-notes summary { color:var(--gold); font-size:13px; cursor:pointer; padding:6px 0; }
+.song-notes .intro { margin:6px 0; color:var(--text-body); }
+.credits { color:var(--muted); font-size:12px; margin:0; }
+.head-stats { grid-column:1/-1; margin:0; gap:14px; }
+.head-stats .link-btn { margin:0; }
+.head-stats .translation-mode { margin-left:auto; }
+.section-head { margin:20px 0 6px; padding:0; border:none; }
+.section-head h2 { display:inline; font-size:21px; margin-left:8px; }
+.section-head p { font-size:13px; margin:3px 0; }
+.section-head .sec-no,.speaker,.track-pct { color:var(--gold); }
+.line { scroll-margin-top:142px; }
+.line-play,.line-loop,.master,.zh-peek {
+  width:34px; height:34px; margin:0; padding:0; color:var(--muted); border-color:var(--line-strong);
+}
+.line-play { font-size:12px; }
+.master { color:var(--muted-2); }
+.lyric-body .zh-peek { float:right; margin:0 0 4px 6px; }
+.lyric-select { width:100%; }
+.focus-lyrics #view-lyrics .page-head,.focus-lyrics #view-lyrics .lyric-select,
+.focus-lyrics .lyric-line .line-ctl,.focus-lyrics .lyric-no { display:none; }
+.focus-lyrics .lyric-line { display:block; padding:16px; text-align:center; }
+.focus-lyrics .lyric-en { font-size:clamp(19px,3vw,28px); }
+.focus-lyrics .lyric-zh { font-size:16px; }
+.focus-lyrics .lyric-toolbar { position:sticky; top:0; z-index:5; background:var(--bg); padding:8px 0; }
+.focus-lyrics .topbar { position:static; }
+#libSearch { min-width:160px; max-width:350px; }
+.track-title { white-space:normal; overflow-wrap:anywhere; }
+.track { grid-template-columns:36px 30px minmax(0,1fr) 48px 54px auto; }
+.track-pct,.track-len { text-align:right; }
+.track-play { width:34px; height:34px; }
+.dock { border-top:1px solid var(--line-strong); }
+.dock-inner { gap:12px; padding-block:9px; }
+.play-btn { width:42px; height:42px; color:var(--on-accent); background:var(--gold); padding:0; }
+.dock-meta { color:var(--muted); font-size:12px; gap:6px; margin:0; }
+.dock-title { color:var(--text-bright); font-size:13px; }
+#audioTime { white-space:nowrap; font-variant-numeric:tabular-nums; }
+#seek { display:block; height:20px; }
+#seek::-webkit-slider-runnable-track {
+  background:linear-gradient(to right,var(--gold) var(--played,0%),var(--line-strong) var(--played,0%));
+}
+.mode-btn { width:36px; height:36px; }
+.follow-btn { width:48px; border-radius:8px; }
+.follow-btn[aria-pressed=true] { color:var(--gold); background:rgba(var(--gold-rgb),.09); }
+@media(max-width:860px) {
+  .songbar-meta,.wordmark span,.seg-chip { display:none; }
+  .songbar-inner { gap:8px; }
+  .song-select { width:0; }
+  .subtabs { flex:none; }
+  .home-columns { gap:18px; grid-template-columns:1.2fr 1fr; }
+  .tasks { padding:16px; }
+  .playbill::before { background-position:75% center; background-size:cover; width:52%; }
+  .task-counts { gap:12px; }
+}
+@media(max-width:700px) {
+  .topbar-inner { gap:8px; padding:6px 12px; }
+  .wordmark { gap:6px; }
+  .wordmark strong { font-size:19px; }
+  .wordmark svg { width:26px; }
+  .tabs { gap:0; }
+  .tab { padding:8px 10px; }
+  .songbar-inner { display:grid; grid-template-columns:1fr auto; padding:5px 12px; gap:4px; }
+  .song-select { width:100%; max-width:none; height:33px; padding:3px 7px; }
+  .subtabs { grid-row:2; grid-column:1/-1; width:100%; display:grid; grid-template-columns:repeat(4,1fr); }
+  .subtab { padding:7px 0; }
+  .home-heading { align-items:stretch; flex-direction:column; margin-bottom:12px; }
+  .home-heading h1 { font-size:23px; }
+  .show-pill { flex:1 auto; font-size:14px; padding:6px 4px; white-space:nowrap; }
+  .home-columns { grid-template-columns:1fr; margin-top:0; }
+  .picks { grid-area:auto; }
+  .playbill { min-height:0; padding:20px 16px; }
+  .playbill::before {
+    width:65%; opacity:.8; background-position:66% center; background-size:auto min(100%, 43vw), cover;
+    mask-image:linear-gradient(to right,transparent 5%,rgba(0,0,0,.3) 32%,#000 78%);
   }
-  .home-select {
-    padding: 11px 12px;
-    font-size: 14px;
-  }
+  .bill-text { width:100%; }
+  .playbill h2 { font-size:29px; max-width:64%; text-shadow:0 1px 5px var(--bg); }
+  .bill-meta { font-size:11px; }
+  .bill-progress { font-size:12px; }
+  .bill-progress progress { width:70px; }
+  .bill-actions { margin-top:16px; gap:8px; }
+  .bill-actions .primary { padding:8px 14px; font-size:13px; }
+  #homeSongSelect { width:100px; height:39px; }
+  .home-stats { gap:8px; font-size:12px; padding:12px 0; justify-content:space-between; }
+  .home-stats button { margin:0; }
+  .tasks { display:grid; grid-template-columns:1fr auto; gap:4px; align-items:center; padding:12px 14px; }
+  .tasks h2 { font-size:16px; }
+  .tasks p { margin:0; font-size:14px; }
+  .task-counts { justify-content:flex-end; margin:0; grid-column:2; grid-row:1; font-size:12px; }
+  .task-counts b { font-size:17px; margin-left:0; }
+  .review-link { grid-column:1/-1; padding:7px 12px; margin-top:5px; }
+  .picks h2 { font-size:16px; }
+  .pick-row { min-height:48px; }
+  .song-head h1 { font-size:23px; }
+  .song-head { gap:6px; padding-bottom:9px; }
+  .head-stats,.head-stats .link-btn { gap:8px; font-size:12px; }
+  .translation-mode { font-size:12px; padding:5px; }
+  .section-head { margin-top:10px; }
+  .section-head h2 { font-size:18px; }
+  .section-head p { font-size:12px; }
+  .line { scroll-margin-top:150px; }
+  .line-row { grid-template-columns:22px minmax(0,1fr) auto auto; padding:10px 0; gap:5px; }
+  .en { line-height:1.45; }
+  .speaker { white-space:normal; overflow-wrap:anywhere; }
+  .lyric-toolbar { gap:6px; }
+  .lyric-select { max-width:100%; }
+  .lyric-toolbar .ghost-btn { font-size:12px; padding:6px 9px; }
+  #view-library .kicker { display:none; }
+  #view-library .page-head { padding-bottom:0; border:0; margin:0; }
+  #view-library .page-head h2 { margin-top:0; font-size:22px; }
+  #view-library .lede { font-size:12px; margin:4px 0; }
+  .lib-stats { padding:9px; margin-top:8px; gap:5px 10px; font-size:12px; }
+  .lib-tools { gap:8px; margin:10px 0; }
+  .act-title { margin:12px 0 6px; }
+  .subtab .badge { margin-left:3px; font-size:10px; padding-inline:4px; }
+  .lyric-body .zh-peek { margin-top:0; }
+  #libSearch { flex-basis:100%; max-width:none; }
+  .track { grid-template-columns:36px 20px minmax(0,1fr) 36px; gap:6px; }
+  .track-len,.dock-inner .ghost-btn.small { display:none; }
+  .dock-inner { padding:9px 10px; gap:7px; }
+  .dock-meta { font-size:11px; }
+  .dock-meta span:first-child { max-width:none; font-size:12px; }
+  .dock-modes { gap:5px; }
+  .follow-btn { width:41px; }
+  .mode-btn { font-size:12px; }
+  #rateSel { width:51px; height:36px; padding:0; text-align:center; }
+  .dock-other { display:none; }
+}
+@media(max-width:375px) {
+  .home-stats { font-size:11px; gap:5px; }
+  body[data-view=home] main { padding-top:12px; }
+  .home-heading { gap:6px; margin-bottom:10px; }
+  .playbill { padding:16px 14px; }
+  .playbill h2 { font-size:26px; margin:6px 0 9px; }
+  .tasks { padding:10px 12px; }
+  .song-head h1 { font-size:20px; }
+  .bill-actions { margin-top:12px; }
+  .song-notes summary { font-size:12px; }
+  .dock-meta { display:block; line-height:1.25; }
+  .dock-title { display:block; }
+  .dock-inner { gap:5px; }
+  .lib-filters { gap:3px; }
+  .lib-filters .type-chip { padding:5px 6px; }
+  .task-counts { gap:8px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  html { scroll-behavior:auto; }
+  .view,.topbar,.line { transition:none; animation:none; }
+}
+
+/* 魅影：英文标题用书卷体，中文操作区保留系统字体。 */
+:root[data-show="poto"] {
+  --reading-font: "Baskerville", "Palatino Linotype", Georgia, "Songti SC", serif;
+  --muted-2: #97a9bf;
+  --gold-dim: #85a8d3;
+  --text-body: #bfccdf;
+  --text-dim: #c1cfe1;
+}
+:root[data-show="poto"] :is(.playbill h2,.rc-front,.song-head h1,.bg-card h3) {
+  letter-spacing:.01em;
+  font-weight:500;
+}
+:root[data-show="poto"] :is(.en,.lyric-en,.bg-en) {
+  font-family:Georgia, "Times New Roman", serif;
+}
+.rc-ipa { font-family:"Lucida Grande","Arial Unicode MS",sans-serif; color:var(--text-body); font-size:15px; }
+.rc-front-row { max-width:100%; }
+.rc-front { overflow-wrap:anywhere; min-width:0; }
+.rc-tag, .quiz-opt .letter { color:var(--muted); }
+.quiz-actions { flex-wrap:wrap; }
+.bg-card { min-width:0; scroll-margin-top:155px; }
+.bg-card .bg-en { white-space:pre-line; font-size:17px; line-height:1.76; overflow-wrap:anywhere; }
+.bg-card .bg-kind { color:var(--gold) !important; font-size:11px !important; }
+.reading-tools,.reading-words { display:flex; align-items:center; gap:8px 16px; flex-wrap:wrap; }
+.reading-tools { margin:12px 0 8px; color:var(--muted); font-size:13px; }
+.reading-tools [aria-pressed=true] { color:var(--gold); border-color:var(--gold); background:var(--panel-2); }
+.reading-meta { color:var(--muted); font-size:12px; margin:8px 0; }
+.reading-words { font-size:13px; background:var(--surface-b); padding:12px; border-radius:8px; color:var(--text-body); }
+.reading-words b, .reading-note { color:var(--gold); }
+.reading-note summary { cursor:pointer; font-size:14px; }
+.sentence { display:block; margin-block:12px; }
+@media(max-width:560px) {
+  .review-card { padding:18px 12px; }
+  .review-shell { margin-top:0; }
+  .quiz-prompt { margin:10px 0; }
+  .review-card .quiz-opt { padding:9px 11px; }
+  .bg-card .bg-en { font-size:16.5px; }
 }

@@ -908,67 +908,61 @@ window.MUSICAL_SONGS["the-election-of-1800"] = {
       "title": "1800年僵局",
       "titleEn": "The Deadlock of 1800",
       "kind": "story",
-      "bodyEn": "In 1800 the electors gave Thomas Jefferson and his running mate Aaron Burr seventy-three votes each. John Adams received sixty-five, Charles Pinckney sixty-four, and John Jay one. Because the Constitution did not yet separate the votes for president and vice president, the tie threw the election into the House of Representatives. Each state delegation had a single vote, and a majority of states was needed. On the first ballot eight states supported Jefferson, six supported Burr, and two were divided. For six days and thirty-six ballots the House deadlocked. Finally, Federalists in Vermont and Maryland submitted blank ballots, and Jefferson won ten state delegations. The National Archives records the final result: ten state delegations for Jefferson, four for Burr, and two making no choice.",
+      "bodyEn": "You want Jefferson to be president and Burr to be vice president. You are an elector in 1800. You vote for both men. Now look at your ballot. Where can you write which job you want each man to have?\n\nUnder the rules of the time, you cannot tell the counters that part of your plan. Jefferson gets 73 votes. So does Burr. Two men who ran together are now rivals for the same job.\n\nThe choice goes to the House of Representatives. For five days the members vote again and again. After 35 ballots they still have no winner. On the next ballot, on February 17, 1801, Jefferson finally wins. Listen for the moment the song turns partners into rivals.",
       "glossary": [
         {
-          "w": "electors",
+          "w": "elector",
           "zh": "选举人"
         },
         {
-          "w": "delegation",
-          "zh": "代表团"
-        },
-        {
           "w": "ballot",
-          "zh": "选票、投票轮次"
+          "zh": "选票或一轮投票"
         },
         {
-          "w": "deadlocked",
-          "zh": "陷入僵局"
+          "w": "rivals",
+          "zh": "竞争对手"
         },
         {
-          "w": "majority",
-          "zh": "多数"
+          "w": "House of Representatives",
+          "zh": "众议院"
         }
       ],
       "quiz": [
         {
-          "q": "How many electoral votes did Jefferson and Burr each receive?",
+          "q": "What could the elector leave unclear in 1800?",
           "options": [
-            "65",
-            "73",
-            "64",
-            "1"
+            "Which two names to choose",
+            "Which candidate should have which job",
+            "How many states there were",
+            "Where Congress met"
           ],
           "answer": 1,
-          "explain": "国家档案馆记录：杰斐逊 73 票、伯尔 73 票、亚当斯 65 票、平克尼 64 票、杰伊 1 票。"
+          "explain": "两个人名都有票，但选票没有分别标明总统和副总统。"
         },
         {
-          "q": "Why did the election go to the House of Representatives?",
+          "q": "When did the House settle the tie?",
           "options": [
-            "The electors could not separate their votes for president and vice president",
-            "Jefferson refused the result",
-            "Adams challenged the count",
-            "The Senate demanded it"
+            "On the first ballot",
+            "On the 35th ballot",
+            "On the 73rd ballot",
+            "On the 36th ballot"
           ],
-          "answer": 0,
-          "explain": "当时宪法还没有把总统票与副总统票分开，两人得票相同，只能由众议院按州投票决定。"
+          "answer": 3,
+          "explain": "前 35 轮没有结果，下一轮才选出杰斐逊。"
         }
       ],
       "sources": [
         {
-          "title": "National Archives · 1800 Electoral College Results",
-          "url": "https://www.archives.gov/electoral-college/1800"
+          "title": "美国国家档案馆 · 1800 年选举计票",
+          "url": "https://www.archives.gov/legislative/features/1800-election/1800-election.html"
         },
         {
-          "title": "U.S. House of Representatives History · Electoral College & Indecisive Elections",
-          "url": "https://history.house.gov/Institution/Origins-Development/Electoral-College/"
-        },
-        {
-          "title": "Library of Congress · Presidential Election of 1800: A Resource Guide",
-          "url": "https://guides.loc.gov/presidential-election-1800"
+          "title": "美国宪法 · 第十二修正案",
+          "url": "https://www.archives.gov/founding-docs/amendments-11-27"
         }
-      ]
+      ],
+      "body": "假装自己是当年的选举人，试着在纸上写下两个人名。没有职位栏，计票人能看出你的第一人选吗？再分清两组数字，73 是各自的得票数，36 是众议院表决的轮次。",
+      "quizVersion": 2
     },
     {
       "id": "hamiltons-choice",
@@ -1038,63 +1032,61 @@ window.MUSICAL_SONGS["the-election-of-1800"] = {
       "title": "第十二条修正案",
       "titleEn": "The Twelfth Amendment",
       "kind": "story",
-      "bodyEn": "The election of 1800 exposed a flaw in the original Constitution. Article II gave each elector two votes without saying which was for president and which for vice president. In 1796 that produced a president and vice president from rival parties; in 1800 it produced a tie between running mates. Congress proposed the Twelfth Amendment on December 9, 1803, and the states ratified it on June 15, 1804, in time for the next election. From then on, electors cast separate ballots for the two offices. The amendment did not remove every danger: a tie in the electoral college can still send a presidential election to the House. But it closed the particular trap that had nearly swallowed 1800. The peaceful transfer of power in 1801 became a model for later elections.",
+      "bodyEn": "Take a piece of paper and write two names on it. Hand it to a friend. Can your friend tell which person you want as president? Now try again with two slips of paper. Put a job title at the top of each slip. This time your friend can count the votes for each office separately.\n\nThat small change is at the heart of the Twelfth Amendment. Congress proposed it in December 1803. The states ratified it in June 1804. The election of 1800 was already over. The new rule could help the next group of electors say what they meant. It could do nothing for Jefferson and Burr on the day the House finally voted for Jefferson.",
       "glossary": [
         {
-          "w": "flaw",
-          "zh": "缺陷、漏洞"
+          "w": "slips",
+          "zh": "小纸条"
         },
         {
-          "w": "rival",
-          "zh": "对立的、竞争的"
+          "w": "office",
+          "zh": "公职"
+        },
+        {
+          "w": "proposed",
+          "zh": "提出"
         },
         {
           "w": "ratified",
-          "zh": "批准（条约、修正案）"
-        },
-        {
-          "w": "separate",
-          "zh": "分开的"
-        },
-        {
-          "w": "transfer",
-          "zh": "转移、交接"
+          "zh": "正式批准"
         }
       ],
       "quiz": [
         {
-          "q": "When was the Twelfth Amendment ratified?",
+          "q": "What does the second experiment make clear?",
           "options": [
-            "December 9, 1803",
-            "June 15, 1804",
-            "February 17, 1801",
-            "July 11, 1804"
+            "The voter’s home state",
+            "The winner of a tie",
+            "The job intended for each person",
+            "The length of a term"
           ],
-          "answer": 1,
-          "explain": "文中说 1803 年 12 月 9 日国会提出，1804 年 6 月 15 日各州批准。"
+          "answer": 2,
+          "explain": "每张票写明职位，两项职务可以分开计票。"
         },
         {
-          "q": "What did the Twelfth Amendment change?",
+          "q": "Why did this rule not settle the 1800 contest?",
           "options": [
-            "It created the Electoral College",
-            "It required separate ballots for president and vice president",
-            "It abolished the vice presidency",
-            "It let the Senate choose the president"
+            "It came into force after the contest.",
+            "Congress rejected it.",
+            "It applied only to members of Congress.",
+            "Burr had already withdrawn."
           ],
-          "answer": 1,
-          "explain": "修正案要求选举人分别投总统票和副总统票，避免出现 1800 年那样的同票僵局。"
+          "answer": 0,
+          "explain": "1803 年提出，1804 年批准，先前的僵局早已解决。"
         }
       ],
       "sources": [
         {
-          "title": "Gilder Lehrman Institute · Article II of the Constitution and the Twelfth Amendment",
-          "url": "https://hamilton.gilderlehrman.org/supporting-document/article-ii-constitution-and-twelfth-amendment"
+          "title": "美国宪法 · 第十二修正案",
+          "url": "https://www.archives.gov/founding-docs/amendments-11-27"
         },
         {
-          "title": "National Archives · 1800 Electoral College Results",
-          "url": "https://www.archives.gov/electoral-college/1800"
+          "title": "美国国家档案馆 · 1800 年选举计票",
+          "url": "https://www.archives.gov/legislative/features/1800-election/1800-election.html"
         }
-      ]
+      ],
+      "body": "用两张纸模拟新办法。再看 proposed 和 ratified 的主语，国会提出修正案，各州批准修正案。两步都发生在那次选举之后。",
+      "quizVersion": 2
     }
   ],
   "timeline": [

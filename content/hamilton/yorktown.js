@@ -1055,63 +1055,61 @@ window.MUSICAL_SONGS["yorktown"] = {
       "title": "「天翻地覆」的传说",
       "titleEn": "The World Turned Upside Down",
       "kind": "craft",
-      "bodyEn": "Legend says that when the British army marched out of Yorktown on October 19, 1781, its bands played a tune called The World Turned Upside Down. The story fits the moment perfectly: the world's greatest empire had just lost an army to rebellious colonists. But historians have found no contemporary evidence for it. Mount Vernon's Colonial Music Institute notes that the tale has circulated since 1881 and has been repeated in textbooks without corroboration. The Library of Congress tells the same legend in its account of the surrender, describing the defeated troops marching out to the tune hours later. In the musical, the phrase becomes a triumphant refrain and a pun: as the British world falls, a new American one is rising. The song keeps the legend and turns it into a feeling rather than a fact.",
+      "bodyEn": "What did the British musicians play as their army surrendered at Yorktown in 1781? A familiar story gives them a perfect title, The World Turned Upside Down. Who could resist it? A powerful army had to march past the people it had expected to defeat.\n\nMusic historian Arthur Schrader asked a harder question. Could he find a British march of that name from the right century? He looked at the tunes that later writers had suggested. They could not even agree on the melody. The title alone gives us very little to go on.\n\nListen to the chorus in Yorktown. You can hear a whole crowd celebrating a reversal of fortune. You still cannot name the tune the British played that day.",
       "glossary": [
         {
-          "w": "legend",
-          "zh": "传说"
+          "w": "surrendered",
+          "zh": "投降"
         },
         {
-          "w": "tune",
-          "zh": "曲调"
+          "w": "defeat",
+          "zh": "击败"
         },
         {
-          "w": "contemporary",
-          "zh": "同时代的"
+          "w": "melody",
+          "zh": "旋律"
         },
         {
-          "w": "corroboration",
-          "zh": "佐证，证实"
-        },
-        {
-          "w": "refrain",
-          "zh": "叠句，副歌"
+          "w": "reversal",
+          "zh": "逆转"
         }
       ],
       "quiz": [
         {
-          "q": "What does the passage say about the evidence for the tune being played at Yorktown?",
+          "q": "Why does the song title sound so fitting?",
           "options": [
-            "Many soldiers wrote about hearing it.",
-            "Historians have found no contemporary evidence for it.",
-            "It was recorded in the surrender document.",
-            "The French army confirmed the story."
+            "It names the town.",
+            "It describes the weather.",
+            "The expected winner had lost.",
+            "It was the army’s motto."
           ],
-          "answer": 1,
-          "explain": "文中说历史学家找不到同时代证据；Mount Vernon 指出这个故事从 1881 年起流传，被写进教科书却缺乏佐证。"
+          "answer": 2,
+          "explain": "强大的一方投降，正合“天翻地覆”的比喻。"
         },
         {
-          "q": "How does the musical use the phrase The World Turned Upside Down?",
+          "q": "What problem did Schrader find?",
           "options": [
-            "As a funeral song for the British dead",
-            "As a triumphant refrain and a pun",
-            "As a warning from King George",
-            "As the title of the surrender document"
+            "A witness had forgotten the date.",
+            "Writers proposed different melodies for the same title.",
+            "The chorus was too quiet.",
+            "The title named a different battle."
           ],
           "answer": 1,
-          "explain": "文中说音乐剧把它变成胜利的叠句和双关：英国的世界倒下，美国的世界升起。"
+          "explain": "后人给出的曲调不一致，曲名无法证明现场演奏了哪支曲子。"
         }
       ],
       "sources": [
         {
-          "title": "Mount Vernon · A March Allegedly Played by the British at Yorktown (Colonial Music Institute)",
+          "title": "华盛顿故居 · 约克镇的进行曲",
           "url": "https://www.mountvernon.org/library/digitalhistory/colonial-music-institute/essays/a-march-allegedly-played-at-yorktown"
         },
         {
-          "title": "Library of Congress · Today in History: Surrender at Yorktown",
-          "url": "https://www.loc.gov/item/today-in-history/october-19/"
+          "title": "Arthur Schrader · 曲名考证（PDF）",
+          "url": "https://msa.maryland.gov/megafile/msa/stagsere/se1/se14/000027/html/world_upside_down/wtud_schrader.pdf#page=1"
         }
-      ]
+      ],
+      "body": "先把曲名和曲调分开。Schrader 追查后人给出的几种旋律，发现它们彼此不同。合唱能让人感到胜负逆转，却不能替现场的乐队作证。",
+      "quizVersion": 2
     },
     {
       "id": "hercules-mulligan",

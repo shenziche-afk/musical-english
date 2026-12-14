@@ -934,7 +934,7 @@ window.MUSICAL_SONGS["wait-for-it"] = {
       "title": "耐心等待的博弈",
       "titleEn": "The Waiting Game",
       "kind": "story",
-      "bodyEn": "Burr sang about waiting, and for a while the strategy worked. He studied law, served in the Continental Army, and built a careful political career in New York. In 1791 he defeated Philip Schuyler, Hamilton’s father-in-law, for a seat in the United States Senate. In 1800 he ran for vice president with Thomas Jefferson and ended up tied with him in the electoral college; Hamilton’s opposition helped decide the election in Jefferson’s favor, and Burr became vice president. Waiting, however, had costs. Because he had taken few clear positions, allies never fully trusted him. After the 1804 duel with Hamilton, his career collapsed. He was later tried for treason and acquitted, then lived abroad and in poverty. The musical’s Burr sings that he is not standing still, and the line is both true and terribly ironic.",
+      "bodyEn": "Burr sings about waiting. Does that mean he does nothing? Look at the years before the duel.\n\nIn 1791 he beat Philip Schuyler, Hamilton’s father-in-law, for a seat in the United States Senate. Nine years later, Burr and Thomas Jefferson tied in the electoral college. Hamilton spoke against Burr. Jefferson became president and Burr became vice president.\n\nBy keeping his views to himself, Burr left room to change direction. He also gave his allies little reason to trust him. After the duel in 1804 his political career fell apart. He was later tried for treason and acquitted. That is what makes the song ironic. Waiting helped him rise, but it could not protect him.",
       "glossary": [
         {
           "w": "electoral college",
@@ -955,23 +955,23 @@ window.MUSICAL_SONGS["wait-for-it"] = {
       ],
       "quiz": [
         {
-          "q": "Whom did Burr defeat for a U.S. Senate seat in 1791?",
+          "q": "Whom did Burr defeat for a Senate seat in 1791?",
           "options": [
             "Thomas Jefferson",
             "Alexander Hamilton",
-            "Philip Schuyler, Hamilton’s father-in-law",
+            "Philip Schuyler",
             "George Washington"
           ],
           "answer": 2,
           "explain": "国家公园管理局的资料记载，1791 年伯尔击败汉密尔顿的岳父菲利普·斯凯勒，当选代表纽约州的联邦参议员。"
         },
         {
-          "q": "What happened to Burr after the 1804 duel?",
+          "q": "How did the duel change Burr’s public life?",
           "options": [
-            "He became president.",
-            "His political career collapsed; he was later tried for treason and acquitted.",
-            "He retired quietly to Albany.",
-            "He was executed for murder."
+            "He took office as president.",
+            "His political career collapsed.",
+            "He returned to the Senate.",
+            "He became governor of New York."
           ],
           "answer": 1,
           "explain": "决斗后他的政治生涯崩溃，后来因叛国罪受审并被判无罪，晚年在国外与贫困中度过。"
@@ -986,7 +986,8 @@ window.MUSICAL_SONGS["wait-for-it"] = {
           "title": "NPS · Hamilton-Burr Duel",
           "url": "https://www.nps.gov/articles/000/hamilton-burr-duel.htm"
         }
-      ]
+      ],
+      "body": "先找伯尔主动争取职位的例子，再读他不轻易表态的代价。最后一句里，it 指代他一直依靠的等待策略。"
     }
   ],
   "timeline": [

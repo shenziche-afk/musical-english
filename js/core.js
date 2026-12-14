@@ -13,7 +13,7 @@
 
   function defaultState() {
     return {
-      v: 1,
+      v: 2,
       srs: {},
       lines: {},
       settings: { newPerDay: 12, showZh: false, rate: 1, shadowGap: 2500 },
@@ -39,11 +39,8 @@
       base.recent = saved.recent || {};
       base.settings = Object.assign(base.settings, saved.settings || {});
       base.v = saved.v || 1;
-      /* v2：中文译文默认隐藏（老用户也切到新默认，之后仍可自己开） */
-      if (base.v < 2) {
-        base.settings.showZh = false;
-        base.v = 2;
-      }
+      /* 保留已有的译文偏好。旧版隐藏译文时仍可单句查看。 */
+      base.v = Math.max(2, base.v);
       /* 旧版行 id 没有曲目前缀，迁移到 Alexander Hamilton 名下 */
       Object.keys(base.lines).forEach(function (k) {
         if (k.indexOf(":") === -1) {
@@ -213,11 +210,15 @@
   }
 
   /* 每首的播放位置（不进快照，单独一个小键） */
-  var POS_KEY = "musical-en.pos";
+  /* 旧数据无剧目标识，保留给最早的 Hamilton。 */
+  function posKey() {
+    var show = window.MUSICAL_CURRENT_SHOW;
+    return "musical-en.pos" + (show && show !== "hamilton" ? "." + show : "");
+  }
 
   function readPos() {
     try {
-      var o = JSON.parse(localStorage.getItem(POS_KEY) || "{}");
+      var o = JSON.parse(localStorage.getItem(posKey()) || "{}");
       return o && typeof o === "object" ? o : {};
     } catch (e) {
       return {};
@@ -235,7 +236,7 @@
           delete m[k];
         });
       }
-      localStorage.setItem(POS_KEY, JSON.stringify(m));
+      localStorage.setItem(posKey(), JSON.stringify(m));
     } catch (e) {}
   }
 
@@ -243,7 +244,7 @@
     try {
       var m = readPos();
       delete m[String(n)];
-      localStorage.setItem(POS_KEY, JSON.stringify(m));
+      localStorage.setItem(posKey(), JSON.stringify(m));
     } catch (e) {}
   }
 

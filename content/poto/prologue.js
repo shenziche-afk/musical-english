@@ -342,7 +342,7 @@ window.MUSICAL_SONGS["prologue"] = {
       "title": "1905年拍卖会",
       "titleEn": "The 1905 Auction",
       "kind": "story",
-      "bodyEn": "In 1905 the Palais Garnier is old and half forgotten. Its contents are sold lot by lot: costumes, scores, a papier-mâché music box with a monkey on the lid. An old man in the audience, Raoul, buys the box for thirty francs. He remembers that Christine once described every detail of it to him. Then lot 666 is wheeled in: a chandelier in pieces, the very one that hung above the disaster everyone calls the Phantom affair. The auctioneer promises that the theatre's workshops have restored it and wired it for electric light, so the audience may see what it once looked like. When the chandelier is lit, the dust and the years fall away. The stage becomes 1881 again, and the story begins where the rumour did.",
+      "bodyEn": "What would you pay for someone else's memory?\n\nAt an auction in 1905, an old man named Raoul pays thirty francs for a music box. A small papier-mâché monkey sits on top. Raoul has heard Christine describe it so often that he recognizes every detail. For him, the little box can bring back her voice.\n\nThe next lot is much bigger. It is lot 666, the broken chandelier from the opera house. The auctioneer says it can shine again. The lights come on. Suddenly we are back in 1881. The music box took one man into the past. The chandelier takes the whole audience with him.",
       "glossary": [
         {
           "w": "auction",
@@ -365,10 +365,10 @@ window.MUSICAL_SONGS["prologue"] = {
         {
           "q": "Why does Raoul buy the music box?",
           "options": [
-            "It is worth a fortune",
-            "It reminds him of Christine",
-            "It belonged to the Phantom",
-            "He wants to resell it"
+            "He hopes to sell it at a profit.",
+            "It reminds him of Christine.",
+            "He once played it on stage.",
+            "It still belongs to the theatre."
           ],
           "answer": 1,
           "explain": "台词里他对着音乐盒说「她常谈起你」——买它是因为克里斯汀。"
@@ -376,10 +376,10 @@ window.MUSICAL_SONGS["prologue"] = {
         {
           "q": "What is lot 666?",
           "options": [
-            "A score by the Phantom",
-            "The ruined chandelier",
-            "A velvet-lined box",
-            "A monkey statue"
+            "A score from the opera",
+            "The broken chandelier",
+            "The monkey music box",
+            "A ticket for a private box"
           ],
           "answer": 1,
           "explain": "第 666 号拍品是「一盏残破的吊灯」，也就是当年事故里的那盏。"
@@ -394,14 +394,15 @@ window.MUSICAL_SONGS["prologue"] = {
           "title": "Palais Garnier · Opéra national de Paris",
           "url": "https://www.operadeparis.fr/en/visits/palais-garnier"
         }
-      ]
+      ],
+      "body": "拍卖会上，两件物品让时间倒流。音乐盒唤起拉乌尔一个人的回忆，吊灯亮起时，整个剧场都回到了过去。留意最后两句的主语和宾语。"
     },
     {
       "id": "chandelier-1896",
       "title": "真正坠落的吊灯",
       "titleEn": "The Chandelier That Really Fell",
       "kind": "story",
-      "bodyEn": "The Palais Garnier opened in 1875, a lavish opera house built by Charles Garnier for the Paris Opéra. It had a huge chandelier, a stage that could hold hundreds of performers, and beneath it a water tank meant to help firefighters. In May 1896, during a performance, a counterweight from the chandelier came loose and fell into the audience, killing one person. The accident was small compared with the legend it fed. Gaston Leroux, a journalist who covered the opera, borrowed the falling chandelier, the underground water, and the rumour of a ghost in Box Five, and built his 1910 novel around them. The musical keeps the crash as its turning point: the moment the chandelier drops is the moment the audience understands that the story is not going to end well.",
+      "bodyEn": "Look up. Imagine a whole chandelier falling towards your seat. Now imagine a single heavy piece of metal dropping from above. Which of these scenes belongs to the theatre, and which to history?\n\nIn May 1896 a counterweight fell during a performance at the Palais Garnier. One person died. The great chandelier itself stayed up. The building also had a water tank below the stage that firefighters could use. Then there was the rumour of a ghost in Box Five.\n\nGaston Leroux drew on the accident, the water and the rumour for his novel. On stage the legend grew larger. A falling counterweight became a falling chandelier.",
       "glossary": [
         {
           "w": "counterweight",
@@ -424,10 +425,10 @@ window.MUSICAL_SONGS["prologue"] = {
         {
           "q": "What actually fell in 1896?",
           "options": [
-            "The whole chandelier",
-            "A counterweight",
-            "A stage curtain",
-            "A statue"
+            "The entire chandelier",
+            "A metal counterweight",
+            "A section of the roof",
+            "A lamp from Box Five"
           ],
           "answer": 1,
           "explain": "真实事故中是吊灯的配重坠落，砸死一人，而不是整盏吊灯。"
@@ -435,13 +436,13 @@ window.MUSICAL_SONGS["prologue"] = {
         {
           "q": "What did Leroux borrow from the real opera house?",
           "options": [
-            "Its orchestra",
-            "Its chandelier, water tank and ghost rumour",
-            "Its singers",
-            "Its tickets"
+            "A missing score, an empty seat and a singer’s letter",
+            "The accident, the water tank and a ghost story",
+            "The fire curtain, the piano and a rehearsal diary",
+            "A stolen ticket, a broken mirror and an old key"
           ],
           "answer": 1,
-          "explain": "小说把坠灯、地下水和「五号包厢有鬼」的传闻都写了进去。"
+          "explain": "作者从配重坠落事故、地下蓄水池和五号包厢的传闻中取材。"
         }
       ],
       "sources": [
@@ -453,7 +454,8 @@ window.MUSICAL_SONGS["prologue"] = {
           "title": "The Phantom of the Opera · official site",
           "url": "https://www.phantomoftheopera.com/"
         }
-      ]
+      ],
+      "body": "把真实事故和舞台效果分开看。counterweight 指平衡重量的配重，舞台把它换成了观众一眼就能看见的整盏吊灯。"
     }
   ],
   "timeline": [

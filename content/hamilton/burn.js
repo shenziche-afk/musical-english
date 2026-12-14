@@ -554,63 +554,61 @@ window.MUSICAL_SONGS["burn"] = {
       "title": "那些信件",
       "titleEn": "The Letters",
       "kind": "story",
-      "bodyEn": "The previous song ends with a husband confessing in print. Burn answers from inside the marriage. In the musical, Eliza takes the letters Hamilton wrote her and burns them one by one. History tells a stranger story. The National Park Service notes that Eliza destroyed the letters she had written to Alexander, not the other way around; his letters to her survived, which is why we can still hear his voice and almost never hers. She did it “for reasons we will never know,” the park service writes. The song reverses the act. Instead of silently erasing her own words, Eliza destroys his, and tells future historians to wonder how she felt. It is an invention, but a truthful one: the record really does leave her reaction blank.",
+      "bodyEn": "Imagine opening a letter and finding fourteen lines covered in ink. The paper is still there. Can you get the words back? At the Library of Congress, researchers used light at different wavelengths to read words someone had crossed out in a letter from Alexander to Eliza. Now try the same trick with her reply. Where would you shine the light?\n\nEliza's letters to Alexander are missing from his papers. The National Park Service says she destroyed them. The library's researchers are more cautious. They say she may have done so. In Burn, we watch Eliza destroy letters he wrote to her. Notice how the direction changes. On stage she gets to decide which of his words the future can read.",
       "glossary": [
         {
-          "w": "confessing",
-          "zh": "坦白，承认"
+          "w": "wavelengths",
+          "zh": "波长"
         },
         {
-          "w": "survived",
-          "zh": "留存下来"
+          "w": "crossed out",
+          "zh": "划掉"
         },
         {
-          "w": "erasing",
-          "zh": "抹去"
+          "w": "reply",
+          "zh": "回信"
         },
         {
-          "w": "invention",
-          "zh": "虚构，编造"
-        },
-        {
-          "w": "reaction",
-          "zh": "反应"
+          "w": "cautious",
+          "zh": "谨慎的"
         }
       ],
       "quiz": [
         {
-          "q": "Whose letters did the historical Eliza destroy?",
+          "q": "What could the researchers study with light?",
           "options": [
-            "Hamilton's letters to her",
-            "Her own letters to Hamilton",
-            "Maria Reynolds's letters",
-            "Her father's letters"
+            "A missing reply from Eliza",
+            "Lines hidden under ink on a surviving letter",
+            "A list of letters Eliza burned",
+            "A draft of the musical"
           ],
           "answer": 1,
-          "explain": "国家公园管理局的资料说，伊莱莎销毁的是她自己写给汉密尔顿的信，汉密尔顿写给她的信留存了下来。"
+          "explain": "研究人员手里有原信，才能用不同波长的光辨读涂改处。"
         },
         {
-          "q": "Why does the author call the song's invention “truthful”?",
+          "q": "What changes when the story moves to the stage?",
           "options": [
-            "Because Eliza really burned his letters.",
-            "Because the historical record leaves her reaction blank.",
-            "Because Hamilton asked her to burn them.",
-            "Because the letters were never written."
+            "Eliza writes a new reply.",
+            "Alexander reads her diary.",
+            "The researchers identify the person who crossed out the lines.",
+            "The letters she destroys are addressed to her."
           ],
-          "answer": 1,
-          "explain": "文中说这一情节是虚构的，但『真实』在于历史记录确实没有留下她的反应。"
+          "answer": 3,
+          "explain": "档案讨论的是她寄出的信，舞台上烧的是她收到的信。"
         }
       ],
       "sources": [
         {
-          "title": "National Park Service · Elizabeth Schuyler Hamilton",
-          "url": "https://www.nps.gov/articles/000/elizabeth-schuyler-hamilton.htm"
+          "title": "美国国会图书馆 · 信上被涂去的十四行",
+          "url": "https://blogs.loc.gov/loc/2018/01/technology-at-the-library-long-hidden-text-is-uncovered-in-alexander-hamilton-letter/"
         },
         {
-          "title": "National Park Service · Alexander Hamilton",
-          "url": "https://www.nps.gov/articles/000/alexander-hamilton.htm"
+          "title": "美国国家公园管理局 · 伊莱莎传记",
+          "url": "https://www.nps.gov/articles/000/elizabeth-schuyler-hamilton.htm"
         }
-      ]
+      ],
+      "body": "想象你是修复师。纸上的字被涂掉，还有机会读回来。如果连纸都没找到呢？对照两份资料里的 destroyed 和 may have destroyed，再看舞台上那叠信究竟是谁写给谁的。",
+      "quizVersion": 2
     },
     {
       "id": "icarus",

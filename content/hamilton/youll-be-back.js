@@ -637,7 +637,7 @@ window.MUSICAL_SONGS["youll-be-back"] = {
       "title": "把茶倒进海里",
       "titleEn": "Tea in the Sea",
       "kind": "story",
-      "bodyEn": "The song’s sharpest image — “In your tea which you hurl in the sea” — comes from December 16, 1773. That night, colonists disguised as Mohawk Indians boarded ships in Boston Harbor and dumped 342 chests of East India Company tea into the water. Parliament had passed the Tea Act that spring; it kept a small tax on tea and gave the company a monopoly on selling it in America. London was furious. In 1774 Parliament passed the Coercive Acts, which the colonists called the Intolerable Acts: Boston’s port was closed until the tea was paid for, Massachusetts’s government was rewritten, and British soldiers could be quartered in the colony. The punishment did not isolate Boston. It united the colonies, and the First Continental Congress met in Philadelphia in September 1774. What the king heard was vandalism; what the colonists meant was a refusal to be taxed without a voice.",
+      "bodyEn": "In a love song, a cup of tea might suggest a quiet evening at home. King George has a different picture in mind. His tea is floating in Boston Harbor.\n\nOn December 16, 1773, colonists threw 342 chests of tea into the water. They opposed a tax and the East India Company’s monopoly on tea sales. To the king, the protest looked like vandalism. To the protesters, it was a way to demand a voice.\n\nParliament answered with the Coercive Acts. Boston’s port was closed. Soldiers could be quartered in the colony. Britain expected Boston to stand alone. Instead, other colonies came together. Listen for the joke in the king’s promise of love. Every threat he makes gives his subjects another reason to leave.",
       "glossary": [
         {
           "w": "harbor",
@@ -664,10 +664,10 @@ window.MUSICAL_SONGS["youll-be-back"] = {
         {
           "q": "What did the colonists do with the tea?",
           "options": [
-            "They sold it to France.",
-            "They drank it at a meeting.",
-            "They dumped it into Boston Harbor.",
-            "They shipped it back to London."
+            "They sold it to British merchants.",
+            "They stored it in a warehouse.",
+            "They threw it into the harbor.",
+            "They sent it back to London."
           ],
           "answer": 2,
           "explain": "文中说 1773 年 12 月 16 日殖民者把 342 箱茶倒进波士顿港。"
@@ -675,13 +675,13 @@ window.MUSICAL_SONGS["youll-be-back"] = {
         {
           "q": "Why did the Coercive Acts fail to isolate Boston?",
           "options": [
-            "They were repealed within a month.",
-            "They united the colonies against Britain.",
-            "The king apologized to Boston.",
-            "Boston paid for the tea immediately."
+            "Parliament withdrew them a month later.",
+            "The colonies united in protest.",
+            "The king offered the city an apology.",
+            "Boston paid for all the lost tea."
           ],
           "answer": 1,
-          "explain": "文中说惩罚没有孤立波士顿，反而把各殖民地团结起来，第一届大陆会议因此召开。"
+          "explain": "议会希望其他殖民地疏远波士顿，结果共同的威胁促使它们联合起来。"
         }
       ],
       "sources": [
@@ -697,7 +697,8 @@ window.MUSICAL_SONGS["youll-be-back"] = {
           "title": "National Archives Foundation · 250th Anniversary of the Boston Tea Party",
           "url": "https://archivesfoundation.org/documents/250th-anniversary-of-the-boston-tea-party/"
         }
-      ]
+      ],
+      "body": "国王把殖民地当成要离开的恋人。茶本可以是日常亲密的象征，在这里却成了抗议的证物。留意他怎样把惩罚说成爱。"
     },
     {
       "id": "olive-branch",
