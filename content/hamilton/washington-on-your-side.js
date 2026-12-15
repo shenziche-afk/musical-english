@@ -292,7 +292,7 @@ window.MUSICAL_SONGS["washington-on-your-side"] = {
         {
           "id": "l30",
           "text": "MADISON — Follow the scent of his enterprise",
-          "zh": "跟着他的事业痕迹",
+          "zh": "循着他经营生意的蛛丝马迹追下去。",
           "note": "follow the scent = 循着气味追踪；enterprise 既指「事业」也暗指「企业」，一语双关。"
         },
         {
@@ -619,7 +619,7 @@ window.MUSICAL_SONGS["washington-on-your-side"] = {
       "title": "金融革命",
       "titleEn": "The Financial Revolution",
       "kind": "story",
-      "bodyEn": "When Washington took office in 1789, the nation's finances were a wreck. Hamilton answered with a series of reports that amounted to a revolution. The federal government would pay its war debt at full value, assume the states' debts, and fund the whole mass through a permanent national debt. A tax on whiskey would provide revenue, and a Bank of the United States would hold government money and issue a stable currency. Madison, who had once been Hamilton's ally, fought the assumption of state debts in Congress. The deadlock ended in a bargain: southern votes for assumption in exchange for locating the capital on the Potomac. Critics complained that the plan rewarded speculators and turned a republic of farmers into a machine for bankers. Hamilton called it the price of credit and union.",
+      "bodyEn": "When Washington took office in 1789, the nation's finances were a wreck. Hamilton answered with a series of reports that amounted to a revolution. The federal government would pay its war debt at full value, assume the states' debts, and fund the whole mass through a permanent national debt. A tax on whiskey would provide revenue, and a Bank of the United States would hold government money and issue a stable currency. Madison, who had once been Hamilton's ally, fought the assumption of state debts in Congress. Jefferson later linked the outcome to a bargain involving southern votes for assumption in exchange for locating the capital on the Potomac. Critics complained that the plan rewarded speculators and turned a republic of farmers into a machine for bankers. Hamilton called it the price of credit and union.",
       "glossary": [
         {
           "w": "debt",
@@ -670,6 +670,10 @@ window.MUSICAL_SONGS["washington-on-your-side"] = {
         {
           "title": "Library of Congress · Creating the United States: Formation of Political Parties",
           "url": "https://www.loc.gov/exhibits/creating-the-united-states/formation-of-political-parties.html"
+        },
+        {
+          "title": "Founders Online · Josiah Parker to James Madison, [ca. 15 June] 1790（编者按）",
+          "url": "https://founders.archives.gov/documents/Madison/01-13-02-0173"
         }
       ]
     },
@@ -678,7 +682,7 @@ window.MUSICAL_SONGS["washington-on-your-side"] = {
       "title": "杰伊条约风暴",
       "titleEn": "The Jay Treaty Firestorm",
       "kind": "story",
-      "bodyEn": "Britain still occupied frontier posts it had promised to leave after 1783, seized American ships, and impressed American sailors into the Royal Navy. In 1794 Washington sent Chief Justice John Jay to London. The treaty Jay brought home on November 19, 1794, avoided war but gave up a great deal: Britain promised to evacuate the posts, yet there was no compensation for seized ships and no end to impressment. When the terms became public, mobs burned Jay in effigy and Republicans accused Washington of selling out to monarchy. The Senate ratified the treaty in June 1795 by exactly the two-thirds vote required. The House then fought over funding it. Washington's prestige carried the day, but the fight convinced Jefferson's followers that the Federalists were a pro-British party.",
+      "bodyEn": "Britain still occupied frontier posts it had promised to leave after 1783, seized American ships, and impressed American sailors into the Royal Navy. In 1794 Washington sent Chief Justice John Jay to London. The treaty Jay signed in London on November 19, 1794, avoided war but gave up a great deal: Britain promised to evacuate the posts, and a commission could consider claims for unlawful seizures. The treaty did nothing to end impressment. When the terms became public, mobs burned Jay in effigy and Republicans accused Washington of selling out to monarchy. In June 1795 the Senate voted by exactly the required two-thirds majority to give its conditional consent. Washington later ratified the treaty. The House then fought over funding it. Washington's prestige carried the day, but the fight convinced Jefferson's followers that the Federalists were a pro-British party.",
       "glossary": [
         {
           "w": "impressed",
@@ -706,12 +710,12 @@ window.MUSICAL_SONGS["washington-on-your-side"] = {
           "q": "What did the Senate do with the Jay Treaty in June 1795?",
           "options": [
             "Postponed it until after the election",
-            "Ratified it by exactly the required two-thirds vote",
+            "Gave conditional consent by a two-thirds vote",
             "Rejected it unanimously",
             "Sent it back to Britain unopened"
           ],
           "answer": 1,
-          "explain": "文中说 Senate ratified the treaty in June 1795 by exactly the two-thirds vote required。"
+          "explain": "参议院有条件同意，随后由总统批准。"
         },
         {
           "q": "Why did many Americans protest the treaty?",
@@ -722,7 +726,7 @@ window.MUSICAL_SONGS["washington-on-your-side"] = {
             "It ended American trade with France"
           ],
           "answer": 0,
-          "explain": "条约没有赔偿被扣船只、没有解决强征水手问题，被批评对英国让步太多。"
+          "explain": "条约设有赔偿程序，但没有解决强征水手的问题。"
         }
       ],
       "sources": [
@@ -733,8 +737,13 @@ window.MUSICAL_SONGS["washington-on-your-side"] = {
         {
           "title": "Library of Congress · Creating the United States: Formation of Political Parties",
           "url": "https://www.loc.gov/exhibits/creating-the-united-states/formation-of-political-parties.html"
+        },
+        {
+          "title": "Yale Avalon · Jay Treaty, Article VII",
+          "url": "https://avalon.law.yale.edu/18th_century/jay.asp"
         }
-      ]
+      ],
+      "quizVersion": 2
     },
     {
       "id": "republican-party-born",
@@ -766,7 +775,7 @@ window.MUSICAL_SONGS["washington-on-your-side"] = {
       ],
       "quiz": [
         {
-          "q": "Who coined the name Republican Party in a September 1792 essay?",
+          "q": "Who used the name Republican Party in a September 1792 essay, according to the passage?",
           "options": [
             "Alexander Hamilton",
             "John Adams",

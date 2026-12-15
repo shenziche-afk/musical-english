@@ -389,7 +389,7 @@ window.MUSICAL_SONGS["ten-duel-commandments"] = {
         {
           "id": "l35",
           "text": "Aaron Burr, sir",
-          "zh": "亚伦 波尔，先生",
+          "zh": "亚伦·伯尔先生",
           "note": "伯尔的经典自我介绍，与第二首《Aaron Burr, Sir》呼应。"
         },
         {
@@ -416,7 +416,7 @@ window.MUSICAL_SONGS["ten-duel-commandments"] = {
         {
           "id": "l38",
           "text": "But your man has to answer for his words, Burr",
-          "zh": "但是你的人必须为他的言言行付出代价，波尔",
+          "zh": "可是，伯尔，你那位朋友得为他说过的话负责。",
           "note": "answer for sth = 为……负责、为……付出代价。",
           "phrases": [
             {
@@ -573,7 +573,7 @@ window.MUSICAL_SONGS["ten-duel-commandments"] = {
       "title": "荣誉的规则",
       "titleEn": "The Rules of Honor",
       "kind": "story",
-      "bodyEn": "Honor was serious business in the eighteenth century. A man who felt insulted could demand 'satisfaction', and if the other man refused to apologize, the two might meet with pistols. This was not a street fight. It was a ceremony with rules. Each side brought a 'second', a friend who spoke for him and tried to make peace. A doctor came along, was paid in advance, and often turned his back so he could later claim he had seen nothing. Duels were illegal, but the law was rarely enforced against gentlemen. Most affairs ended without blood. The National Park Service notes that Hamilton was involved in ten affairs of honor before 1804, and none of them caused bodily harm.",
+      "bodyEn": "Honor was serious business in the eighteenth century. A man who felt insulted could demand 'satisfaction', and if the other man refused to apologize, the two might meet with pistols. This was not a street fight. It was a ceremony with rules. Each side brought a 'second', a friend who spoke for him and tried to make peace. The musical gives the doctor a comic moment, but the repeated counting makes it harder to laugh. Duels were illegal, but the law was rarely enforced against gentlemen. Most affairs ended without blood. The National Park Service notes that Hamilton was involved in ten affairs of honor before 1804, and none of them caused bodily harm.",
       "glossary": [
         {
           "w": "insulted",

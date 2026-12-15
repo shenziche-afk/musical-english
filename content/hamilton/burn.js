@@ -49,7 +49,7 @@ window.MUSICAL_SONGS["burn"] = {
           "id": "l5",
           "text": "I thought you were mine",
           "zh": "现在我以为你仍然属于我",
-          "note": "I thought you were mine = 我以为你是我的。thought 用过去时：现在她不再这样以为了。三个 mine 排在一起，从笃定到怀疑。"
+          "note": "I thought you were mine = 我以为你是我的。thought 把想法放在过去。过去时本身不能证明她现在改了主意。这里听出怀疑，是因为同一段从 knew 转到 said，最后才落到 thought。"
         },
         {
           "id": "l6",
@@ -89,7 +89,7 @@ window.MUSICAL_SONGS["burn"] = {
           "id": "l10",
           "text": "He will do what it takes to survive”",
           "zh": "他会不择手段地争取生存",
-          "note": "do what it takes = 不惜一切代价、该做什么就做什么；survive = 活下去。这句判词后来一字不差地应验。",
+          "note": "do what it takes 意为做成一件事所需要做的一切。后接 to survive 说明目的。这里译成「不惜代价」还带有姐姐警告的语气。",
           "phrases": [
             {
               "p": "do what it takes",
@@ -615,7 +615,7 @@ window.MUSICAL_SONGS["burn"] = {
       "title": "伊卡洛斯",
       "titleEn": "Icarus",
       "kind": "craft",
-      "bodyEn": "Angelica calls Hamilton an Icarus who has flown too close to the sun. The image comes from Greek myth. Daedalus, a brilliant inventor, builds wings of feathers and wax so that he and his son can escape imprisonment. He warns Icarus not to fly too high; the boy, thrilled by flight, ignores him, the sun melts the wax, and he falls into the sea. Britannica summarizes the story in a sentence: Icarus perished by flying too near the Sun with waxen wings. The musical borrows the myth to name a particular kind of ambition—not evil, but unable to stop. Hamilton's writing lifted him out of poverty and then carried him into the Reynolds pamphlet. Angelica's warning is also a judgment on the man her sister married, and on the sister who stayed.",
+      "bodyEn": "In Burn, Eliza recalls Angelica comparing Hamilton to Icarus, who flew too close to the sun. The image comes from Greek myth. Daedalus, a brilliant inventor, builds wings of feathers and wax so that he and his son can escape imprisonment. He warns Icarus not to fly too high; the boy, thrilled by flight, ignores him, the sun melts the wax, and he falls into the sea. Britannica summarizes the story in a sentence: Icarus perished by flying too near the Sun with waxen wings. The musical borrows the myth to name a particular kind of ambition—not evil, but unable to stop. Hamilton's writing lifted him out of poverty and then carried him into the Reynolds pamphlet. Angelica's warning is also a judgment on the man her sister married, and on the sister who stayed.",
       "glossary": [
         {
           "w": "myth",

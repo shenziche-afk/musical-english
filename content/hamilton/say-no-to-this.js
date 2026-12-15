@@ -975,8 +975,8 @@ window.MUSICAL_SONGS["say-no-to-this"] = {
       "title": "雷诺兹事件",
       "titleEn": "The Reynolds Affair",
       "kind": "story",
-      "body": "1791 年夏天，汉密尔顿在费城主持财政部。一个年轻女人玛丽亚·雷诺兹找上门，说丈夫抛弃了她、自己无处可去。汉密尔顿给了她钱，送她回家，几天后两人成了情人。她的丈夫詹姆斯是个骗子，很快发现了这段关系，开始要钱换沉默。1791 年 12 月，信件变成赤裸裸的威胁。次年雷诺兹因伪造罪入狱，把故事讲给了汉密尔顿的政敌。1797 年，在记者重提旧事后，汉密尔顿出版小册子承认私情，以证明自己没有贪腐公款——他的政治生涯从此再未完全恢复。",
-      "bodyEn": "In the summer of 1791, Alexander Hamilton was in his mid-thirties and running the Treasury from Philadelphia, then the temporary capital. One evening a young woman named Maria Reynolds came to his door. She said her husband had abandoned her and she had nowhere to go. Hamilton gave her money and walked her home. Within days they became lovers. The affair might have stayed private, but Maria's husband James was a swindler. He discovered what had happened and demanded payment for his silence. Hamilton paid, again and again. In December 1791 the letters turned openly threatening. The next year Reynolds was jailed for forgery and told the story to Hamilton's political enemies. In 1797, after a journalist revived the charge, Hamilton published a pamphlet admitting the affair to prove he had not corrupted public money. His career never fully recovered.",
+      "body": "把时间线分成三段。1791 年，玛丽亚登门求助，按汉密尔顿的说法，当晚他到她住处送钱。随后她的丈夫多次索款。1797 年汉密尔顿公开婚外情，为自己辩解没有挪用公款。",
+      "bodyEn": "In the summer of 1791, Alexander Hamilton was in his mid-thirties and running the Treasury from Philadelphia, then the temporary capital. One evening a young woman named Maria Reynolds came to his door. She said her husband had abandoned her and she had nowhere to go. In his account, Hamilton visited her lodgings that evening to give her money. Within days they became lovers. The affair might have stayed private, but Maria's husband James was a swindler. He discovered what had happened and demanded payment for his silence. Hamilton paid, again and again. In December 1791 the letters turned openly threatening. The next year Reynolds was jailed for forgery and told the story to Hamilton's political enemies. In 1797, after a journalist revived the charge, Hamilton published a pamphlet admitting the affair to prove he had not misused public funds. His career never fully recovered.",
       "glossary": [
         {
           "w": "abandoned",
@@ -1011,12 +1011,12 @@ window.MUSICAL_SONGS["say-no-to-this"] = {
           "q": "What did Hamilton admit in his 1797 pamphlet?",
           "options": [
             "That he had stolen public money.",
-            "That he had an affair but had not corrupted public money.",
+            "He admitted the affair but denied misusing public funds.",
             "That he had never met Maria Reynolds.",
             "That Jefferson had written the letters."
           ],
           "answer": 1,
-          "explain": "文中说他承认婚外情，是为了证明自己没有贪腐公款——「unfaithful husband but not a corrupt politician」。"
+          "explain": "承认的是婚外情，否认的是挪用公款。"
         }
       ],
       "sources": [
@@ -1027,16 +1027,21 @@ window.MUSICAL_SONGS["say-no-to-this"] = {
         {
           "title": "Founders Online · Maria Reynolds to Alexander Hamilton, 15 December 1791",
           "url": "https://founders.archives.gov/documents/Hamilton/01-10-02-0031"
+        },
+        {
+          "title": "HISTORY · The Scandal That Ruined Alexander Hamilton's Chances of Becoming President",
+          "url": "https://www.history.com/articles/alexander-hamilton-maria-reynolds-pamphlet-affair"
         }
-      ]
+      ],
+      "quizVersion": 2
     },
     {
       "id": "maria-reynolds",
       "title": "玛丽亚·雷诺兹",
       "titleEn": "Maria Reynolds",
       "kind": "story",
-      "body": "1791 年时玛丽亚·雷诺兹 23 岁，汉密尔顿 34 岁。她嫁给了靠行骗为生的詹姆斯·雷诺兹。她敲开汉密尔顿的门时，讲的是被虐待、被抛弃的故事；音乐剧把它写成一段哀求，却让观众不确定该信几分。历史学家至今仍在争论：她是受害者、同谋，还是两者兼有？现存文件能证明的是：1791 年 12 月她写信给汉密尔顿，求他快来，因为丈夫威胁要写信给他的妻子；她说自己无依无靠，甚至说希望自己从没出生。无论眼泪是真是假，她的名字都成了美国政治史上第一桩大性丑闻的一部分。",
-      "bodyEn": "Maria Reynolds was twenty-three in 1791; Hamilton was thirty-four. She had married James Reynolds, a man who made his living by swindling. When she came to Hamilton's door, she told a story of abuse and abandonment. The musical turns that story into a plea, and leaves the audience unsure how much of it to believe. Historians still argue about whether she was a victim, an accomplice, or both. What the surviving documents show is that she wrote to Hamilton in December 1791, begging him to come quickly because her husband was threatening to write to his wife. She said she was helpless and wished she had never been born. Whether or not her tears were a performance, her name became part of the first great sex scandal in American politics, and she had no way to tell her own side of it.",
+      "body": "玛丽亚求助时只有二十三岁。她的信由谁选出，又由谁发表？读到 victim 和 accomplice 时，想想我们掌握的材料能否判定她的处境和动机。",
+      "bodyEn": "Maria Reynolds was twenty-three in 1791; Hamilton was thirty-four. She had married James Reynolds, a man who made his living by swindling. When she came to Hamilton's door, she told a story of abuse and abandonment. The musical turns that story into a plea, and leaves the audience unsure how much of it to believe. Historians still argue about whether she was a victim, an accomplice, or both. What the surviving documents show is that she wrote to Hamilton in December 1791, begging him to come quickly because her husband was threatening to write to his wife. She said she was helpless and wished she had never been born. Whether or not her tears were a performance, her name became part of the first great sex scandal in American politics, and much of what we know comes through documents he selected for publication.",
       "glossary": [
         {
           "w": "swindling",
@@ -1087,6 +1092,10 @@ window.MUSICAL_SONGS["say-no-to-this"] = {
         {
           "title": "Founders Online · Maria Reynolds to Alexander Hamilton, 15 December 1791",
           "url": "https://founders.archives.gov/documents/Hamilton/01-10-02-0031"
+        },
+        {
+          "title": "HISTORY · The Scandal That Ruined Alexander Hamilton's Chances of Becoming President",
+          "url": "https://www.history.com/articles/alexander-hamilton-maria-reynolds-pamphlet-affair"
         }
       ]
     },
@@ -1095,8 +1104,8 @@ window.MUSICAL_SONGS["say-no-to-this"] = {
       "title": "勒索信件",
       "titleEn": "The Blackmail Letters",
       "kind": "story",
-      "body": "到 1791 年 12 月，这段私情已经留下了一串文件。12 月 15 日，玛丽亚·雷诺兹慌慌张张写信给汉密尔顿：丈夫当天早上已经给他写了信，还发誓如果他不回信，就写信给汉密尔顿太太。她求他「不要留下任何把柄」。同一天詹姆斯·雷诺兹也来信，四天后又写了一封，威胁里夹着自怜：「是你赢得了她的爱。」汉密尔顿回了信，也付了钱。奇怪的是，他几乎把所有信件和付款记录都留了下来。1797 年，他把整批材料印出来为自己辩护——本可以毁掉他的证据，成了他洗清名誉的工具。",
-      "bodyEn": "By December 1791 the affair had left a paper trail. On December 15 Maria Reynolds wrote to Hamilton in a panic. Her husband, she said, had written to him that morning and had sworn that if Hamilton did not answer, he would write to Mrs. Hamilton. 'Do not send or leave any thing in his power,' she begged. The same day James Reynolds warned Hamilton that he knew what had happened. Four days later he wrote again, mixing threats with self-pity: 'you have bin the Cause of Winning her love.' Hamilton answered the letters and paid. Strangely, he also kept almost every one of them, along with his account of the payments. In 1797 he printed the whole collection in his own defense. The documents that could have destroyed him became the evidence he used to clear his name.",
+      "body": "十二月的信把威胁写在纸上。先找出詹姆斯打算写信给谁，再看汉密尔顿后来怎样把留存的信件变成自己的辩护材料。",
+      "bodyEn": "By December 1791 the affair had left a paper trail. On December 15 Maria Reynolds wrote to Hamilton in a panic. Her husband, she said, had written to him that morning and had sworn that if Hamilton did not answer, he would write to Mrs. Hamilton. 'Do not send or leave any thing in his power,' she begged. The same day James Reynolds warned Hamilton that he knew what had happened. Four days later he wrote again, mixing threats with self-pity: 'you have bin the Cause of Winning her love.' Hamilton answered the letters and paid. Strangely, he also kept many of them, along with his account of the payments. In 1797 he printed letters from the collection in his own defense. The documents that could have destroyed him became the evidence he used to clear his name.",
       "glossary": [
         {
           "w": "paper trail",

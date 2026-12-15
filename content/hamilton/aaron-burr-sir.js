@@ -641,7 +641,7 @@ window.MUSICAL_SONGS["aaron-burr-sir"] = {
       "title": "Aaron Burr 是谁",
       "body": "1804 年同一个七月的清晨，空地另一头站着亚伦·伯尔——当时的美国副总统。和汉密尔顿一样，伯尔幼年丧亲，十三岁进普林斯顿，十六岁毕业，是那一代最耀眼的年轻人之一。音乐剧把他写成汉密尔顿的镜像：同样有天赋、同样有野心，却选择了完全不同的策略——不公开表态、不树敌、等待时机。决斗是他们故事的终点，这首歌是起点。",
       "titleEn": "Who Is Aaron Burr?",
-      "bodyEn": "On the same July morning in 1804, the other man in the clearing was Aaron Burr, then Vice President of the United States. Like Hamilton, Burr had lost his parents young. He entered Princeton at thirteen and graduated at sixteen, one of the most brilliant young men of his generation. The musical makes him Hamilton’s mirror image: equally gifted, equally ambitious, but committed to a different strategy—never take a public stand, never make an enemy, and wait for the right moment. The duel is the end of their story. This song is the beginning.",
+      "bodyEn": "On a July morning in 1804, the other man in the clearing was Aaron Burr, then Vice President of the United States. Like Hamilton, Burr had lost his parents young. He entered Princeton at thirteen and graduated at sixteen, one of the most brilliant young men of his generation. The musical makes him Hamilton’s mirror image: equally gifted, equally ambitious, but committed to a different strategy—never take a public stand, never make an enemy, and wait for the right moment. The duel is the end of their story. This song is the beginning.",
       "glossary": [
         {
           "w": "Vice President",
@@ -689,15 +689,19 @@ window.MUSICAL_SONGS["aaron-burr-sir"] = {
         {
           "title": "Encyclopaedia Britannica · Aaron Burr",
           "url": "https://www.britannica.com/biography/Aaron-Burr"
+        },
+        {
+          "title": "普林斯顿校友周刊 · 伯尔",
+          "url": "https://paw.princeton.edu/article/aaron-burr-1772s-banker-JPMorgan-Chase"
         }
       ]
     },
     {
       "id": "york",
       "title": "1776 年的纽约",
-      "body": "1776 年，纽约是两支军队都想争夺的城市。国王学院（今哥伦比亚大学）就在城边，三年前汉密尔顿来到这里。他想像伯尔那样两年毕业，被学校拒绝。随后战争爆发，打断了一切。这场戏里他十九岁，还在为那次拒绝生气，还在寻找证明自己的机会。他身边的这座城市，马上就要变成战场。",
+      "body": "汉密尔顿在纽约的国王学院求学。有关加速毕业遭拒的说法指的是另一所学校，也就是今天的普林斯顿。校方档案研究对这段传闻提出了疑问。",
       "titleEn": "New York, 1776",
-      "bodyEn": "In 1776, New York was a city both armies wanted. King’s College—today Columbia University—stood at its edge, and that is where Alexander Hamilton had arrived three years earlier. He wanted to graduate in two years, the way Burr had, and the college refused. Then the war came and interrupted everything. In this scene he is nineteen, still angry about that refusal, still looking for a way to prove himself. The city around him is about to become a battlefield, and he has no intention of watching it from the sidelines.",
+      "bodyEn": "In 1776, New York was a city both armies wanted. Alexander Hamilton had studied at King’s College, now Columbia University. The war interrupted his studies. But why does the musical mention a different college when he meets Burr? A friend later claimed that the College of New Jersey, now Princeton, had turned Hamilton away because he wanted to study faster. Did the college really refuse him? Princeton’s archivists have found reasons to doubt that story. On stage, the young man has little time to worry about it. New York is about to become a battlefield, and he wants to prove himself.",
       "glossary": [
         {
           "w": "battlefield",
@@ -726,7 +730,7 @@ window.MUSICAL_SONGS["aaron-burr-sir"] = {
             "He transferred to Princeton."
           ],
           "answer": 1,
-          "explain": "文中说 1773 年入学，但战争打断了他的学业。"
+          "explain": "国王学院的学业因战争中断。加速毕业被拒是另一所学校的传闻。"
         },
         {
           "q": "What can be inferred about Hamilton from the last sentence?",
@@ -737,7 +741,7 @@ window.MUSICAL_SONGS["aaron-burr-sir"] = {
             "He planned to return to the Caribbean."
           ],
           "answer": 1,
-          "explain": "最后一句说他 19 岁，仍在为被拒绝而生气，仍在寻找证明自己的方式。"
+          "explain": "末句的 prove himself 直接点明了他急于证明自己。"
         }
       ],
       "kind": "story",
@@ -745,15 +749,19 @@ window.MUSICAL_SONGS["aaron-burr-sir"] = {
         {
           "title": "Mount Vernon · Battle of Long Island",
           "url": "https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/battle-of-long-island"
+        },
+        {
+          "title": "普林斯顿大学档案馆 · 加速毕业传闻",
+          "url": "https://universityarchives.princeton.edu/2008/01/alexander-hamiltons-connection-to-princeton/"
         }
       ]
     },
     {
       "id": "advice",
       "title": "少言多笑之道",
-      "body": "在酒馆里，伯尔请年轻的汉密尔顿喝了一杯，顺便送他几句免费的建议：少说话，多微笑，别让人知道你的立场。听起来像礼貌，其实是一套生存策略：不给敌人靶子，等待自己的时机。伯尔一生都照做，这让他比汉密尔顿活得久，也让他一辈子没有为什么值得记住的东西站过台。汉密尔顿正好相反：他宁可说错，也不肯什么都不说。整部剧的冲突就从这点差别长出来。",
+      "body": "把伯尔在剧中的建议当作一种处世策略来读。隐藏立场给他留下选择的余地，也会让别人难以相信他。",
       "titleEn": "Talk less, smile more",
-      "bodyEn": "In a tavern, over a drink, Burr offers the young Hamilton some free advice. Talk less. Smile more. Do not let them know what you are against or what you are for. It sounds like politeness. It is actually a survival strategy: never give an enemy a target, and wait for your moment. Burr followed it for the rest of his life, and it kept him alive longer than Hamilton—but it also kept him from ever standing for anything worth remembering. Hamilton does the opposite. He would rather say the wrong thing than say nothing, and the whole musical grows out of that difference.",
+      "bodyEn": "In a tavern, over a drink, Burr offers the young Hamilton some free advice. Talk less. Smile more. Do not let them know what you are against or what you are for. It sounds like politeness. It is actually a survival strategy: never give an enemy a target, and wait for your moment. The Burr we meet on stage wants the freedom to change his mind. But if nobody knows what he believes, who will trust him? Hamilton does the opposite. He would rather say the wrong thing than say nothing, and the whole musical grows out of that difference.",
       "glossary": [
         {
           "w": "survival",
@@ -803,65 +811,70 @@ window.MUSICAL_SONGS["aaron-burr-sir"] = {
     {
       "id": "princeton",
       "title": "普林斯顿与加速毕业",
-      "body": "伯尔的父亲做过普林斯顿校长，伯尔 1772 年用两年读完。汉密尔顿想照做，被学校拒绝。他觉得学校把他当傻子，这口气一直没消。后来，学校的财务主管（bursar）撞上他，他动了手。两年毕业从来不只是学业问题。对两个孤儿来说，它关乎被看见，也关乎追赶一个已经开跑、却没有等他们的世界。",
+      "body": "剧里的笑点在于伯尔只顾追问那一拳。普林斯顿大学档案馆讨论的是另一个问题，校方究竟有没有因为汉密尔顿想提前毕业而拒绝他？穆里根的回忆缺少书信佐证。",
       "titleEn": "Princeton and the Two-Year Degree",
-      "bodyEn": "Burr’s father had been president of Princeton, and Burr finished the college in two years, in 1772. When Hamilton tried to do the same, the college turned him down. He felt they were treating him like a fool, and the anger stayed with him. Later, when a college official—the bursar—crossed his path, Hamilton punched him. The two-year degree was never only about school. For two orphans, it was about being seen, and about catching up with a world that had already started without them.",
+      "bodyEn": "Hamilton wants to get through college fast. In the song he asks Burr for advice and admits that he punched a college officer called a bursar. Burr can hardly get past the punch. What would a historian ask first?\n\nStart with the letter. Years later, Hamilton's friend Hercules Mulligan told a story about Princeton. He said the college had first accepted Hamilton, then turned him down because he wanted to study faster. The letter that should have told Hamilton the news has never been found. There is another puzzle. The college had already let Burr and James Madison move ahead at their own pace. The archives leave the decision open. The song gives us a joke we can hear in an instant.",
       "glossary": [
+        {
+          "w": "bursar",
+          "zh": "学校财务主管"
+        },
+        {
+          "w": "accepted",
+          "zh": "录取"
+        },
         {
           "w": "turned him down",
           "zh": "拒绝了他"
         },
         {
-          "w": "anger",
-          "zh": "愤怒"
-        },
-        {
-          "w": "orphan",
-          "zh": "孤儿"
-        },
-        {
-          "w": "catch up with",
-          "zh": "赶上"
+          "w": "archives",
+          "zh": "档案资料"
         }
       ],
       "quiz": [
         {
-          "q": "Why did Hamilton punch the bursar?",
+          "q": "Which detail catches Burr’s attention in the song?",
           "options": [
-            "The bursar refused to let him graduate in two years.",
-            "The bursar insulted his mother.",
-            "The bursar took his money.",
-            "The bursar supported the British."
+            "A missing letter",
+            "The length of a term",
+            "A punch",
+            "A fee"
           ],
-          "answer": 0,
-          "explain": "他想两年毕业被拒，觉得学校把他当傻子，那一拳就来自这段挫败。"
+          "answer": 2,
+          "explain": "汉密尔顿想谈学业，伯尔却对他打人的事感到吃惊。"
         },
         {
-          "q": "What does the author mean by “catching up with a world that has already started without you”?",
+          "q": "Why might a historian question Mulligan’s account?",
           "options": [
-            "The orphans were late for class.",
-            "They felt they had to make up for lost time.",
-            "They wanted to leave school early.",
-            "The world was coming to an end."
+            "The letter is missing and others had studied faster.",
+            "Burr had never been to college.",
+            "Madison wrote the letter himself.",
+            "The college had closed."
           ],
-          "answer": 1,
-          "explain": "对两个孤儿来说，两年毕业不只是学业，是“被看见”，也是追赶一个已经开跑的世界。"
+          "answer": 0,
+          "explain": "通知信没有找到，伯尔和麦迪逊此前又曾获得加速学习的许可。"
         }
       ],
       "kind": "story",
       "sources": [
         {
+          "title": "普林斯顿大学档案馆 · 汉密尔顿的入学传闻",
+          "url": "https://universityarchives.princeton.edu/2008/01/alexander-hamiltons-connection-to-princeton/"
+        },
+        {
           "title": "Encyclopaedia Britannica · Princeton University",
           "url": "https://www.britannica.com/topic/Princeton-University"
         }
-      ]
+      ],
+      "quizVersion": 2
     },
     {
       "id": "trio",
       "title": "革命三人组",
-      "body": "酒馆的门被撞开，三个人闯了进来。约翰·劳伦斯是南卡富家子、坚定的废奴主义者；拉法叶是十九岁的法国贵族，横渡大西洋来参战；赫丘利斯·穆里根是裁缝，后来成了华盛顿的间谍之一。在音乐剧里，他们是汉密尔顿的兄弟连，也是“Show time”这三个字的化身。他们的 rap 吵闹、粗俗、充满生命力——革命不是历史课，是一场街头派对。",
+      "body": "留意剧中热闹的酒馆怎样表现友谊。拉法叶到美国时已经是 1777 年，剧中把相识的时间提前了。",
       "titleEn": "The Revolution Trio",
-      "bodyEn": "The tavern door bursts open and three men push in. John Laurens is a wealthy South Carolinian and a passionate abolitionist. Lafayette is a nineteen-year-old French nobleman who crossed the Atlantic to fight. Hercules Mulligan is a tailor who will later become one of Washington’s spies. In the musical they are Hamilton’s brothers-in-arms and the human form of “Show time.” Their raps are loud, rude, and full of life—the revolution as a street party rather than a history lesson. Their friendship gives the song its warmth: for once, Hamilton is not alone in the room.",
+      "bodyEn": "The tavern door bursts open and three men push in. John Laurens is a wealthy South Carolinian and a passionate abolitionist. Lafayette is a nineteen-year-old French nobleman who crossed the Atlantic to fight. Hercules Mulligan is a tailor who will later become one of Washington’s spies. In the musical they are Hamilton’s brothers-in-arms and the human form of “Show time.” Their raps are loud, rude, and full of life—the revolution as a street party rather than a history lesson. In fact, Lafayette did not reach America until 1777. The show brings the friends together early. Their friendship gives the song its warmth: for once, Hamilton is not alone in the room.",
       "glossary": [
         {
           "w": "abolitionist",
@@ -909,6 +922,10 @@ window.MUSICAL_SONGS["aaron-burr-sir"] = {
         {
           "title": "Encyclopaedia Britannica · Marquis de Lafayette",
           "url": "https://www.britannica.com/question/Who-was-the-Marquis-de-Lafayette"
+        },
+        {
+          "title": "U.S. National Park Service · Marquis de Lafayette",
+          "url": "https://www.nps.gov/york/learn/historyculture/lafayettebio.htm"
         }
       ]
     }

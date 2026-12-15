@@ -399,7 +399,7 @@ window.MUSICAL_SONGS["the-phantom-of-the-opera"] = {
       "title": "镜子背后",
       "titleEn": "Behind the Mirror",
       "kind": "story",
-      "bodyEn": "After the gala, Christine stands alone in her dressing room. The room is full of flowers, but she is not thinking about the applause. A voice comes through the wall, low and warm, and it knows her name. She asks who is speaking. The answer is a promise: tonight the voice will take her where no one else can follow.\n\nThe mirror in front of her slides open. Behind it a stone corridor falls away into the dark. The Phantom waits there, masked, and offers his hand. She takes it, half afraid, half curious. They walk down until the floor becomes water, and a small boat waits with a lantern in its bow.\n\nOut on the lake, candles rise from the surface and the walls turn to gold. He tells her she is no longer alone. Her fear does not leave her. It simply has nowhere left to go.",
+      "bodyEn": "Imagine the scene from Christine’s point of view. After the gala, Christine stands alone in her dressing room. The room is full of flowers, but she is not thinking about the applause. A voice comes through the wall, low and warm, and it knows her name. She has heard this voice before. Tonight she will finally see who has been teaching her.\n\nThe mirror in front of her slides open. Behind it a stone corridor falls away into the dark. The Phantom waits there, masked, and offers his hand. She takes it, half afraid, half curious. They walk down until the floor becomes water, and a small boat waits with a lantern in its bow.\n\nOut on the lake, candles rise from the surface and the walls turn to gold. For the first time she can see her teacher and hear him at once. Her fear does not leave her. It simply has nowhere left to go.",
       "glossary": [
         {
           "w": "applause",
@@ -444,6 +444,10 @@ window.MUSICAL_SONGS["the-phantom-of-the-opera"] = {
       ],
       "sources": [
         {
+          "title": "澳大利亚歌剧院 · 舞台版剧情导读（各版调度有别）",
+          "url": "https://www.artscentremelbourne.com.au/-/media/acm/files/events/2022/musicals/the-phantom-of-the-opera/opera-australia-phantom-made-easy-final.ashx"
+        },
+        {
           "title": "加斯东·勒鲁原著小说 · Project Gutenberg",
           "url": "https://www.gutenberg.org/ebooks/175"
         },
@@ -458,7 +462,7 @@ window.MUSICAL_SONGS["the-phantom-of-the-opera"] = {
       "title": "烛光的暗号",
       "titleEn": "The Candle Cue",
       "kind": "story",
-      "bodyEn": "In the autumn of 1986 the curtain rose at Her Majesty's Theatre on a musical that many people expected to fail. Early in the first act, Christine steps through a mirror, the stage turns, and a staircase of candles climbs out of the water. Harold Prince, the director, would not let the moment break. The title song runs straight into the next number without a pause for applause, and the two voices overlap until it is hard to say who is singing.\n\nEvery flame has to appear at the same moment, or the illusion collapses. In performance it holds. The audience, which had been laughing at the managers a minute earlier, goes silent.\n\nThat silence is the point. The show has just told the audience that the man in the mask can reach anyone, and the stage has proved it without a single word.",
+      "bodyEn": "In 1986, Hal Prince directed the London production. Imagine having to take Christine from a dressing room to an underground lake without losing the audience along the way. How would you show the distance between those places?\n\nWatch the light. First a face appears in a mirror. A lantern can then lead the eye down a dark staircase. By the time the boat reaches the Phantom’s home, candles seem to fill a whole new world. The illusion depends on where we look.\n\nNow play the title song and the next track without stopping for applause. The journey runs straight into a private lesson. The same voice that guided Christine down the stairs now tells her how to listen.",
       "glossary": [
         {
           "w": "candles",
@@ -479,29 +483,37 @@ window.MUSICAL_SONGS["the-phantom-of-the-opera"] = {
       ],
       "quiz": [
         {
-          "q": "What does the passage say about the transition after the title song?",
+          "q": "How does the passage suggest playing the two tracks?",
           "options": [
             "The lights come up for a full interval",
-            "The song runs straight into the next number",
+            "Without stopping for applause",
             "The orchestra stops and waits for clapping",
             "Christine leaves the stage alone"
           ],
           "answer": 1,
-          "explain": "文中说 runs straight into the next number without a pause for applause，音乐不落地，情绪被直接带进下一首。"
+          "explain": "文中建议连听两首，比较引路和授课时的声音。"
         },
         {
-          "q": "According to the passage, what does the audience's silence show?",
+          "q": "What directs our attention during the journey?",
           "options": [
-            "That they disliked the song",
-            "That they were waiting for the interval",
-            "That the staging had made the Phantom's threat believable",
-            "That the orchestra had stopped playing"
+            "A spoken map",
+            "The sound of a clock",
+            "The changing light",
+            "A printed programme"
           ],
           "answer": 2,
-          "explain": "最后一段点题：舞台刚刚证明戴面具的人能触到任何人，观众安静下来就是被说服了。"
+          "explain": "从镜中人脸到提灯和烛光，光线引导观众的视线。"
         }
       ],
       "sources": [
+        {
+          "title": "澳大利亚歌剧院 · 舞台版剧情导读（各版调度有别）",
+          "url": "https://www.artscentremelbourne.com.au/-/media/acm/files/events/2022/musicals/the-phantom-of-the-opera/opera-australia-phantom-made-easy-final.ashx"
+        },
+        {
+          "title": "韦伯官网 · 创作时间线",
+          "url": "https://www.andrewlloydwebber.com/show/the-phantom-of-the-opera?show=The-Phantom-of-the-Opera"
+        },
         {
           "title": "安德鲁·劳埃德·韦伯官网 · 剧目页",
           "url": "https://www.andrewlloydwebber.com/show/the-phantom-of-the-opera"
@@ -510,7 +522,8 @@ window.MUSICAL_SONGS["the-phantom-of-the-opera"] = {
           "title": "加尼叶歌剧院官方导览 · Opéra national de Paris",
           "url": "https://www.operadeparis.fr/en/visits/palais-garnier"
         }
-      ]
+      ],
+      "quizVersion": 2
     }
   ],
   "timeline": [

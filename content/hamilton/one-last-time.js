@@ -252,9 +252,9 @@ window.MUSICAL_SONGS["one-last-time"] = {
       "lines": [
         {
           "id": "l27",
-          "text": "HAMILTON —",
+          "text": "HAMILTON — No, sir, why?",
           "zh": "不，先生，为什么？",
-          "note": "汉密尔顿脱口反问。源文件这一行只剩说话人标签，英文台词混在译文里；这里保留标签，台词见中文。历史上华盛顿确实在 1796 年拒绝第三任期。"
+          "note": "No, sir 先回答上一个问题，紧接着用 why 追问原因。sir 是对华盛顿的尊称。"
         },
         {
           "id": "l28",
@@ -296,9 +296,9 @@ window.MUSICAL_SONGS["one-last-time"] = {
         },
         {
           "id": "l31",
-          "text": "HAMILTON —",
-          "zh": "但是-----",
-          "note": "源文件这一行只剩说话人标签；按上下文这是汉密尔顿被总统打断的半句 But—。"
+          "text": "HAMILTON — But—",
+          "zh": "可是——",
+          "note": "But 刚引出转折就被打断。破折号表示汉密尔顿还有话没说完。"
         },
         {
           "id": "l32",
@@ -702,6 +702,10 @@ window.MUSICAL_SONGS["one-last-time"] = {
         {
           "title": "Library of Congress · Washington's Farewell Address (In Custodia Legis)",
           "url": "https://blogs.loc.gov/law/2013/02/washingtons-farewell-address/"
+        },
+        {
+          "title": "U.S. Senate · Washington’s Farewell Address",
+          "url": "https://www.senate.gov/about/resources/pdf/book-scenes-koed-2023.pdf#page=30"
         }
       ]
     },
@@ -735,7 +739,7 @@ window.MUSICAL_SONGS["one-last-time"] = {
       ],
       "quiz": [
         {
-          "q": "Which biblical book is the vine-and-fig-tree image taken from?",
+          "q": "Which biblical book does the passage cite for the image of the vine and fig tree?",
           "options": [
             "Revelation",
             "Micah",
@@ -773,7 +777,7 @@ window.MUSICAL_SONGS["one-last-time"] = {
       "title": "散文改成二重唱",
       "titleEn": "Turning Prose into a Duet",
       "kind": "craft",
-      "bodyEn": "Miranda turns a long 1796 newspaper letter into a two-man scene. First he invents a private conversation: Hamilton arrives expecting a fight over Jefferson and learns that Washington wants a farewell address. Then the song widens into a duet, with Washington explaining why he must go and Hamilton insisting the country still needs him. The most unusual choice comes at the end, when the show sets aside rhyme and lets the characters read Washington's actual words. Those quoted lines, drawn from the real Farewell Address, are followed by a callback to \"History Has Its Eyes on You\". In the original production Christopher Jackson sang the role; the staging gave Washington a quiet exit rather than a heroic finale.",
+      "bodyEn": "Miranda turns a long 1796 newspaper letter into a two-man scene. First he invents a private conversation: Hamilton arrives expecting a fight over Jefferson and learns that Washington wants a farewell address. Then the song widens into a duet, with Washington explaining why he must go and Hamilton insisting the country still needs him. The most unusual choice comes at the end, when the show sets aside rhyme and lets the characters read Washington's actual words. Those quoted lines, drawn from the real Farewell Address, are followed by a callback to \"History Has Its Eyes on You\". In the original production Christopher Jackson sang the role; the finale grows from a conversation into a public farewell.",
       "glossary": [
         {
           "w": "letter",

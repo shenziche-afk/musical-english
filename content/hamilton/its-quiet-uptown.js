@@ -598,7 +598,7 @@ window.MUSICAL_SONGS["its-quiet-uptown"] = {
       "title": "格兰奇庄园：上城的家",
       "titleEn": "The Grange: An Uptown Home",
       "kind": "story",
-      "bodyEn": "In 1797 Alexander Hamilton bought land in upper Manhattan for a country house. He commissioned architect John McComb Jr. in 1801, and the family moved in when the house was finished in 1802, months after the death of his eldest son. Hamilton named it The Grange after his father's ancestral home in Scotland. The estate covered thirty-two acres, far from the crowded streets downtown. It was quiet uptown. Hamilton enjoyed the house for only two years. When he was wounded in the duel in July 1804, Eliza and the children were at The Grange, eight miles north of the city. After his death, friends arranged for the family to keep the house, and Eliza used it for decades.",
+      "bodyEn": "In 1800 Alexander Hamilton began buying land in upper Manhattan for a country house. He commissioned architect John McComb Jr. in 1801, and the family moved in when the house was finished in 1802, months after the death of his eldest son. Hamilton named it The Grange after his father's ancestral home in Scotland. The estate covered thirty-two acres, far from the crowded streets downtown. It was quiet uptown. Hamilton enjoyed the house for only two years. When he was wounded in the duel in July 1804, Eliza and the children were at The Grange, eight miles north of the city. After his death, friends arranged for the family to keep the house, and Eliza used it for decades.",
       "glossary": [
         {
           "w": "architect",
@@ -653,6 +653,10 @@ window.MUSICAL_SONGS["its-quiet-uptown"] = {
         {
           "title": "National Park Service · Hamilton-Burr Duel",
           "url": "https://www.nps.gov/articles/000/hamilton-burr-duel.htm"
+        },
+        {
+          "title": "NPS · Hamilton Grange, Educator’s Guide",
+          "url": "https://www.nps.gov/common/uploads/teachers/lessonplans/Educators-Guide-Elementry-School.pdf#page=32"
         }
       ]
     },
@@ -661,7 +665,7 @@ window.MUSICAL_SONGS["its-quiet-uptown"] = {
       "title": "哀悼中的一家",
       "titleEn": "A Family in Mourning",
       "kind": "story",
-      "bodyEn": "Philip's death in November 1801 shattered the Hamilton household. The young man had been shot in a duel fought to defend his father's honor, and he died at home the next day, surrounded by his family. Letters of condolence soon arrived. Benjamin Rush, a Philadelphia physician and family friend, wrote that he hoped a whole family's tears might mingle with Hamilton's: 'Permit a whole family to mingle their tears with yours upon the late distressing event.' Rush also remembered Philip as a young man whose daily visits had charmed his household. Hamilton's grief was deep. Months later the family moved uptown into The Grange, and the show turns that wordless grief into a single word: the unimaginable.",
+      "bodyEn": "Philip's death in November 1801 shattered the Hamilton household. The young man had been shot in a duel fought to defend his father's honor, and he died on November 24, the next day. Letters of condolence soon arrived. Benjamin Rush, a Philadelphia physician and family friend, wrote that he hoped a whole family's tears might mingle with Hamilton's: 'Permit a whole family to mingle their tears with yours upon the late distressing event.' Rush also remembered Philip as a young man whose daily visits had charmed his household. Hamilton's grief was deep. Months later the family moved uptown into The Grange, and the show turns that wordless grief into a single word: the unimaginable.",
       "glossary": [
         {
           "w": "shattered",
@@ -697,15 +701,15 @@ window.MUSICAL_SONGS["its-quiet-uptown"] = {
           "explain": "文中说费城医生、家族友人本杰明·拉什写信慰问汉密尔顿。"
         },
         {
-          "q": "Where did Philip die?",
+          "q": "When did Philip die?",
           "options": [
-            "On the dueling ground",
-            "At home, the next day",
-            "In a hospital in Albany",
-            "In Philadelphia"
+            "Before the quarrel",
+            "The day after the duel",
+            "One month later",
+            "After the move uptown"
           ],
           "answer": 1,
-          "explain": "文中说菲利普中枪后被抬回家，第二天在家中去世。"
+          "explain": "交锋发生于11月23日，菲利普次日去世。"
         }
       ],
       "sources": [
@@ -716,8 +720,13 @@ window.MUSICAL_SONGS["its-quiet-uptown"] = {
         {
           "title": "Founders Online · Benjamin Rush to Alexander Hamilton, 26 November 1801",
           "url": "https://founders.archives.gov/documents/Hamilton/01-25-02-0258"
+        },
+        {
+          "title": "PBS · Alexander Hamilton Chronology",
+          "url": "https://www.pbs.org/wgbh/americanexperience/features/alexander-hamilton-chronology/"
         }
-      ]
+      ],
+      "quizVersion": 2
     },
     {
       "id": "elizas-strength",

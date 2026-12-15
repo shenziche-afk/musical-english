@@ -141,6 +141,11 @@ for (const folder of showDirs) {
       if (l.id !== "l" + (i + 1)) errors.push(pt + "：第 " + (i + 1) + " 行 id 是 " + l.id);
       if (!l.note) errors.push(pt + "：" + l.id + " 缺 note");
       const src = lyr.lines[i];
+      // 歌词页可能额外带说话人标签，比较时保留合唱内容。
+      const translation = (v) => String(v || "").replace(/^(?:\[[A-Za-z /]+\]|（(?:杰斐逊|伯尔|麦迪逊)[^）]*）)+/, "").trim();
+      if (src && translation(l.zh) !== translation(src[1])) {
+        warnings.push(pt + "：" + l.id + " 精读与歌词译文不同，请核对");
+      }
       if (src && norm(l.text) !== norm(src[0])) {
         errors.push(pt + "：" + l.id + " 文本与歌词不一致");
       }
@@ -178,6 +183,55 @@ for (const folder of showDirs) {
     totalBg += (p.background || []).length;
     totalSources += (p.background || []).reduce((a, b) => a + (b.sources || []).length, 0);
   }
+}
+
+// V5：Burn 分层阅读与背景栏目标签。
+try {
+  global.window = {};
+  for (const folder of showDirs) {
+    const manifest = JSON.parse(fs.readFileSync(path.join(CONTENT, folder, "show.json"), "utf8"));
+    (manifest.files || []).forEach((f) => load(path.join(ROOT, f)));
+  }
+  load(path.join(CONTENT, "hamilton-guide.js"));
+  load(path.join(CONTENT, "poto-guide.js"));
+  load(path.join(CONTENT, "burn-readings.js"));
+  const readings = global.window.BURN_READINGS || [];
+  if (readings.length !== 3 || readings.map((b) => b.level).join(",") !== "B1,B2,C1") {
+    errors.push("[burn] 分层阅读应为 B1/B2/C1 三篇");
+  }
+  readings.forEach((b) => {
+    const words = ((b.bodyEn || "").match(/[A-Za-zÀ-ÿ0-9]+(?:[’'-][A-Za-zÀ-ÿ0-9]+)*/g) || []).length;
+    if (words < 80) errors.push("[burn] " + b.id + " 正文太短");
+    if (!b.glossary || b.glossary.length < 3) errors.push("[burn] " + b.id + " 缺词表");
+    if (!b.quiz || b.quiz.length !== 2) errors.push("[burn] " + b.id + " 需要 2 道题");
+    (b.quiz || []).forEach((q, qi) => {
+      if (!q.options || q.options.length !== 4) errors.push("[burn] " + b.id + " 第 " + (qi + 1) + " 题不是四选一");
+      if (!(q.answer >= 0 && q.answer <= 3)) errors.push("[burn] " + b.id + " 第 " + (qi + 1) + " 题 answer 越界");
+    });
+    (b.sources || []).forEach((src) => {
+      if (!/^https?:\/\//.test(src.url || "")) errors.push("[burn] " + b.id + " 来源 URL 无效");
+    });
+  });
+  const FIVE = ["历史与舞台", "原著与改编", "一句歌词的诞生", "走进档案馆", "人物的另一面"];
+  const counts = {};
+  for (const mapName of ["HAM_BG_TAGS", "POTO_BG_TAGS"]) {
+    const map = global.window[mapName] || {};
+    for (const key of Object.keys(map)) {
+      const [packId, bgId] = key.split("/");
+      const p = (global.window.MUSICAL_SONGS || {})[packId];
+      const bg = p && (p.background || []).find((x) => x.id === bgId);
+      if (!bg) errors.push("[tags] " + mapName + " 指向不存在的背景：" + key);
+      map[key].forEach((t) => {
+        if (!FIVE.includes(t)) errors.push("[tags] 非固定栏目：" + t);
+        counts[t] = (counts[t] || 0) + 1;
+      });
+    }
+  }
+  FIVE.forEach((t) => {
+    if ((counts[t] || 0) < 2) errors.push("[tags] 栏目「" + t + "」少于 2 篇");
+  });
+} catch (e) {
+  errors.push("[v5] 校验失败：" + e.message);
 }
 
 console.log(

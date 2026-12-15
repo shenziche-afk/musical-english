@@ -2922,35 +2922,35 @@ window.MUSICAL_LYRICS = {
       "lines": [
         [
           "How does the bastard, orphan, son of a whore, go on and on,",
-          "是什么让一个私生子，孤儿，妓女的儿子，继续下去"
+          "那个私生子、孤儿、妓女的儿子，怎么就能一路往上爬，"
         ],
         [
           "grow into more of a phenomenon?",
-          "成长为现在这样的人？"
+          "长成如今这样一个人物？"
         ],
         [
           "Watch this obnoxious, arrogant, loudmouth bother",
-          "看这个讨厌的，傲慢的，大声大气的烦人精"
+          "看看这个招人烦、傲慢、大嘴巴的讨厌鬼"
         ],
         [
           "be seated at the right hand of the father.",
-          "坐在国父的右手边"
+          "怎么坐到了「父亲」的右手边。"
         ],
         [
           "Washington hires Hamilton right on sight,",
-          "华盛顿让汉密尔顿当参谋"
+          "华盛顿一见面就把他招到身边，"
         ],
         [
           "But Hamilton still wants to fight, not write.",
-          "但汉密尔顿依然想去战斗，而不是谋划"
+          "可汉密尔顿还是想打仗，不想写字。"
         ],
         [
           "Now Hamilton’s skill with a quill is undeniable",
-          "现在汉密尔顿笔杆下的能力无人能否定"
+          "汉密尔顿那支笔的功力确实没得说。"
         ],
         [
           "But what do we have in common? We’re",
-          "但我们有什么共同点呢？我们"
+          "但我们有什么共同点呢？我们都——"
         ],
         [
           "reliable",
@@ -2962,7 +2962,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "There are so many to deflower.",
-          "有太多可以把玩"
+          "还有那么多姑娘等着被「收割」。"
         ],
         [
           "Ladies!",
@@ -2970,7 +2970,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Looks! Proximity to power.",
-          "看！权利触手可得"
+          "长相！还有靠近权力的位置。"
         ],
         [
           "Ladies!",
@@ -2978,35 +2978,35 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "They delighted and distracted him.",
-          "她们让他愉悦给他消遣"
+          "她们让他开心，也让他分心。"
         ],
         [
           "Martha Washington named her feral tomcat after him!",
-          "马莎·华盛顿甚至以他的名字命名自己的夜猫"
+          "玛莎·华盛顿甚至把她的野猫取名叫「汉密尔顿」！"
         ],
         [
           "That’s true.",
-          "确实如此"
+          "确实如此。"
         ],
         [
           "1780.",
-          "1780"
+          "1780 年。"
         ],
         [
           "A winter’s ball",
-          "一个冬天的舞会"
+          "一场冬日的舞会"
         ],
         [
           "and the Schuyler sisters are the envy of all.",
-          "斯凯勒姐妹是众人嫉妒的对象"
+          "斯凯勒家三姐妹让所有人又羡又妒。"
         ],
         [
           "Yo, if you could  marry a sister, you’re rich, son.",
-          "小伙子，如果你能娶到一个，你就发财了"
+          "哟，你要是能娶到其中一个，你就发财了，小子。"
         ],
         [
           "Is it a question of if, Burr, or which one?",
-          "伯尔，问题不是能不能娶到，而是哪一个？"
+          "伯尔，这还是个「能不能」的问题吗？是「哪一个」的问题。"
         ]
       ]
     },
@@ -3017,139 +3017,139 @@ window.MUSICAL_LYRICS = {
       "lines": [
         [
           "Ohh, I do I do I do I dooo!",
-          "哦，我愿意，我当然愿意！"
+          "哦，我愿意，我愿意，我愿意！"
         ],
         [
           "Hey! Ohh, I do I do I do I dooo!",
-          "嘿，我愿意，我一万个愿意！"
+          "嘿！哦，我愿意，我一万个愿意！"
         ],
         [
           "Boy you got me helpless!",
-          "亲爱的，你让我难以抗拒"
+          "亲爱的，你让我无可救药！"
         ],
         [
           "Look into your eyes, and the sky’s the limit",
-          "你那深邃眼眸中的咫尺天空"
+          "望着你的眼睛，天空才是极限"
         ],
         [
           "I’m helpless!",
-          "令我无法自拔"
+          "我无法自拔！"
         ],
         [
           "Down for the count, and I’m drownin’ in ‘em",
-          "沉溺其中"
+          "被彻底击倒，沉溺在你的眼睛里"
         ],
         [
           "I have never been the type to try and grab the spotlight",
-          "我从没想要过在人群中与众不同"
+          "我从不是那种想抢风头的女孩"
         ],
         [
           "We were at a revel with some rebels on a hot night",
-          "狂欢之夜置身派对的我们"
+          "那晚很热，我们和一群「反叛者」在狂欢"
         ],
         [
           "Laughin’ at my sister as she’s dazzling the room",
-          "笑看我的姐姐全场夺目"
+          "笑着看姐姐把全场人迷得神魂颠倒"
         ],
         [
           "Then you walked in and my heart went “Boom!”",
-          "你突然走进房间 我怦然心动"
+          "然后你走进来，我的心「砰」地一下"
         ],
         [
           "Tryin’ to catch your eye from the side of the ballroom",
-          "只希望另一端的你目光驻足"
+          "在舞厅边角想引你注意"
         ],
         [
           "Everybody’s dancin’ and the band’s top volume",
-          "所有人舞得正酣 乐声响彻全楼"
+          "所有人都在跳，乐队开到最大声"
         ],
         [
           "Grind to the rhythm as we wine and dine",
-          "美酒佳肴之间 慢慢把握节奏"
+          "就着节奏贴身摇摆，美酒佳肴"
         ],
         [
           "Grab my sister, and whisper,",
-          "我抓住姐姐的手在她耳边私语"
+          "我一把抓住姐姐，小声说"
         ],
         [
           "“Yo, this one’s mine.”",
-          "看见那个男人了吗他是我的哟"
+          "「哟，这个是我的。」"
         ],
         [
           "（Oh）My sister made her way across the room to you",
-          "她穿过房间走到你的面前"
+          "（哦）姐姐穿过整个房间走向你"
         ],
         [
           "（Oh）And I got nervous, thinking “What’s she gonna do?”",
-          "我惴惴不安不知道她打着什么算盘"
+          "（哦）我紧张起来，心想「她要干嘛？」"
         ],
         [
           "She grabbed you by the arm, I’m thinkin’ “I’m through”",
-          "看到她握着你的手臂我想我完了"
+          "她抓住你的手臂，我心里想「完了」"
         ],
         [
           "Then you look back at me and suddenly I’m",
-          "然而你转头看向我，突然之间"
+          "然后你回头看我，突然我就——"
         ],
         [
           "Helpless!",
-          "我难以自持"
+          "无法自拔！"
         ],
         [
           "Oh, look at those eyes",
-          "看看那双眼睛"
+          "哦，看看那双眼睛"
         ],
         [
           "(Look into your eyes and the sky’s the limit)",
-          "咫尺天空是你那深邃眼眸"
+          "（望着你的眼睛，天空才是极限）"
         ],
         [
           "Oh! Yeah, I’m",
-          "哦，是的"
+          "哦！耶，我——"
         ],
         [
           "Helpless, I know",
-          "我知道我难以自拔"
+          "我知道，我无法自拔"
         ],
         [
           "(Down for the count and I’m drownin’ in ‘em. )",
-          "深深被打败，沉沦于此"
+          "（被彻底击倒，沉溺其中）"
         ],
         [
           "(Helpless! )I’m so into you",
-          "（难以自拔），我竟对你痴迷至此"
+          "（无法自拔！）我太喜欢你了"
         ],
         [
           "I am so into you (Look into your eyes and the sky’s the limit)",
-          "痴迷至此（你那深邃眼眸中的咫尺天空）"
+          "我太迷恋你了（望着你的眼睛……）"
         ],
         [
           "Helpless!",
-          "难以抗拒"
+          "无法自拔！"
         ],
         [
           "I know I’m down for the count",
-          "自知被你打败"
+          "我知道自己被彻底打败了"
         ],
         [
           "And I’m drownin’ in ‘em.",
-          "我要沉溺在此"
+          "我要沉溺其中了。"
         ],
         [
           "Where are you taking me?",
-          "你要带我往哪儿去"
+          "你要带我去哪儿？"
         ],
         [
           "I’m about to change your life",
-          "我要改变你的人生"
+          "我正要改变你的人生"
         ],
         [
           "Then by all means, lead the way",
-          "如果是这样的话，请带路吧"
+          "那就请便吧，带路"
         ],
         [
           "Elizabeth Schuyler. It’s a pleasure to meet you",
-          "伊丽莎白·斯凯勒，很高兴认识你"
+          "伊丽莎白·斯凯勒。很高兴认识你"
         ],
         [
           "Schuyler?",
@@ -3157,23 +3157,23 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "My sister",
-          "这是我妹妹。"
+          "我妹妹。"
         ],
         [
           "Thank you for all your service",
-          "感谢你为国家的付出"
+          "感谢你为国家做的一切"
         ],
         [
           "If it takes fighting a war for us to meet,",
-          "如果一场战争换来与你相遇"
+          "如果打一场战争才能让我们相遇，"
         ],
         [
           "it will have been worth it",
-          "那都是值得的"
+          "那这一切都值得"
         ],
         [
           "I’ll leave you to it",
-          "你们慢慢聊"
+          "我就不打扰你们了"
         ],
         [
           "One week later",
@@ -3181,23 +3181,23 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I’m writin’ a letter nightly",
-          "我夜夜写信"
+          "我每晚都在写信"
         ],
         [
           "Now my life gets better, every letter that you write me",
-          "你的回信让我的生活更加美好"
+          "你的每一封回信都让我的生活更好"
         ],
         [
           "Laughin’ at my sister, cuz she wants to form a harem",
-          "笑我姐姐痴说她也要嫁你"
+          "笑我姐姐，说她也想组个后宫"
         ],
         [
           "I’m just sayin’, if you really loved me, you would share him",
-          "我就随便说说，要是你真心爱我，你会愿意和我共享的"
+          "我就随便说说，要是你真爱我，就该跟我分享他"
         ],
         [
           "Ha!",
-          "想得美！"
+          "哈！"
         ],
         [
           "Two weeks later",
@@ -3205,211 +3205,211 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "In the living room stressin’",
-          "客厅气氛异常沉重"
+          "在客厅里紧张得不行"
         ],
         [
           "My father’s stone-faced",
-          "当你上门求亲之时"
+          "我父亲面无表情"
         ],
         [
           "While you’re asking for his blessin’",
-          "我父亲面若磐石"
+          "当你向他请求祝福的时候"
         ],
         [
           "I’m dying inside, as",
-          "你在外面好酒好菜"
+          "我内心煎熬，就在——"
         ],
         [
           "You wine and dine",
-          "我在里面心如死灰"
+          "你被好酒好菜招待着"
         ],
         [
           "And I’m tryin’ not to cry",
-          "努力不让自己哭出来"
+          "而我努力不哭出来"
         ],
         [
           "‘cause there’s nothing that your mind can’t do",
-          "因为你无所不能"
+          "因为你的头脑无所不能"
         ],
         [
           "My father makes his way across the room",
-          "父亲穿过房间"
+          "父亲穿过房间走过来"
         ],
         [
           "To you",
-          "走到你面前"
+          "走向你"
         ],
         [
           "I panic for a second, thinking",
-          "我惊慌失措"
+          "我慌了一秒，心想"
         ],
         [
           "“we’re through”",
-          "想着我们即将结束"
+          "「我们完了」"
         ],
         [
           "But then he shakes your hand and says",
-          "但他握着你的手说"
+          "但他握住你的手说"
         ],
         [
           "“Be true”",
-          "要忠贞待我的女儿"
+          "「要对她忠诚」"
         ],
         [
           "And you turn back to me, smiling, and I’m",
-          "你转过头朝我微微一笑"
+          "你转回头对我笑，然后我——"
         ],
         [
           "Helpless!",
-          "我已无法自拔"
+          "无法自拔！"
         ],
         [
           "(Look into your eyes and the sky’s the limit I’m)",
-          "（深陷在你那深邃眼眸）"
+          "（望着你的眼睛，天空才是极限，我——）"
         ],
         [
           "Helpless!",
-          "难以自持！"
+          "无法自拔！"
         ],
         [
           "(Down for the count)",
-          "（被你深深打败）"
+          "（被彻底击倒）"
         ],
         [
           "Hoo!(And I’m drownin’ in‘em I’m helpless)",
-          "好险！（我已深陷泥潭）"
+          "呼！（我沉溺其中，无法自拔）"
         ],
         [
           "That boy is mine",
-          "他终于是我的了！"
+          "那男孩是我的"
         ],
         [
           "That boy is mine!",
-          "他终于是我的了！"
+          "那男孩是我的！"
         ],
         [
           "(Look into your eyes and the sky’s the limit I’m)",
-          "（你那深邃眼眸里的咫尺天空）"
+          "（望着你的眼睛，天空才是极限，我——）"
         ],
         [
           "Helpless! Helpless!",
-          "我情不自禁，难以自持！"
+          "无法自拔！无法自拔！"
         ],
         [
           "Down for the count",
-          "被你深深打败"
+          "被彻底击倒"
         ],
         [
           "And I’m drownin’ in em",
-          "我已越陷越深"
+          "我已沉溺其中"
         ],
         [
           "Eliza, I don’t have a dollar to my name",
-          "伊莉莎，我一贫如洗"
+          "伊莉莎，我名下没有一分钱"
         ],
         [
           "An acre of land, a troop to command, a dollop of fame",
-          "名下无产，麾下无士，无名小卒一个"
+          "没有一亩地，没有一个兵，没有一丁点名声"
         ],
         [
           "All I have’s my honor, a tolerance for pain",
-          "我唯有我的荣誉，耐力"
+          "我只有我的荣誉，和忍受痛苦的能力"
         ],
         [
           "A couple of college credits and my top-notch brain",
-          "几个学分和智慧大脑"
+          "几个大学学分，和一颗顶尖的脑袋"
         ],
         [
           "Insane, your family brings out a different side of me",
-          "太疯狂了，你的家人让我看到了别样的自己"
+          "太疯狂了，你的家人让我看到了另一面的自己"
         ],
         [
           "Peggy confides in me, Angelica tried to take a bite of me",
-          "佩吉向我吐露心迹，安吉莉卡也想将我占有"
+          "佩吉向我倾诉心事，安吉莉卡想把我「咬一口」"
         ],
         [
           "No stress, my love for you is never in doubt",
-          "别担心，我对你的爱无可置疑"
+          "别紧张，我对你的爱从没有疑问"
         ],
         [
           "We’ll get a little place in Harlem and we’ll figure it out",
-          "我会想方设法为我们在哈林找间小屋"
+          "我们会在哈林找个小地方，然后慢慢想办法"
         ],
         [
           "I’ve been livin’ without a family since I was a child",
-          "我从小形单影只无家可归"
+          "我从小就过着没有家的生活"
         ],
         [
           "My father left, my mother died, I grew up buckwild",
-          "父亲出走，母亲病故，无依无靠"
+          "父亲出走，母亲病故，我野着长大"
         ],
         [
           "But I’ll never forget my mother’s face, that was real",
-          "我从未忘记我母亲真切的脸，"
+          "但我永远忘不了母亲的脸，那是真实的"
         ],
         [
           "And long as I’m alive, Eliza, swear to God",
-          "伊莉莎我向上帝发誓"
+          "只要我活着，伊莉莎，我向上帝发誓"
         ],
         [
           "You’ll never feel so…",
-          "只要我活着你将不会受半点委屈"
+          "你绝不会感到如此……"
         ],
         [
           "(Helpless!)I do I do I do I do!",
-          "（无法自拔）我愿意，我当然愿意！"
+          "（无法自拔！）我愿意，我愿意！"
         ],
         [
           "(Eliza…) I do I do I do I do!",
-          "（伊莉莎）我一万个愿意！"
+          "（伊莉莎……）我愿意，我一万个愿意！"
         ],
         [
           "I’ve never felt so—",
-          "我从未感到如此（难以自持）"
+          "我从未感觉如此——"
         ],
         [
           "(Helpless!)Hey, yeah, yeah!",
-          "难以自持"
+          "（无法自拔！）嘿，耶耶！"
         ],
         [
           "(Down for the count)I’m down for the count",
-          "（被深深打败）我被深深打败"
+          "（被彻底击倒）我被彻底击倒"
         ],
         [
           "(Helpless!)My life is gon’ be fine cuz Eliza’s in it.",
-          "（情不自禁）我的生活因伊莉莎而完满"
+          "（无法自拔！）我的人生会好起来，因为有伊莉莎"
         ],
         [
           "(Helpless!)I look into your eyes, and the sky’s the limit",
-          "（无法自拔！）你眼中的咫尺天空"
+          "（无法自拔！）我望着你的眼睛，天空才是极限"
         ],
         [
           "I’m(Helpless!)",
-          "我（意乱情迷）"
+          "我（无法自拔！）"
         ],
         [
           "(Down for the count)…drownin’ in ‘em.",
-          "（被你深深打败）我已然沉溺于此"
+          "（被彻底击倒）……沉溺其中。"
         ],
         [
           "(Wedding march plays)",
-          "（婚礼进行曲）"
+          "（婚礼进行曲响起）"
         ],
         [
           "In New York, you can be a new man…",
-          "纽约能让你脱胎换骨"
+          "在纽约，你可以成为一个全新的人……"
         ],
         [
           "In New York, you can be a new man…",
-          "纽约能让你焕然一新"
+          "在纽约，你可以成为一个全新的人……"
         ],
         [
           "In New York, you can be a new man…",
-          "纽约能让你宛若重生"
+          "在纽约，你可以成为一个全新的人……"
         ],
         [
           "Helpless",
-          "情不自禁"
+          "无法自拔"
         ]
       ]
     },
@@ -4889,7 +4889,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I’m sorry, is this not your speed?!",
-          "抱歉，这就是你的速度？"
+          "抱歉，这就是你的速度？！"
         ],
         [
           "Hamilton!",
@@ -4973,7 +4973,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Alexander, you’re the closest friend I’ve got Laurens,do not throw away your shot",
-          "亚历山大，你是我有过最好的朋友 。劳伦斯，不要错失良机"
+          "亚历山大，你是我有过最好的朋友。劳伦斯，不要错失良机"
         ]
       ]
     },
@@ -5120,7 +5120,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Aaron Burr, sir",
-          "亚伦 波尔，先生"
+          "亚伦·伯尔先生"
         ],
         [
           "Can we agree that duels are dumb and immature?",
@@ -5132,7 +5132,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "But your man has to answer for his words, Burr",
-          "但是你的人必须为他的行言行付出代价，波尔"
+          "可是，伯尔，你那位朋友得为他说过的话负责。"
         ],
         [
           "With his life? We both know that’s absurd, sir",
@@ -5231,7 +5231,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Yes, sir",
-          "好的"
+          "好的，先生"
         ],
         [
           "Lee, you will never agree with me",
@@ -5351,7 +5351,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Or you could die and we need you alive",
-          "但你可能牺牲但我们需要你活着！"
+          "但你可能牺牲，而我们需要你活着"
         ],
         [
           "I’m more than willing to die—",
@@ -5398,7 +5398,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Look around, look around.",
-          "瞧瞧四周吧"
+          "瞧瞧四周吧。"
         ],
         [
           "How long have you known?",
@@ -5410,7 +5410,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Eliza, you should have told me.",
-          "伊莱萨，你应该告诉我的"
+          "伊莱莎，你应该告诉我的"
         ],
         [
           "I wrote to the general a month ago.",
@@ -5466,7 +5466,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Look around, look around.",
-          "瞧瞧四周吧"
+          "瞧瞧四周吧。"
         ],
         [
           "Look at where you are.",
@@ -5534,7 +5534,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "that would be enough.",
-          "那就足够"
+          "那就足够。"
         ],
         [
           "We don’t need a legacy.",
@@ -5685,7 +5685,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "We rendezvous with Rochambeau, consolidate their gifts",
-          "我们与罗尚博将军回合 整合他们赠与的资源"
+          "我们与罗尚博将军会合，整合他们赠与的资源"
         ],
         [
           "We can end this war at Yorktown, cut them off at sea, but",
@@ -5804,7 +5804,7 @@ window.MUSICAL_LYRICS = {
       "lines": [
         [
           "I was younger than you are now",
-          "我当年初次率将时，"
+          "我当年第一次带兵时"
         ],
         [
           "When I was given my first command",
@@ -5832,15 +5832,15 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Knowing history has its eyes on me",
-          "知道历史不会遮掩"
+          "知道历史在注视着我"
         ],
         [
           "History has its eyes on me.",
-          "历史的眼睛是雪亮的"
+          "历史在注视着我"
         ],
         [
           "Let me tell you what I wish I’d known",
-          "我来告诉你我希望当初怎么想的"
+          "我来告诉你，我希望当初就明白的事"
         ],
         [
           "When I was young and dreamed of glory:",
@@ -5868,11 +5868,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "History has its Eyes on you.",
-          "历史不会说谎"
+          "历史在注视着你"
         ],
         [
           "History has its eyes on you",
-          "历史的眼睛是雪亮的"
+          "历史在注视着你"
         ]
       ]
     },
@@ -5883,7 +5883,7 @@ window.MUSICAL_LYRICS = {
       "lines": [
         [
           "The battle of Yorktown. 1781",
-          "1781年 约克镇战役"
+          "约克镇战役。1781 年"
         ],
         [
           "Monsieur Hamilton",
@@ -5911,7 +5911,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "We get the job done",
-          "有功劳！"
+          "我们能把事情办成！"
         ],
         [
           "So what happens if we win?",
@@ -6079,11 +6079,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Lafayette is there waiting—",
-          "拉法耶特在"
+          "拉法耶特在那儿等着——"
         ],
         [
           "In Chesapeake Bay!",
-          "切萨皮克湾等我们！"
+          "在切萨皮克湾！"
         ],
         [
           "How did we know that this plan would work?",
@@ -6107,11 +6107,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Up",
-          "回来"
+          "往上（传递）"
         ],
         [
           "To my brother's revolutionary covenant",
-          "传给我兄弟的革命队伍"
+          "传给我兄弟的革命盟约"
         ],
         [
           "I’m runnin’ with the Sons of Liberty and I am lovin’ it!",
@@ -6123,7 +6123,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "We in the shit now, somebody's gotta shovel it!",
-          "我们身处臭烘烘的马厩里，有人的来扫干净！"
+          "现在我们陷进粪堆里了，总得有人来铲"
         ],
         [
           "Hercules Mulligan, I need no introduction",
@@ -6163,7 +6163,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Not. Yet",
-          "别急，还早呢"
+          "还没有。"
         ],
         [
           "We negotiate the terms of surrender",
@@ -6191,7 +6191,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "And as our fallen foes retreat",
-          "败将撤退人心欢"
+          "当倒下的敌人撤退时"
         ],
         [
           "I hear the drinking song they’re singing…",
@@ -6282,7 +6282,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "You cheat with the French, now I’m fighting with France and with Spain",
-          "你和法国人出轨，现在我同时和法西交战"
+          "你和法国人偷情，如今我要同时跟法国和西班牙打"
         ],
         [
           "I’m so blue",
@@ -6298,7 +6298,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "You were mine to subdue",
-          "你还是会被我征服的"
+          "你本该是被我征服的"
         ],
         [
           "Well, even despite our estrangement, I’ve got",
@@ -6334,11 +6334,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Oceans rise",
-          "潮起潮落月缺月圆"
+          "大海涨潮"
         ],
         [
           "Empires fall",
-          "朝代更迭日新月异"
+          "帝国覆灭"
         ],
         [
           "It’s much harder when it’s all your call",
@@ -6481,11 +6481,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "My father wasn't around",
-          "我的父亲没能陪伴在我身旁"
+          "我的父亲不在我身边"
         ],
         [
           "My father wasn't around",
-          "[BURR]"
+          "[BURR]我的父亲不在我身边"
         ],
         [
           "I swear that I'll be around for you.",
@@ -6943,8 +6943,12 @@ window.MUSICAL_LYRICS = {
           "嘿"
         ],
         [
-          "What are you waiting for? What do you stall for?",
+          "What are you waiting for?",
           "你还在等待什么？"
+        ],
+        [
+          "What do you stall for?",
+          "你还在拖延什么？"
         ],
         [
           "What?",
@@ -6953,10 +6957,6 @@ window.MUSICAL_LYRICS = {
         [
           "We won the war",
           "我们赢得了战争"
-        ],
-        [
-          "What do you stall for?",
-          "你还在拖延什么？"
         ],
         [
           "What was it all for?",
@@ -9016,7 +9016,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Say no to this?",
-          "拒绝她"
+          "拒绝她？"
         ],
         [
           "There is nowhere I can go",
@@ -9399,7 +9399,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Then Jefferson approaches with a dinner and invite",
-          "随后杰弗逊带上了邀请函前来"
+          "随后杰斐逊带上了邀请函前来"
         ],
         [
           "And Madison responds with Virginian insight",
@@ -9722,7 +9722,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "“War hero Philip Schuyler loses senate seat to young upstart Aaron Burr”",
-          "护国英雄菲利普·斯凯勒在参选中输给了参议院的新贵波尔"
+          "护国英雄菲利普·斯凯勒在参选中输给了参议院的新贵伯尔"
         ],
         [
           "Grandpa just lost his seat in the senate",
@@ -9762,7 +9762,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Burr?",
-          "波尔"
+          "伯尔"
         ],
         [
           "Since when are you a Democratic-Republican?",
@@ -10033,7 +10033,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "[JEFFERSON]Did you forget Lafayette?",
-          "[JEFFERSON]你忘记了拉法叶么/"
+          "[JEFFERSON]你忘了拉法叶吗？"
         ],
         [
           "[HAMILTON]What?",
@@ -10112,7 +10112,7 @@ window.MUSICAL_LYRICS = {
       "lines": [
         [
           "(Burr)It must be nice, it must be nice to have",
-          "(伯尔）那感觉肯定不错吧，肯定不错吧"
+          "那感觉肯定不错吧，肯定不错吧"
         ],
         [
           "Washington on your side",
@@ -10192,7 +10192,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Look back at the Bill of Rights",
-          "回头看看看《权利法案》"
+          "回头看《权利法案》"
         ],
         [
           "(MADISON)Which I wrote",
@@ -10228,7 +10228,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "(MADISON)Follow the scent of his enterprise",
-          "（麦迪逊）跟着他的事业痕迹"
+          "（麦迪逊）循着他经营生意的蛛丝马迹追下去。"
         ],
         [
           "Centralizing national credit And making American credit competitive",
@@ -10379,11 +10379,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "[00:06.06][HAMILTON]What do you need, sir? Sir?",
-          "[00:06.06][HAMILTON]您有什么吩咐，先生？先生?"
+          "[HAMILTON]您有什么吩咐，先生？先生?"
         ],
         [
           "[00:08.66][WASHINGTON]I wanna give you a word of warning",
-          "[00:08.66][WASHINGTON]我要给你一个忠告"
+          "[WASHINGTON]我要给你一个忠告"
         ],
         [
           "[HAMILTON]Sir, I don't know what you heard",
@@ -10474,8 +10474,8 @@ window.MUSICAL_LYRICS = {
           "你和我"
         ],
         [
-          "[HAMILTON]",
-          "[HAMILTON]No, sir, why?不，先生，为什么？"
+          "[HAMILTON] No, sir, why?",
+          "[HAMILTON]不，先生，为什么？"
         ],
         [
           "[WASHINGTON]I wanna talk about neutrality",
@@ -10490,8 +10490,8 @@ window.MUSICAL_LYRICS = {
           "[WASHINGTON]我要警告一下党争问题"
         ],
         [
-          "[HAMILTON]",
-          "[HAMILTON]But-但是-----"
+          "[HAMILTON] But—",
+          "[HAMILTON]可是——"
         ],
         [
           "[WASHINGTON]Pick up a pen, start writing",
@@ -10535,7 +10535,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "you and I",
-          "You and I-你和我----"
+          "你和我----"
         ],
         [
           "[HAMILTON]Mr. President, they will say you're weak",
@@ -11827,20 +11827,20 @@ window.MUSICAL_LYRICS = {
           "嘘"
         ],
         [
-          "Shh! I’m tryin’ to watch the show!",
-          "小声！我在看剧！"
-        ],
-        [
           "George!",
           "乔治！"
         ],
         [
+          "Shh! I’m tryin’ to watch the show!",
+          "小声！我在看剧！"
+        ],
+        [
           "Ya’ shoulda watched your mouth before you",
-          "你应该先看好你的嘴"
+          "你倒是早该管住自己的嘴，"
         ],
         [
           "Talked about my father though!",
-          "别说我父亲的闲话！"
+          "在你议论我父亲之前！"
         ],
         [
           "I didn’t say anything that wasn’t true",
@@ -13164,7 +13164,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Burr, your grievance is legitimate",
-          "波尔，你有不满合情合理"
+          "伯尔，你有不满合情合理"
         ],
         [
           "I stand by what I said, every bit of it",
@@ -13358,7 +13358,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Now I didn’t know this at the time",
-          "彼时我还不清楚"
+          "当时我还不知道这件事。"
         ],
         [
           "But we were—",
@@ -13478,7 +13478,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Burr, my first friend, my enemy",
-          "波尔，我最初的朋友，我的宿敌"
+          "伯尔，我最初的朋友，我的宿敌"
         ],
         [
           "Maybe the last face I ever see",

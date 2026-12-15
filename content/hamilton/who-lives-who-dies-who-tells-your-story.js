@@ -843,7 +843,7 @@ window.MUSICAL_SONGS["who-lives-who-dies-who-tells-your-story"] = {
       "title": "伊丽莎的五十年",
       "titleEn": "Eliza's Fifty Years",
       "kind": "story",
-      "bodyEn": "When Alexander Hamilton died in 1804, Eliza Schuyler Hamilton was left with seven children and little money. Creditors pressed the family, and friends secretly bought The Grange, the couple's country house, then sold it back to her at half price so she could keep her home. She sold it in 1833 and later lived with her children; in 1848 she moved to Washington, D.C., to live with her daughter. During those fifty years she did not simply grieve. She defended her husband's reputation and began collecting his papers. She co-founded the Orphan Asylum Society in 1806 and led it for decades. In her nineties she helped Dolley Madison raise money for the Washington Monument. She died on November 9, 1854, and was buried beside Alexander at Trinity Church, a widow for half a century.",
+      "bodyEn": "When Alexander Hamilton died in 1804, Eliza Schuyler Hamilton was left with seven children and little money. Creditors pressed the family, and friends secretly bought The Grange, the couple's country house, then sold it back to her at half price so she could keep her home. She sold it in 1833 and later lived with her children; in 1848 she moved to Washington, D.C., to live with her daughter. During those fifty years she did not simply grieve. She defended her husband's reputation and began collecting his papers. She co-founded the Orphan Asylum Society in 1806 and led it for decades. In her nineties she helped Dolley Madison raise money for the Washington Monument. She died at the age of 97 on November 9, 1854, and was buried beside Alexander at Trinity Church, a widow for half a century.",
       "glossary": [
         {
           "w": "creditors",
@@ -973,7 +973,7 @@ window.MUSICAL_SONGS["who-lives-who-dies-who-tells-your-story"] = {
       "title": "汉密尔顿文集",
       "titleEn": "The Hamilton Papers",
       "kind": "story",
-      "bodyEn": "Eliza Hamilton understood that her husband's enemies controlled the government that would write the first histories. So she set out to preserve his side of the story. She tracked down, collected, and organized his letters and papers, and she interviewed politicians and others who had worked with him. When details in his letters were unclear, she sent questionnaires to dozens of former colleagues, asking them to confirm dates and events. Finding no suitable editor, she turned the collection over to her son, John Church Hamilton, whose edition of his father's papers was finally completed in 1861. Her archive became the foundation for later biographies. Ron Chernow has said that without her work his biography of Hamilton—and the musical built on it—would have been hard to imagine. Today the Library of Congress holds the Alexander Hamilton Papers, about 12,000 items from his life and career.",
+      "bodyEn": "How could Eliza Hamilton preserve her husband's side of a political argument after his death? She tracked down, collected, and organized his letters and papers, and she interviewed politicians and others who had worked with him. Those conversations let her compare what people remembered with the dates and events described in the letters. Finding no suitable editor, she turned the collection over to her son, John Church Hamilton, who prepared an edition of his father's works. Her archive became the foundation for later biographies. Ron Chernow has said that without her work his biography of Hamilton—and the musical built on it—would have been hard to imagine. Today the Library of Congress holds the Alexander Hamilton Papers, about 12,000 items from his life and career.",
       "glossary": [
         {
           "w": "preserve",
@@ -994,15 +994,15 @@ window.MUSICAL_SONGS["who-lives-who-dies-who-tells-your-story"] = {
       ],
       "quiz": [
         {
-          "q": "Why did Eliza send questionnaires to Hamilton's former colleagues?",
+          "q": "What could Eliza do by interviewing people who knew her husband?",
           "options": [
             "To collect money for the orphanage",
-            "To verify details in his letters",
+            "Check details in his letters against their memories",
             "To invite them to dinner",
             "To sell them copies of his papers"
           ],
           "answer": 1,
-          "explain": "史密森尼学会的文章说，她给数十位旧同僚寄问卷，用来核对信件与事件中的细节。"
+          "explain": "她既访谈亲历者，又整理文稿，因此能对照口述记忆和纸面记录。"
         },
         {
           "q": "Who edited the collection of Hamilton's works?",
@@ -1013,7 +1013,7 @@ window.MUSICAL_SONGS["who-lives-who-dies-who-tells-your-story"] = {
             "Dolley Madison"
           ],
           "answer": 1,
-          "explain": "她找不到合适的编者，最后由儿子约翰·丘奇·汉密尔顿编辑，文集在 1861 年完成。"
+          "explain": "儿子约翰·丘奇·汉密尔顿参与整理并编辑出版父亲的文集。"
         }
       ],
       "sources": [
@@ -1029,7 +1029,8 @@ window.MUSICAL_SONGS["who-lives-who-dies-who-tells-your-story"] = {
           "title": "Library of Congress · Alexander Hamilton Papers",
           "url": "https://www.loc.gov/collections/alexander-hamilton-papers/about-this-collection/"
         }
-      ]
+      ],
+      "quizVersion": 2
     },
     {
       "id": "who-tells-the-story",
@@ -1095,6 +1096,10 @@ window.MUSICAL_SONGS["who-lives-who-dies-who-tells-your-story"] = {
         {
           "title": "Encyclopaedia Britannica · Hamilton (musical)",
           "url": "https://www.britannica.com/topic/Hamilton-musical"
+        },
+        {
+          "title": "National Park Service · Elizabeth Schuyler Hamilton",
+          "url": "https://www.nps.gov/articles/000/elizabeth-schuyler-hamilton.htm"
         }
       ]
     }

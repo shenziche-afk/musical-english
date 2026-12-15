@@ -879,9 +879,15 @@ window.MUSICAL_SONGS["non-stop"] = {
         },
         {
           "id": "l101",
-          "text": "What are you waiting for? What do you stall for?",
+          "text": "What are you waiting for?",
           "zh": "你还在等待什么？",
-          "note": "stall for 拖延、按兵不动（stall 作动词）；两个问句步步紧逼，逼伯尔说清楚为什么什么都不做。",
+          "note": "wait for 后接等待的对象。这里的 what 放在句首，for 留在末尾，语气像是在催促对方赶紧行动。"
+        },
+        {
+          "id": "l102",
+          "text": "What do you stall for?",
+          "zh": "你还在拖延什么？",
+          "note": "stall 表示拖延。两个连续的问句都以 for 结尾，语气从催促转为质问。",
           "words": [
             {
               "w": "stall",
@@ -893,22 +899,16 @@ window.MUSICAL_SONGS["non-stop"] = {
           ]
         },
         {
-          "id": "l102",
+          "id": "l103",
           "text": "What?",
           "zh": "什么？",
           "note": "What? 伯尔不耐反问。"
         },
         {
-          "id": "l103",
+          "id": "l104",
           "text": "We won the war",
           "zh": "我们赢得了战争",
           "note": "We won the war 提醒他们一起打赢了战争，共同的牺牲不能被浪费。"
-        },
-        {
-          "id": "l104",
-          "text": "What do you stall for?",
-          "zh": "你还在拖延什么？",
-          "note": "同样的逼问再来一遍，节奏加快。"
         },
         {
           "id": "l105",
@@ -1675,7 +1675,7 @@ window.MUSICAL_SONGS["non-stop"] = {
       "title": "拯救宪法的文集",
       "titleEn": "The Papers That Saved the Constitution",
       "kind": "story",
-      "bodyEn": "New York in 1787 was hostile ground for the new Constitution. Governor George Clinton's allies controlled the state, and ratification looked unlikely. Hamilton, a delegate whose own plan had just gone nowhere, decided to argue his case in newspapers. He recruited John Jay and James Madison, and the three men agreed to write twenty-five essays under one name: Publius. Jay wrote five before illness stopped him. Madison wrote twenty-nine. Hamilton wrote the remaining fifty-one. Most appeared in New York papers between October 1787 and May 1788; the last eight first appeared in the collected volumes. The eighty-five essays became the most influential explanation of the Constitution ever written. Hamilton barely paused to enjoy it. He was already looking for the next fight.",
+      "bodyEn": "New York in 1787 was hostile ground for the new Constitution. Governor George Clinton's allies controlled the state, and ratification looked unlikely. Hamilton, a delegate whose own plan had just gone nowhere, decided to argue his case in newspapers. He recruited John Jay and James Madison, and the three men wrote under one name, Publius. The musical gives us a memorable tally. Jay wrote five, Madison twenty-nine and Hamilton fifty-one. That tidy division hides disagreements over the authorship of some essays. Most appeared in New York papers between October 1787 and May 1788; the last eight first appeared in the collected volumes. The eighty-five essays became the most influential explanation of the Constitution ever written. Hamilton barely paused to enjoy it. He was already looking for the next fight.",
       "glossary": [
         {
           "w": "ratification",
@@ -1707,7 +1707,7 @@ window.MUSICAL_SONGS["non-stop"] = {
           "explain": "文中说纽约敌视新宪法、批准前景不妙，所以他们用报纸文章公开辩论，争取支持。"
         },
         {
-          "q": "How did the writing work out among the three men?",
+          "q": "How does the musical divide the essays between Madison and Hamilton?",
           "options": [
             "They wrote exactly twenty-five essays, divided evenly.",
             "Jay and Madison each wrote half of the essays.",
@@ -1715,7 +1715,7 @@ window.MUSICAL_SONGS["non-stop"] = {
             "Hamilton wrote only five before he fell ill."
           ],
           "answer": 2,
-          "explain": "文中数字明确：杰伊 5 篇后病倒，麦迪逊 29 篇，汉密尔顿 51 篇，合计 85 篇。"
+          "explain": "这是剧中给出的数字。部分文章的实际署名归属存在争议。"
         }
       ],
       "sources": [
@@ -1734,7 +1734,7 @@ window.MUSICAL_SONGS["non-stop"] = {
       "title": "费城的六小时",
       "titleEn": "Six Hours in Philadelphia",
       "kind": "story",
-      "bodyEn": "On June 18, 1787, the delegates in Philadelphia sat through one of the longest speeches of the Constitutional Convention. The speaker was Alexander Hamilton, a thirty-year-old delegate from New York who had said little for weeks. For about six hours he presented an eleven-point plan of government. It placed great power in a supreme executive and proposed lifetime terms for the president and for senators. The convention listened politely and moved on. Hamilton's plan was never seriously considered. Yet the episode explains how he thought: he would rather propose a bold design and lose the vote than trim his ideas to please the room. Months later, when the finished Constitution went to the states, Hamilton accepted the compromise and defended it in print. The man who had talked for six hours now wrote for a country.",
+      "bodyEn": "On June 18, 1787, the delegates in Philadelphia sat through one of the longest speeches of the Constitutional Convention. The speaker was Alexander Hamilton, a young delegate from New York who had said little for weeks. For about six hours he presented an eleven-point plan of government. It placed great power in a supreme executive and proposed lifetime terms for the president and for senators. The convention listened politely and moved on. Hamilton's plan was never seriously considered. Yet the episode explains how he thought: he would rather propose a bold design and lose the vote than trim his ideas to please the room. Months later, when the finished Constitution went to the states, Hamilton accepted the compromise and defended it in print. The man who had talked for six hours now wrote for a country.",
       "glossary": [
         {
           "w": "delegate",
@@ -1793,7 +1793,7 @@ window.MUSICAL_SONGS["non-stop"] = {
       "title": "曼哈顿的水井",
       "titleEn": "The Manhattan Well",
       "kind": "story",
-      "bodyEn": "In December 1799, a young woman named Gulielma Sands left her boarding house in New York City and disappeared. Her body was pulled from a city well that belonged to a company controlled by Aaron Burr. Suspicion fell on Levi Weeks, the man Elma had told her cousin she was secretly going to marry. Weeks's wealthy brother hired three of the city's finest lawyers: Brockholst Livingston, Aaron Burr, and Alexander Hamilton. The trial opened at City Hall on March 31, 1800. The prosecution's case was circumstantial. The defense produced alibi witnesses, and the chief judge told the jury that the evidence was thin. After five minutes the jury acquitted Weeks. New Yorkers hated the verdict, and Weeks, shunned, moved west and became an architect. It was the first recorded murder trial in the United States, and the rare case in which Hamilton and Burr stood on the same side.",
+      "bodyEn": "In December 1799, a young woman named Gulielma Sands left her boarding house in New York City and disappeared. Her body was pulled from a city well that belonged to a company controlled by Aaron Burr. Suspicion fell on Levi Weeks, the man Elma had told her cousin she was secretly going to marry. Weeks's wealthy brother hired three of the city's finest lawyers: Brockholst Livingston, Aaron Burr, and Alexander Hamilton. The trial opened at City Hall on March 31, 1800. The prosecution's case was circumstantial. The defense produced alibi witnesses, and the chief judge told the jury that the evidence was thin. After five minutes the jury acquitted Weeks. New Yorkers hated the verdict, and Weeks, shunned, moved west and became an architect. The musical moves this trial back in time to show how Hamilton and Burr stood on the same side.",
       "glossary": [
         {
           "w": "circumstantial",
@@ -1852,7 +1852,7 @@ window.MUSICAL_SONGS["non-stop"] = {
       "title": "财政还是国务",
       "titleEn": "Treasury or State?",
       "kind": "story",
-      "bodyEn": "In 1789 the new federal government had a president but almost no machinery. The first Congress created departments of War, Treasury, and Foreign Affairs, and Washington filled them. For the Treasury he chose Alexander Hamilton, his former wartime aide. For State he chose Thomas Jefferson, who was still sailing home from Paris. The two men were brilliant, proud, and utterly opposed. Hamilton wanted a strong central government that could manage the national debt and encourage commerce. Jefferson distrusted banks and cities and believed that independent farmers should shape the republic. In the musical, Washington offers Hamilton a choice: Treasury or State? Hamilton answers Treasury at once. Historically there was no such menu; Washington simply nominated him to the Treasury on September 11, 1789. The choice is still true to the man. His department became the engine of his power, and his feud with Jefferson produced the first party system.",
+      "bodyEn": "In 1789 the new federal government had a president but almost no machinery. The first Congress created departments of War, Treasury, and Foreign Affairs, and Washington filled them. For the Treasury he chose Alexander Hamilton, his former wartime aide. For State he chose Thomas Jefferson, who was returning from his post in France. The two men were brilliant, proud, and utterly opposed. Hamilton wanted a strong central government that could manage the national debt and encourage commerce. Jefferson distrusted banks and cities and believed that independent farmers should shape the republic. In the musical, Washington offers Hamilton a choice: Treasury or State? Hamilton answers Treasury at once. Historically there was no such menu; Washington simply nominated him to the Treasury on September 11, 1789. The choice is still true to the man. His department became the engine of his power, and his feud with Jefferson produced the first party system.",
       "glossary": [
         {
           "w": "machinery",

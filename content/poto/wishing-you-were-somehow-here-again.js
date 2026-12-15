@@ -397,7 +397,7 @@ window.MUSICAL_SONGS["wishing-you-were-somehow-here-again"] = {
       "title": "墓前的声音",
       "titleEn": "The Voice at the Grave",
       "kind": "story",
-      "bodyEn": "Christine comes to the cemetery at dusk, carrying flowers she does not know where to put. The stones are cold, the angels are carved and enormous, and none of it looks like the man she remembers. She talks to him anyway. She reminds him of the promise he made when she was a child, the angel he said he would send, and then she admits what she has never said aloud: the angel came, and it was not what he meant. The music lifts here. She stops asking for a father and starts asking for the strength to live without one. By the last line her voice is steady, and she walks out of the gate alone. The next voice she hears will not be her father's.",
+      "bodyEn": "Christine comes to the cemetery at dusk, carrying flowers she does not know where to put. The stones are cold, the angels are carved and enormous, and none of it looks like the man she remembers. She talks to him anyway. Before the song we hear about the promise he made when she was a child, the angel he said he would send. At the grave she thinks about what she once dreamed of doing and what he wanted for her. The music lifts here. She stops asking for a father and starts asking for the strength to live without one. By the last line she is asking him to help her say goodbye. She is still at the grave. The next voice she hears will not be her father's.",
       "glossary": [
         {
           "w": "cemetery",
@@ -429,18 +429,22 @@ window.MUSICAL_SONGS["wishing-you-were-somehow-here-again"] = {
           "explain": "正文说她「不再求一个父亲，而是求没有父亲也能活下去的力量」，这正是 Help me say goodbye 的意思。"
         },
         {
-          "q": "How does the scene end?",
+          "q": "Where is Christine when her solo ends?",
           "options": [
-            "She faints beside the grave",
-            "She leaves the cemetery alone",
-            "Raoul arrives to comfort her",
-            "The Phantom sings with her"
+            "Back in her dressing room",
+            "She is still at the grave.",
+            "In a boat",
+            "At the opera house"
           ],
           "answer": 1,
-          "explain": "最后一句写她声音稳定下来、独自走出墓园大门，没有旁人出现。"
+          "explain": "歌结束时她仍在墓前，下一曲接着发生在墓园。"
         }
       ],
       "sources": [
+        {
+          "title": "澳大利亚歌剧院 · 舞台版剧情导读（各版调度有别）",
+          "url": "https://www.artscentremelbourne.com.au/-/media/acm/files/events/2022/musicals/the-phantom-of-the-opera/opera-australia-phantom-made-easy-final.ashx"
+        },
         {
           "title": "Andrew Lloyd Webber — The Phantom of the Opera",
           "url": "https://www.andrewlloydwebber.com/show/the-phantom-of-the-opera"
@@ -449,14 +453,15 @@ window.MUSICAL_SONGS["wishing-you-were-somehow-here-again"] = {
           "title": "Gaston Leroux, The Phantom of the Opera (Project Gutenberg)",
           "url": "https://www.gutenberg.org/ebooks/175"
         }
-      ]
+      ],
+      "quizVersion": 2
     },
     {
       "id": "a-violin-in-sweden",
       "title": "瑞典的一把小提琴",
       "titleEn": "A Violin in Sweden",
       "kind": "story",
-      "bodyEn": "Before the opera house, there was a small house in Sweden and a man who played the violin. Christine was a child who followed him from room to room, and when he grew ill she sat by the bed and made him promise something impossible: that he would not really leave her, that he would send an angel to teach her to sing. He died, and the promise stayed. Years later a voice began to come through the wall of her dressing room, patient and exact, teaching her the music her father had promised. She believed it for as long as she could. That is the cruel joke at the centre of the story: the promise was kept, but by the wrong angel, and now she has to bury the promise along with the man.",
+      "bodyEn": "Christine remembers her father playing the violin. In Gaston Leroux's novel he also gives her something she can carry with her long after the music stops. He tells her about the Angel of Music. When she asks if he has ever heard the angel, he shakes his head. Then he makes a promise. Once he is in heaven, he will send the angel to her.\n\nYears later, Christine hears a voice through the wall. She believes her father has sent an angel to teach her to sing. That is what hurts when she learns the truth. In a way, the promise has been kept, but by the wrong angel. At the grave she must find a way to say goodbye to both.",
       "glossary": [
         {
           "w": "violin",
@@ -485,7 +490,7 @@ window.MUSICAL_SONGS["wishing-you-were-somehow-here-again"] = {
             "Carlotta"
           ],
           "answer": 1,
-          "explain": "正文写父亲答应「派一个天使来教她唱歌」，而她相信那个声音就是天使。"
+          "explain": "父亲许诺会派天使来，克里斯汀便把教她唱歌的声音认作天使。"
         },
         {
           "q": "What makes the promise cruel in the end?",

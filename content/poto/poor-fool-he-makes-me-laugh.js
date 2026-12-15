@@ -11,19 +11,19 @@ window.MUSICAL_SONGS["poor-fool-he-makes-me-laugh"] = {
   "runtime": "3:06",
   "audioSrc": "audio/poto/11-poor-fool-he-makes-me-laugh.m4a",
   "tagline": "戏中戏《哑仆》：一句「癞蛤蟆」换来一场失声",
-  "intro": "戏中戏的第二层：舞台上演的是喜歌剧《哑仆》，卡尔洛塔反串侍童，唱一首轻佻的小调。真正的戏在包厢里——魅影的声音从五号包厢传下来，把「癞蛤蟆」三个字原样奉还，她当场失声。经理慌忙换角，芭蕾开场，布凯的尸体从幕布上方落下。这是全剧最像「剧院日常」的一段，也是第一幕崩塌的开始。",
+  "intro": "戏中戏的第二层：舞台上演的是喜歌剧《哑仆》，卡洛塔扮演伯爵夫人，克里斯汀反串侍童。真正的戏在包厢里——魅影的声音从五号包厢传下来，把「癞蛤蟆」三个字原样奉还，她当场失声。经理慌忙换角，芭蕾开场，布凯的尸体从幕布上方落下。这是全剧最像「剧院日常」的一段，也是第一幕崩塌的开始。",
   "sections": [
     {
       "id": "s1",
       "title": "Il Muto",
       "zh": "《哑仆》",
-      "note": "卡尔洛塔反串侍童唱的小调：她嘲笑那个笨拙的追求者，四句一循环，乐队是轻快的喜歌剧节奏，观众被逗得很开心。",
+      "note": "卡洛塔以伯爵夫人的身份唱起小调：她嘲笑那个笨拙的追求者，四句一循环，乐队是轻快的喜歌剧节奏，观众被逗得很开心。",
       "lines": [
         {
           "id": "l1",
           "text": "Poor fool, he makes me laugh",
           "zh": "可怜的笨蛋，他真可笑",
-          "note": "卡尔洛塔扮演的侍童在嘲笑那个笨拙的追求者：可怜的傻瓜，真让人发笑。语言点：poor fool 里的 fool 带怜悯，指被人耍得团团转的痴心人。",
+          "note": "卡洛塔扮演的伯爵夫人在嘲笑那个笨拙的追求者：可怜的傻瓜，真让人发笑。语言点：poor fool 里的 fool 带怜悯，指被人耍得团团转的痴心人。",
           "words": [
             {
               "w": "fool",
@@ -105,7 +105,7 @@ window.MUSICAL_SONGS["poor-fool-he-makes-me-laugh"] = {
           "id": "l7",
           "text": "Your part is silent, little toad",
           "zh": "你的角色是没有台词的，小癞蛤蟆",
-          "note": "卡尔洛塔转头骂那个替补：你的角色是没有台词的，小癞蛤蟆。语言点：toad 比 frog 更丑、更毒，用来骂人时带「令人作呕」的意思。",
+          "note": "卡洛塔转头责骂饰演侍童的克里斯汀：你的角色是没有台词的，小癞蛤蟆。语言点：toad 比 frog 更丑、更毒，用来骂人时带「令人作呕」的意思。",
           "words": [
             {
               "w": "toad",
@@ -172,7 +172,7 @@ window.MUSICAL_SONGS["poor-fool-he-makes-me-laugh"] = {
           "id": "l12",
           "text": "Poor fool, he makes me laugh",
           "zh": "可怜的笨蛋，他真可笑",
-          "note": "小调第三次响起，这次是卡尔洛塔硬撑着唱。语言点：同一句重复出现，语气已经从调笑变成自救，越唱越用力。"
+          "note": "小调第三次响起，这次是卡洛塔硬撑着唱。语言点：同一句重复出现，语气已经从调笑变成自救，越唱越用力。"
         }
       ]
     },
@@ -339,39 +339,39 @@ window.MUSICAL_SONGS["poor-fool-he-makes-me-laugh"] = {
   "background": [
     {
       "id": "the-pageboy-song",
-      "title": "侍童之歌",
-      "titleEn": "The Pageboy's Song",
+      "title": "沉默的侍童",
+      "titleEn": "The Silent Pageboy",
       "kind": "story",
-      "bodyEn": "On stage the servants are quarrelling about a silent lover, and the house settles in for a comedy. Carlotta has taken the part of the pageboy, a young man written for a woman's voice, and she plays it for laughs: a small black wig, a saucy tilt of the chin, a song about a fool who does not know he is being mocked. The audience loves it. They have come to the Opera House to be amused, and the tune is light enough to whistle on the way home. Backstage, however, the company is counting seats. Box Five is occupied, and the managers promised it would stay empty. Carlotta keeps singing, pleased with her own joke, while the dancers wait in the wings and listen for a sound that does not belong to the orchestra.",
+      "bodyEn": "Who gets to sing? In the opera Il Muto, the Countess has a comic song. Her pageboy has a silent part. The Phantom has sent the managers a note asking them to give the Countess to Christine and the pageboy to Carlotta.\n\nNow watch what the managers do. Carlotta steps forward as the Countess. Christine plays the pageboy. The managers have reversed the casting. They have also ignored another request. The Phantom wanted Box Five kept empty, but the box is occupied.\n\nListen for the first voice that interrupts the comedy. It comes from the audience. Suddenly the managers have a new performer, and they have no say in what he sings.",
       "glossary": [
         {
           "w": "pageboy",
-          "zh": "（歌剧中由女声反串的）侍童角色"
+          "zh": "侍童"
         },
         {
-          "w": "wig",
-          "zh": "假发"
+          "w": "Countess",
+          "zh": "伯爵夫人"
         },
         {
-          "w": "wings",
-          "zh": "舞台侧幕"
+          "w": "casting",
+          "zh": "角色分配"
         },
         {
-          "w": "orchestra",
-          "zh": "乐队；乐池"
+          "w": "occupied",
+          "zh": "有人占用的"
         }
       ],
       "quiz": [
         {
-          "q": "Who plays the pageboy in the opera within the opera?",
+          "q": "Who plays the pageboy when the performance begins?",
           "options": [
             "Christine",
             "Carlotta",
             "Madame Giry",
             "Meg"
           ],
-          "answer": 1,
-          "explain": "《哑仆》里的侍童由首席女高音卡尔洛塔反串，这是歌剧里常见的「裤装角色」写法。"
+          "answer": 0,
+          "explain": "经理把魅影要求的两个角色对调，开演时克里斯汀演侍童。"
         },
         {
           "q": "Why is Box Five a problem?",
@@ -382,7 +382,7 @@ window.MUSICAL_SONGS["poor-fool-he-makes-me-laugh"] = {
             "It has no lighting"
           ],
           "answer": 1,
-          "explain": "经理们答应过五号包厢空着，现在却有人坐在里面——这违反的是「规矩」，而不只是礼仪。"
+          "explain": "魅影要求五号包厢留空，经理们没有照办。"
         }
       ],
       "sources": [
@@ -394,14 +394,16 @@ window.MUSICAL_SONGS["poor-fool-he-makes-me-laugh"] = {
           "title": "The Phantom of the Opera — official site",
           "url": "https://www.phantomoftheopera.com/"
         }
-      ]
+      ],
+      "body": "先看魅影要求谁唱，再看经理最终让谁唱。舞台上卡洛塔饰演伯爵夫人，克里斯汀饰演没有唱词的侍童。",
+      "quizVersion": 2
     },
     {
       "id": "a-voice-from-box-five",
       "title": "五号包厢的声音",
       "titleEn": "A Voice From Box Five",
       "kind": "story",
-      "bodyEn": "The pageboy is halfway through the second verse when the house hears a new voice, and it is not on stage. It comes from Box Five, the box the managers swore would stay empty, and it answers Carlotta's insult word for word. She has just called the understudy a little toad. The voice agrees, then turns the word around and gives it back to her. For a second nobody breathes. Carlotta lifts her chin and sings on, louder than before, as if volume could settle the argument. It cannot. On the next line her throat produces a sound no soprano would rehearse, a dry croak that travels to the back of the gallery. The orchestra keeps playing for a bar, then stops.",
+      "bodyEn": "The Countess is singing when a voice interrupts her from Box Five. Someone wants to know why the box has not been kept empty. Christine recognises the voice and speaks in alarm. Carlotta reminds her understudy that the pageboy is supposed to be silent. Then she calls her a toad.\n\nThe voice takes up that last word. Perhaps Carlotta herself is the toad? The soprano tries to carry on. A dry croak comes out instead of a clear note. Even someone in the back row of the gallery can hear the joke. The woman who tried to silence Christine can no longer sing her own part.",
       "glossary": [
         {
           "w": "understudy",
@@ -441,7 +443,7 @@ window.MUSICAL_SONGS["poor-fool-he-makes-me-laugh"] = {
             "It returns to normal at once"
           ],
           "answer": 1,
-          "explain": "她硬撑着唱高，嗓子却发出干涩的蛙鸣声——「癞蛤蟆」的诅咒当场应验在她自己身上。"
+          "explain": "卡洛塔嘲笑克里斯汀是癞蛤蟆，自己的歌声却变成了蛙叫。"
         }
       ],
       "sources": [
@@ -460,7 +462,7 @@ window.MUSICAL_SONGS["poor-fool-he-makes-me-laugh"] = {
       "title": "不过一场意外",
       "titleEn": "Simply an Accident",
       "kind": "story",
-      "bodyEn": "The ballet from the third act begins, and the stage fills with dancers in white. High above them, in the flies, ropes and counterweights wait in the dark. Then something falls. It is not a sandbag. The dancers scatter, the music breaks off, and the house understands at once that the evening has cost someone his life. On the far side of the curtain the managers choose their words with care. An accident, they say. Nothing to fear. Please remain in your seats. They repeat the phrase until it sounds less like information and more like a plea. In the wings, Christine is pulled away from the stage by Raoul, and the two of them run.",
+      "bodyEn": "The ballet from the third act begins, and the stage fills with dancers in white. High above them, in the flies, ropes and counterweights wait in the dark. Then something falls. It is not a sandbag. The dancers scatter, the music breaks off, and the house understands at once that the evening has cost someone his life. On the far side of the curtain the managers choose their words with care. An accident, they say. Nothing to fear. Please remain in your seats. They repeat the phrase until it sounds less like information and more like a plea. Christine takes the lead as she and Raoul hurry up to the roof.",
       "glossary": [
         {
           "w": "flies",
@@ -504,6 +506,10 @@ window.MUSICAL_SONGS["poor-fool-he-makes-me-laugh"] = {
         }
       ],
       "sources": [
+        {
+          "title": "澳大利亚歌剧院 · 舞台版剧情导读（各版调度有别）",
+          "url": "https://www.artscentremelbourne.com.au/-/media/acm/files/events/2022/musicals/the-phantom-of-the-opera/opera-australia-phantom-made-easy-final.ashx"
+        },
         {
           "title": "Opéra national de Paris — Palais Garnier",
           "url": "https://www.operadeparis.fr/en/visits/palais-garnier"

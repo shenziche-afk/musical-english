@@ -277,7 +277,7 @@ window.MUSICAL_SONGS["the-world-was-wide-enough"] = {
         {
           "id": "l21",
           "text": "Now I didn’t know this at the time",
-          "zh": "彼时我还清楚",
+          "zh": "当时我还不知道这件事。",
           "note": "at the time = 当时；伯尔先声明自己当时不知道，为后面的震惊留出空间。"
         },
         {
@@ -594,7 +594,7 @@ window.MUSICAL_SONGS["the-world-was-wide-enough"] = {
         {
           "id": "l51",
           "text": "Burr, my first friend, my enemy",
-          "zh": "波尔，我最初的朋友，我的宿敌",
+          "zh": "伯尔，我最初的朋友，我的宿敌",
           "note": "first friend 与 enemy 并列，一句话概括从 1776 年酒馆相识到威霍肯的十五年。"
         },
         {
@@ -1103,7 +1103,7 @@ window.MUSICAL_SONGS["the-world-was-wide-enough"] = {
       "title": "威霍肯决斗",
       "titleEn": "The Duel at Weehawken",
       "kind": "story",
-      "bodyEn": "At dawn on July 11, 1804, two boats crossed the Hudson River from Manhattan to a wooded ledge at Weehawken, New Jersey. Aaron Burr, the sitting vice president, traveled with his second, William P. Van Ness. Alexander Hamilton brought his second, Nathaniel Pendleton, and a doctor named David Hosack. Dueling was illegal in both states, but New Jersey punished it less severely, and the ground was already infamous: three years earlier Hamilton's eldest son had fallen there. Hamilton had written that he would \"reserve and throw away\" his first fire. When the signal came he shot wide and hit a tree; Burr's bullet struck him in the abdomen. Hamilton told Hosack, \"This is a mortal wound, Doctor.\" The seconds disagree about details, but both accounts agree that two shots were heard within seconds.",
+      "bodyEn": "At dawn on July 11, 1804, two boats crossed the Hudson River from Manhattan to a wooded ledge at Weehawken, New Jersey. Aaron Burr, the sitting vice president, traveled with his second, William P. Van Ness. Alexander Hamilton brought his second, Nathaniel Pendleton, and a doctor named David Hosack. Dueling was illegal in both states, but New Jersey punished it less severely, and the ground was already infamous: three years earlier Hamilton's eldest son had died after a duel in New Jersey. Hamilton had written that he would \"reserve and throw away\" his first fire. When the signal came he shot wide and hit a tree; Burr's bullet struck him in the abdomen. Hamilton told Hosack, \"This is a mortal wound, Doctor.\" The seconds disagree about details, but both accounts agree that two shots were heard within seconds.",
       "glossary": [
         {
           "w": "dueling",
@@ -1170,7 +1170,7 @@ window.MUSICAL_SONGS["the-world-was-wide-enough"] = {
       "title": "汉密尔顿之死",
       "titleEn": "The Death of Hamilton",
       "kind": "story",
-      "bodyEn": "Burr's bullet entered Hamilton's right side and tore through his abdomen. The seconds carried him to a boat and rowed him back across the Hudson to the house of William Bayard Jr. in Greenwich Village. Hamilton knew he was dying. He asked for a minister of the Episcopal Church; Bishop Benjamin Moore came, warned him that the gospel condemned dueling, and gave him communion. Moore later wrote that Hamilton viewed the duel with sorrow and contrition. His wife Eliza and their children had been at The Grange, eight miles north; they were sent for and reached the house in time to gather around his bed. He said goodbye to them. In the afternoon of July 12, 1804, he died, aged forty-seven. Two days later, thousands followed his funeral procession to Trinity Church, where he was buried.",
+      "bodyEn": "Burr's bullet entered Hamilton's right side and tore through his abdomen. The seconds carried him to a boat and rowed him back across the Hudson to the house of William Bayard Jr. in Greenwich Village. Hamilton knew he was dying. He asked for a minister of the Episcopal Church; Bishop Benjamin Moore came, warned him that the gospel condemned dueling, and gave him communion. Moore later wrote that Hamilton viewed the duel with sorrow and contrition. His wife Eliza and their children had been at The Grange, eight miles north; they were sent for and reached the house in time to gather around his bed. He said goodbye to them. In the afternoon of July 12, 1804, he died. Two days later, thousands followed his funeral procession to Trinity Church, where he was buried.",
       "glossary": [
         {
           "w": "minister",
@@ -1225,6 +1225,10 @@ window.MUSICAL_SONGS["the-world-was-wide-enough"] = {
         {
           "title": "National Archives · Founders Online: Benjamin Moore to William Coleman, 12 July 1804",
           "url": "https://founders.archives.gov/documents/Hamilton/01-26-02-0001-0268"
+        },
+        {
+          "title": "美国国会图书馆 · 两封告别信",
+          "url": "https://blogs.loc.gov/loc/2020/07/hamilton-about-alexander-and-elizas-last-goodbye/"
         }
       ]
     },
@@ -1233,7 +1237,7 @@ window.MUSICAL_SONGS["the-world-was-wide-enough"] = {
       "title": "一颗子弹的代价",
       "titleEn": "The Price of a Bullet",
       "kind": "story",
-      "bodyEn": "Burr did not become a hero. He was indicted for murder in New Jersey and New York, though he was never tried, and the charge shadowed him for the rest of his life. He finished his term as vice president quietly, then headed west. In 1807 he was arrested and charged with treason over an alleged plan to build an empire in the Southwest. The trial, presided over by Chief Justice John Marshall, ended in acquittal, but Burr's public career was over. He spent several years in Europe, returned to New York, practiced law, and died in 1836 at the age of eighty. Posterity was not kind. His own papers had gone down at sea with his daughter Theodosia in 1813, leaving no family archive to balance the record, and history remembered him as the man who shot Hamilton.",
+      "bodyEn": "Burr did not become a hero. He was indicted for murder in New Jersey and New York, though he was never tried, and the charge shadowed him for the rest of his life. He finished his term as vice president quietly, then headed west. In 1807 he was arrested and charged with treason over an alleged plan to build an empire in the Southwest. The trial, presided over by Chief Justice John Marshall, ended in acquittal, but Burr's public career was over. He spent several years in Europe, returned to New York, practiced law, and died in 1836 at the age of eighty. Posterity was not kind. According to historian Nancy Isenberg, most of his papers were lost at sea with his daughter Theodosia. The archive is incomplete, though the New York Public Library preserves letters to and from Burr.",
       "glossary": [
         {
           "w": "indicted",
@@ -1269,15 +1273,15 @@ window.MUSICAL_SONGS["the-world-was-wide-enough"] = {
           "explain": "史密森尼学会的文章说，1807 年叛国罪审判后伯尔虽被判无罪，但政治生涯已经结束。"
         },
         {
-          "q": "Why does the passage say Burr had no family archive to defend himself?",
+          "q": "Why is the surviving archive incomplete?",
           "options": [
             "He burned all his letters.",
-            "His papers went down at sea with his daughter in 1813.",
+            "Many of his papers were lost at sea.",
             "The government seized his papers.",
             "He never wrote any letters."
           ],
           "answer": 1,
-          "explain": "史密森尼学会引述历史学家 Isenberg：伯尔的大部分文件 1813 年随女儿西奥多西娅一起沉入大海。"
+          "explain": "纽约公共图书馆仍藏有往来信件，损失大量材料不等于没有档案。"
         }
       ],
       "sources": [
@@ -1292,15 +1296,20 @@ window.MUSICAL_SONGS["the-world-was-wide-enough"] = {
         {
           "title": "United States Senate · Indicted Vice President Bids Senate Farewell",
           "url": "https://www.senate.gov/about/officers-staff/vice-president/indicted-vice-president-bids-senate-farewell.htm"
+        },
+        {
+          "title": "NYPL · Aaron Burr letters and documents",
+          "url": "https://archives.nypl.org/mss/4105"
         }
-      ]
+      ],
+      "quizVersion": 2
     },
     {
       "id": "the-same-ground",
-      "title": "同一片土地",
-      "titleEn": "The Same Ground",
+      "title": "剧院里的争执",
+      "titleEn": "A Quarrel at the Theater",
       "kind": "story",
-      "bodyEn": "The duel at Weehawken was not the first time the Hamilton family had stood on that ground. In November 1801, nineteen-year-old Philip Hamilton, Alexander's eldest son, fought George I. Eacker, a Republican lawyer. The quarrel began at a New York theater, where Eacker insulted Alexander Hamilton; Philip and a friend confronted him, and Eacker called them \"damned rascals.\" Philip challenged him, and the pair met on the same dueling ground at Weehawken. Shots were fired, and Philip fell, mortally wounded. He was carried back across the river and died of his injury. Alexander Hamilton never recovered from the loss. Philip was recorded in the Trinity churchyard burial register, but no grave location was given, and his exact resting place remains unknown. Three years later, Philip's father stood on the same ground with a pistol in his hand.",
+      "bodyEn": "The news from New Jersey in 1804 would have sounded painfully familiar to the Hamilton family. In November 1801, nineteen-year-old Philip Hamilton, Alexander's eldest son, fought George I. Eacker, a Republican lawyer. In July Eacker had criticized Alexander Hamilton in a speech. Months later Philip and a friend confronted him at a New York theater, and Eacker called them \"damned rascals.\" Philip challenged him, and the pair met in New Jersey. Shots were fired, and Philip fell, mortally wounded. He was carried back across the river and died of his injury. Alexander Hamilton never recovered from the loss. Philip was recorded in the Trinity churchyard burial register, but no grave location was given, and his exact resting place remains unknown. Three years later, Philip's father also crossed the Hudson for a duel.",
       "glossary": [
         {
           "w": "confronted",
@@ -1321,15 +1330,15 @@ window.MUSICAL_SONGS["the-world-was-wide-enough"] = {
       ],
       "quiz": [
         {
-          "q": "What started the quarrel between Philip Hamilton and George Eacker?",
+          "q": "What prompted Philip to confront Eacker at the theater?",
           "options": [
             "A dispute over money",
-            "An insult to Alexander Hamilton at a theater",
+            "Criticism of his father in an earlier speech",
             "A fight over a seat in Congress",
             "A disagreement about the Bank of the United States"
           ],
           "answer": 1,
-          "explain": "历史资料记载，Eacker 在纽约一家剧院发表侮辱亚历山大·汉密尔顿的言论，菲利普与朋友前去质问，冲突由此升级为决斗。"
+          "explain": "七月演说在先，十一月剧院冲突在后。"
         },
         {
           "q": "What do we know about Philip Hamilton's grave?",
@@ -1355,8 +1364,13 @@ window.MUSICAL_SONGS["the-world-was-wide-enough"] = {
         {
           "title": "Smithsonian Magazine · Why Elizabeth Hamilton Is Deserving of a Musical of Her Own",
           "url": "https://www.smithsonianmag.com/history/why-elizabeth-hamilton-deserving-musical-her-own-180958214/"
+        },
+        {
+          "title": "Gilder Lehrman Institute · Philip Hamilton",
+          "url": "https://hamilton.gilderlehrman.org/person/philip-hamilton"
         }
-      ]
+      ],
+      "quizVersion": 2
     }
   ],
   "timeline": [

@@ -43,7 +43,7 @@ window.MUSICAL_SONGS["entr-acte"] = {
       "title": "幕间音乐",
       "titleEn": "The Music Between the Acts",
       "kind": "story",
-      "bodyEn": "The lights come up halfway, and nobody leaves. In a French opera house of the nineteenth century, the interval was part of the show. The audience walked the Grand Staircase, argued about the soprano, and let the orchestra cover the noise of scenery being changed behind the curtain. An entr'acte existed for that practical reason: it filled the gap. Composers learned to make a virtue of it, quoting the tunes the audience had just heard so that the evening would not lose its shape while everyone stretched their legs. This one does the same job here. It has no words, so it asks the listener to do something unusual: sit still and let the orchestra remind you what has happened. When the next scene opens, the theatre has moved from a rooftop to a masked ball.",
+      "bodyEn": "At the interval, you might leave your seat to discuss the soprano with a friend. Behind the curtain there is time to change the scenery. When you return, how does the theatre get your attention again? An entr’acte can bring you back into the story before anyone sings a word. Try listening for a tune you recognise. It has no words, so it asks the listener to do something unusual: sit still and let the orchestra remind you what has happened. When the next scene opens, the theatre has moved from a rooftop to a masked ball.",
       "glossary": [
         {
           "w": "interval",
@@ -64,15 +64,15 @@ window.MUSICAL_SONGS["entr-acte"] = {
       ],
       "quiz": [
         {
-          "q": "Why did nineteenth-century opera houses play music during the interval?",
+          "q": "What job does the music do after the interval?",
           "options": [
-            "To sell more tickets",
-            "To cover the noise of scene changes",
-            "To test the orchestra",
-            "To wake the audience up"
+            "It introduces the actors by name.",
+            "It brings listeners back into the story.",
+            "It announces the ticket price.",
+            "It closes the theatre."
           ],
           "answer": 1,
-          "explain": "幕间要换景，绳索与木头的响声盖不住，乐队就用音乐把它遮过去——这是幕间曲最实际的功能。"
+          "explain": "幕间曲让观众在唱词出现前先回到故事里。"
         },
         {
           "q": "What does this entr'acte ask of the listener?",
@@ -88,6 +88,10 @@ window.MUSICAL_SONGS["entr-acte"] = {
       ],
       "sources": [
         {
+          "title": "澳大利亚歌剧院 · 舞台版剧情导读（各版调度有别）",
+          "url": "https://www.artscentremelbourne.com.au/-/media/acm/files/events/2022/musicals/the-phantom-of-the-opera/opera-australia-phantom-made-easy-final.ashx"
+        },
+        {
           "title": "Opéra national de Paris — Palais Garnier",
           "url": "https://www.operadeparis.fr/en/visits/palais-garnier"
         },
@@ -95,7 +99,8 @@ window.MUSICAL_SONGS["entr-acte"] = {
           "title": "Andrew Lloyd Webber — The Phantom of the Opera",
           "url": "https://www.andrewlloydwebber.com/show/the-phantom-of-the-opera"
         }
-      ]
+      ],
+      "quizVersion": 2
     }
   ],
   "timeline": [

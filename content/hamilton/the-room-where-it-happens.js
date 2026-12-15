@@ -1258,8 +1258,8 @@ window.MUSICAL_SONGS["the-room-where-it-happens"] = {
       "title": "梅登巷的晚宴",
       "titleEn": "The Dinner on Maiden Lane",
       "kind": "story",
-      "body": "1790 年 6 月，汉密尔顿让联邦政府承接各州战债的方案卡在国会。弗吉尼亚早已还清大部分债务，最反对这个主意；同一时间还有另一场争执：首都该放在哪里。汉密尔顿希望它留在纽约附近，南方各州则要波托马克河。按杰斐逊的说法，他在 Maiden Lane 的住处请两个对头吃饭。酒过几巡，汉密尔顿和麦迪逊谈成一笔交易：南方给承接方案的票，北方给南方一个首都。杰斐逊后来写道，汉密尔顿「求」他帮忙。历史学家提醒：这份记述是事后追写的，写的人希望自己的角色看起来最关键——但它描述的这笔交易确实发生了。",
-      "bodyEn": "In June 1790 Hamilton's plan to have the federal government take over the states' war debts was stuck in Congress. Virginia, which had already paid off much of its own debt, hated the idea. At the same time another fight was running: where the national capital should sit. Hamilton wanted it near the money and power of New York; the southern states wanted it on the Potomac. Jefferson later claimed that he had invited the two enemies to dinner at his lodgings on Maiden Lane. Over dinner and wine, Hamilton and Madison struck a bargain: southern votes for assumption, northern votes for a southern capital. Jefferson later wrote that Hamilton begged him for help. Historians point out that Jefferson's account was written after the fact, by a man who wanted his own role to look decisive. But the deal it describes did happen.",
+      "body": "债务由谁来背，首都设在哪里？这两个问题都在国会引起争议。杰斐逊后来把它们放进同一场晚餐的回忆里，晚餐实际改变了多少票却难以确定。",
+      "bodyEn": "In June 1790 Hamilton's plan to have the federal government take over the states' war debts was stuck in Congress. Virginia, which had already paid off much of its own debt, hated the idea. At the same time another fight was running: where the national capital should sit. Hamilton wanted it near the money and power of New York; the southern states wanted it on the Potomac. Jefferson later claimed that he had invited the two enemies to dinner at his lodgings on Maiden Lane. Over dinner and wine, Hamilton and Madison struck a bargain: southern votes for assumption, northern votes for a southern capital. Jefferson later wrote that Hamilton begged him for help. Historians point out that Jefferson's account was written after the fact, by a man who wanted his own role to look decisive. The two measures passed. The surviving evidence cannot tell us whether one dinner secured both outcomes.",
       "glossary": [
         {
           "w": "assumption",
@@ -1318,8 +1318,8 @@ window.MUSICAL_SONGS["the-room-where-it-happens"] = {
       "title": "1790年的妥协",
       "titleEn": "The Compromise of 1790",
       "kind": "story",
-      "body": "交易成了，但不是一夜之间。1790 年 6 月到 7 月，国会同时吵两个法案：一个是筹资法案，负责偿还联邦与各州债务；一个是定都法案。7 月签署的《首都选址法》把首都放在费城十年，之后再迁到波托马克河畔——也就是后来的华盛顿特区。包含「承接」条款的筹资法案随后通过。对汉密尔顿来说，收获巨大：国债握在联邦政府手里，年轻的国家就有了金融体系、收税的理由，以及各州比不上的忠诚向心力。对麦迪逊和杰斐逊来说，收获是一座远离纽约商人的首都。双方都得到了最想要的，也都告诉自己有舍才有得。",
-      "bodyEn": "The bargain worked, but not overnight. Through June and July 1790 Congress argued over two bills: one to fund the federal and state debts, one to settle the seat of government. The Residence Act, signed in July, put the capital in Philadelphia for ten years and then on the Potomac River—the site that became Washington, D.C. The funding bill, with assumption included, passed soon after. For Hamilton the prize was enormous: a national debt held by the federal government gave the young country a financial system, a reason for taxes, and a claim on loyalty that individual states could not match. For Madison and Jefferson the prize was a capital far from New York's merchants. Each side got what it most wanted, and each side told itself that it had given up less than it gained.",
+      "body": "把首都迁移拆成两步，先在费城过渡十年，再到波托马克河沿岸。接着看联邦政府承接州债为什么对汉密尔顿如此重要。",
+      "bodyEn": "The bargain worked, but not overnight. Through June and July 1790 Congress argued over two bills: one to fund the federal and state debts, one to settle the seat of government. The Residence Act, signed in July, put the capital in Philadelphia for ten years and then on the Potomac River—the site that became Washington, D.C. The funding bill, with assumption included, passed soon after. For Hamilton the prize was enormous: a national debt held by the federal government gave the young country a financial system, a reason for taxes, and a claim on loyalty that individual states could not match. For Madison and Jefferson the prize was a capital far from New York's merchants. The votes are on record. The private calculations behind them are harder to recover.",
       "glossary": [
         {
           "w": "fund",
@@ -1370,6 +1370,10 @@ window.MUSICAL_SONGS["the-room-where-it-happens"] = {
         {
           "title": "Founders Online · George Washington, Diary entry: 12 July 1790",
           "url": "https://founders.archives.gov/documents/Washington/01-06-02-0001-0007-0012"
+        },
+        {
+          "title": "Founders Online · Josiah Parker to James Madison, [ca. 15 June] 1790（编者按）",
+          "url": "https://founders.archives.gov/documents/Madison/01-13-02-0173"
         }
       ]
     },
@@ -1378,8 +1382,8 @@ window.MUSICAL_SONGS["the-room-where-it-happens"] = {
       "title": "屋内再无他人",
       "titleEn": "No One Else Was in the Room",
       "kind": "craft",
-      "body": "全曲最有名的那句歌词，其实是在谈证据：「除了那间屋子里的人，谁也不知道」。可历史恰恰相反：这场晚餐发生了什么，几乎只有一个来源——杰斐逊自己的记述，而且是事后写的。汉密尔顿和麦迪逊都没留下详细记录；麦迪逊的文件里只有一位弗吉尼亚同乡的短笺，把定都问题和承接州债连在一起。麦迪逊文集的编者甚至承认：「文献太少，根本无法还原」那场政治操作。米兰达把这个空白点变成了戏：反复的乐句变成咒语，伯尔的嫉妒随着合唱一遍遍上涨。历史的空白处，正是音乐剧找到戏剧性的地方，也是那句最著名的歌词的来源。",
-      "bodyEn": "The song's most famous line is a claim about evidence: 'No one else was in the room where it happened.' In fact, what happened at the dinner is known almost entirely from one source—Jefferson's own account, written after the event. Hamilton and Madison left no detailed record of the evening. Madison's papers contain only a short note from a fellow Virginian linking the capital question to assumption, and the editors of his papers admit that 'a paucity of documentation makes it impossible to reconstruct' the maneuvering. Miranda turns that silence into theater. The repeated line becomes a chant, and Burr's envy grows every time the chorus says it. History's blank spot is exactly where the musical finds its drama—and where its most famous lyric comes from.",
+      "body": "旁人的通信把选址与债务联系起来，却没有记录餐桌上的谈话。留意伯尔在副歌中怎样把我们对谈话内容的好奇变成他自己的渴望。",
+      "bodyEn": "The song's most famous line is a claim about evidence: 'No one else was in the room where it happened.' In fact, what happened at the dinner is known almost entirely from one source—Jefferson's own account, written after the event. Hamilton and Madison left no detailed record of the evening. Other letters from the period link the two issues, but the editors of Madison's papers warn that we cannot tell how much of the political maneuvering depended on this dinner. Miranda turns that silence into theater. The repeated line becomes a chant, and Burr's envy grows every time the chorus says it. History's blank spot is exactly where the musical finds its drama—and where its most famous lyric comes from.",
       "glossary": [
         {
           "w": "evidence",
@@ -1439,7 +1443,7 @@ window.MUSICAL_SONGS["the-room-where-it-happens"] = {
       "titleEn": "Burr, Outside the Room",
       "kind": "story",
       "body": "亚伦·伯尔不在那顿晚餐上——音乐剧把这一点写成他全部性格的来源。历史上的伯尔其实天赋极高：独立战争中在华盛顿幕僚班子任职，1782 年起在纽约做律师，1789 到 1791 年任纽约州总检察长，1791 到 1797 年任联邦参议员，1801 年当上副总统。但他从没像汉密尔顿那样提出过一套完整的纲领。历史学家南希·艾森伯格指出，伯尔的大部分私人文件 1813 年随女儿西奥多西娅一同沉入海底，所以后世记住的多半是「那个杀了汉密尔顿的恶人」。这首歌给了他档案没能保存的东西：一个声音。反复的「我想进那间屋子」让野心变得几乎令人同情。",
-      "bodyEn": "Aaron Burr was not at the dinner, and in the musical that fact defines him. Historically, Burr was one of the most gifted politicians of his generation. He served as New York's attorney general from 1789 to 1791, then sat in the United States Senate until 1797, and became vice president in 1801. He was brave in the Revolution and charming in company. Yet he never built a program the way Hamilton did. Historian Nancy Isenberg notes that most of Burr's own papers were lost at sea in 1813, so later generations have mostly remembered him as the villain who shot Hamilton. The song gives him something the archive did not preserve: a voice. His repeated 'I want to be in the room' turns ambition into something almost sympathetic.",
+      "bodyEn": "Aaron Burr was not at the dinner, and in the musical that fact defines him. Historically, Burr was one of the most gifted politicians of his generation. He served as New York's attorney general from 1789 to 1791, then sat in the United States Senate until 1797, and became vice president in 1801. He was brave in the Revolution and charming in company. Yet he never built a program the way Hamilton did. Historian Nancy Isenberg notes that most of Burr's own papers were lost at sea in 1813, so later generations have mostly remembered him as the villain who shot Hamilton. The song gives him something an archive of letters cannot give him: a solo that lets us hear his ambitions. His repeated 'I want to be in the room' turns ambition into something almost sympathetic.",
       "glossary": [
         {
           "w": "gifted",

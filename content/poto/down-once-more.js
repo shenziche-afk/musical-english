@@ -304,7 +304,7 @@ window.MUSICAL_SONGS["down-once-more"] = {
         {
           "id": "l25",
           "text": "has also denied me the joys of the flesh",
-          "zh": "也剥夺了我内体的欢愉",
+          "zh": "也剥夺了我肉体的欢愉",
           "note": "deny sb sth 是双宾语结构「拒绝给予某人某物」；joys of the flesh 是「肉体的欢愉」，这句和上一句构成「给了我什么、又拿走了什么」。"
         },
         {
@@ -850,7 +850,7 @@ window.MUSICAL_SONGS["down-once-more"] = {
       "id": "s6",
       "title": "You Are Not Alone",
       "zh": "你并不孤单",
-      "note": "一个吻改变了所有人：魅影放走他们，音乐盒响起《化妆舞会》，最后只剩一面被走进去的镜子和宝座上的面具。",
+      "note": "一个吻改变了所有人：魅影放走他们，音乐盒响起《化妆舞会》，最后梅格在宝座上发现面具。不同制作的消失方式可参考背景阅读。",
       "lines": [
         {
           "id": "l90",
@@ -1134,7 +1134,7 @@ window.MUSICAL_SONGS["down-once-more"] = {
           "id": "l131",
           "text": "(He smashes all the mirrors he sees his face in.",
           "zh": "（魅影拿着烛台打碎了能映出他脸的所有镜子",
-          "note": "舞台指示：他打碎所有能照见自己的镜子；镜子是魅影的入口，也是他唯一能看见自己的地方。"
+          "note": "这份文本采用碎镜的舞台指示，并非唱词。另有演出用宝座和披风表现消失。"
         },
         {
           "id": "l132",
@@ -1208,6 +1208,10 @@ window.MUSICAL_SONGS["down-once-more"] = {
       ],
       "sources": [
         {
+          "title": "澳大利亚歌剧院 · 舞台版剧情导读（各版调度有别）",
+          "url": "https://www.artscentremelbourne.com.au/-/media/acm/files/events/2022/musicals/the-phantom-of-the-opera/opera-australia-phantom-made-easy-final.ashx"
+        },
+        {
           "title": "Gaston Leroux, The Phantom of the Opera (Project Gutenberg)",
           "url": "https://www.gutenberg.org/ebooks/175"
         },
@@ -1222,7 +1226,7 @@ window.MUSICAL_SONGS["down-once-more"] = {
       "title": "吻的那一刻",
       "titleEn": "The Kiss",
       "kind": "story",
-      "bodyEn": "All evening the Phantom has been the most powerful man under the opera house. He has a lair, a rope, and a girl who cannot leave. Then Christine walks toward him, and the music stops arguing. She is not surrendering; she is looking at him properly for the first time. She calls him a pitiful creature of darkness and asks what kind of life he has known. Nobody has ever asked. She prays for courage, then says the sentence he cannot answer: you are not alone. Then she kisses him. The orchestra drops away, and the man who built a kingdom of fear has nothing to hold. He tells Raoul to take her and forget him. When she turns at the door, she leaves the ring in his hand. He presses it to his heart and lets them go.",
+      "bodyEn": "All evening the Phantom has been the most powerful man under the opera house. He has a lair, a rope, and a girl who cannot leave. Then Christine walks toward him, and the music stops arguing. She is not surrendering; she is looking at him properly for the first time. She calls him a pitiful creature of darkness and asks what kind of life he has known. For once, the question is about his life, not his face. She prays for courage, then says the sentence he cannot answer: you are not alone. Then she kisses him. The orchestra drops away, and the man who built a kingdom of fear has nothing to hold. He tells Raoul to take her and forget him. When she turns at the door, she leaves the ring in his hand. He presses it to his heart and lets them go.",
       "glossary": [
         {
           "w": "lair",
@@ -1243,7 +1247,7 @@ window.MUSICAL_SONGS["down-once-more"] = {
       ],
       "quiz": [
         {
-          "q": "What does Christine say that no one has said to the Phantom before?",
+          "q": "What does Christine want the Phantom to understand?",
           "options": [
             "That she loves him",
             "That he is not alone",
@@ -1251,7 +1255,7 @@ window.MUSICAL_SONGS["down-once-more"] = {
             "That she will stay with him"
           ],
           "answer": 1,
-          "explain": "文中强调从来没有人问过他的生活，而她说的那句「你并不孤单」是他无法回答的话。"
+          "explain": "她祈求勇气，想让魅影知道他并不孤单。"
         },
         {
           "q": "What does Christine leave in the Phantom's hand as she goes?",
@@ -1267,6 +1271,10 @@ window.MUSICAL_SONGS["down-once-more"] = {
       ],
       "sources": [
         {
+          "title": "澳大利亚歌剧院 · 舞台版剧情导读（各版调度有别）",
+          "url": "https://www.artscentremelbourne.com.au/-/media/acm/files/events/2022/musicals/the-phantom-of-the-opera/opera-australia-phantom-made-easy-final.ashx"
+        },
+        {
           "title": "Andrew Lloyd Webber — The Phantom of the Opera",
           "url": "https://www.andrewlloydwebber.com/show/the-phantom-of-the-opera"
         },
@@ -1274,14 +1282,15 @@ window.MUSICAL_SONGS["down-once-more"] = {
           "title": "Gaston Leroux, The Phantom of the Opera (Project Gutenberg)",
           "url": "https://www.gutenberg.org/ebooks/175"
         }
-      ]
+      ],
+      "quizVersion": 2
     },
     {
       "id": "the-mask-on-the-throne",
       "title": "王座上的面具",
       "titleEn": "The Mask on the Throne",
       "kind": "story",
-      "bodyEn": "Above the lair, the mob is still singing. They carry torches, they repeat the same sentence about hunting an animal, and they are certain that the monster is cornered. They are wrong by a few minutes. Down below, the Phantom smashes every mirror that shows his face, walks into the last one, and disappears. Meg Giry is the first to climb down through the portcullis. She crosses the empty room, past the candles and the music box still turning out a dance tune, and stops at the throne. His mask is lying there. She picks it up and holds it, and the theatre has its ending: no body, no proof, only a white mask in a girl's hands. The legend starts here, with an object that cannot explain itself.",
+      "bodyEn": "A mob is on its way to the Phantom’s home. A gate called a portcullis separates him from the people coming after him. Where can he go?\n\nStage directions vary. Some descriptions take him through a mirror. In the stage ending described by Joe Schwarcz at McGill University, the audience can see the Phantom sit on his throne and cover himself with a cape. We can still make out the shape of a person underneath it. Then Meg Giry pulls away the cloth. The seat is empty except for a mask.\n\nFor a moment we have the same problem as Meg. We saw him sit down. How could he have gone anywhere?",
       "glossary": [
         {
           "w": "mob",
@@ -1313,18 +1322,22 @@ window.MUSICAL_SONGS["down-once-more"] = {
           "explain": "文中写梅格·吉里第一个从吊闸下来，穿过空房间，在宝座旁捡起面具。"
         },
         {
-          "q": "What has happened to the Phantom when the mob arrives?",
+          "q": "What does Meg discover beneath the cape in this staging?",
           "options": [
-            "He is waiting on the throne",
-            "He has vanished through the last mirror",
-            "He is hiding in the boat",
-            "He has been arrested"
+            "The Phantom is asleep.",
+            "Only the mask remains on the seat.",
+            "Christine is hiding there.",
+            "A letter lies on the seat."
           ],
           "answer": 1,
-          "explain": "他打碎所有能照见自己的镜子，然后走进最后一面，众人到达时只看到空屋和面具。"
+          "explain": "这版演出中，梅格掀起披风后发现座位上只剩面具。"
         }
       ],
       "sources": [
+        {
+          "title": "麦吉尔大学 · 舞台终场的消失戏法",
+          "url": "https://www.mcgill.ca/oss/article/technology-history-general-science/shedding-light-magical-finale-phantom-opera"
+        },
         {
           "title": "Gaston Leroux, The Phantom of the Opera (Project Gutenberg)",
           "url": "https://www.gutenberg.org/ebooks/175"
@@ -1333,7 +1346,8 @@ window.MUSICAL_SONGS["down-once-more"] = {
           "title": "Palais Garnier — Opéra national de Paris",
           "url": "https://www.operadeparis.fr/en/visits/palais-garnier"
         }
-      ]
+      ],
+      "quizVersion": 2
     }
   ],
   "timeline": [

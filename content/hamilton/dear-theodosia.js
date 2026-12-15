@@ -434,7 +434,7 @@ window.MUSICAL_SONGS["dear-theodosia"] = {
       "title": "西奥多西亚·伯尔·奥尔斯顿",
       "titleEn": "Theodosia Burr Alston",
       "kind": "story",
-      "bodyEn": "Theodosia Burr Alston was born in 1783, the only child of Aaron Burr and his wife Theodosia. Her father believed girls should learn what boys learned, so she studied mathematics, Latin, Greek, and composition along with French, music, and dancing. Her mother died when she was eleven, and she soon became her father's hostess, presiding over dinners for New York society. At eighteen she married Joseph Alston, a wealthy South Carolina planter who later became governor. Their only child, Aaron Burr Alston, was born in 1802 and died of a fever at ten. Devastated, Theodosia planned a voyage to New York to see her father, who had just returned from exile. The schooner she boarded on December 31, 1812, disappeared at sea, possibly taken by pirates or sunk in a storm.",
+      "bodyEn": "What would an ambitious father put on his daughter's timetable in the 1790s? Aaron Burr wanted Theodosia to have the education a boy could expect. Alongside dancing and music, she learned Greek, Latin and mathematics. After her mother's death she became a hostess at her father's dinner parties in New York. At eighteen she married Joseph Alston, a South Carolina planter who would become governor. Their son died when he was ten. Devastated by the loss, Theodosia decided to visit her father, recently back from exile in Europe. She set out on a schooner on the last day of December 1812. Neither she nor the ship reached New York. The cause of the disappearance remains uncertain.",
       "glossary": [
         {
           "w": "hostess",
@@ -497,7 +497,7 @@ window.MUSICAL_SONGS["dear-theodosia"] = {
       "title": "菲利普·汉密尔顿",
       "titleEn": "Philip Hamilton",
       "kind": "story",
-      "bodyEn": "Philip Hamilton, born in 1782, was the eldest son of Alexander and Elizabeth Hamilton. Gilder Lehrman describes him as promising and intelligent, but also somewhat rakish. He survived a dangerous illness as a teenager, graduated from Columbia, and began studying law; his father took great pride in him. On November 20, 1801, Philip confronted George Eacker, a lawyer who had given a speech questioning Alexander Hamilton's conduct. The argument led to a duel at Paulus Hook, New Jersey, on November 23. Philip was fatally shot and died at nineteen. The pistols came from his uncle John Barker Church, the same pair his father and Aaron Burr used three years later. In the musical, Dear Theodosia is sung to baby Philip, and the promise that he will blow us all away becomes heartbreaking in hindsight.",
+      "bodyEn": "Philip Hamilton, born in 1782, was the eldest son of Alexander and Elizabeth Hamilton. Gilder Lehrman describes him as promising and intelligent, but also somewhat rakish. He survived a dangerous illness as a teenager, graduated from Columbia, and began studying law; his father took great pride in him. On November 20, 1801, Philip confronted George Eacker, a lawyer who had given a speech questioning Alexander Hamilton's conduct. The argument led to a duel in New Jersey, on November 23. Philip was fatally shot and died at nineteen. The pistols came from his uncle John Barker Church, the same pair his father and Aaron Burr used three years later. In the musical, Dear Theodosia is sung to baby Philip, and the promise that he will blow us all away becomes heartbreaking in hindsight.",
       "glossary": [
         {
           "w": "rakish",
@@ -544,6 +544,10 @@ window.MUSICAL_SONGS["dear-theodosia"] = {
         {
           "title": "Gilder Lehrman Institute · Philip Hamilton",
           "url": "https://hamilton.gilderlehrman.org/person/philip-hamilton"
+        },
+        {
+          "title": "PBS · Alexander Hamilton Chronology",
+          "url": "https://www.pbs.org/wgbh/americanexperience/features/alexander-hamilton-chronology/"
         }
       ]
     },
@@ -552,7 +556,7 @@ window.MUSICAL_SONGS["dear-theodosia"] = {
       "title": "孤儿与父亲的誓言",
       "titleEn": "The Orphan's Promise",
       "kind": "craft",
-      "bodyEn": "Alexander Hamilton's father, James Hamilton, abandoned the family in 1766, and his mother, Rachel Faucette, died two years later. Hamilton was orphaned in the Caribbean as a boy, raised by relatives and working for a trading firm, and he carried that absence with him for life. Aaron Burr was also orphaned young: his father died in 1757 and his mother in 1758, and he was raised by an uncle. In Dear Theodosia, both men sing, My father wasn't around, then promise their children, I swear that I'll be around for you. The song turns two ambitious politicians into two frightened sons deciding to be better fathers. The musical's final act tests that promise cruelly: Philip dies in a duel, and Burr's daughter is lost at sea.",
+      "bodyEn": "Alexander Hamilton's father, James Hamilton, abandoned the family in 1766, and his mother, Rachel Faucette, died two years later. Hamilton was orphaned in the Caribbean as a boy, raised by relatives and working for a trading firm, and he carried that absence with him for life. Aaron Burr was also orphaned young: his father died in 1757 and his mother in 1758, and he was raised by an uncle. In Dear Theodosia, both men sing, My father wasn't around, then promise their children, I swear that I'll be around for you. The song turns two ambitious politicians into two frightened sons deciding to be better fathers. The musical shows Philip dying young. Outside the story told on stage, Burr also lost a child. His daughter disappeared at sea.",
       "glossary": [
         {
           "w": "orphaned",

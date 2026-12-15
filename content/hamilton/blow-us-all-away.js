@@ -255,20 +255,20 @@ window.MUSICAL_SONGS["blow-us-all-away"] = {
         },
         {
           "id": "l26",
-          "text": "Shh! I’m tryin’ to watch the show!",
-          "zh": "小声！我在看剧！",
-          "note": "try to do = 试图做；watch the show = 看戏。伊克只想把这两个年轻人赶走。"
-        },
-        {
-          "id": "l27",
           "text": "George!",
           "zh": "乔治！",
           "note": "再喊一次，菲利普不肯罢休。"
         },
         {
+          "id": "l27",
+          "text": "Shh! I’m tryin’ to watch the show!",
+          "zh": "小声！我在看剧！",
+          "note": "try to do 表示想要做某事。伊克说自己在看戏，菲利普紧接着借用 watch 这个词，反过来叫他管好自己的嘴。"
+        },
+        {
           "id": "l28",
           "text": "Ya’ shoulda watched your mouth before you",
-          "zh": "你应该先看好你的嘴",
+          "zh": "你倒是早该管住自己的嘴，",
           "note": "shoulda = should have 的口语连读；watch one's mouth = 说话小心、管住嘴。",
           "grammar": [
             {
@@ -284,7 +284,7 @@ window.MUSICAL_SONGS["blow-us-all-away"] = {
         {
           "id": "l29",
           "text": "Talked about my father though!",
-          "zh": "别说我父亲的闲话！",
+          "zh": "在你议论我父亲之前！",
           "note": "接上句：before you talked about my father though——可是你偏偏讲了我父亲。though 放在句尾表示『不过、可是』。"
         },
         {

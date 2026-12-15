@@ -576,7 +576,7 @@ window.MUSICAL_SONGS["stay-alive-reprise"] = {
       "title": "致命决斗",
       "titleEn": "The Fatal Duel",
       "kind": "story",
-      "bodyEn": "On July 4, 1801, a young lawyer named George Eacker gave a holiday speech that questioned Alexander Hamilton's conduct and his supposed sympathy for Britain. Philip Hamilton, then nineteen, was furious when he heard about it. On the evening of November 20 he and a friend confronted Eacker at the Park Theatre in New York. Insults flew, and challenges followed. On November 23 Philip met Eacker across the Hudson in New Jersey. The two young men fired; Philip was hit and carried home, where he died the next day. The pistols used that morning belonged to Philip's uncle, John Barker Church, and were the same pair his father and Aaron Burr would use three years later.",
+      "bodyEn": "On July 4, 1801, a young lawyer named George Eacker gave a holiday speech that questioned Alexander Hamilton's conduct and his supposed sympathy for Britain. Philip Hamilton, then nineteen, was furious when he heard about it. On the evening of November 20 he and a friend confronted Eacker at the Park Theatre in New York. Insults flew, and challenges followed. On November 23 Philip met Eacker across the Hudson in New Jersey. The two young men fired; Philip was hit and taken back to New York, where he died the next day. The pistols used that morning belonged to Philip's uncle, John Barker Church, and were the same pair his father and Aaron Burr would use three years later.",
       "glossary": [
         {
           "w": "conduct",

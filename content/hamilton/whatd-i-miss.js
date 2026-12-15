@@ -817,7 +817,7 @@ window.MUSICAL_SONGS["whatd-i-miss"] = {
       "title": "归国的大使",
       "titleEn": "The Ambassador Comes Home",
       "kind": "story",
-      "bodyEn": "Thomas Jefferson spent five years in Paris as America's minister to France, arriving in 1784 and leaving in September 1789. He found a city sliding into revolution. He advised the Marquis de Lafayette on a draft declaration of rights, watched the storming of the Bastille, and wrote letters that made him famous at home. But he missed Monticello, his family, and American politics. When he finally sailed, he expected a quiet retirement. Instead, George Washington offered him the post of secretary of state in the new federal government. Jefferson accepted, took office in March 1790, and moved to New York, then the capital. He had missed the constitutional debates of 1787 and 1788. Almost immediately he found the new government being shaped by Alexander Hamilton, whose plans for debt, taxes, and a national bank seemed to him a danger to the republic.",
+      "bodyEn": "Thomas Jefferson spent five years in France, serving first on a diplomatic commission and later as American minister, arriving in 1784 and leaving in September 1789. He found a city sliding into revolution. He advised the Marquis de Lafayette on a draft declaration of rights, was in Paris when the Bastille fell, and wrote letters that made him famous at home. But he missed Monticello, his family, and American politics. When he finally sailed, he expected to return to France after a visit home. Instead, George Washington offered him the post of secretary of state in the new federal government. Jefferson accepted, took office in March 1790, and moved to New York, then the capital. He had missed the constitutional debates of 1787 and 1788. Almost immediately he found the new government being shaped by Alexander Hamilton, whose plans for debt, taxes, and a national bank seemed to him a danger to the republic.",
       "glossary": [
         {
           "w": "minister",
@@ -828,8 +828,8 @@ window.MUSICAL_SONGS["whatd-i-miss"] = {
           "zh": "革命"
         },
         {
-          "w": "retirement",
-          "zh": "退休，引退"
+          "w": "commission",
+          "zh": "委员会"
         },
         {
           "w": "republic",
@@ -846,7 +846,7 @@ window.MUSICAL_SONGS["whatd-i-miss"] = {
             "Virginia"
           ],
           "answer": 0,
-          "explain": "文中说他作为美国驻法国公使在巴黎待了五年，1789 年 9 月才离开。"
+          "explain": "杰斐逊在法国生活了五年，早期参加外交委员会，后来担任美国驻法公使。"
         },
         {
           "q": "What surprised Jefferson when he returned?",
@@ -857,7 +857,7 @@ window.MUSICAL_SONGS["whatd-i-miss"] = {
             "The capital had moved to Philadelphia."
           ],
           "answer": 1,
-          "explain": "文中说他原以为能安静引退，结果华盛顿请他出任新政府的国务卿。"
+          "explain": "他原以为这趟回国只是探访，华盛顿却请他出任国务卿。"
         }
       ],
       "sources": [
@@ -868,6 +868,10 @@ window.MUSICAL_SONGS["whatd-i-miss"] = {
         {
           "title": "Encyclopaedia Britannica · Thomas Jefferson",
           "url": "https://www.britannica.com/biography/Thomas-Jefferson"
+        },
+        {
+          "title": "Monticello · Minister to France",
+          "url": "https://www.monticello.org/encyclopedia/minister-france"
         }
       ]
     },
@@ -876,7 +880,7 @@ window.MUSICAL_SONGS["whatd-i-miss"] = {
       "title": "债务是自由的代价",
       "titleEn": "The Debt Is the Price of Liberty",
       "kind": "story",
-      "bodyEn": "By 1790 the United States had won independence and was nearly bankrupt. Hamilton, the first secretary of the treasury, sent Congress a plan in January 1790. The federal government would pay its war debt at full value, assume the states' remaining debts, and raise money through tariffs and an excise tax on whiskey. In December he added a proposal for a national bank that would hold government money and issue paper notes. To Hamilton this was nation-building: one shared debt would tie the states together and restore American credit abroad. To many southerners it looked like a transfer of money to northern speculators. Madison led the opposition in the House, and the assumption bill stalled. In June 1790 Jefferson hosted a dinner at which Madison and Hamilton traded votes: assumption passed, and the capital was placed on the Potomac. Jefferson later said that he had been duped.",
+      "bodyEn": "By 1790 the United States had won independence and was nearly bankrupt. Hamilton, the first secretary of the treasury, sent Congress a plan in January 1790. The federal government would pay its war debt at full value, assume the states' remaining debts, and raise money through tariffs and an excise tax on whiskey. In December he added a proposal for a national bank that would hold government money and issue paper notes. To Hamilton this was nation-building: one shared debt would tie the states together and restore American credit abroad. To many southerners it looked like a transfer of money to northern speculators. Madison led the opposition in the House, and the assumption bill stalled. Jefferson later linked two outcomes to a dinner he hosted in June 1790. Congress approved assumption and chose the Potomac for the permanent capital. How far the dinner determined those votes remains uncertain. Jefferson later said that he had been duped.",
       "glossary": [
         {
           "w": "assume",
@@ -908,15 +912,15 @@ window.MUSICAL_SONGS["whatd-i-miss"] = {
           "explain": "文中说联邦政府要 pay its war debt、assume the states' remaining debts，把州债并成国家债务。"
         },
         {
-          "q": "What was traded at Jefferson's dinner in June 1790?",
+          "q": "What exchange did Jefferson associate with his dinner?",
           "options": [
             "A bank charter for a new army.",
-            "Votes for assumption for a capital on the Potomac.",
+            "Support for assumption in return for a capital on the Potomac.",
             "Jefferson's resignation for a Senate seat.",
             "Tariffs for an end to the cabinet."
           ],
           "answer": 1,
-          "explain": "文中说麦迪逊与汉密尔顿交换选票：承担州债通过，首都定在波托马克河畔。"
+          "explain": "这是杰斐逊事后回忆中的交换，晚餐究竟促成多少票仍有争议。"
         }
       ],
       "sources": [
@@ -927,15 +931,20 @@ window.MUSICAL_SONGS["whatd-i-miss"] = {
         {
           "title": "Federal Reserve History · The First Bank of the United States",
           "url": "https://www.federalreservehistory.org/essays/first-bank-of-the-us"
+        },
+        {
+          "title": "Founders Online · Josiah Parker to James Madison, [ca. 15 June] 1790（编者按）",
+          "url": "https://founders.archives.gov/documents/Madison/01-13-02-0173"
         }
-      ]
+      ],
+      "quizVersion": 2
     },
     {
       "id": "first-election",
       "title": "第一次选举",
       "titleEn": "The First Election",
       "kind": "story",
-      "bodyEn": "The Constitution was ratified in 1788, and the country had to invent a presidential election from scratch. There were no national campaigns and no direct popular vote for president. Each state chose electors, who met in their own states and each cast two votes. The candidate with the most votes became president, and the runner-up became vice president. George Washington received all sixty-nine electoral votes. John Adams finished second with thirty-four and became vice president. Washington had not campaigned. He stayed at Mount Vernon, wrote letters about his reluctance, and finally traveled to New York City, where he took the oath of office on April 30, 1789. The government he inherited was tiny and the capital temporary, so every decision set a precedent. Hamilton's Treasury and Jefferson's State Department would grow inside that experiment.",
+      "bodyEn": "The Constitution was ratified in 1788, and the country had to invent a presidential election from scratch. There were no national campaigns and no direct popular vote for president. Each state chose electors, who met in their own states and each cast two votes. A clear winner needed votes from a majority of electors. In that first election the runner-up became vice president. George Washington received all sixty-nine electoral votes. John Adams finished second with thirty-four and became vice president. Washington had not campaigned. He stayed at Mount Vernon, wrote letters about his reluctance, and finally traveled to New York City, where he took the oath of office on April 30, 1789. The government he inherited was tiny and the capital temporary, so every decision set a precedent. Hamilton's Treasury and Jefferson's State Department would grow inside that experiment.",
       "glossary": [
         {
           "w": "ratified",
@@ -967,15 +976,15 @@ window.MUSICAL_SONGS["whatd-i-miss"] = {
           "explain": "文中与官方统计一致：华盛顿拿到全部 69 张选举人票，亚当斯 34 票居次。"
         },
         {
-          "q": "Under the original system, how was the vice president chosen?",
+          "q": "How did Adams become vice president in this election?",
           "options": [
             "By the president's personal choice.",
-            "By the runner-up in electoral votes.",
+            "The runner-up became vice president.",
             "By a separate national popular vote.",
             "By the Senate after the election."
           ],
           "answer": 1,
-          "explain": "文中说选举人各投两票，得票最多者为总统，第二名（runner-up）为副总统。"
+          "explain": "亚当斯的34票仅次于华盛顿的69票。"
         }
       ],
       "sources": [
@@ -987,7 +996,8 @@ window.MUSICAL_SONGS["whatd-i-miss"] = {
           "title": "U.S. National Park Service · The Congress at Federal Hall",
           "url": "https://home.nps.gov/feha/learn/historyculture/the-congress-at-federal-hall.htm"
         }
-      ]
+      ],
+      "quizVersion": 2
     }
   ],
   "timeline": [

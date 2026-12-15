@@ -177,7 +177,7 @@ window.MUSICAL_SONGS["magical-lasso"] = {
       "title": "讲故事的人",
       "titleEn": "The Man Who Told Tales",
       "kind": "story",
-      "bodyEn": "Backstage at the Opera House the lamps burn low, and the dancers gather in a nervous circle. Joseph Buquet, the chief stagehand, has a story for them. He describes the ghost piece by piece: skin like yellow parchment, a black hole where a nose should be, a rope he calls a magical lasso. The girls shriek, half laughing, half believing. Then Madame Giry steps out of the shadow. She does not raise her voice. She says that people who talk too much learn the price of silence, and she tells Buquet to hold his tongue. The warning should end the game, but it does the opposite: the story now sounds like a fact. Weeks later, during a ballet, a body drops from the rafters above the stage, and the same dancers look up.",
+      "bodyEn": "Backstage at the Opera House the lamps burn low, and the dancers gather in a nervous circle. Joseph Buquet, the chief stagehand, has a story for them. He describes the ghost piece by piece: skin like yellow parchment, a black hole where a nose should be, a rope he calls a magical lasso. The girls shriek, half laughing, half believing. Then Madame Giry steps out of the shadow. She does not raise her voice. She says that people who talk too much learn the price of silence, and she tells Buquet to hold his tongue. The warning should end the game, but it does the opposite: the story now sounds like a fact. Later, during a ballet, a body drops from the rafters above the stage, and the same dancers look up.",
       "glossary": [
         {
           "w": "parchment",
@@ -222,6 +222,10 @@ window.MUSICAL_SONGS["magical-lasso"] = {
       ],
       "sources": [
         {
+          "title": "澳大利亚歌剧院 · 舞台版剧情导读（各版调度有别）",
+          "url": "https://www.artscentremelbourne.com.au/-/media/acm/files/events/2022/musicals/the-phantom-of-the-opera/opera-australia-phantom-made-easy-final.ashx"
+        },
+        {
           "title": "Gaston Leroux, The Phantom of the Opera (Project Gutenberg)",
           "url": "https://www.gutenberg.org/ebooks/175"
         },
@@ -236,7 +240,7 @@ window.MUSICAL_SONGS["magical-lasso"] = {
       "title": "声名在外的绳索",
       "titleEn": "A Rope With a Reputation",
       "kind": "story",
-      "bodyEn": "The Palais Garnier was built on marshy ground, and its architects solved the problem with a hidden reservoir: a dark sheet of water under the stage. Stagehands who worked the lowest level told stories about that water, and the stories grew teeth. A ghost, they said, kept a box of his own and paid the managers in envelopes. When a counterweight fell from the chandelier in 1896 and killed a concierge, the rumours found their proof. Nobody needed a monster any more; the building itself was frightening enough. Gaston Leroux walked those corridors as a reporter and wrote the rumours down. In his novel the lake becomes a kingdom, the lasso becomes a weapon, and the ghost becomes a man with a white mask.",
+      "bodyEn": "The Palais Garnier was built on marshy ground, and its architects solved the problem with a hidden reservoir: a dark sheet of water under the stage. In Leroux’s novel a ghost claims a box of his own and demands money from the managers. A real accident lends the rumours a dark edge. In 1896 a counterweight fell from the chandelier and killed a spectator, a concierge. Nobody needed a monster any more; the building itself was frightening enough. A novelist can turn a real accident into a clue. In his novel the lake becomes a kingdom, the lasso becomes a weapon, and the ghost becomes a man with a white mask.",
       "glossary": [
         {
           "w": "reservoir",
@@ -276,10 +280,18 @@ window.MUSICAL_SONGS["magical-lasso"] = {
             "The roof caught fire"
           ],
           "answer": 1,
-          "explain": "1896 年吊灯配重坠落并砸死一名门房，这件事被后人当成「剧院里有鬼」的现实证据。"
+          "explain": "1896 年坠落的是吊灯配重。意外事故后来成了小说素材。"
         }
       ],
       "sources": [
+        {
+          "title": "加尼叶歌剧院 · 建筑与传说",
+          "url": "https://www.palaisgarnier.paris/en/history"
+        },
+        {
+          "title": "勒鲁 · 歌剧魅影原著英译本",
+          "url": "https://www.gutenberg.org/cache/epub/175/pg175-images.html"
+        },
         {
           "title": "Opéra national de Paris — Palais Garnier",
           "url": "https://www.operadeparis.fr/en/visits/palais-garnier"

@@ -887,7 +887,7 @@ window.MUSICAL_SONGS["helpless"] = {
       "titleEn": "February 1780: The Meeting",
       "kind": "story",
       "body": "伊丽莎白·斯凯勒 22 岁那年，父亲把她送到新泽西的莫里斯敦，住到姑妈家。大陆军正在附近过冬，小镇上到处都是军官。1780 年 2 月，她遇见了华盛顿的得力助手亚历山大·汉密尔顿。美国国家公园管理局的资料说，汉密尔顿「一见面就神魂颠倒」，到 3 月，两人已经决定结婚。汉密尔顿没有钱，也没有家族名望可以依靠；伊丽莎的父亲却拥有宅邸、八十英亩庄园和巨大的政治影响力。音乐剧把两人的差距写成玩笑，也写成宣言：「你的家人让我看到了另一面的自己。」但速度是真的——相识几周，两人就有了婚约，年底之前举行了婚礼。",
-      "bodyEn": "Eliza Schuyler was twenty-two when her father sent her to Morristown, New Jersey, to stay with an aunt. The Continental Army was camped nearby for the winter, and the small town was full of officers. In February 1780 she met Alexander Hamilton, Washington’s chief assistant. The National Park Service records that Hamilton was “instantly smitten,” and that by March the two had decided to marry. Hamilton had no money and no family name to offer. Eliza’s father owned a mansion, an eighty-acre estate, and enormous political influence. The musical makes the gap between them a joke and a declaration: “your family brings out a different side of me.” But the speed was real. Within weeks of meeting, the couple had an understanding, and a wedding date followed before the year ended.",
+      "bodyEn": "Eliza Schuyler was twenty-two when her father sent her to Morristown, New Jersey, to stay with an aunt. The Continental Army was camped nearby for the winter, and the small town was full of officers. In February 1780 she met Alexander Hamilton, one of Washington’s aides. The National Park Service records that Hamilton was “instantly smitten,” and that by March the two had decided to marry. Hamilton had no money and no family name to offer. Eliza’s father owned a mansion, an eighty-acre estate, and enormous political influence. The musical makes the gap between them a joke and a declaration: “your family brings out a different side of me.” But the speed was real. Within weeks of meeting, the couple had an understanding, and a wedding date followed before the year ended.",
       "glossary": [
         {
           "w": "smitten",
@@ -938,6 +938,10 @@ window.MUSICAL_SONGS["helpless"] = {
         {
           "title": "NPS · Elizabeth Hamilton Schuyler Timeline",
           "url": "https://www.nps.gov/hagr/learn/education/elizabeth-hamilton-schuyler-timeline.htm"
+        },
+        {
+          "title": "U.S. National Park Service · Alexander Hamilton and George Washington",
+          "url": "https://www.nps.gov/articles/000/alexander-hamilton-and-george-washington.htm"
         }
       ]
     },
@@ -1006,8 +1010,8 @@ window.MUSICAL_SONGS["helpless"] = {
       "title": "信都去哪儿了",
       "titleEn": "The Letters",
       "kind": "story",
-      "body": "歌里的时间走得飞快：一句「One week later」，信件满天飞；一句「two weeks later」，汉密尔顿已经去向她父亲提亲。真实的情书留得并不完整：伊丽莎给亚历山大写过信，但晚年她把自己写的信毁掉了；留下来的是他写给她的信，所以我们清楚他的语气，却几乎听不见她的声音。他写信给她的姐姐安吉莉卡，说伊丽莎「美得不讲道理」，有「善良的天性、和蔼与活泼」，还说她「真是奇怪的小东西」。在音乐剧里，信是快节奏的蒙太奇；在历史上，它们记录了一段迅速而认真的恋爱。伊丽莎唱「every letter that you write me」，而今天我们能读到的信，大多只朝一个方向流动。",
-      "bodyEn": "The song’s clock moves fast: “One week later” the letters are flying, and “two weeks later” Hamilton is asking her father for a blessing. The real letters survive unevenly. Eliza wrote to Alexander, but she destroyed her own letters later in life; his letters to her are what remain, which is why we hear his voice so clearly and hers almost not at all. He wrote to her sister Angelica that Eliza was “most unmercifully handsome,” that she had “good nature, affability and vivacity,” and that she was “so strange a creature.” In the musical the letters are a comic montage; in history they were the record of a fast, serious courtship. Eliza sings “every letter that you write me.” In reality, most of the letters we can still read travel in only one direction.",
+      "body": "对照两份资料，留意 may have done 表达的是推测。现存书信大多由汉密尔顿写出，缺失的回信给我们留下了哪些无法回答的问题？",
+      "bodyEn": "The song’s clock moves fast: “One week later” the letters are flying, and “two weeks later” Hamilton is asking her father for a blessing. The real letters survive unevenly. Eliza’s letters to Alexander are missing from his papers. The National Park Service says she destroyed them. Researchers at the Library of Congress say she may have done so. Notice the difference one small word makes. He wrote to her sister Angelica that Eliza was “most unmercifully handsome,” that she had “good nature, affability and vivacity,” and that she was “so strange a creature.” In the musical the letters are a comic montage; in history they were the record of a fast, serious courtship. Eliza sings “every letter that you write me.” In reality, most of the letters we can still read travel in only one direction.",
       "glossary": [
         {
           "w": "montage",
@@ -1028,15 +1032,15 @@ window.MUSICAL_SONGS["helpless"] = {
       ],
       "quiz": [
         {
-          "q": "Why are Eliza’s own letters to Hamilton mostly missing?",
+          "q": "What does the word “may” tell us about Eliza’s letters?",
           "options": [
-            "They were lost in a fire.",
-            "She destroyed them herself later in life.",
-            "They were stolen by his political enemies.",
-            "Hamilton never read them."
+            "It establishes when they were lost.",
+            "Their destruction by Eliza is one possible explanation.",
+            "It proves that she never sent any letters.",
+            "It tells us who read her letters."
           ],
           "answer": 1,
-          "explain": "文中说伊丽莎晚年把自己写给汉密尔顿的信毁掉了，留下的是他写给她的信。"
+          "explain": "档案中缺少她的信件。美国国会图书馆研究人员把自行销毁列为可能的解释。"
         },
         {
           "q": "What did Hamilton write to Angelica about Eliza?",
@@ -1058,8 +1062,13 @@ window.MUSICAL_SONGS["helpless"] = {
         {
           "title": "Smithsonian Magazine · Why Elizabeth Hamilton Is Deserving of a Musical of Her Own",
           "url": "https://www.smithsonianmag.com/history/why-elizabeth-hamilton-deserving-musical-her-own-180958214/"
+        },
+        {
+          "title": "美国国会图书馆 · 失落的书信",
+          "url": "https://blogs.loc.gov/loc/2018/01/technology-at-the-library-long-hidden-text-is-uncovered-in-alexander-hamilton-letter/"
         }
-      ]
+      ],
+      "quizVersion": 2
     },
     {
       "id": "the-wedding",

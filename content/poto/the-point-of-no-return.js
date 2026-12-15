@@ -11,7 +11,7 @@ window.MUSICAL_SONGS["the-point-of-no-return"] = {
   "runtime": "5:33",
   "audioSrc": "audio/poto/20-the-point-of-no-return.m4a",
   "tagline": "戏中戏 · 不归点上的二重唱",
-  "intro": "剧院首演《唐璜的胜利》，克里斯汀被安排演女主角，魅影则顶替男高音登台。整首歌是戏中戏：台上两个人唱的是剧本里的诱惑，台下观众以为那只是表演。听点是旋律一层层加速、调性不断上移，直到克里斯汀扯下他的面具，不归点已过，吊灯随之坠落。",
+  "intro": "剧院首演《唐璜的胜利》，克里斯汀被安排演女主角，魅影则顶替男高音登台。整首歌是戏中戏：台上两个人唱的是剧本里的诱惑，台下观众以为那只是表演。听点是旋律一层层加速、调性不断上移，直到克里斯汀扯下他的面具，演出陷入混乱。",
   "sections": [
     {
       "id": "s1",
@@ -38,7 +38,7 @@ window.MUSICAL_SONGS["the-point-of-no-return"] = {
         {
           "id": "l2",
           "text": "the games we've played till now are at an end ...",
-          "zh": "我之间的游戏，现在已画上句点……",
+          "zh": "我们之间的游戏，如今已画上句点……",
           "note": "the games we've played 是省略 that 的定语从句，till now 是「到现在为止」；at an end 是「结束了」。",
           "grammar": [
             {
@@ -178,7 +178,7 @@ window.MUSICAL_SONGS["the-point-of-no-return"] = {
         {
           "id": "l16",
           "text": "defenceless and silent - and now I am here with you:",
-          "zh": "放纵无言  我现在和你在此：",
+          "zh": "毫无防备，默默无言。如今我就在你身边。",
           "note": "defenceless and silent 是两个形容词补语，修饰前面的 bodies；破折号后 and now I am here with you 把想象拉回现场。"
         },
         {
@@ -301,7 +301,7 @@ window.MUSICAL_SONGS["the-point-of-no-return"] = {
       "id": "s4",
       "title": "All I Ask of You",
       "zh": "旧调重来",
-      "note": "旋律忽然回到第一幕的情歌，但唱的人不对；最后一句没唱完，吊灯落下。",
+      "note": "旋律忽然回到第一幕的情歌，但唱的人不对；最后一句没唱完，面具被揭下。",
       "lines": [
         {
           "id": "l28",
@@ -349,15 +349,15 @@ window.MUSICAL_SONGS["the-point-of-no-return"] = {
         {
           "id": "l32",
           "text": "Christine, that's all I ask of ...",
-          "zh": "克里斯汀，除此之外，我别无所求……（水晶吊灯从穹顶掉落）",
-          "note": "that's all I ask of … 是 all I ask of you 的断句，最后一个词被吊灯坠落的巨响吞掉。"
+          "zh": "克里斯汀，除此之外，我别无所求……",
+          "note": "that's all I ask of … 是 all I ask of you 的断句，最后的 you 没有唱完，台上的戏被打断了。"
         }
       ]
     },
     {
       "id": "s5",
-      "title": "After the Fall",
-      "zh": "坠落之后",
+      "title": "After the Unmasking",
+      "zh": "揭面之后",
       "note": "乐句碎成对白：卡洛塔尖叫、经理喊破产、吉里夫人接手；她给出旁遮普套索的活命规矩，把观众推向终局。",
       "lines": [
         {
@@ -470,7 +470,7 @@ window.MUSICAL_SONGS["the-point-of-no-return"] = {
       "title": "剧中剧的歌剧",
       "titleEn": "The Opera Inside the Opera",
       "kind": "story",
-      "bodyEn": "The curtain rises on Don Juan Triumphant, the opera nobody in the company wanted to perform. The house is full, the orchestra is loud, and every seat has been sold on the strength of a scandal. On stage, a soprano sings the part of a woman being courted, and a tenor sings the part of the man courting her. The audience leans forward, because the tenor is not the man named in the programme. He moves too well, he knows the music too well, and the soprano's hands are shaking. She keeps singing anyway. Halfway through, she reaches up and pulls the mask away, and the hall understands at once what it has been watching. The performance does not end so much as collapse, and the great chandelier comes down with it.",
+      "bodyEn": "Remember the chandelier at the end of Act One? This time the danger comes from someone standing right beside Christine. The curtain rises on Don Juan Triumphant. The orchestra plays the Phantom’s music. Christine is playing the part of Aminta, and Piangi is supposed to play Don Juan.\n\nListen for a change in the voice opposite hers. The man singing to her is the Phantom himself. She stays in character, but he starts to sing a melody we heard on the roof. He even uses her real name. Before he can finish, she pulls off his mask. The performance breaks down. Backstage, the company discovers what happened to Piangi.",
       "glossary": [
         {
           "w": "curtain",
@@ -491,15 +491,15 @@ window.MUSICAL_SONGS["the-point-of-no-return"] = {
       ],
       "quiz": [
         {
-          "q": "Why does the audience lean forward during the performance?",
+          "q": "What makes the duet dangerous for Christine?",
           "options": [
             "The orchestra is out of tune",
-            "The tenor is not the singer they expected",
+            "The Phantom has taken Piangi’s place.",
             "The tickets were too expensive",
             "Christine has lost her voice"
           ],
           "answer": 1,
-          "explain": "正文说「男高音不是节目单上的那个人」，观众因此起疑、前倾细看，这是全场紧张的来源。"
+          "explain": "与克里斯汀对唱的人已换成魅影。"
         },
         {
           "q": "What does Christine do on stage?",
@@ -515,6 +515,10 @@ window.MUSICAL_SONGS["the-point-of-no-return"] = {
       ],
       "sources": [
         {
+          "title": "澳大利亚歌剧院 · 舞台版剧情导读（各版调度有别）",
+          "url": "https://www.artscentremelbourne.com.au/-/media/acm/files/events/2022/musicals/the-phantom-of-the-opera/opera-australia-phantom-made-easy-final.ashx"
+        },
+        {
           "title": "Andrew Lloyd Webber — The Phantom of the Opera",
           "url": "https://www.andrewlloydwebber.com/show/the-phantom-of-the-opera"
         },
@@ -522,14 +526,15 @@ window.MUSICAL_SONGS["the-point-of-no-return"] = {
           "title": "The Phantom of the Opera — official site",
           "url": "https://www.phantomoftheopera.com/"
         }
-      ]
+      ],
+      "quizVersion": 2
     },
     {
       "id": "the-hand-at-the-level-of-the-eyes",
       "title": "齐眼高度的手",
       "titleEn": "The Hand at the Level of the Eyes",
       "kind": "story",
-      "bodyEn": "After the chandelier falls, the lobby fills with people who want someone to blame. Carlotta screams for her missing tenor, the managers calculate what the damage will cost, and Raoul pushes through the crowd with one question: where has the Phantom taken Christine? Madame Giry says she knows, and Raoul does not trust her, which is reasonable, since she has been protecting the secret for years. She gives him a rule instead of an answer. Keep your hand at the level of your eyes. He asks why. Because of the Punjab lasso, she says, and then names two men it has already killed. The rule is not a superstition; it is a way to stay alive in a corridor where a rope can drop out of the dark. He follows her down.",
+      "bodyEn": "The chandelier disaster belongs to Act One. This time people rush through the lobby because Piangi is dead and Christine is missing. Carlotta screams for her missing tenor, the managers calculate what the damage will cost, and Raoul pushes through the crowd with one question: where has the Phantom taken Christine? Madame Giry says she knows, and Raoul does not trust her, which is reasonable, since she has been protecting the secret for years. She gives him a rule instead of an answer. Keep your hand at the level of your eyes. He asks why. Because of the Punjab lasso, she says, and then names two men it has already killed. The rule is not a superstition; it is a way to stay alive in a corridor where a rope can drop out of the dark. He follows her down.",
       "glossary": [
         {
           "w": "chandelier",
@@ -574,6 +579,10 @@ window.MUSICAL_SONGS["the-point-of-no-return"] = {
       ],
       "sources": [
         {
+          "title": "澳大利亚歌剧院 · 舞台版剧情导读（各版调度有别）",
+          "url": "https://www.artscentremelbourne.com.au/-/media/acm/files/events/2022/musicals/the-phantom-of-the-opera/opera-australia-phantom-made-easy-final.ashx"
+        },
+        {
           "title": "Gaston Leroux, The Phantom of the Opera (Project Gutenberg)",
           "url": "https://www.gutenberg.org/ebooks/175"
         },
@@ -603,7 +612,7 @@ window.MUSICAL_SONGS["the-point-of-no-return"] = {
     },
     {
       "year": "1986",
-      "event": "韦伯版音乐剧在伦敦首演，吊灯坠落在这一场戏的结尾。"
+      "event": "韦伯版音乐剧在伦敦首演，坠灯发生在第一幕末尾，第二幕此处是揭面。"
     }
   ]
 };

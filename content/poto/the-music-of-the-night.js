@@ -333,7 +333,7 @@ window.MUSICAL_SONGS["the-music-of-the-night"] = {
       "title": "湖上的巢穴",
       "titleEn": "The Lair on the Lake",
       "kind": "story",
-      "bodyEn": "The boat slides out of the tunnel and stops at a stone step. The Phantom lifts Christine onto the shore without asking, and she lets him. Candles stand on every surface. A bed waits behind a curtain, an organ waits at the desk, and a figure in a white dress sits motionless in the corner: a dress, a veil, and no face she wants to look at twice.\n\nShe is shaking. He sees it and does not mock her. Instead he begins to sing, and the room changes shape. The fear that had been pressing on her chest loosens, the candles seem to lean closer, and for a few minutes she is not a prisoner but a guest.\n\nWhen the song ends he is kneeling. She has stopped trembling. What she does next is reach for his face.",
+      "bodyEn": "The boat slides out of the tunnel and stops at a stone step. The Phantom lifts Christine onto the shore without asking, and she lets him. Candles stand on every surface. A bed waits behind a curtain, an organ waits at the desk, and a figure in a white dress sits motionless in the corner: a dress, a veil, and no face she wants to look at twice.\n\nShe is shaking. He sees it and does not mock her. Instead he begins to sing, and the room changes shape. The fear that had been pressing on her chest loosens, the candles seem to lean closer, and for a few minutes she is not a prisoner but a guest.\n\nChristine has stopped trembling. He carries her to the bed, where she falls asleep. Imagine him kneeling beside her, still singing. The question of the mask will have to wait until she wakes.",
       "glossary": [
         {
           "w": "organ",
@@ -365,18 +365,22 @@ window.MUSICAL_SONGS["the-music-of-the-night"] = {
           "explain": "文中写 He sees it and does not mock her. Instead he begins to sing，他用歌声而不是嘲笑来回应她的恐惧。"
         },
         {
-          "q": "What does Christine do at the very end of the passage?",
+          "q": "What happens to Christine before the next scene?",
           "options": [
-            "She asks to go home",
-            "She reaches for his face",
-            "She falls asleep on the bed",
-            "She runs back to the boat"
+            "She calls Raoul.",
+            "She falls asleep on the bed.",
+            "She takes off his mask.",
+            "She runs back to the boat."
           ],
           "answer": 1,
-          "explain": "最后一句 reach for his face 正是摘下口罩的动作，也是下一首《I Remember / Stranger Than You Dreamt It》的引信。"
+          "explain": "她先睡去，下一场才面对面具下的人。"
         }
       ],
       "sources": [
+        {
+          "title": "澳大利亚歌剧院 · 舞台版剧情导读（各版调度有别）",
+          "url": "https://www.artscentremelbourne.com.au/-/media/acm/files/events/2022/musicals/the-phantom-of-the-opera/opera-australia-phantom-made-easy-final.ashx"
+        },
         {
           "title": "加斯东·勒鲁原著小说 · Project Gutenberg",
           "url": "https://www.gutenberg.org/ebooks/175"
@@ -385,14 +389,15 @@ window.MUSICAL_SONGS["the-music-of-the-night"] = {
           "title": "加尼叶歌剧院官方导览 · Opéra national de Paris",
           "url": "https://www.operadeparis.fr/en/visits/palais-garnier"
         }
-      ]
+      ],
+      "quizVersion": 2
     },
     {
       "id": "the-last-two-lines",
       "title": "最后两行歌词",
       "titleEn": "The Last Two Lines",
       "kind": "story",
-      "bodyEn": "For five minutes the song tells Christine what the night will give her: warmth, music, a world where nobody laughs at her. Every line is an instruction. Close your eyes, turn your face, let your mind start a journey. The Phantom never asks a question, because a question would admit that she has a choice.\n\nThen the grammar changes. In the last two lines he stops commanding and starts asking. He tells her that only she can make his music fly, then admits that he needs her help. The mask of the teacher slips, and what is left is a man who has built an entire underground world and still needs one girl to make it mean anything.\n\nChristine does not answer. She is asleep, or pretending to be. The audience hears the request, and that is enough.",
+      "bodyEn": "The Phantom sings to Christine about what the night can offer her. In the darkness, he says, she can let her imagination take over. One instruction follows another. Close your eyes, turn your face, let your mind start a journey. The Phantom never asks a question, because a question would admit that she has a choice.\n\nThen the tone changes. In the last two lines he stops commanding and starts asking. The verb help still begins an imperative sentence. Yet an imperative can express a request as well as an order. He tells her that only she can make his music fly, then admits that he needs her help. The mask of the teacher slips, and what is left is a man who has built an entire underground world and still needs one girl to make it mean anything.\n\nChristine does not answer. She is asleep, or pretending to be. The audience hears the request, and that is enough.",
       "glossary": [
         {
           "w": "instruction",
@@ -436,7 +441,7 @@ window.MUSICAL_SONGS["the-music-of-the-night"] = {
             "Christine finally answers him"
           ],
           "answer": 2,
-          "explain": "最后两行从祈使句转成 help me 这样的请求，语法一变，人物关系也跟着露了出来。"
+          "explain": "help me 仍然是祈使句。变化发生在语气上，他开口求助，承认自己也需要她。"
         }
       ],
       "sources": [

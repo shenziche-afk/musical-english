@@ -414,6 +414,10 @@ window.MUSICAL_SONGS["why-have-you-brought-me-here"] = {
       ],
       "sources": [
         {
+          "title": "勒鲁 · 歌剧魅影原著英译本",
+          "url": "https://www.gutenberg.org/cache/epub/175/pg175-images.html"
+        },
+        {
           "title": "勒鲁原著英译本 · 第十二章 Apollo’s Lyre",
           "url": "https://www.gutenberg.org/files/175/175-h/175-h.htm#:~:text=Christine%20stopped%20and%20laid%20her%20head"
         }
@@ -426,7 +430,7 @@ window.MUSICAL_SONGS["why-have-you-brought-me-here"] = {
       "title": "克里斯汀所见",
       "titleEn": "What Christine Saw",
       "kind": "story",
-      "bodyEn": "Christine does not describe a monster. She describes a journey. A mirror opened, and behind it a corridor; a boat moving across black water; candles rising out of the lake as if the lake were a stage. She remembers a voice that taught her to sing, patient and exact, and she remembers taking that voice by surprise. She pulled the mask away. What she saw afterwards is the part she cannot say plainly: skin, bone, a face that the dark had been hiding. She says it was hardly a face at all. Then, in the same breath, she says the voice filled her spirit with a strange, sweet sound. Both things are true at once, and that is precisely what Raoul cannot accept.",
+      "bodyEn": "Think back to Christine’s journey. A mirror opened, and behind it a corridor; a boat moving across black water; candles rising out of the lake as if the lake were a stage. She remembers a voice that taught her to sing, patient and exact, and she remembers taking that voice by surprise. She pulled the mask away. What she saw afterwards is the part she cannot say plainly: skin, bone, a face that the dark had been hiding. She says it was hardly a face at all. Then, in the same breath, she says the voice filled her spirit with a strange, sweet sound. Both things are true at once, and that is precisely what Raoul cannot accept.",
       "glossary": [
         {
           "w": "mirror",
@@ -471,6 +475,10 @@ window.MUSICAL_SONGS["why-have-you-brought-me-here"] = {
       ],
       "sources": [
         {
+          "title": "澳大利亚歌剧院 · 舞台版剧情导读（各版调度有别）",
+          "url": "https://www.artscentremelbourne.com.au/-/media/acm/files/events/2022/musicals/the-phantom-of-the-opera/opera-australia-phantom-made-easy-final.ashx"
+        },
+        {
           "title": "Gaston Leroux, The Phantom of the Opera (Project Gutenberg)",
           "url": "https://www.gutenberg.org/ebooks/175"
         },
@@ -485,7 +493,7 @@ window.MUSICAL_SONGS["why-have-you-brought-me-here"] = {
       "title": "两种证明",
       "titleEn": "Two Kinds of Proof",
       "kind": "story",
-      "bodyEn": "Raoul is not a coward. He is a man with a simple theory, and the theory is that the world behaves. Ghosts belong to nursemaids; a theatre belongs to managers, contracts and gas lamps. Christine has come back from somewhere his theory does not cover, and every sentence she speaks costs him something. So he offers her the kindest word he has: a dream. She refuses it. The music they make together is not an argument at all; it is two melodies built from the same phrase, one rising while the other holds. Listen to how the orchestra keeps one harmony under both of them. The form says what the words cannot: one event, two sides, and neither side will move.",
+      "bodyEn": "Raoul is not a coward. He is a man with a simple theory, and the theory is that the world behaves. Ghosts belong to nursemaids; a theatre belongs to managers, contracts and gas lamps. Christine has come back from somewhere his theory does not cover, and every sentence she speaks costs him something. So he offers her the kindest word he has: a dream. She refuses it. Try listening for one phrase at a time. Raoul wants to explain away her fear. Christine keeps returning to what she saw. They want to be in harmony, but neither can accept the other’s account. The form says what the words cannot: one event, two sides, and neither side will move.",
       "glossary": [
         {
           "w": "theory",
@@ -517,15 +525,15 @@ window.MUSICAL_SONGS["why-have-you-brought-me-here"] = {
           "explain": "他给出的是最善意的解释——「那只是个梦」，但也等于否认了她的证词。"
         },
         {
-          "q": "What does the duet form suggest?",
+          "q": "Why do the two voices seem to disagree?",
           "options": [
             "One of them is lying",
-            "They share one event but see it differently",
+            "They interpret her experience differently.",
             "They are singing about different people",
             "The orchestra is out of tune"
           ],
           "answer": 1,
-          "explain": "两条旋律出自同一个乐句，却一条上行、一条停留——形式本身就在说：同一件事，两个立场，谁都不肯让。"
+          "explain": "拉乌尔用梦解释她的经历，克里斯汀仍相信亲眼所见。"
         }
       ],
       "sources": [
@@ -537,7 +545,8 @@ window.MUSICAL_SONGS["why-have-you-brought-me-here"] = {
           "title": "Gaston Leroux, The Phantom of the Opera (Project Gutenberg)",
           "url": "https://www.gutenberg.org/ebooks/175"
         }
-      ]
+      ],
+      "quizVersion": 2
     }
   ],
   "timeline": [

@@ -1211,7 +1211,7 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
           "text": "Miss Daae will be playing the pageboy!",
           "zh": "戴耶小姐会饰演哑仆一角",
           "speaker": "FIRMIN",
-          "note": "反手分配角色：克里斯汀演 pageboy——正是幽灵要求她演的那个哑角。"
+          "note": "经理们把角色对调了。魅影原本要求克里斯汀唱伯爵夫人，卡洛塔演没有唱词的侍童。"
         },
         {
           "id": "l143",
@@ -2102,6 +2102,10 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
       ],
       "sources": [
         {
+          "title": "勒鲁 · 歌剧魅影原著英译本",
+          "url": "https://www.gutenberg.org/cache/epub/175/pg175-images.html"
+        },
+        {
           "title": "勒鲁原著英译本 · 第三至四章 Box Five",
           "url": "https://www.gutenberg.org/files/175/175-h/175-h.htm#:~:text=Box%20Five%20on%20the%20grand%20tier%20shall"
         }
@@ -2114,7 +2118,7 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
       "title": "被称为首席女伶的女人",
       "titleEn": "The Woman They Called Prima Donna",
       "kind": "story",
-      "bodyEn": "In the nineteenth century, in an Italian opera house, the prima donna was not simply the best singer in the building. She was the first lady of the company, and the whole evening was arranged around her: her entrance, her aria, her curtain call. If she was unhappy, the performance stopped, and the managers learned to beg. Carlotta in the musical comes straight out of that tradition. When she reads the note that hands the silent pageboy to Christine, she does not argue with reasons. She argues in Italian, quotes an old lament, and threatens to walk out. The managers answer with a song that lists her glory: her public, her queues, her name in lights. She gives in, but only after making them say it twice. Her vanity, the show suggests, is also her craft.",
+      "bodyEn": "In the nineteenth century, in an Italian opera house, the prima donna was not simply the best singer in the building. She was the first lady of the company, and the whole evening was arranged around her: her entrance, her aria, her curtain call. If she was unhappy, the performance stopped, and the managers learned to beg. Carlotta in the musical comes straight out of that tradition. The Phantom wants Carlotta to play a silent pageboy while Christine sings the leading role. For a singer used to taking the final bow, that is a public insult. Her protest sounds like a lament. The managers decide to reverse the casting and keep Carlotta as the star. The managers answer with a song that lists her glory: her public, her queues, her name in lights. They need her as much as she needs an audience. Her vanity, the show suggests, is also her craft.",
       "glossary": [
         {
           "w": "prima donna",
@@ -2146,18 +2150,22 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
           "explain": "意大利语 prima＝第一，donna＝女士；头衔本来就是「第一女士」。"
         },
         {
-          "q": "How does Carlotta answer the casting note?",
+          "q": "Why does the proposed role upset Carlotta?",
           "options": [
-            "She accepts it quietly",
-            "She argues in Italian and threatens to leave",
-            "She asks Raoul to sing",
-            "She takes the pageboy role"
+            "She cannot read Italian.",
+            "She would have no lines to sing.",
+            "She must play two roles.",
+            "She wants to dance instead."
           ],
           "answer": 1,
-          "explain": "她不讲道理，直接改用意大利语发作，扬言罢演，逼经理们来哄。"
+          "explain": "魅影要求首席女高音改演没有唱词的侍童。"
         }
       ],
       "sources": [
+        {
+          "title": "澳大利亚歌剧院 · 舞台版剧情导读（各版调度有别）",
+          "url": "https://www.artscentremelbourne.com.au/-/media/acm/files/events/2022/musicals/the-phantom-of-the-opera/opera-australia-phantom-made-easy-final.ashx"
+        },
         {
           "title": "Andrew Lloyd Webber · official site",
           "url": "https://www.andrewlloydwebber.com/show/the-phantom-of-the-opera"
@@ -2166,14 +2174,15 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
           "title": "The Phantom of the Opera · official site",
           "url": "https://www.phantomoftheopera.com/"
         }
-      ]
+      ],
+      "quizVersion": 2
     },
     {
       "id": "a-theatre-with-a-lake",
       "title": "地下有湖的剧院",
       "titleEn": "A Theatre With a Lake Underneath",
       "kind": "story",
-      "bodyEn": "The Palais Garnier opened in 1875, and from the first night it was a building with secrets. Under the stage there was a water tank, a reservoir for the fire brigade and a way of holding back the water that pressed in from the ground; the workmen called it the lake. Above the auditorium hung a chandelier of bronze and crystal. Box Five, near the front, was the box that singers refused to book, because of a story that a voice spoke there during the interval. In 1896 a counterweight from the chandelier came loose and fell into the audience, and one person died. Gaston Leroux, a reporter, collected these pieces: the water, the box, the falling weight, the rumour of a man who lived below. His novel of 1910 put them under one roof, and the musical kept the building and the whisper.",
+      "bodyEn": "The Palais Garnier opened in 1875, and from the first night it was a building with secrets. Under the stage there was a water tank, a reservoir for the fire brigade and a way of holding back the water that pressed in from the ground; the workmen called it the lake. Above the auditorium hung a chandelier of bronze and crystal. In the novel, a rumour gives Box Five a special occupant. A ghost expects to have that box at every performance. In 1896 a counterweight from the chandelier came loose and fell into the audience, and one person died. Gaston Leroux, a reporter, collected these pieces: the water, the box, the falling weight, the rumour of a man who lived below. His novel of 1910 put them under one roof, and the musical kept the building and the whisper.",
       "glossary": [
         {
           "w": "tank",
@@ -2217,6 +2226,14 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         }
       ],
       "sources": [
+        {
+          "title": "加尼叶歌剧院 · 建筑与传说",
+          "url": "https://www.palaisgarnier.paris/en/history"
+        },
+        {
+          "title": "巴黎国家歌剧院 · 建筑年表",
+          "url": "https://www.operadeparis.fr/apropos/theatres-et-ateliers/palais-garnier"
+        },
         {
           "title": "Palais Garnier · Opera national de Paris",
           "url": "https://www.operadeparis.fr/en/visits/palais-garnier"

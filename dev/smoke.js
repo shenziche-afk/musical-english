@@ -165,6 +165,7 @@ const showMeta = JSON.parse(
   fs.readFileSync(path.join(ROOT, "content", "hamilton", "show.json"), "utf8")
 );
 showMeta.files.forEach((f) => load(f));
+load("js/journey.js");
 load("js/app.js");
 
 const song = global.window.MUSICAL_SONGS["alexander-hamilton"];
@@ -339,6 +340,7 @@ check(
 check("曲库行打开精读", el("view-library").innerHTML.includes('data-action="open-song"'));
 
 /* 歌词对照 */
+act("audio-toggle");
 tabClick("lyrics");
 check("歌词视图", el("view-lyrics").innerHTML.includes("歌词 · 第 1 首"));
 check("歌词 80 行", (el("view-lyrics").innerHTML.match(/class="lyric-line"/g) || []).length === 80);
@@ -349,8 +351,12 @@ check("歌词演唱者", el("view-lyrics").innerHTML.includes("Leslie Odom"));
 docListeners.change.forEach((f) => f({ target: { id: "lyricsSong", value: "5" } }));
 check("切到第 5 首", el("view-lyrics").innerHTML.includes("歌词 · 第 5 首"));
 check("第 5 首标题", el("view-lyrics").innerHTML.includes("The Schuyler Sisters"));
+check("暂停时播放器跟随歌词选曲", el("dock").innerHTML.includes("The Schuyler Sisters"));
+act("audio-toggle");
 
 docListeners.change.forEach((f) => f({ target: { id: "lyricsSong", value: "2" } }));
+check("播放中切换歌词保留原曲并显示提示", el("dock").innerHTML.includes("The Schuyler Sisters") && el("dock").innerHTML.includes("其他曲目"));
+act("audio-toggle");
 check("行首演唱者标签", el("view-lyrics").innerHTML.includes('class="speaker"'));
 check("标签独立显示", el("view-lyrics").innerHTML.includes(">BURR<"));
 
@@ -533,7 +539,7 @@ const setMode = value => docListeners.change.forEach(f => f({
   target: { value, classList: { contains: name => name === "translation-mode" } }
 }));
 check("同一首再次打开也有最近记录", !!JSON.parse(store["musical-en.v1"]).recent[song.id]);
-check("已学行显示继续学习", home().includes("继续学习"));
+check("已学行显示继续精读", home().includes("继续精读"));
 change("homeSongSelect", "3");
 tabClick("home");
 check("续学按最近时间选择第三首", el("view-home").innerHTML.includes('data-action="open-song" data-n="3"'));

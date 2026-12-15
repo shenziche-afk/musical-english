@@ -154,16 +154,16 @@ window.MUSICAL_SONGS["i-remember-stranger-than-you-dreamt-it"] = {
         },
         {
           "id": "l14",
-          "text": "You little vipler",
+          "text": "You little viper",
           "zh": "你这个蛇蝎心肠的女人",
-          "note": "这行原文的 vipler 是拼写错误，指的是 viper，毒蛇。说人是 viper，等于骂他阴毒、会咬人。",
+          "note": "viper 本义是毒蛇。说人是 viper，等于骂他阴毒、会咬人。",
           "words": [
             {
               "w": "viper",
               "ipa": "/ˈvaɪpə(r)/",
               "pos": "n.",
               "zh": "毒蛇；阴险的人",
-              "d": "原文拼成了 vipler，是转写错误。viper 在英语里长期用来骂人阴毒，尤其指「养不熟的人」。"
+              "d": "viper 在英语里长期用来骂人阴毒，尤其指「养不熟的人」。"
             }
           ]
         },
@@ -237,9 +237,9 @@ window.MUSICAL_SONGS["i-remember-stranger-than-you-dreamt-it"] = {
         },
         {
           "id": "l20",
-          "text": "this loathesome gargoyle who burns in hell",
+          "text": "this loathsome gargoyle who burns in hell",
           "zh": "我这个来自地狱的令人厌恶的怪兽",
-          "note": "loathesome 是 loathsome（可憎的）的拼写变体。gargoyle 是教堂檐口的滴水兽，蹲在高处看人。"
+          "note": "loathsome 表示「令人厌恶的」。gargoyle 是教堂檐口的滴水兽，蹲在高处看人。"
         },
         {
           "id": "l21",
@@ -377,7 +377,7 @@ window.MUSICAL_SONGS["i-remember-stranger-than-you-dreamt-it"] = {
       "title": "揭下面具",
       "titleEn": "The Unmasking",
       "kind": "story",
-      "bodyEn": "Christine wakes on the bed in the lair. The candles have burned low. The Phantom sits at the organ with his back to her, writing, humming, entirely absorbed. She gets up without a sound. Her hand is already moving before she decides to move it.\n\nThe mask comes away easily. What is underneath is not a monster from a story. It is a face, damaged and furious and naked. He wheels round, covers himself, and drives her back across the room with words: Pandora, demon, Delilah, viper. Every name he chooses belongs to a myth about a woman who could not leave a thing alone.\n\nThen the anger runs out. He describes himself instead: a gargoyle, a carcass, a man who dreams of beauty in secret. And because he still needs her, he promises that fear can turn into love.",
+      "bodyEn": "Christine wakes on the bed in the lair. The candles have burned low. The Phantom sits at the organ with his back to her, writing, humming, entirely absorbed. She gets up without a sound. Her hand is already moving before she decides to move it.\n\nThe mask comes away easily. What is underneath is not a monster from a story. It is a face, damaged and furious and naked. He wheels round, covers himself, and drives her back across the room with words: Pandora, demon, Delilah, viper. Pandora comes from a Greek myth. Delilah comes from the Bible. One opened a jar, the other pressed a man to reveal a secret. He thinks Christine has crossed a similar boundary.\n\nThen the anger runs out. He describes himself instead: a gargoyle, a carcass, a man who dreams of beauty in secret. And because he still needs her, he promises that fear can turn into love.",
       "glossary": [
         {
           "w": "organ",
@@ -413,18 +413,26 @@ window.MUSICAL_SONGS["i-remember-stranger-than-you-dreamt-it"] = {
           "explain": "文中写他转身、遮住自己，然后用 Pandora、Delilah 这些名字把她逼退，先愤怒再自辩。"
         },
         {
-          "q": "Why does the passage mention Pandora and Delilah?",
+          "q": "Why does the Phantom invoke Pandora and Delilah?",
           "options": [
             "They are singers Christine admires",
             "They are the Phantom's sisters",
-            "They are myths about women who could not leave things alone",
+            "He thinks Christine has crossed a boundary.",
             "They are characters in the opera the company performs"
           ],
           "answer": 2,
-          "explain": "每个名字都指向一个「忍不住去看、去问」的女人，这正是他给克里斯汀定的罪。"
+          "explain": "潘多拉打开罐子，黛利拉追问秘密。魅影把自己的秘密被揭开同这两个故事连在一起。"
         }
       ],
       "sources": [
+        {
+          "title": "赫西俄德《工作与时日》94–99 行",
+          "url": "https://chs.harvard.edu/primary-source/hesiod-works-and-days-sb/"
+        },
+        {
+          "title": "《士师记》16 章 16–19 节",
+          "url": "https://bible.usccb.org/bible/judges/16"
+        },
         {
           "title": "加斯东·勒鲁原著小说 · Project Gutenberg",
           "url": "https://www.gutenberg.org/ebooks/175"
@@ -433,14 +441,15 @@ window.MUSICAL_SONGS["i-remember-stranger-than-you-dreamt-it"] = {
           "title": "音乐剧官网 phantomoftheopera.com",
           "url": "https://www.phantomoftheopera.com/"
         }
-      ]
+      ],
+      "quizVersion": 2
     },
     {
       "id": "two-names",
       "title": "两个名字",
       "titleEn": "Two Names",
       "kind": "story",
-      "bodyEn": "When the Phantom is angry, he does not call Christine stupid. He calls her Pandora and Delilah, and expects her to know what those names cost.\n\nPandora was given a jar and told never to open it. She opened it, and every sickness and sorrow in the world came out. Delilah was loved by Samson, the strongest man alive, and she asked him the secret of his strength until he told her. Then she cut his hair while he slept and handed him to his enemies.\n\nBoth women are remembered for one act of curiosity or betrayal. In the lair the accusation is unfair and also accurate, because Christine did look. The Phantom reaches for the largest stories he can find, since his own face is too small a subject to bear.",
+      "bodyEn": "When the Phantom is angry, he does not call Christine stupid. He calls her Pandora and Delilah, and expects her to know what those names cost.\n\nIn Hesiod’s poem Pandora lifted the lid of a jar. Troubles spread among human beings, but Hope remained inside. Delilah was loved by Samson, the strongest man alive, and she asked him the secret of his strength until he told her. While he slept on her lap, she called a man to shave off his hair. His enemies seized him.\n\nBoth women are remembered for one act of curiosity or betrayal. In the lair the accusation is unfair and also accurate, because Christine did look. The Phantom reaches for the largest stories he can find, since his own face is too small a subject to bear.",
       "glossary": [
         {
           "w": "jar",
@@ -461,15 +470,15 @@ window.MUSICAL_SONGS["i-remember-stranger-than-you-dreamt-it"] = {
       ],
       "quiz": [
         {
-          "q": "According to the passage, what did Pandora do?",
+          "q": "What did Pandora do in Hesiod’s poem?",
           "options": [
-            "She opened a jar she was told to leave closed",
+            "She opened a jar and troubles escaped.",
             "She cut a man's hair while he slept",
             "She betrayed a theatre manager",
             "She refused to sing"
           ],
           "answer": 0,
-          "explain": "潘多拉得到一只罐子，被叮嘱别打开，她还是打开了，灾祸因此散到人间。"
+          "explain": "赫西俄德写潘多拉揭开罐盖，灾厄四散，希望留在罐中。"
         },
         {
           "q": "How does the passage describe the accusation?",
@@ -485,6 +494,14 @@ window.MUSICAL_SONGS["i-remember-stranger-than-you-dreamt-it"] = {
       ],
       "sources": [
         {
+          "title": "《士师记》16 章 16–19 节",
+          "url": "https://bible.usccb.org/bible/judges/16"
+        },
+        {
+          "title": "赫西俄德《工作与时日》94–99 行",
+          "url": "https://chs.harvard.edu/primary-source/hesiod-works-and-days-sb/"
+        },
+        {
           "title": "安德鲁·劳埃德·韦伯官网 · 剧目页",
           "url": "https://www.andrewlloydwebber.com/show/the-phantom-of-the-opera"
         },
@@ -492,7 +509,8 @@ window.MUSICAL_SONGS["i-remember-stranger-than-you-dreamt-it"] = {
           "title": "加尼叶歌剧院官方导览 · Opéra national de Paris",
           "url": "https://www.operadeparis.fr/en/visits/palais-garnier"
         }
-      ]
+      ],
+      "quizVersion": 2
     }
   ],
   "timeline": [

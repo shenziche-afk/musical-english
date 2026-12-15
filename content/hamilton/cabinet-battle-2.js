@@ -699,7 +699,7 @@ window.MUSICAL_SONGS["cabinet-battle-2"] = {
       "title": "濒临战争的法国",
       "titleEn": "France on the Verge of War",
       "kind": "story",
-      "bodyEn": "In February 1793, revolutionary France declared war on Britain and the Dutch Republic. The news reached Philadelphia in April and put George Washington's cabinet in an impossible position. In 1778 the United States had signed a treaty of alliance with King Louis XVI; it promised American help if Britain attacked France. But Louis had been executed in January, and France was now a republic at war with almost every monarchy in Europe. Jefferson argued that a treaty is a treaty and that gratitude to France should guide the decision. Hamilton replied that the treaty had died with the king and that the young nation could not afford a European war. On April 22, 1793, Washington issued a proclamation of neutrality, warning Americans to stay out of the fighting. It was the first great foreign-policy decision of the new republic, and it deepened the split inside the cabinet.",
+      "bodyEn": "In February 1793, revolutionary France declared war on Britain and the Dutch Republic. The news reached Philadelphia in April and put George Washington's cabinet in an impossible position. In 1778 the United States had signed a treaty of alliance with King Louis XVI; Article 11 included an American guarantee of French possessions in the Americas. Did that obligation require intervention in this war? But Louis had been executed in January, and France was now a republic at war with almost every monarchy in Europe. In the musical, Jefferson argues that a treaty is a treaty and that gratitude to France should guide the decision. Hamilton replies that the treaty had died with the king and that the young nation could not afford a European war. On April 22, 1793, Washington issued a proclamation of neutrality, warning Americans to stay out of the fighting. It was the first great foreign-policy decision of the new republic, and it deepened the split inside the cabinet.",
       "glossary": [
         {
           "w": "alliance",
@@ -724,18 +724,18 @@ window.MUSICAL_SONGS["cabinet-battle-2"] = {
       ],
       "quiz": [
         {
-          "q": "What did the 1778 treaty with France promise?",
+          "q": "What did the United States guarantee under Article 11?",
           "options": [
-            "French land in North America",
+            "French voting rights in Congress",
             "An annual payment from America to France",
             "A permanent military alliance against Spain",
-            "American help if Britain attacked France"
+            "French possessions in the Americas"
           ],
           "answer": 3,
-          "explain": "文中说 treaty of alliance 承诺：如果英国攻击法国，美国要提供帮助。"
+          "explain": "条约第十一条的担保涉及法国在美洲的领地。"
         },
         {
-          "q": "Why did Hamilton argue the treaty no longer bound the United States?",
+          "q": "In the musical, why does Hamilton question the treaty?",
           "options": [
             "Because Washington had signed a new treaty with Britain",
             "Because France had declared war on America",
@@ -743,7 +743,7 @@ window.MUSICAL_SONGS["cabinet-battle-2"] = {
             "Because Congress had never approved it"
           ],
           "answer": 2,
-          "explain": "汉密尔顿认为条约是与路易十六签的，国王已死、法国已变成共和国，条约随之失效。"
+          "explain": "剧中汉密尔顿强调国王已被处死。这是舞台辩词，不是条约中写明的失效条件。"
         }
       ],
       "sources": [
@@ -759,14 +759,15 @@ window.MUSICAL_SONGS["cabinet-battle-2"] = {
           "title": "Mount Vernon · Neutrality Proclamation",
           "url": "https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/neutrality-proclamation/"
         }
-      ]
+      ],
+      "quizVersion": 2
     },
     {
       "id": "citizen-genet",
       "title": "公民热内",
       "titleEn": "Citizen Genêt",
       "kind": "story",
-      "bodyEn": "In April 1793, while Washington was drafting his neutrality proclamation, a French diplomat named Edmond-Charles Genêt arrived in Charleston, South Carolina. He was young, charming and determined to turn American sympathy for France into soldiers and ships. Genêt commissioned American privateers to attack British vessels and openly appealed to the American people over the president's head. Washington's cabinet, including Jefferson, agreed that this was unacceptable and demanded that France recall him. Hamilton defended the government's position in newspaper essays signed \"Pacificus\", while Madison answered as \"Helvidius\". Genêt's mission collapsed; with the Terror raging in France, he did not dare go home and instead settled in New York. The affair convinced Washington that neutrality would be attacked from both sides, and it hardened Jefferson's distrust of Hamilton.",
+      "bodyEn": "In April 1793, while Washington was drafting his neutrality proclamation, a French diplomat named Edmond-Charles Genêt arrived in Charleston, South Carolina. He was young, charming and determined to turn American sympathy for France into soldiers and ships. Genêt commissioned American privateers to attack British vessels and threatened to appeal to the American people over the president's head. Washington's cabinet, including Jefferson, agreed that this was unacceptable and demanded that France recall him. Hamilton defended the government's position in newspaper essays signed \"Pacificus\", while Madison answered as \"Helvidius\". Genêt's mission collapsed; with the Terror raging in France, he did not dare go home and instead settled in New York. The affair convinced Washington that neutrality would be attacked from both sides, and it hardened Jefferson's distrust of Hamilton.",
       "glossary": [
         {
           "w": "diplomat",
@@ -790,12 +791,12 @@ window.MUSICAL_SONGS["cabinet-battle-2"] = {
           "q": "What did Genêt do that angered Washington?",
           "options": [
             "He tried to buy American farmland",
-            "He armed American privateers and appealed directly to the public",
+            "He commissioned privateers and threatened to appeal to the public.",
             "He sold French weapons to Britain",
             "He refused to meet the president"
           ],
           "answer": 1,
-          "explain": "Genêt 在美国招募私掠船攻击英国船只，还绕过总统直接煽动民意。"
+          "explain": "Genêt 威胁要绕开政府诉诸公众。"
         },
         {
           "q": "Which pen name did Hamilton use in the newspaper fight over neutrality?",
@@ -818,14 +819,15 @@ window.MUSICAL_SONGS["cabinet-battle-2"] = {
           "title": "Founders Online · Cabinet Meeting, Opinion on a Proclamation of Neutrality, 19 April 1793",
           "url": "https://founders.archives.gov/documents/Hamilton/01-14-02-0226"
         }
-      ]
+      ],
+      "quizVersion": 2
     },
     {
       "id": "two-visions",
       "title": "两种美国愿景",
       "titleEn": "Two Visions of America",
       "kind": "story",
-      "bodyEn": "Behind the debate over France lay a deeper quarrel about what kind of nation the United States should become. Hamilton, the secretary of the treasury, wanted a strong federal government, a national bank, protective tariffs and close commercial ties with Britain. Jefferson, the secretary of state, imagined a republic of independent farmers, friendly to revolutionary France and suspicious of banks and cities. Washington's cabinet contained both men, and every meeting became a battle. In the musical, Miranda turns these arguments into a rap contest, but the real cabinet meetings were just as tense. Washington tried to keep the peace, usually sided with Hamilton on foreign policy, and watched his two most talented advisers become leaders of rival parties. The split that Jefferson and Hamilton opened in 1793 never closed.",
+      "bodyEn": "Behind the debate over France lay a deeper quarrel about what kind of nation the United States should become. Hamilton, the secretary of the treasury, wanted a strong federal government, a national bank, protective tariffs and close commercial ties with Britain. Jefferson, the secretary of state, imagined a republic of independent farmers, friendly to revolutionary France and suspicious of banks and cities. Washington's cabinet contained both men, and their disagreements could be fierce. In the musical, Miranda turns these arguments into a rap contest, but the real cabinet meetings were just as tense. Washington tried to keep the peace, usually sided with Hamilton on foreign policy, and watched his two most talented advisers become leaders of rival parties. The war in Europe sharpened a split already visible in domestic politics.",
       "glossary": [
         {
           "w": "treasury",

@@ -22,7 +22,7 @@ window.MUSICAL_SONGS["angel-of-music"] = {
         {
           "id": "l1",
           "text": "Meg:Where in the world have you been hiding?",
-          "zh": "你还隐藏着什么",
+          "zh": "你到底躲到哪儿去了？",
           "note": "Meg 一开口就是 Where in the world...：in the world 放在疑问词后加强语气，等于「你到底躲哪儿去了」。她刚看完克里斯汀替补登台，这句追问把「新老师」的悬念摆上台面。",
           "grammar": [
             {
@@ -38,13 +38,13 @@ window.MUSICAL_SONGS["angel-of-music"] = {
         {
           "id": "l2",
           "text": "Really you were perfect.",
-          "zh": "真的  你这么完美",
+          "zh": "说真的，你刚才唱得太棒了！",
           "note": "Really you were perfect：really 在这里是独立的感叹，「说真的、真的是」，不是修饰 perfect 的副词。Meg 的夸赞毫不掩饰，把克里斯汀推到聚光灯下。"
         },
         {
           "id": "l3",
           "text": "I only wish I knew your secret,",
-          "zh": "我只希望我知道你的秘密",
+          "zh": "要是我也知道你的秘诀就好了。",
           "note": "I only wish I knew your secret：wish 后接过去式 knew，是虚拟语气，表示「但愿我知道」（其实并不知道）。她问的是秘密，也是全剧的谜面。",
           "grammar": [
             {
@@ -60,7 +60,7 @@ window.MUSICAL_SONGS["angel-of-music"] = {
         {
           "id": "l4",
           "text": "Who is this new tutor?",
-          "zh": "启蒙老师是谁",
+          "zh": "这位新老师是谁？",
           "note": "Who is this new tutor?：tutor 指一对一授课的私人教师，比 teacher 更强调「带教」关系。Meg 以为只是请了位声乐老师，观众却知道答案没这么简单。",
           "words": [
             {
@@ -83,13 +83,13 @@ window.MUSICAL_SONGS["angel-of-music"] = {
         {
           "id": "l5",
           "text": "Christine:Father once spoke of an angel,",
-          "zh": "父亲曾经说过一个天使",
+          "zh": "父亲从前提起过一位天使。",
           "note": "Father once spoke of an angel：once 作副词是「从前、曾经」，speak of 相当于 talk about，比 mention 更书面。话头从后台八卦转向父亲的许诺。"
         },
         {
           "id": "l6",
           "text": "I used to dream he'd appear,",
-          "zh": "我做梦跟他接触",
+          "zh": "我以前常梦见他会出现。",
           "note": "I used to dream he'd appear：used to + 动词原形表示「过去常常」，he'd 是 he would 的缩写。这句说的是反复出现的童年梦境，不是一次性的幻想。",
           "grammar": [
             {
@@ -117,7 +117,7 @@ window.MUSICAL_SONGS["angel-of-music"] = {
         {
           "id": "l9",
           "text": "Here in this room he calls me softly,",
-          "zh": "在这房间里面  轻轻的呼唤我",
+          "zh": "就在这房间里，他轻声呼唤我。",
           "note": "Here in this room he calls me softly：地点状语 Here in this room 提到句首，把整座剧院缩到一间屋子；softly 是「轻轻地、低声地」。空间一缩小，幻觉就变得贴身。",
           "words": [
             {
@@ -138,7 +138,7 @@ window.MUSICAL_SONGS["angel-of-music"] = {
         {
           "id": "l11",
           "text": "Somehow I know, he's always with me,",
-          "zh": "明知他总是跟着我",
+          "zh": "不知怎的，我知道他一直陪着我。",
           "note": "Somehow I know, he's always with me：somehow 是「不知怎的」，always with me 用一般现在时表常态。语气从被守护的甜蜜滑向被跟随的窒息。"
         },
         {
@@ -174,7 +174,7 @@ window.MUSICAL_SONGS["angel-of-music"] = {
         {
           "id": "l13",
           "text": "Meg:Christine you must have been dreaming,",
-          "zh": "克里斯汀，你一定在梦中",
+          "zh": "克里斯汀，你一定是在做梦吧。",
           "note": "Christine you must have been dreaming：must have been 是对过去的肯定推测，「你一定是在做梦吧」。Meg 用理性给这段独白踩了刹车。"
         },
         {
@@ -186,7 +186,7 @@ window.MUSICAL_SONGS["angel-of-music"] = {
         {
           "id": "l15",
           "text": "Christine you're talking in riddles,",
-          "zh": "克里斯汀，你在讲谜语",
+          "zh": "克里斯汀，你在打什么哑谜？",
           "note": "Christine you're talking in riddles：talk in riddles 是固定说法，「打哑谜、说让人听不懂的话」；riddle 一词在第 05 首的童书里还会再出现一次。",
           "phrases": [
             {
@@ -232,14 +232,14 @@ window.MUSICAL_SONGS["angel-of-music"] = {
         {
           "id": "l18",
           "text": "Guide and Guardian,",
-          "zh": "辅导我  保护我",
+          "zh": "我的引路人，我的守护者，",
           "note": "Guide and Guardian：两个首字母大写的名词并列，把天使写成「引路人兼守护者」；guide 与 guardian 押头韵，念起来像一句咒语。"
         },
         {
           "id": "l19",
-          "text": "Grant to me you glory!",
-          "zh": "给我荣耀",
-          "note": "Grant to me you glory!：grant 是「赐予」，多用于向上位者祈求，比 give 正式庄重。唱词印作 you glory，通行版本是 your glory，一字之差正好说明演唱时的连读。",
+          "text": "Grant to me your glory!",
+          "zh": "请将你的荣光赐予我！",
+          "note": "grant 表示郑重地赐予。把语序还原成 grant me your glory，就能看清 me 是接受者，your glory 是所求之物。",
           "words": [
             {
               "w": "grant",
@@ -295,7 +295,7 @@ window.MUSICAL_SONGS["angel-of-music"] = {
         {
           "id": "l24",
           "text": "Christine:He's with me even now",
-          "zh": "即使现在他和我",
+          "zh": "此刻他也陪着我。",
           "note": "Christine:He's with me even now：even now 是「即使现在、就在此刻」。她把「在场」说得比刚才更具体，也更危险。"
         },
         {
@@ -322,13 +322,13 @@ window.MUSICAL_SONGS["angel-of-music"] = {
         {
           "id": "l27",
           "text": "Meg:Your face, Christine, it's white",
-          "zh": "你的脸蛋  克莉斯汀  脸色苍白",
+          "zh": "克里斯汀，你的脸色好苍白。",
           "note": "Meg:Your face, Christine, it's white：white 指脸色「苍白」；名字 Christine 插在主语和谓语之间，是口语里常见的插入语位置，也像在把人叫回来。"
         },
         {
           "id": "l28",
           "text": "Christine:It frightens me",
-          "zh": "他让我害怕",
+          "zh": "这让我害怕。",
           "note": "Christine:It frightens me：frighten 是及物动词，「使……害怕」，所以是 it frightens me，不是 I frighten。她第一次承认自己怕。",
           "grammar": [
             {
@@ -401,6 +401,10 @@ window.MUSICAL_SONGS["angel-of-music"] = {
       ],
       "sources": [
         {
+          "title": "勒鲁 · 歌剧魅影原著英译本",
+          "url": "https://www.gutenberg.org/cache/epub/175/pg175-images.html"
+        },
+        {
           "title": "勒鲁原著英译本 · 第五章 The Enchanted Violin",
           "url": "https://www.gutenberg.org/files/175/175-h/175-h.htm#:~:text=Daddy%20was%20beginning%20to%20cough"
         }
@@ -413,7 +417,7 @@ window.MUSICAL_SONGS["angel-of-music"] = {
       "title": "镜后的声音",
       "titleEn": "The Voice Behind the Mirror",
       "kind": "story",
-      "bodyEn": "Nobody in the Palais Garnier ever sees Christine's teacher. The voice comes from behind the mirror of her dressing room, and it knows exactly how she breathes. It tells her where to place a note, how long to hold it, when to stop. Christine calls it her angel because that is the word her father used. Gaston Leroux built the trick out of ordinary stagecraft: a hidden panel, a double wall, a man who has lived in the building long enough to know every corridor. For a while the voice tells no lies. Christine really does improve, and the audience really does hear it. The lie is the identity behind the voice. When Raoul appears, the teacher turns jealous, and the same angel who praised her begins to call himself Master. The promise becomes a claim of ownership, and the mirror is where that claim finally becomes visible.",
+      "bodyEn": "Christine has never seen her teacher. The voice comes from behind the mirror of her dressing room, and it knows exactly how she breathes. It tells her where to place a note, how long to hold it, when to stop. Christine calls it her angel because that is the word her father used. Gaston Leroux built the trick out of ordinary stagecraft: a hidden panel, a double wall, a man who has lived in the building long enough to know every corridor. For a while the voice tells no lies. Christine really does improve, and the audience really does hear it. The lie is the identity behind the voice. When Raoul appears, the teacher turns jealous, and Christine addresses her unseen teacher as Master. The promise becomes a claim of ownership, and the mirror is where that claim finally becomes visible.",
       "glossary": [
         {
           "w": "mirror",
@@ -457,6 +461,10 @@ window.MUSICAL_SONGS["angel-of-music"] = {
         }
       ],
       "sources": [
+        {
+          "title": "澳大利亚歌剧院 · 舞台版剧情导读（各版调度有别）",
+          "url": "https://www.artscentremelbourne.com.au/-/media/acm/files/events/2022/musicals/the-phantom-of-the-opera/opera-australia-phantom-made-easy-final.ashx"
+        },
         {
           "title": "Gaston Leroux, The Phantom of the Opera (Project Gutenberg)",
           "url": "https://www.gutenberg.org/ebooks/175"

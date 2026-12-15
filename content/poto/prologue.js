@@ -342,7 +342,7 @@ window.MUSICAL_SONGS["prologue"] = {
       "title": "1905年拍卖会",
       "titleEn": "The 1905 Auction",
       "kind": "story",
-      "bodyEn": "What would you pay for someone else's memory?\n\nAt an auction in 1905, an old man named Raoul pays thirty francs for a music box. A small papier-mâché monkey sits on top. Raoul has heard Christine describe it so often that he recognizes every detail. For him, the little box can bring back her voice.\n\nThe next lot is much bigger. It is lot 666, the broken chandelier from the opera house. The auctioneer says it can shine again. The lights come on. Suddenly we are back in 1881. The music box took one man into the past. The chandelier takes the whole audience with him.",
+      "bodyEn": "What would you pay for someone else's memory?\n\nAt an auction in 1905, an old man named Raoul pays thirty francs for a music box. The box is made of papier-mâché. A small monkey on top plays the cymbals. Raoul has heard Christine describe it so often that he recognizes every detail. For him, the little box can bring back her voice.\n\nThe next lot is much bigger. It is lot 666, the broken chandelier from the opera house. The auctioneer says it can shine again. The lights come on. Suddenly we are back in 1881. The music box took one man into the past. The chandelier takes the whole audience with him.",
       "glossary": [
         {
           "w": "auction",
@@ -387,6 +387,10 @@ window.MUSICAL_SONGS["prologue"] = {
       ],
       "sources": [
         {
+          "title": "澳大利亚歌剧院 · 舞台版剧情导读（各版调度有别）",
+          "url": "https://www.artscentremelbourne.com.au/-/media/acm/files/events/2022/musicals/the-phantom-of-the-opera/opera-australia-phantom-made-easy-final.ashx"
+        },
+        {
           "title": "Gaston Leroux, The Phantom of the Opera (Project Gutenberg)",
           "url": "https://www.gutenberg.org/ebooks/175"
         },
@@ -399,10 +403,10 @@ window.MUSICAL_SONGS["prologue"] = {
     },
     {
       "id": "chandelier-1896",
-      "title": "真正坠落的吊灯",
-      "titleEn": "The Chandelier That Really Fell",
+      "title": "当年掉下来的是什么？",
+      "titleEn": "What Really Fell?",
       "kind": "story",
-      "bodyEn": "Look up. Imagine a whole chandelier falling towards your seat. Now imagine a single heavy piece of metal dropping from above. Which of these scenes belongs to the theatre, and which to history?\n\nIn May 1896 a counterweight fell during a performance at the Palais Garnier. One person died. The great chandelier itself stayed up. The building also had a water tank below the stage that firefighters could use. Then there was the rumour of a ghost in Box Five.\n\nGaston Leroux drew on the accident, the water and the rumour for his novel. On stage the legend grew larger. A falling counterweight became a falling chandelier.",
+      "bodyEn": "Look up. Imagine a whole chandelier falling towards your seat. Now imagine a single heavy piece of metal dropping from above. Which of these scenes belongs to the theatre, and which to history?\n\nIn May 1896 a counterweight fell during a performance at the Palais Garnier. One person died. The great chandelier itself stayed up. The building also had a water tank below the stage that firefighters could use. Then there was the rumour of a ghost in Box Five.\n\nIn the novel, Gaston Leroux brings together the accident, the water and a ghost story. The legend grows larger on the page. A falling counterweight becomes a falling chandelier long before the musical opens.",
       "glossary": [
         {
           "w": "counterweight",
@@ -446,6 +450,10 @@ window.MUSICAL_SONGS["prologue"] = {
         }
       ],
       "sources": [
+        {
+          "title": "加尼叶歌剧院 · 建筑与传说",
+          "url": "https://www.palaisgarnier.paris/en/history"
+        },
         {
           "title": "Palais Garnier · Opéra national de Paris",
           "url": "https://www.operadeparis.fr/en/visits/palais-garnier"

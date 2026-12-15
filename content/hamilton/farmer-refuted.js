@@ -535,7 +535,7 @@ window.MUSICAL_SONGS["farmer-refuted"] = {
       "title": "威彻斯特农夫",
       "titleEn": "The Westchester Farmer",
       "kind": "story",
-      "bodyEn": "In 1774, a series of anonymous letters began appearing in New York newspapers, signed “A. W. Farmer.” The author was Samuel Seabury, the Anglican rector of St. Paul’s Church in Westchester, born in Connecticut in 1729 and educated at Yale. Seabury had sworn an oath to the king, and he believed the Continental Congress had no legal authority to speak for the colonies. His essays warned that non-importation agreements would ruin farmers and merchants, and that mobs, once unleashed, would destroy property and law. The pamphlets were widely read and made him notorious. In 1775, patriot militia arrested him and briefly imprisoned him in New Haven. He never changed sides. After the war, Seabury was consecrated in Scotland as the first bishop of the American Episcopal Church.",
+      "bodyEn": "In 1774, a series of anonymous pamphlets appeared in New York. The writer called himself a Westchester farmer. The author was Samuel Seabury, the Anglican rector of St. Paul’s Church in Westchester, born in Connecticut in 1729 and educated at Yale. Seabury had sworn an oath to the king, and he believed the Continental Congress had no legal authority to speak for the colonies. His essays warned that non-importation agreements would ruin farmers and merchants, and that mobs, once unleashed, would destroy property and law. The pamphlets were widely read and made him notorious. In 1775, patriot militia arrested him and briefly imprisoned him in New Haven. He never changed sides. After the war, Seabury was consecrated in Scotland as the first bishop of the American Episcopal Church.",
       "glossary": [
         {
           "w": "rector",
@@ -594,7 +594,7 @@ window.MUSICAL_SONGS["farmer-refuted"] = {
       "title": "小册子论战",
       "titleEn": "The Pamphlet War",
       "kind": "story",
-      "bodyEn": "The Farmer’s essays did not go unanswered. In late 1774, a nineteen-year-old student at King’s College named Alexander Hamilton published an anonymous reply, “A Full Vindication of the Measures of Congress,” defending the Congress. When Seabury answered again, Hamilton followed with a second pamphlet, “The Farmer Refuted,” dated February 23, 1775. It was a young man’s answer to a much older clergyman, and it was long. Hamilton argued that government rests on the consent of the governed, that the colonies had never consented to Parliament’s taxes, and that natural rights were not a gift from kings or old charters. The exchange became one of the most famous pamphlet duels in New York on the eve of war. James Rivington printed The Farmer Refuted in New York in 1775, and it was the last entry in the exchange. In the musical, that paper war becomes a rap battle in the street.",
+      "bodyEn": "The Farmer’s essays did not go unanswered. In late 1774, a young student at King’s College named Alexander Hamilton published an anonymous reply, “A Full Vindication of the Measures of Congress,” defending the Congress. When Seabury answered again, Hamilton followed with a second pamphlet, “The Farmer Refuted,” dated February 23, 1775. It was a young man’s answer to a much older clergyman, and it was long. Hamilton argued that government rests on the consent of the governed, that the colonies had never consented to Parliament’s taxes, and that natural rights were not a gift from kings or old charters. The exchange became one of the most famous pamphlet duels in New York on the eve of war. James Rivington printed The Farmer Refuted in New York in 1775, and it was the last entry in the exchange. In the musical, that paper war becomes a rap battle in the street.",
       "glossary": [
         {
           "w": "anonymous",
@@ -716,6 +716,10 @@ window.MUSICAL_SONGS["farmer-refuted"] = {
         {
           "title": "National Archives Foundation · 250th Anniversary of the Boston Tea Party",
           "url": "https://archivesfoundation.org/documents/250th-anniversary-of-the-boston-tea-party/"
+        },
+        {
+          "title": "美国国家公园管理局 · 波士顿倾茶事件",
+          "url": "https://home.nps.gov/articles/000/boston-tea-party-in-real-time.htm"
         }
       ]
     },
@@ -724,7 +728,7 @@ window.MUSICAL_SONGS["farmer-refuted"] = {
       "title": "把小册子论战改成说唱对决",
       "titleEn": "A Pamphlet War as a Rap Battle",
       "kind": "craft",
-      "bodyEn": "Miranda stages the pamphlet war as a street fight. Seabury enters like a town crier — “Hear ye, hear ye!” — and sings his pamphlet in a stiff, old-fashioned melody. Hamilton refuses to wait his turn. He raps over the top, and the printed lyrics put Seabury’s phrases in parentheses (“Heed not the rabble…”) while Hamilton’s answers cut across them. The effect is two centuries of argument compressed into about one minute. The insults stay in period: “my dog speaks more eloquently than thee” sounds like colonial satire, while “tear this dude apart” is pure modern slang. Even Burr joins in only to mutter “Let him be” — the man who will one day duel Hamilton already prefers silence. The number ends not with a winner but with a royal messenger, because history is about to interrupt the debate.",
+      "bodyEn": "Miranda stages the pamphlet war as a street fight. Seabury enters like a town crier — “Hear ye, hear ye!” — and sings his pamphlet in a stiff, old-fashioned melody. Hamilton refuses to wait his turn. He raps over the top, and the printed lyrics put Seabury’s phrases in parentheses (“Heed not the rabble…”) while Hamilton’s answers cut across them. The effect is two centuries of argument compressed into about one minute. The insults jump between periods: “my dog speaks more eloquently than thee” sounds like colonial satire, while “tear this dude apart” is pure modern slang. Even Burr joins in only to mutter “Let him be” — the man who will one day duel Hamilton already prefers silence. The number ends not with a winner but with a royal messenger, because history is about to interrupt the debate.",
       "glossary": [
         {
           "w": "stage",

@@ -476,7 +476,7 @@ window.MUSICAL_SONGS["your-obedient-servant"] = {
         {
           "id": "l50",
           "text": "Burr, your grievance is legitimate",
-          "zh": "波尔，你有不满合情合理",
+          "zh": "伯尔，你有不满合情合理",
           "note": "legitimate 是「合理的、正当的」；汉密尔顿承认伯尔的不满成立，但——"
         },
         {
@@ -671,7 +671,7 @@ window.MUSICAL_SONGS["your-obedient-servant"] = {
       ],
       "quiz": [
         {
-          "q": "When did Burr write his first letter to Hamilton in 1804?",
+          "q": "When did Burr first write to Hamilton about Cooper’s report?",
           "options": [
             "June 18",
             "June 20",

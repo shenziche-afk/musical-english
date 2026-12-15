@@ -17,7 +17,7 @@ window.MUSICAL_SONGS["think-of-me"] = {
       "id": "s1",
       "title": "The Aria",
       "zh": "咏叹调",
-      "note": "卡洛塔的招牌曲。歌词是分手后的请求：别忘了我。唱到一半她破音，舞台陷入混乱。",
+      "note": "卡洛塔的招牌曲。歌词是分手后的请求：别忘了我。唱到一半，布景落下，排练陷入混乱。",
       "lines": [
         {
           "id": "l1",
@@ -419,7 +419,7 @@ window.MUSICAL_SONGS["think-of-me"] = {
       "id": "s6",
       "title": "Finale",
       "zh": "收束",
-      "note": "最后一遍副歌，从请求变成约定：你总会想起我。",
+      "note": "最后的请求跨了三行。听听旋律如何把一句话拉长。",
       "lines": [
         {
           "id": "l45",
@@ -449,14 +449,14 @@ window.MUSICAL_SONGS["think-of-me"] = {
           "id": "l49",
           "text": "you will think of me!",
           "zh": "想起我",
-          "note": "you will think of me!：从请求变成宣告，高音收尾。",
+          "note": "高音唱完了前面 that 引出的从句。把三行连起来，她仍在请求对方答应一件事。",
           "grammar": [
             {
-              "t": "will + 动词原形（承诺）",
-              "d": "you will think of me 在这里不是单纯将来，而是「你一定会想起我」的断言。",
+              "t": "promise + 人 + that 从句",
+              "d": "will 指向未来，that 从句说明请求对方答应什么。sometimes 表示偶尔。",
               "card": {
-                "front": "will（承诺/断言）",
-                "back": "一定会……：I will remember you."
+                "front": "Promise me that you will write.",
+                "back": "答应我，你会写信来。that 引出承诺的内容。"
               }
             }
           ]
@@ -470,7 +470,7 @@ window.MUSICAL_SONGS["think-of-me"] = {
       "title": "克里斯汀·达埃是谁",
       "titleEn": "Who Is Christine Daaé?",
       "kind": "story",
-      "bodyEn": "Christine Daaé comes from Sweden. Her mother died when she was small, and her father, a violinist, raised her on stories about the Angel of Music, a spirit who visits good children. When he died, Christine was brought to Paris by Madame Valérius, who had once employed the family. She sang at the opera house as a dancer and a student, unnoticed. In the novel she believes the Phantom is that angel, sent by her father. In the musical the same belief is what makes her follow the voice through the mirror. Her talent is real, but her confidence is not: she needs someone to tell her she can sing. That is why the Phantom's lessons work, and why Raoul's ordinary kindness is not enough at first. She is not a passive heroine; she is a singer learning what her own voice is worth.",
+      "bodyEn": "Christine Daaé comes from Sweden. Her mother died when she was small, and her father, a violinist, raised her on stories about the Angel of Music, a visitor whose music might change a life. In the novel, Professor Valérius and his wife take both father and daughter to France. Christine loses her father later. In the musical, we first meet her as a young dancer at the opera house. In the novel she believes the Phantom is that angel, sent by her father. In the musical the same belief is what makes her follow the voice through the mirror. Her talent is real, but her confidence is not: she needs someone to tell her she can sing. That is why the Phantom's lessons work, and why Raoul's ordinary kindness is not enough at first. She is not a passive heroine; she is a singer learning what her own voice is worth.",
       "glossary": [
         {
           "w": "violinist",
@@ -515,6 +515,10 @@ window.MUSICAL_SONGS["think-of-me"] = {
       ],
       "sources": [
         {
+          "title": "勒鲁 · 歌剧魅影原著英译本",
+          "url": "https://www.gutenberg.org/cache/epub/175/pg175-images.html"
+        },
+        {
           "title": "Gaston Leroux, The Phantom of the Opera (Project Gutenberg)",
           "url": "https://www.gutenberg.org/ebooks/175"
         }
@@ -525,7 +529,7 @@ window.MUSICAL_SONGS["think-of-me"] = {
       "title": "替补登台之夜",
       "titleEn": "The Night the Understudy Sang",
       "kind": "story",
-      "bodyEn": "In the story, Carlotta is the star of Hannibal and Christine is nobody. When Carlotta storms off stage, the managers need a soprano immediately. Madame Giry suggests the young dancer from Sweden. Christine sings Think of Me, and the house goes quiet. The scene is a backstage fantasy: the anonymous understudy who turns out to be better than the star. It also does something practical for the musical. The audience has just heard a deliberately old-fashioned opera; now it hears a melody that belongs to the show itself, sung by the actress playing Christine. The aria is written to show off a real soprano, with a long cadenza and a high note at the end. In one number, the story moves from the comic to the beautiful, and Christine stops being a background figure.",
+      "bodyEn": "In the story, Carlotta is the star of Hannibal and Christine is nobody. When Carlotta storms off stage, the managers need a soprano immediately. Meg and Madame Giry speak up for the young dancer from Sweden. Christine sings Think of Me, and the house goes quiet. The scene is a backstage fantasy: the anonymous understudy who turns out to be better than the star. It also does something practical for the musical. The audience has just heard a deliberately old-fashioned opera; now it hears a melody that belongs to the show itself, sung by the actress playing Christine. The aria is written to show off a real soprano, with a long cadenza and a high note at the end. In one number, the story moves from the comic to the beautiful, and Christine stops being a background figure.",
       "glossary": [
         {
           "w": "understudy",
@@ -570,6 +574,10 @@ window.MUSICAL_SONGS["think-of-me"] = {
       ],
       "sources": [
         {
+          "title": "澳大利亚歌剧院 · 舞台版剧情导读（各版调度有别）",
+          "url": "https://www.artscentremelbourne.com.au/-/media/acm/files/events/2022/musicals/the-phantom-of-the-opera/opera-australia-phantom-made-easy-final.ashx"
+        },
+        {
           "title": "The Phantom of the Opera · official site",
           "url": "https://www.phantomoftheopera.com/"
         }
@@ -580,7 +588,7 @@ window.MUSICAL_SONGS["think-of-me"] = {
       "title": "为女高音写咏叹调",
       "titleEn": "Writing a Soprano Showcase",
       "kind": "craft",
-      "bodyEn": "Think of Me is a pastiche of a nineteenth-century coloratura aria, but it is also a pop ballad with a classical disguise. The verse is narrow and speech-like; the chorus opens upward; the ending adds a cadenza and a high note that a trained soprano can show off. Lloyd Webber wrote it for Sarah Brightman, whose range and tone shaped the role. The lyrics by Charles Hart are simple on purpose: short sentences, repeated words, one image (evergreen, the sea). The simplicity lets the melody carry the emotion, and it lets a learner hear the grammar clearly. Notice how the song moves from please promise me to you will think of me: a request becomes a statement. That shift is the whole character arc of the number, and it happens in five words.",
+      "bodyEn": "Think of Me is a pastiche of a nineteenth-century coloratura aria, but it is also a pop ballad with a classical disguise. The verse is narrow and speech-like; the chorus opens upward; the ending adds a cadenza and a high note that a trained soprano can show off. Lloyd Webber wrote it for Sarah Brightman, whose range and tone shaped the role. The lyrics by Charles Hart are simple on purpose: short sentences, repeated words, two images from nature. The simplicity lets the melody carry the emotion, and it lets a learner hear the grammar clearly. Follow the arc of the last sentence across the musical pauses. A request begins with please promise me. The word that introduces what the listener is asked to promise. The high note may sound confident, but the grammar still leaves the singer waiting for an answer.",
       "glossary": [
         {
           "w": "coloratura",
@@ -612,23 +620,28 @@ window.MUSICAL_SONGS["think-of-me"] = {
           "explain": "克里斯汀一角是为莎拉·布莱曼写的。"
         },
         {
-          "q": "What changes by the end of the song?",
+          "q": "What does the clause beginning with that tell us?",
           "options": [
-            "The key",
-            "A request becomes a statement",
-            "The singer",
-            "The language"
+            "When the concert starts",
+            "What the singer wants someone to promise",
+            "Who wrote the song",
+            "Where the singer grew up"
           ],
           "answer": 1,
-          "explain": "从 please promise me 到 you will think of me，请求变成了断言。"
+          "explain": "把最后三行连起来读，that 引出承诺的内容，停顿没有切断语法关系。"
         }
       ],
       "sources": [
         {
+          "title": "韦伯官网 · 创作时间线",
+          "url": "https://www.andrewlloydwebber.com/show/the-phantom-of-the-opera?show=The-Phantom-of-the-Opera"
+        },
+        {
           "title": "Andrew Lloyd Webber · official show page",
           "url": "https://www.andrewlloydwebber.com/show/the-phantom-of-the-opera"
         }
-      ]
+      ],
+      "quizVersion": 2
     }
   ],
   "timeline": [

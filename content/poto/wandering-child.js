@@ -969,19 +969,19 @@ window.MUSICAL_SONGS["wandering-child"] = {
       "title": "墓前的一个声音",
       "titleEn": "A Voice at the Grave",
       "kind": "story",
-      "bodyEn": "Christine comes to the cemetery at night, carrying flowers for a father who has been dead for years. The stone mausoleum is cold, and the only sound is her own breathing. Then a violin begins to play, and the melody is the one her father used to play for her. She turns, and a voice answers: wandering child, so lost, so helpless. She is halfway to the gate before she understands that the voice is not a memory. Raoul arrives with a lantern. He seizes her arm and shouts her name, and the spell breaks for a second. The Phantom steps out of the shadows and mocks him: bravo, monsieur. Fire blooms between the two men. Christine screams, Raoul shields her, and the voice promises war on them both. The Angel is not her father.",
+      "bodyEn": "Christine comes to the cemetery at night, carrying flowers for a father who has been dead for years. The stone mausoleum is cold, and the only sound is her own breathing. Then a familiar voice calls her a wandering child. Is she hearing her father or the Angel of Music? Raoul arrives. He calls her name and tells her that this man is not her father. His words begin to break the spell. The Phantom steps out of the shadows and mocks him: bravo, monsieur. Fire blooms between the two men. Christine pulls Raoul away, and the voice promises war on them both. The Angel is not her father.",
       "glossary": [
         {
           "w": "mausoleum",
           "zh": "陵墓"
         },
         {
-          "w": "violin",
-          "zh": "小提琴"
+          "w": "familiar",
+          "zh": "熟悉的"
         },
         {
-          "w": "lantern",
-          "zh": "提灯"
+          "w": "wandering",
+          "zh": "迷失方向的"
         },
         {
           "w": "spell",
@@ -1001,18 +1001,22 @@ window.MUSICAL_SONGS["wandering-child"] = {
           "explain": "导语写她带着花去看望去世多年的父亲，墓地一场的动机就是祭父。"
         },
         {
-          "q": "What does Raoul do when he finds her?",
+          "q": "What does Raoul tell Christine?",
           "options": [
-            "He calls for the police",
-            "He sings together with the Phantom",
-            "He seizes her arm and shouts her name",
-            "He rides back to the opera house"
+            "The show is cancelled.",
+            "She must return to Sweden.",
+            "The man is not her father.",
+            "Her father is waiting."
           ],
           "answer": 2,
-          "explain": "文中说他抓住她的手臂、喊她的名字，这一下才把「咒语」暂时打断。"
+          "explain": "拉乌尔直呼她的名字，提醒她眼前这个人并非她父亲。"
         }
       ],
       "sources": [
+        {
+          "title": "澳大利亚歌剧院 · 舞台版剧情导读（各版调度有别）",
+          "url": "https://www.artscentremelbourne.com.au/-/media/acm/files/events/2022/musicals/the-phantom-of-the-opera/opera-australia-phantom-made-easy-final.ashx"
+        },
         {
           "title": "Gaston Leroux, The Phantom of the Opera (Project Gutenberg)",
           "url": "https://www.gutenberg.org/ebooks/175"
@@ -1021,14 +1025,15 @@ window.MUSICAL_SONGS["wandering-child"] = {
           "title": "Andrew Lloyd Webber — The Phantom of the Opera",
           "url": "https://www.andrewlloydwebber.com/show/the-phantom-of-the-opera"
         }
-      ]
+      ],
+      "quizVersion": 2
     },
     {
       "id": "the-opera-inside-the-opera",
       "title": "戏中戏的歌剧",
       "titleEn": "The Opera Inside the Opera",
       "kind": "story",
-      "bodyEn": "By the second act the theatre has stopped pretending. The managers stage Don Juan Triumphant, an opera written by a man nobody has met, and the company rehearses it while the managers pretend that nothing is wrong. On paper it is a comedy: a servant named Passarino dresses as his master, a young bride waits in a borrowed room, and Don Juan boasts that conquest is assured if he does not laugh. The chorus opens with a warning that is not funny at all — here the sacrificial lamb bleats once. The audience hears a stylish pastiche of eighteenth-century opera. What the audience cannot see is that the libretto is a set of instructions. Every line about a trap, a cloak, a borrowed voice describes what is happening in the wings. Piangi sings the Don and never finishes the performance. The stage has become the scene of the crime.",
+      "bodyEn": "The managers are putting on Don Juan Triumphant, an opera written by the Phantom. They hope to catch him at the performance. Now look at the trap he has written into the opera itself.\n\nIn the opening chorus a lamb bleats. That small sound gives us a warning. Soon two men are planning to fool a young woman by changing clothes. The music may sound like a pastiche of an older opera, but listen to the libretto. A cloak can hide a face. A singer can take another man's place. While the audience watches one trick on stage, another is taking shape in the wings. Who will be under the cloak when the time comes to sing?",
       "glossary": [
         {
           "w": "pastiche",
@@ -1057,7 +1062,7 @@ window.MUSICAL_SONGS["wandering-child"] = {
             "Raoul"
           ],
           "answer": 2,
-          "explain": "文中说这部歌剧的作者「没有人见过」，正是魅影本人写的《唐璜的胜利》。"
+          "explain": "首句明确交代《唐璜的胜利》由魅影创作。"
         },
         {
           "q": "What is strange about the libretto?",
@@ -1068,7 +1073,7 @@ window.MUSICAL_SONGS["wandering-child"] = {
             "It was written by Madame Giry"
           ],
           "answer": 1,
-          "explain": "关键句说脚本其实是一份指令，每一句关于陷阱、斗篷、借来的声音都在描述侧幕里正在发生的事。"
+          "explain": "歌剧中的换装计谋预示了舞台侧幕后发生的冒名顶替。"
         }
       ],
       "sources": [

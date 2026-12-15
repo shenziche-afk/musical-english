@@ -1416,7 +1416,7 @@ window.MUSICAL_SONGS["right-hand-man"] = {
       "title": "长岛之战",
       "titleEn": "The Battle of Long Island",
       "kind": "story",
-      "bodyEn": "In the summer of 1776, a huge British army anchored in New York harbor. On August 22, Sir William Howe landed almost 30,000 British and Hessian soldiers on the beaches of Long Island. General George Washington had split his smaller force between Manhattan and Brooklyn, unsure where the blow would fall. Before dawn on August 27, British columns marched through an undefended pass and struck the American rear. The line collapsed. On Brooklyn Heights, Washington's army faced destruction. Then the weather intervened: a storm drove the British warships away, and on the night of August 29 the Americans crossed the East River in silence. Eyewitnesses said Washington was the last Continental to leave. The army survived, but New York belonged to Britain for the rest of the war.",
+      "bodyEn": "In the summer of 1776, a huge British fleet anchored in New York harbor. On August 22, Sir William Howe began landing British and Hessian troops on the beaches of Long Island. General George Washington had split his smaller force between Manhattan and Brooklyn, unsure where the blow would fall. Before dawn on August 27, British columns marched through an undefended pass and struck the American rear. The line collapsed. On Brooklyn Heights, Washington's army faced destruction. Then the weather intervened: on the night of August 29 the Americans crossed the East River in silence. Fog helped hide the last of the retreat as daylight came. Eyewitnesses said Washington was the last Continental to leave. The army survived, but New York belonged to Britain for the rest of the war.",
       "glossary": [
         {
           "w": "harbor",
@@ -1467,6 +1467,10 @@ window.MUSICAL_SONGS["right-hand-man"] = {
         {
           "title": "National Park Service · The Maryland 400",
           "url": "https://www.nps.gov/articles/000/the-maryland-400.htm"
+        },
+        {
+          "title": "美国战场信托 · 布鲁克林",
+          "url": "https://www.battlefields.org/learn/maps/brooklyn-aug-27-1776"
         }
       ]
     },
@@ -1475,7 +1479,7 @@ window.MUSICAL_SONGS["right-hand-man"] = {
       "title": "华盛顿的军中家庭",
       "titleEn": "Washington's Military Family",
       "kind": "story",
-      "bodyEn": "By 1777, George Washington had learned that a commander cannot fight a war from the saddle alone. At headquarters, a small circle of young officers called aides-de-camp did the paperwork that kept the army moving: writing letters, copying orders, carrying messages along dark roads, and translating French. Washington called this circle his military family. Alexander Hamilton joined it in 1777 with the rank of lieutenant colonel. He was brilliant, tireless, and a fast writer, and he seemed to understand Washington's mind before the general spoke. The work was endless and invisible. Hamilton still wanted glory on a battlefield, not a desk, and he carried that tension with him. Yet the trust he built at headquarters gave him something no other young officer had: a commander who listened. That trust carried him to Yorktown and, later, into the cabinet.",
+      "bodyEn": "By 1777, George Washington had learned that a commander cannot fight a war from the saddle alone. At headquarters, a small circle of young officers called aides-de-camp did the paperwork that kept the army moving: writing letters, copying orders, carrying messages along dark roads, and translating French. Washington called this circle his military family. Alexander Hamilton joined it in 1777 with the rank of lieutenant colonel. He was brilliant, tireless, and a fast writer, and he seemed to understand Washington's mind before the general spoke. The work was endless and invisible. Hamilton still wanted glory on a battlefield, not a desk, and he carried that tension with him. Yet the trust he built at headquarters gave him a rare advantage. He could discuss ideas directly with the commander. That trust carried him to Yorktown and, later, into the cabinet.",
       "glossary": [
         {
           "w": "aides-de-camp",
@@ -1652,6 +1656,10 @@ window.MUSICAL_SONGS["right-hand-man"] = {
         {
           "title": "National Park Service · Alexander Hamilton",
           "url": "https://www.nps.gov/articles/000/alexander-hamilton.htm"
+        },
+        {
+          "title": "美国战场信托 · 特伦顿",
+          "url": "https://www.battlefields.org/learn/revolutionary-war/battles/trenton"
         }
       ]
     },

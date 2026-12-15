@@ -428,6 +428,10 @@ window.MUSICAL_SONGS["a-winter-s-ball"] = {
         {
           "title": "New York State Parks · Schuyler Mansion State Historic Site",
           "url": "https://parks.ny.gov/visit/historic-sites/schuyler-mansion-state-historic-site"
+        },
+        {
+          "title": "美国国家公园管理局 · 斯凯勒庄园",
+          "url": "https://www.nps.gov/places/schuyler-estate.htm"
         }
       ]
     },

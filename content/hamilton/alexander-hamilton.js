@@ -332,7 +332,7 @@ window.MUSICAL_SONGS["alexander-hamilton"] = {
               "exZh": "他靠努力工作走到了那里。"
             }
           ],
-          "sound": "farther / harder 是这一串 -arter 韵的第一对。后面还有 smarter / self-starter / charter，五连押。",
+          "sound": "farther / harder 构成第一对近韵。后面还有 smarter / self-starter / charter，细听中间的辅音变化。",
           "bg": [
             "craft"
           ]
@@ -363,7 +363,7 @@ window.MUSICAL_SONGS["alexander-hamilton"] = {
               "exZh": "她靠聪明取胜。"
             }
           ],
-          "sound": "smarter 与上一行 harder 押 -arter，节奏开始加速。",
+          "sound": "smarter 与上一行 harder 构成近韵，节奏开始加速。",
           "bg": [
             "craft"
           ]
@@ -402,7 +402,7 @@ window.MUSICAL_SONGS["alexander-hamilton"] = {
               "exZh": "这个岗位需要一个自我驱动的人。"
             }
           ],
-          "sound": "self-starter 与 harder / smarter / farther 继续押 -arter。四个词把「努力」本身念成了节奏。",
+          "sound": "self-starter 与 harder / smarter / farther 形成一串近韵。四个词把「努力」本身念成了节奏。",
           "bg": [
             "craft"
           ]
@@ -1292,9 +1292,9 @@ window.MUSICAL_SONGS["alexander-hamilton"] = {
     {
       "id": "caribbean",
       "title": "加勒比：被丢掉的那段",
-      "body": "1768 年，一个十一二岁的男孩在圣克罗伊岛看着母亲去世。父亲早已弃家而去。汉密尔顿成了孤儿，到一家商行当学徒，记账、跑腿。他没受过多少正规教育，却把办公室里的书读完了。1772 年，一场飓风摧毁了小岛。他给当地报纸写了一封信，描述这场灾难。信写得太有力量，当地商人凑钱送他去北美。他带着一支笔离开，再也没有回来。",
+      "body": "先分清收信人和后来的读者。他给父亲写信，信后来登上当地报纸，帮助他筹到赴北美求学的费用。",
       "titleEn": "The Caribbean: Where He Was Left",
-      "bodyEn": "In 1768, a boy of eleven or twelve watched his mother die on the island of St. Croix. His father had already abandoned the family. Alexander Hamilton was now an orphan, and he went to work as a clerk in a trading firm, keeping accounts and running errands. He had little formal schooling, but he read every book in the office. Then, in 1772, a hurricane destroyed the island. Hamilton wrote a letter about the disaster to a local newspaper. The letter was so vivid that local businessmen took up a collection and paid for his passage to North America. He sailed away with little more than a pen, and he never came back.",
+      "bodyEn": "After his mother died in 1768, Alexander Hamilton had to find a way to earn a living on St. Croix. His father had already abandoned the family. As a clerk in a trading firm, Alexander kept accounts and ran errands. He also found time to write.\n\nOn August 31, 1772, a hurricane struck the island. Hamilton described the storm in a letter to his father. The letter later appeared in a local newspaper. It helped raise money for his education in North America. His work in the office had taught him how to record the cost of a passage. Now his pen could help pay for one.",
       "glossary": [
         {
           "w": "abandon",
@@ -1319,42 +1319,47 @@ window.MUSICAL_SONGS["alexander-hamilton"] = {
       ],
       "quiz": [
         {
-          "q": "Why did local businessmen pay for Hamilton's passage to North America?",
+          "q": "Who was the storm letter originally written to?",
           "options": [
-            "They wanted him to work for them in New York.",
-            "They were impressed by a letter he wrote about a hurricane.",
-            "They were old friends of his father.",
-            "They wanted him to study law abroad."
+            "A newspaper editor",
+            "His father",
+            "His employer",
+            "A teacher"
           ],
           "answer": 1,
-          "explain": "1772 年飓风后他给报纸写信，当地商人被打动，出钱送他去北美。"
+          "explain": "收信人是父亲，信后来才登报。"
         },
         {
-          "q": "What does the author suggest by saying “He left the Caribbean with a pen”?",
+          "q": "How did Hamilton’s writing help him?",
           "options": [
-            "A pen was his only possession.",
-            "His writing was the key to his escape.",
-            "He planned to become a journalist.",
-            "He had forgotten to bring his books."
+            "It earned him a job at the newspaper.",
+            "It paid for repairs to his office.",
+            "It brought his father home.",
+            "It helped raise money for his studies."
           ],
-          "answer": 1,
-          "explain": "前文说他靠写信获得资助，“with a pen” 指的是写作能力改变了他的命运。"
+          "answer": 3,
+          "explain": "文章最后用笔与船费的关系说明写作如何改变他的求学机会。"
         }
       ],
       "kind": "story",
       "sources": [
         {
+          "title": "美国国家公园管理局 · 圣克罗伊岛上的汉密尔顿",
+          "url": "https://www.nps.gov/chri/learn/historyculture/people.htm"
+        },
+        {
           "title": "Encyclopaedia Britannica · Alexander Hamilton",
           "url": "https://www.britannica.com/biography/Alexander-Hamilton"
         }
-      ]
+      ],
+      "quizVersion": 2
     },
     {
       "id": "ten-dollar",
       "title": "十美元上的那张脸",
-      "body": "开场曲里有一句词同时做了两件事：“十美元上的国父，没有父亲。”表面看，它指十美元纸币上的头像；但 Founding Father 也指开国元勋，without a father 又提醒我们：汉密尔顿是私生子，从没见过父亲。一句词，把国家给他的荣耀和出身给他的羞辱并排放在一起。观众先笑，随后才觉出疼。这是一个双关，也是七个词写成的传记。",
+      "body": "十美元纸币上的国父，儿时却经历了父亲离家。留意 father 的两层含义。汉密尔顿后来还给父亲写过信，不能由此推断两人从未相识。",
       "titleEn": "The Face on the Ten-Dollar Bill",
-      "bodyEn": "In the opening number, the company sings one line that does two things at once: “the ten-dollar Founding Father without a father.” On the surface it points to the portrait on the ten-dollar bill. But “Founding Father” also means one of the men who built the nation, and “without a father” reminds us that Hamilton was born out of wedlock and never knew his father. In a single line, Miranda sets the honor the country gave him beside the shame of his origins. The audience laughs, then feels the sting. It is a pun, but it is also a whole biography in seven words.",
+      "bodyEn": "In the opening number, the company sings one line that does two things at once: “the ten-dollar Founding Father without a father.” On the surface it points to the portrait on the ten-dollar bill. But “Founding Father” also means one of the men who built the nation, and “without a father” reminds us that Hamilton was born out of wedlock and grew up without his father after he left the family. In a single line, Miranda sets the honor the country gave him beside the social stigma attached to his origins. The audience laughs, then feels the sting. It is a pun, but it is also a whole biography in seven words.",
       "glossary": [
         {
           "w": "out of wedlock",
@@ -1402,6 +1407,10 @@ window.MUSICAL_SONGS["alexander-hamilton"] = {
         {
           "title": "U.S. Currency Education Program · $10 Note",
           "url": "https://www.uscurrency.gov/denominations/10"
+        },
+        {
+          "title": "美国国家公园管理局 · 圣克罗伊",
+          "url": "https://www.nps.gov/chri/learn/historyculture/people.htm"
         }
       ]
     },
@@ -1410,7 +1419,7 @@ window.MUSICAL_SONGS["alexander-hamilton"] = {
       "title": "为什么用问句开场",
       "body": "灯光暗下。一个人走上前，没有自我介绍，而是问了一个问题：一个私生子、孤儿、妓女的儿子、苏格兰人的后代，怎么能长成英雄和学者？句子太长，跨了四行才说完。观众等着谓语，其实也在等汉密尔顿的未来。这个问题就是整部剧的论点：是出身决定你，还是你自己决定？Miranda 本可以从传记讲起，却选择了一个问句，因为问句会让观众前倾。",
       "titleEn": "Why Open With a Question",
-      "bodyEn": "The lights go down. A man steps forward and does not introduce himself. He asks a question: how does a bastard, orphan, son of a whore and a Scotsman grow up to be a hero and a scholar? The sentence is so long that it takes four lines to finish. The audience waits for the verb, and in that wait they are already waiting for Hamilton’s future. That question is the thesis of the whole musical: does birth decide who you become, or do you decide? Miranda could have begun with a biography. He chose a question instead, because a question makes the audience lean forward.",
+      "bodyEn": "The lights go down. A man steps forward and does not introduce himself. He asks a question: how does a bastard, orphan, son of a whore and a Scotsman grow up to be a hero and a scholar? The sentence is so long that it takes four lines to finish. The audience waits for the main verb after the long subject, and in that wait they are already waiting for Hamilton’s future. That question is the thesis of the whole musical: does birth decide who you become, or do you decide? Miranda could have begun with a biography. He chose a question instead, because a question makes the audience lean forward.",
       "glossary": [
         {
           "w": "thesis",
@@ -1460,9 +1469,9 @@ window.MUSICAL_SONGS["alexander-hamilton"] = {
     {
       "id": "craft",
       "title": "押韵就是人物",
-      "body": "听开场那四个词：bastard、orphan、son of a whore、Scotsman。每个都落在重拍上，像鼓点。这里几乎没有押韵，只有节奏。再往下几行，韵来了：farther、harder、smarter、self-starter、charter。五个词同一个 -arter 尾，一个推着一个。这不是“配乐朗诵”，押韵的密度就是人物：他爬得越高，词咬得越紧。",
+      "body": "先听重音，再看拼写。smarter 和 charter 押韵，farther 和 harder 中间的辅音不同，构成近韵。五个词的共同点在声音和节奏。",
       "titleEn": "Rhyme as Character",
-      "bodyEn": "Listen to the first four words of the show: bastard, orphan, son of a whore, Scotsman. Each one lands on a beat, like a drum. There is almost no rhyme here—only rhythm. Then, a few lines later, the rhyme arrives: farther, harder, smarter, self-starter, charter. Five words, one ending, -arter, each one pushing the last out of the way. This is not “spoken word with music.” The density of the rhyme is the character: the harder Hamilton climbs, the tighter the words lock together.",
+      "bodyEn": "Listen for four labels in the opening question: bastard, orphan, son of a whore, Scotsman. Each lands on a beat, like a drum. Now listen to the rhythm of the next voice. Can you hear a family resemblance among farther, harder, smarter, self-starter and charter? They share a stressed vowel sound and a lighter final syllable. The consonants in between vary. Some pairs rhyme exactly, while others come close. This is why your ears may pick up a pattern that your eyes miss on the page. As Hamilton reaches higher, the rhymes come faster. Their density makes his ambition audible.",
       "glossary": [
         {
           "w": "rhythm",
@@ -1483,18 +1492,18 @@ window.MUSICAL_SONGS["alexander-hamilton"] = {
       ],
       "quiz": [
         {
-          "q": "Which rhyme is mentioned in the passage?",
+          "q": "Which pair shares the written ending -arter as well as the rhyme?",
           "options": [
-            "-arter",
-            "-ight",
-            "-tion",
-            "-ing"
+            "smarter and charter",
+            "farther and harder",
+            "farther and smarter",
+            "harder and charter"
           ],
           "answer": 0,
-          "explain": "文中列出 farther / harder / smarter / self-starter / charter，都是 -arter 韵。"
+          "explain": "smarter 和 charter 都以 -arter 结尾。farther 中间是 th，harder 中间是 d。"
         },
         {
-          "q": "What does the author mean by “the higher he climbs, the tighter the rhymes become”?",
+          "q": "What does the density of the rhymes suggest about Hamilton?",
           "options": [
             "Hamilton climbs a real mountain in the song.",
             "The density of rhyme reflects his ambition.",
@@ -1511,7 +1520,8 @@ window.MUSICAL_SONGS["alexander-hamilton"] = {
           "title": "Hamilton · Official Site",
           "url": "https://hamiltonmusical.com/"
         }
-      ]
+      ],
+      "quizVersion": 2
     },
     {
       "id": "listen",

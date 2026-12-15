@@ -578,7 +578,7 @@ window.MUSICAL_SONGS["youll-be-back"] = {
       "title": "失去美洲的国王",
       "titleEn": "The King Who Lost America",
       "kind": "story",
-      "bodyEn": "George III was born in 1738 and became king in 1760. Britain was already a constitutional monarchy: Parliament made the laws, while the king appointed ministers, encouraged policies, and warned his governments. George was proud of being British — “Born and educated in this country, I glory in the Name of Britain,” he told Parliament — and he never left the island, not even to visit Hanover. He was also a devoted husband and father to fifteen children, and his love of farming earned him the nickname “Farmer George.” When the American colonies rebelled, he did not see a debate about taxes. He saw ungrateful subjects in open rebellion. That is the joke of the song: a king who cannot believe his people would leave him, and who reaches for warships the way a lover reaches for flowers.",
+      "bodyEn": "George III was born in 1738 and became king in 1760. Britain was already a constitutional monarchy: Parliament made the laws, while the king appointed ministers, encouraged policies, and warned his governments. George took pride in his British birth. He never visited Hanover, his family’s ancestral home. He was also a devoted husband and father to fifteen children, and his love of farming earned him the nickname “Farmer George.” When the American colonies rebelled, he did not see a debate about taxes. He saw ungrateful subjects in open rebellion. That is the joke of the song: a king who cannot believe his people would leave him, and who reaches for warships the way a lover reaches for flowers.",
       "glossary": [
         {
           "w": "monarchy",
@@ -593,8 +593,8 @@ window.MUSICAL_SONGS["youll-be-back"] = {
           "zh": "绰号"
         },
         {
-          "w": "glory",
-          "zh": "荣耀；引以为荣"
+          "w": "ancestral",
+          "zh": "祖传的，祖辈的"
         },
         {
           "w": "warships",
@@ -629,6 +629,10 @@ window.MUSICAL_SONGS["youll-be-back"] = {
         {
           "title": "Library of Congress Magazine · Parallel Lives: George Washington and King George III",
           "url": "https://lcm.loc.gov/issue/january-february-2025/parallel-lives/"
+        },
+        {
+          "title": "英国王室 · 乔治三世",
+          "url": "https://www.royal.uk/george-iii"
         }
       ]
     },
@@ -696,6 +700,10 @@ window.MUSICAL_SONGS["youll-be-back"] = {
         {
           "title": "National Archives Foundation · 250th Anniversary of the Boston Tea Party",
           "url": "https://archivesfoundation.org/documents/250th-anniversary-of-the-boston-tea-party/"
+        },
+        {
+          "title": "美国国家公园管理局 · 波士顿倾茶事件",
+          "url": "https://home.nps.gov/articles/000/boston-tea-party-in-real-time.htm"
         }
       ],
       "body": "国王把殖民地当成要离开的恋人。茶本可以是日常亲密的象征，在这里却成了抗议的证物。留意他怎样把惩罚说成爱。"
@@ -705,7 +713,7 @@ window.MUSICAL_SONGS["youll-be-back"] = {
       "title": "橄榄枝与国王公告",
       "titleEn": "The Olive Branch and the Proclamation",
       "kind": "story",
-      "bodyEn": "Even after the fighting at Lexington and Concord, many colonists hoped for peace. On July 5, 1775, the Second Continental Congress approved the Olive Branch Petition, a final appeal asking George III to protect his American subjects and promising loyalty if he did. The king refused to receive it on the throne. On August 23, 1775, he issued “A Proclamation for Suppressing Rebellion and Sedition.” It declared that his American subjects, “misled by dangerous and ill-designing men,” had “proceeded to an open and avowed Rebellion,” and it called on loyal subjects to help suppress them. The message was that there was no middle ground left. Britain hired thousands of German soldiers — the Hessians — and they began landing on Staten Island in August 1776. In the musical, the king’s sweet promise of “a fully armed battalion” is that same message, sung as a love song.",
+      "bodyEn": "Even after the fighting at Lexington and Concord, many colonists hoped for peace. On July 5, 1775, the Second Continental Congress approved the Olive Branch Petition, a final appeal asking George III to protect his American subjects and promising loyalty if he did. The king did not answer the petition. On August 23, 1775, he issued “A Proclamation for Suppressing Rebellion and Sedition.” It declared that his American subjects, “misled by dangerous and ill-designing men,” had “proceeded to an open and avowed Rebellion,” and it called on loyal subjects to help suppress them. The message was that there was no middle ground left. Britain hired thousands of German soldiers — the Hessians — and they began landing on Staten Island in August 1776. In the musical, the king’s sweet promise of “a fully armed battalion” is that same message, sung as a love song.",
       "glossary": [
         {
           "w": "petition",
@@ -760,6 +768,10 @@ window.MUSICAL_SONGS["youll-be-back"] = {
         {
           "title": "National Park Service · Timeline of the War for Independence",
           "url": "https://www.nps.gov/waro/learn/historyculture/timeline-of-the-war-for-independence.htm"
+        },
+        {
+          "title": "美国国家档案馆 · 橄榄枝请愿书",
+          "url": "https://visit.archives.gov/whats-on/explore-exhibits/olive-branch-petition"
         }
       ]
     },

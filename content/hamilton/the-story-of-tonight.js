@@ -362,7 +362,7 @@ window.MUSICAL_SONGS["the-story-of-tonight"] = {
       "title": "谁讲述你的故事",
       "titleEn": "Who Tells Your Story",
       "kind": "story",
-      "bodyEn": "The phrase “the story of tonight” returns in the final song of the musical, when the company asks who will tell Hamilton’s story. The answer is Eliza, his wife, who spends the rest of her life preserving his papers. In this early song, the four men imagine their children telling the story. At the end, it is not their children but a widow—and, eventually, a musical. The show keeps asking the same question: who gets to write the story, and who gets left out?",
+      "bodyEn": "The question of who will tell the story returns in the final song of the musical, when the company asks who will tell Hamilton’s story. The answer is Eliza, his wife, who spends the rest of her life preserving his papers. In this early song, the four men imagine their children telling the story. At the end, it is not their children but a widow—and, eventually, a musical. The show keeps asking the same question: who gets to write the story, and who gets left out?",
       "glossary": [
         {
           "w": "preserve",

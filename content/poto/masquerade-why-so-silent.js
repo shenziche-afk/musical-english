@@ -283,7 +283,7 @@ window.MUSICAL_SONGS["masquerade-why-so-silent"] = {
       "id": "s4",
       "title": "Six Months of Peace",
       "zh": "六个月的太平",
-      "note": "短句轮唱是全场最松弛的地方：人们举杯庆祝没有字条、没有幽灵，还为新吊灯干杯，为后面吊灯坠落埋下反讽。",
+      "note": "短句轮唱是全场最松弛的地方：人们举杯庆祝没有字条、没有幽灵，还为新吊灯干杯，提醒人们第一幕结束时旧吊灯曾经坠落。",
       "lines": [
         {
           "id": "l26",
@@ -735,7 +735,7 @@ window.MUSICAL_SONGS["masquerade-why-so-silent"] = {
       "title": "音乐停止之夜",
       "titleEn": "The Night the Music Stopped",
       "kind": "story",
-      "bodyEn": "By the second act the opera house has decided to be happy. Six months have passed, the managers have thrown a masquerade on the grand staircase, and every guest wears a paper face. The chorus counts its blessings out loud: no more notes, no more ghosts, and a new chandelier hangs above them, paid for in full. Then the music stops. A figure in red comes down the stairs, a skull shining where a face should be, and the crowd that was shouting a moment ago cannot speak. He is polite about it. He asks whether they missed him. He holds up a score he has written and tells them to perform it. Nobody moves. The whole scene turns on that silence, because the party was a way of pretending the past had ended, and one man has just proved that it has not.",
+      "bodyEn": "By the second act the opera house has decided to be happy. In the cast recording used here, six months have passed, the managers have thrown a masquerade on the grand staircase, and every guest wears a paper face. The chorus counts its blessings out loud: no more notes, no more ghosts, and a new chandelier hangs above them, a sign of a fresh start. Then the music stops. A figure in red comes down the stairs, a skull shining where a face should be, and the crowd that was shouting a moment ago cannot speak. He is polite about it. He asks whether they missed him. He holds up a score he has written and tells them to perform it. Nobody moves. The whole scene turns on that silence, because the party was a way of pretending the past had ended, and one man has just proved that it has not.",
       "glossary": [
         {
           "w": "masquerade",
@@ -780,6 +780,10 @@ window.MUSICAL_SONGS["masquerade-why-so-silent"] = {
       ],
       "sources": [
         {
+          "title": "澳大利亚歌剧院 · 舞台版剧情导读（各版调度有别）",
+          "url": "https://www.artscentremelbourne.com.au/-/media/acm/files/events/2022/musicals/the-phantom-of-the-opera/opera-australia-phantom-made-easy-final.ashx"
+        },
+        {
           "title": "Andrew Lloyd Webber — The Phantom of the Opera",
           "url": "https://www.andrewlloydwebber.com/show/the-phantom-of-the-opera"
         },
@@ -794,7 +798,7 @@ window.MUSICAL_SONGS["masquerade-why-so-silent"] = {
       "title": "楼梯平台的秘密",
       "titleEn": "A Secret on the Landing",
       "kind": "story",
-      "bodyEn": "On a side landing, away from the dancing, two people argue in whispers. Raoul has brought champagne and a question: why must the engagement stay a secret? Christine answers with reasons that are not quite reasons. Wait until the time is right. Please pretend. She is not being coy. For months a voice has been visiting her, a voice that knows her better than any fiancé can, and she has no way to explain that to a man who sees only a party. Raoul takes her hand and tells her she is free. She almost believes him. Then the brass cuts through the waltz, every head turns toward the staircase, and the argument is simply over. Neither of them understands yet that the voice has been listening all along, and that the next sentence it speaks will be meant for the whole room.",
+      "bodyEn": "On a side landing, away from the dancing, two people argue in whispers. Raoul has brought champagne and a question: why must the engagement stay a secret? Christine answers with reasons that are not quite reasons. Wait until the time is right. Please pretend. She is not being coy. Think back to the voice that once taught her to sing. Perhaps she is still afraid of what its owner might do if he learns about the engagement. She does not spell out the reason. Raoul takes her hand and tells her she is free. She almost believes him. Then the brass cuts through the waltz, every head turns toward the staircase, and the argument is simply over. Now the whole room must listen to the same voice.",
       "glossary": [
         {
           "w": "engagement",
@@ -815,15 +819,15 @@ window.MUSICAL_SONGS["masquerade-why-so-silent"] = {
       ],
       "quiz": [
         {
-          "q": "Why does Christine refuse to announce the engagement?",
+          "q": "What does Christine want Raoul to keep private?",
           "options": [
-            "She is not sure she loves Raoul",
-            "She cannot explain the voice that visits her",
-            "She is waiting for the managers' permission",
-            "She wants a wedding in Sweden"
+            "A new opera",
+            "Their engagement",
+            "A lost letter",
+            "The cost of the party"
           ],
           "answer": 1,
-          "explain": "正文说她「无法向一个只看见舞会的男人解释那个声音」，这才是她拖延的真正原因。"
+          "explain": "她请求暂时保密，具体动机属于解读。"
         },
         {
           "q": "What ends the conversation on the landing?",
@@ -839,6 +843,10 @@ window.MUSICAL_SONGS["masquerade-why-so-silent"] = {
       ],
       "sources": [
         {
+          "title": "澳大利亚歌剧院 · 舞台版剧情导读（各版调度有别）",
+          "url": "https://www.artscentremelbourne.com.au/-/media/acm/files/events/2022/musicals/the-phantom-of-the-opera/opera-australia-phantom-made-easy-final.ashx"
+        },
+        {
           "title": "The Phantom of the Opera — official site",
           "url": "https://www.phantomoftheopera.com/"
         },
@@ -846,7 +854,8 @@ window.MUSICAL_SONGS["masquerade-why-so-silent"] = {
           "title": "Gaston Leroux, The Phantom of the Opera (Project Gutenberg)",
           "url": "https://www.gutenberg.org/ebooks/175"
         }
-      ]
+      ],
+      "quizVersion": 2
     }
   ],
   "timeline": [

@@ -697,7 +697,7 @@ window.MUSICAL_SONGS["cabinet-battle-1"] = {
       "title": "公共信用报告",
       "titleEn": "The Report on Public Credit",
       "kind": "story",
-      "bodyEn": "In January 1790, Washington’s new treasury secretary delivered a plan that would decide whether the American experiment survived. Alexander Hamilton asked Congress to fund the national debt at full value, paying bondholders what they had been promised rather than the discounted price at which many had sold. He also proposed that the federal government assume the war debts of the individual states and pay them with new federal taxes, including duties on imported goods and an excise on whiskey. Hamilton’s motives were political as well as financial. If wealthy creditors looked to the national government for their money, they would support it. Southern states had already paid most of their debts and saw the plan as a transfer of wealth. Even so, Congress passed the funding measure in 1790. The fight turned Hamilton into a party leader and Jefferson into his rival.",
+      "bodyEn": "In January 1790, Washington’s new treasury secretary delivered a plan that would decide whether the American experiment survived. Alexander Hamilton asked Congress to fund the national debt at full value, paying bondholders what they had been promised rather than the discounted price at which many had sold. He also proposed that the federal government assume the war debts of the individual states and pay them with new federal taxes, including duties on imported goods and an excise on whiskey. Hamilton’s motives were political as well as financial. If wealthy creditors looked to the national government for their money, they would support it. Some southern states had already paid much of their debt and saw the plan as a transfer of wealth. Even so, Congress passed the funding measure in 1790. The fight turned Hamilton into a party leader and Jefferson into his rival.",
       "glossary": [
         {
           "w": "fund",
@@ -733,15 +733,15 @@ window.MUSICAL_SONGS["cabinet-battle-1"] = {
           "explain": "文中说汉密尔顿提议联邦政府接管各州战债，并用关税、威士忌税等联邦税收偿还。"
         },
         {
-          "q": "Why did Southern states object to Hamilton’s plan?",
+          "q": "Why did some southern states object?",
           "options": [
             "It raised the price of tea.",
-            "Their states had already paid most of their debts.",
+            "They had already paid much of their debt.",
             "It abolished slavery.",
             "It moved the capital to New York."
           ],
           "answer": 1,
-          "explain": "文中说南方各州大多已还清债务，因此把方案看成财富转移。"
+          "explain": "部分州已偿还大量债务，担心承担其他州的负担。"
         }
       ],
       "sources": [
@@ -753,14 +753,15 @@ window.MUSICAL_SONGS["cabinet-battle-1"] = {
           "title": "History, Art & Archives, U.S. House of Representatives · The First Bank of the United States",
           "url": "https://history.house.gov/HistoricalHighlight/Detail/15032420958"
         }
-      ]
+      ],
+      "quizVersion": 2
     },
     {
       "id": "compromise-of-1790",
       "title": "挽救计划的晚宴",
       "titleEn": "The Dinner That Saved the Plan",
       "kind": "story",
-      "bodyEn": "By June 1790 Hamilton’s assumption plan was stuck in Congress. Virginia’s representatives, led by James Madison, had already helped their state pay off most of its debt and had no wish to rescue states that had not. The capital was a second deadlock: Northerners wanted it in New York or Philadelphia, Southerners on the Potomac. Thomas Jefferson, who had recently returned from France, invited Hamilton and Madison to dinner and let them bargain. The deal was blunt. Southern votes would pass assumption; in return the capital would move south, first to Philadelphia for ten years and then to a federal district on the Potomac. Congress approved the package that summer. Jefferson later described the dinner in his private notes, and historians have argued about how much really happened at his table. The city of Washington, D.C., is one result.",
+      "bodyEn": "By June 1790 Hamilton’s assumption plan was stuck in Congress. Virginia’s representatives, led by James Madison, had already helped their state pay off most of its debt and had no wish to rescue states that had not. The capital was a second deadlock: Northerners wanted it in New York or Philadelphia, Southerners on the Potomac. Thomas Jefferson, who had recently returned from France, invited Hamilton and Madison to dinner and let them bargain. In Jefferson’s later account the bargain looked simple. Southern votes would pass assumption; in return the capital would move south, first to Philadelphia for ten years and then to a federal district on the Potomac. Congress approved the package that summer. Jefferson later described the dinner in his private notes, and historians have argued about how much really happened at his table. The city of Washington, D.C., is one result.",
       "glossary": [
         {
           "w": "assumption",
@@ -811,6 +812,10 @@ window.MUSICAL_SONGS["cabinet-battle-1"] = {
         {
           "title": "Encyclopaedia Britannica · Alexander Hamilton: Hamilton’s financial program",
           "url": "https://www.britannica.com/biography/Alexander-Hamilton-American-statesman/Hamiltons-financial-program"
+        },
+        {
+          "title": "Founders Online · Josiah Parker to James Madison, [ca. 15 June] 1790（编者按）",
+          "url": "https://founders.archives.gov/documents/Madison/01-13-02-0173"
         }
       ]
     },

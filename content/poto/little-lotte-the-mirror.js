@@ -22,7 +22,7 @@ window.MUSICAL_SONGS["little-lotte-the-mirror"] = {
         {
           "id": "l1",
           "text": "Little Lotte let her mind wander...",
-          "zh": "小洛蒂心存疑问",
+          "zh": "小洛蒂任思绪飘远……",
           "note": "Little Lotte 既是两人童年共读的童书主角，也是拉乌尔对克里斯汀的昵称；let her mind wander 是「任心思飘走」。一句童书开头，把场景拉回阁楼。",
           "words": [
             {
@@ -71,7 +71,7 @@ window.MUSICAL_SONGS["little-lotte-the-mirror"] = {
         {
           "id": "l6",
           "text": "Those picnics in the attic...",
-          "zh": "我们在阁楼上扮家家酒",
+          "zh": "我们在阁楼里野餐的那些日子……",
           "note": "Those picnics in the attic：attic 是「阁楼」，those 指两人共同经历过的那些。场景从书里挪到真正去过的屋顶下。",
           "words": [
             {
@@ -108,7 +108,7 @@ window.MUSICAL_SONGS["little-lotte-the-mirror"] = {
         {
           "id": "l9",
           "text": "As we read to each other dark stories of the North...",
-          "zh": "我我们则互说着北欧的阴暗传说",
+          "zh": "我们轮流读北方的幽暗故事给对方听……",
           "note": "As we read to each other dark stories of the North：as 表「一边……一边」，read to each other 是「互相读给对方听」。dark stories of the North 指北欧的阴森传说，也是幽灵气质的来源。",
           "phrases": [
             {
@@ -166,7 +166,7 @@ window.MUSICAL_SONGS["little-lotte-the-mirror"] = {
         {
           "id": "l14",
           "text": "Insolent boy !",
-          "zh": "慢的家伙！",
+          "zh": "放肆的小子！",
           "note": "Insolent boy!：insolent 是「放肆无礼的」，比 rude 更书面也更刻毒。幽灵第一次开口，骂的就是拉乌尔。",
           "words": [
             {
@@ -181,7 +181,7 @@ window.MUSICAL_SONGS["little-lotte-the-mirror"] = {
         {
           "id": "l15",
           "text": "This slave of fashion,",
-          "zh": "浮华之奴隶！",
+          "zh": "这个一味追逐时髦的家伙，",
           "note": "This slave of fashion：slave of fashion 是「时髦的奴隶」，名词短语独立成句，不需要动词。他在贬低拉乌尔只是个花花公子。",
           "phrases": [
             {
@@ -197,7 +197,7 @@ window.MUSICAL_SONGS["little-lotte-the-mirror"] = {
         {
           "id": "l16",
           "text": "basking in your glory !",
-          "zh": "只不过是徒有虚名！",
+          "zh": "竟也来沾你的光！",
           "note": "basking in your glory!：bask in 原意是「晒太阳」，引申为「沉浸在……之中」；glory 是「荣光」。幽灵指控拉乌尔蹭克里斯汀的光。",
           "phrases": [
             {
@@ -219,7 +219,7 @@ window.MUSICAL_SONGS["little-lotte-the-mirror"] = {
         {
           "id": "l18",
           "text": "This brave young suitor,",
-          "zh": "妄为的年轻追求者",
+          "zh": "这位胆大的年轻追求者，",
           "note": "This brave young suitor：suitor 是「求婚者、追求者」，brave young 表面在夸，实际是讽刺。他连「勇敢」都要拿来嘲笑。",
           "words": [
             {
@@ -257,7 +257,7 @@ window.MUSICAL_SONGS["little-lotte-the-mirror"] = {
         {
           "id": "l20",
           "text": "Angel ! I hear you !",
-          "zh": "天使，请说",
+          "zh": "天使！我听见你了！",
           "note": "Angel! I hear you!：克里斯汀完全没听见骂声，只回应「天使」；两个短感叹句连用，是她的狂喜。"
         },
         {
@@ -385,7 +385,7 @@ window.MUSICAL_SONGS["little-lotte-the-mirror"] = {
           "id": "l32",
           "text": "Grant to me your glory !",
           "zh": "请赐予我您的光荣",
-          "note": "Grant to me your glory!：这里唱的是规范的 your glory，第 04 首唱词印作 you glory；grant 仍是「赐予」，只是语气从请求变成了要求。"
+          "note": "这句呼应第 4 首的祈求。your 修饰 glory，指天使的荣光。"
         },
         {
           "id": "l33",
@@ -402,7 +402,7 @@ window.MUSICAL_SONGS["little-lotte-the-mirror"] = {
         {
           "id": "l35",
           "text": "Come to me, strange angel...",
-          "zh": "来到我身边吧，疏远的天使",
+          "zh": "到我身边来吧，神秘的天使……",
           "note": "Come to me, strange angel...：come to me 是「到我这里来」，strange 又一次出现。她主动邀请那个「陌生」的天使。"
         },
         {
@@ -521,6 +521,10 @@ window.MUSICAL_SONGS["little-lotte-the-mirror"] = {
       ],
       "sources": [
         {
+          "title": "勒鲁 · 歌剧魅影原著英译本",
+          "url": "https://www.gutenberg.org/cache/epub/175/pg175-images.html"
+        },
+        {
           "title": "勒鲁原著英译本 · 第五章 The Enchanted Violin",
           "url": "https://www.gutenberg.org/files/175/175-h/175-h.htm#:~:text=While%20the%20old%20man%20told%20this%20story"
         }
@@ -533,7 +537,7 @@ window.MUSICAL_SONGS["little-lotte-the-mirror"] = {
       "title": "镜子开启",
       "titleEn": "The Mirror Opens",
       "kind": "story",
-      "bodyEn": "Christine runs back to her dressing room and speaks to the mirror as if it were a person. She apologises for doubting, asks the angel to stay, and finally says the words that close the door on her old life: enter at last, Master. The answer is not the voice she expects. It is a man's voice, close and pleased, telling her to look at her own face in the glass, because he is there inside it. Then the mirror moves. In the stage version the frame slides, the glass turns, and the Phantom steps through to take her hand. Raoul arrives a moment too late. He hears her voice through the wall, hammers at a panel that will not open, and shouts her name. Behind the mirror a corridor is already carrying her down, past the cellars, towards the underground lake.",
+      "bodyEn": "Raoul leaves to fetch his hat. Christine stays in her dressing room and speaks to the mirror as if it were a person. She apologises for doubting, asks the angel to stay, and finally says the words that close the door on her old life: enter at last, Master. The answer is not the voice she expects. It is a man's voice, close and pleased, telling her to look at her own face in the glass, because he is there inside it. Then the mirror moves. The mirror opens like a secret panel, and the Phantom reaches out to her. Raoul arrives a moment too late. The mirror has closed. When he enters the dressing room, it is empty. Behind the mirror a corridor is already carrying her down, past the cellars, towards the underground lake.",
       "glossary": [
         {
           "w": "mirror",
@@ -565,18 +569,22 @@ window.MUSICAL_SONGS["little-lotte-the-mirror"] = {
           "explain": "她亲口说出 enter at last, Master，等于把「天使」正式请进了房间。"
         },
         {
-          "q": "Why can't Raoul follow Christine?",
+          "q": "Why is Raoul too late?",
           "options": [
             "The door is locked from the outside",
-            "The mirror has closed and the panel will not open",
+            "The mirror has closed behind Christine.",
             "He is afraid of the dark",
             "Madame Giry holds him back"
           ],
           "answer": 1,
-          "explain": "镜面合上、暗板打不开，他只能在墙外听见她的声音。"
+          "explain": "镜子在她身后合上，拉乌尔回来时化妆间已经空了。"
         }
       ],
       "sources": [
+        {
+          "title": "澳大利亚歌剧院 · 舞台版剧情导读（各版调度有别）",
+          "url": "https://www.artscentremelbourne.com.au/-/media/acm/files/events/2022/musicals/the-phantom-of-the-opera/opera-australia-phantom-made-easy-final.ashx"
+        },
         {
           "title": "Palais Garnier · Opéra national de Paris",
           "url": "https://www.operadeparis.fr/en/visits/palais-garnier"
@@ -585,14 +593,15 @@ window.MUSICAL_SONGS["little-lotte-the-mirror"] = {
           "title": "The Phantom of the Opera · Andrew Lloyd Webber",
           "url": "https://www.andrewlloydwebber.com/show/the-phantom-of-the-opera"
         }
-      ]
+      ],
+      "quizVersion": 2
     },
     {
       "id": "from-novel-to-stage",
       "title": "从小说到舞台",
       "titleEn": "From Novel to Stage",
       "kind": "story",
-      "bodyEn": "How do you put a secret passage on stage without showing it too soon?\n\nIn his 1910 novel, Gaston Leroux drew on details of the Paris opera house. There was water beneath the building. There were hidden passages. In 1896 a counterweight had fallen from the chandelier. In a book, a writer can tell us about these things one at a time.\n\nThe 1986 London musical gives us a mirror. At first it belongs in a dressing room. Christine looks into it and hears a voice she trusts. Then the mirror opens. What seemed to be a private moment becomes a way into another world. A man has been standing on the other side.",
+      "bodyEn": "How do you put a secret passage on stage without showing it too soon?\n\nIn his 1910 novel, Gaston Leroux drew on details of the Paris opera house. There was water beneath the building. There were hidden passages. In 1896 a counterweight had fallen from the chandelier. In a book, a writer can tell us about these things one at a time.\n\nThe 1986 London musical puts a mirror at the centre of this trick. At first it belongs in a dressing room. Christine looks into it and hears a voice she trusts. Then the mirror opens. What seemed to be a private moment becomes a way into another world. A man has been standing on the other side.",
       "glossary": [
         {
           "w": "novel",
@@ -636,6 +645,14 @@ window.MUSICAL_SONGS["little-lotte-the-mirror"] = {
         }
       ],
       "sources": [
+        {
+          "title": "加尼叶歌剧院 · 建筑与传说",
+          "url": "https://www.palaisgarnier.paris/en/history"
+        },
+        {
+          "title": "澳大利亚歌剧院 · 舞台版剧情导读（各版调度有别）",
+          "url": "https://www.artscentremelbourne.com.au/-/media/acm/files/events/2022/musicals/the-phantom-of-the-opera/opera-australia-phantom-made-easy-final.ashx"
+        },
         {
           "title": "Gaston Leroux, The Phantom of the Opera (Project Gutenberg)",
           "url": "https://www.gutenberg.org/ebooks/175"

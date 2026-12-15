@@ -350,6 +350,10 @@ window.MUSICAL_SONGS["i-know-him"] = {
         {
           "title": "Library of Congress · Creating the United States: Formation of Political Parties",
           "url": "https://www.loc.gov/exhibits/creating-the-united-states/formation-of-political-parties.html"
+        },
+        {
+          "title": "National Archives · 1796",
+          "url": "https://www.archives.gov/electoral-college/1796-0"
         }
       ]
     },
@@ -358,7 +362,7 @@ window.MUSICAL_SONGS["i-know-him"] = {
       "title": "小人物与国王",
       "titleEn": "The Little Guy and the King",
       "kind": "story",
-      "bodyEn": "In 1785 John Adams became the first American minister to the Court of St. James's, the court of George III. The two countries had recently been enemies, and the audience was charged with symbolism. Adams, a leading advocate of independence, was presented to the king on 1 June 1785. He described the scene to John Jay the next day: \"You may well suppose that I was the Focus of all Eyes.\" The king was gracious. He told Adams that he received with pleasure the assurance of friendly dispositions from the United States and was glad that Adams had been chosen as minister. Adams remained in London until 1788. Eleven years later, when Adams was elected president, the king still remembered the short, stout lawyer who had stood before him.",
+      "bodyEn": "In 1785 John Adams became the first American minister to the Court of St. James's, the court of George III. The two countries had recently been enemies, and the audience was charged with symbolism. Adams, a leading advocate of independence, was presented to the king on 1 June 1785. He described the scene to John Jay the next day: \"You may well suppose that I was the Focus of all Eyes.\" The king was gracious. He told Adams that he received with pleasure the assurance of friendly dispositions from the United States and was glad that Adams had been chosen as minister. Adams remained in London until 1788. In the musical, the king still remembers that meeting when he hears of the election result in 1796.",
       "glossary": [
         {
           "w": "minister",
@@ -421,7 +425,7 @@ window.MUSICAL_SONGS["i-know-him"] = {
       "title": "难以超越的前任",
       "titleEn": "A Hard Act to Follow",
       "kind": "story",
-      "bodyEn": "Adams inherited more than an office; he inherited Washington's shadow. He also kept Washington's cabinet, whose members often listened to Hamilton rather than to the new president. Through 1797 and 1798, French attacks on American shipping pushed the country toward war. Adams sent envoys to Paris, where French agents demanded bribes; the insult became the XYZ Affair. Many Federalists wanted a declaration of war, but Adams chose to build a navy, defend the coast and keep negotiating. He called the resulting peace his greatest achievement. His own party never forgave him for it. Prickly, honest and stubborn, Adams found that no successor could match the first president's prestige, and the musical lets George III enjoy the spectacle of a republic eating its own leaders.",
+      "bodyEn": "Adams inherited more than an office; he inherited Washington's shadow. He also kept Washington's cabinet, whose members often listened to Hamilton rather than to the new president. Through 1797 and 1798, French attacks on American shipping pushed the country toward war. Adams sent envoys to Paris, where French agents demanded bribes; the insult became the XYZ Affair. Many Federalists wanted a declaration of war, but Adams chose to build a navy, defend the coast and keep negotiating. He called the resulting peace his greatest achievement. That choice divided his party. Prickly, honest and stubborn, Adams found that no successor could match the first president's prestige, and the musical lets George III enjoy the spectacle of a republic eating its own leaders.",
       "glossary": [
         {
           "w": "shadow",
@@ -476,6 +480,10 @@ window.MUSICAL_SONGS["i-know-him"] = {
         {
           "title": "Library of Congress · John Adams: A Resource Guide",
           "url": "https://guides.loc.gov/john-adams"
+        },
+        {
+          "title": "Office of the Historian · The XYZ Affair and the Quasi-War with France, 1798–1800",
+          "url": "https://history.state.gov/milestones/1784-1800/xyz"
         }
       ]
     }

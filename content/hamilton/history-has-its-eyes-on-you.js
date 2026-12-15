@@ -380,6 +380,10 @@ window.MUSICAL_SONGS["history-has-its-eyes-on-you"] = {
         {
           "title": "National Park Service · Morristown Winter Encampment Summary",
           "url": "https://www.nps.gov/morr/learn/historyculture/encampment-summary.htm"
+        },
+        {
+          "title": "美国国家公园管理局 · 福特宅邸",
+          "url": "https://www.nps.gov/morr/learn/historyculture/ford-mansion-washington-s-headquarters.htm"
         }
       ]
     }

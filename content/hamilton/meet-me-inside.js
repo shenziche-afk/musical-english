@@ -553,7 +553,7 @@ window.MUSICAL_SONGS["meet-me-inside"] = {
       "title": "康威阴谋集团",
       "titleEn": "The Conway Cabal",
       "kind": "story",
-      "bodyEn": "In the winter of 1777–78, some officers and congressmen began to doubt George Washington. The British had taken Philadelphia, and the army was cold and hungry at Valley Forge. A group of critics, later nicknamed the Conway Cabal, whispered that General Horatio Gates—hero of Saratoga—should take command. General Thomas Conway, an Irish-born French officer, was among the loudest voices. The movement never became a real conspiracy, and it collapsed as Washington's supporters rallied to him. But the episode left scars, and men such as Charles Lee kept attacking Washington's reputation. In the musical, Hamilton names Lee and Conway as the men who take Washington's name and 'rake it through the mud.'",
+      "bodyEn": "In the winter of 1777–78, some officers and congressmen began to doubt George Washington. The British had taken Philadelphia, and the army was cold and hungry at Valley Forge. A group of critics, later nicknamed the Conway Cabal, whispered that General Horatio Gates—hero of Saratoga—should take command. General Thomas Conway, an Irish-born French officer, was among the loudest voices. Historians debate whether the critics organized a conspiracy. Their efforts collapsed as Washington's supporters rallied to him. But the episode left scars, and men such as Charles Lee kept attacking Washington's reputation. In the musical, Hamilton names Lee and Conway as the men who take Washington's name and 'rake it through the mud.'",
       "glossary": [
         {
           "w": "congressmen",
@@ -604,6 +604,10 @@ window.MUSICAL_SONGS["meet-me-inside"] = {
         {
           "title": "U.S. National Park Service · What Happened at Valley Forge",
           "url": "https://www.nps.gov/vafo/learn/historyculture/valley-forge-history-and-significance.htm"
+        },
+        {
+          "title": "弗农山庄 · 康威事件",
+          "url": "https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/conway-cabal"
         }
       ]
     },

@@ -1139,7 +1139,7 @@ window.MUSICAL_SONGS["take-a-break"] = {
       "title": "奥尔巴尼的斯凯勒家族",
       "titleEn": "The Schuyler Family of Albany",
       "kind": "story",
-      "bodyEn": "Eliza Hamilton was born Elizabeth Schuyler, one of eight children of Philip Schuyler, among the wealthiest landowners in New York. The family mansion stood on a bluff above the Hudson at Albany, surrounded by an eighty-acre estate of orchards, gardens and farm fields, and it was home to more than fifty enslaved laborers and servants. Philip Schuyler had been a major general in the Revolution and became one of New York’s first senators. In the musical, his upstate estate is a summer refuge where the family can escape the capital. Historians describe the Schuylers as a political dynasty with Dutch roots and vast land holdings. Their wealth and connections shaped their daughters’ marriages: Angelica eloped with John Barker Church, and Eliza married Alexander Hamilton in the family home in 1780.",
+      "bodyEn": "Eliza Hamilton was born Elizabeth Schuyler, one of eight surviving children of Philip Schuyler, among the wealthiest landowners in New York. The family mansion stood on a bluff above the Hudson at Albany, surrounded by an eighty-acre estate of orchards, gardens and farm fields, and the household depended on the labor of enslaved people. Philip Schuyler had been a major general in the Revolution and became one of New York’s first senators. In the musical, his upstate estate is a summer refuge where the family can escape the capital. Historians describe the Schuylers as a political dynasty with Dutch roots and vast land holdings. Their wealth and connections shaped their daughters’ marriages: Angelica eloped with John Barker Church, and Eliza married Alexander Hamilton in the family home in 1780.",
       "glossary": [
         {
           "w": "mansion",
@@ -1202,7 +1202,7 @@ window.MUSICAL_SONGS["take-a-break"] = {
       "title": "远渡重洋的安杰莉卡",
       "titleEn": "Angelica Across the Ocean",
       "kind": "story",
-      "bodyEn": "Angelica Schuyler was twenty-one when she eloped with John Barker Church, a British-born businessman who had fled England after a duel. During the Revolution he supplied the American and French armies and grew rich. After the war the couple settled in London, where Church sat in Parliament and Angelica became a celebrated hostess. Her salon on Sackville Street drew diplomats, painters and politicians, and she moved easily between London and Paris. She wrote constantly to her sister Eliza and to Hamilton, and their letters mix family news, politics and literary jokes. The musical turns that correspondence into romance: Angelica arrives from London, says she came across the ocean for the family, and sings about a love she cannot act on. Historically she was already married when Eliza met Hamilton, and there is no evidence of an affair. The letters were affectionate and playful rather than scandalous.",
+      "bodyEn": "Angelica Schuyler was twenty-one when she eloped with John Barker Church, a British-born businessman who had come to America. During the Revolution he supplied the American and French armies and grew rich. After the war the couple lived in Paris and then settled in London, where Church sat in Parliament and Angelica became a celebrated hostess. Her salon on Sackville Street drew diplomats, painters and politicians, and she moved easily between London and Paris. She wrote constantly to her sister Eliza and to Hamilton, and their letters mix family news, politics and literary jokes. The musical turns that correspondence into romance: Angelica arrives from London, says she came across the ocean for the family, and sings about a love she cannot act on. Historically she was already married when Eliza met Hamilton, and there is no evidence of an affair. The letters were affectionate and playful rather than scandalous.",
       "glossary": [
         {
           "w": "eloped",
@@ -1257,6 +1257,10 @@ window.MUSICAL_SONGS["take-a-break"] = {
         {
           "title": "Massachusetts Historical Society · Alexander Hamilton to “ma chere” Angelica Church",
           "url": "https://www.masshist.org/beehiveblog/2024/12/alexander-hamilton-to-ma-chere-angelica-church/"
+        },
+        {
+          "title": "Gilder Lehrman Institute · Hamilton Education Program: Angelica Schuyler Church",
+          "url": "https://hamilton.gilderlehrman.org/person/angelica-schuyler-church"
         }
       ]
     },
@@ -1265,7 +1269,7 @@ window.MUSICAL_SONGS["take-a-break"] = {
       "title": "我最亲爱的安杰莉卡",
       "titleEn": "My Dearest, Angelica",
       "kind": "story",
-      "bodyEn": "The comma in the song comes from a real letter. On December 6, 1787, Hamilton wrote to Angelica Church in London. She had sent him a letter, and he teased her about it: “There was a most critical comma in your last letter. It is my interest that it should have been designed; but I presume it was accidental.” He invited her to explain herself and to repeat the mistake in her next letter. In the musical the direction is reversed. Angelica reads Hamilton’s letter and wonders whether he meant “My dearest Angelica” or “My dearest, Angelica.” That one comma changes a formal greeting into an intimate declaration. Miranda makes punctuation carry the whole flirtation. The historical letter is lighter and wittier than the show’s version: a brother-in-law’s joke between two clever people who enjoyed language. It is a small example of how the musical builds fiction out of real documents.",
+      "bodyEn": "The comma in the song comes from a real letter. On December 6, 1787, Hamilton wrote to Angelica Church in London. She had sent him a letter, and he teased her about it: “There was a most critical comma in your last letter. It is my interest that it should have been designed; but I presume it was accidental.” He invited her to explain herself and to repeat the mistake in her next letter. In the musical the direction is reversed. Angelica reads Hamilton’s letter and wonders whether he meant “My dearest Angelica” or “My dearest, Angelica.” For Angelica, that one comma could turn a conventional affectionate greeting into a more intimate declaration. Miranda makes punctuation carry the whole flirtation. The historical letter is lighter and wittier than the show’s version: a brother-in-law’s joke between two clever people who enjoyed language. It is a small example of how the musical builds fiction out of real documents.",
       "glossary": [
         {
           "w": "comma",
@@ -1304,12 +1308,12 @@ window.MUSICAL_SONGS["take-a-break"] = {
           "q": "What does the comma do in the musical?",
           "options": [
             "It makes the letter grammatically wrong.",
-            "It turns a formal greeting into a romantic declaration.",
+            "It makes an affectionate greeting sound like a declaration of love.",
             "It changes the date of the letter.",
             "It hides the writer’s name."
           ],
           "answer": 1,
-          "explain": "文中说「My dearest Angelica」是普通称呼，「My dearest, Angelica」则变成亲密的表白，一个逗号改变了整句话的关系。"
+          "explain": "两种称呼都有亲昵感。加上逗号以后，my dearest 可以独立理解为「我最亲爱的人」，歌曲借此留下暧昧。"
         }
       ],
       "sources": [
@@ -1320,6 +1324,10 @@ window.MUSICAL_SONGS["take-a-break"] = {
         {
           "title": "Massachusetts Historical Society Collections Online · Hamilton to Angelica Church, 6 December 1787",
           "url": "https://www.masshist.org/database/viewer.php?item_id=4221&mode=large&img_step=1"
+        },
+        {
+          "title": "UVA · Include Women in the Sequel",
+          "url": "https://libraetd.lib.virginia.edu/downloads/np193b30p?filename=1_Young_Hannah_2023_PHD.pdf#page=25"
         }
       ]
     },

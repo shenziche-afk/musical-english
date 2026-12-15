@@ -866,7 +866,7 @@ window.MUSICAL_SONGS["stay-alive"] = {
       "title": "蒙茅斯之战",
       "titleEn": "The Battle of Monmouth",
       "kind": "story",
-      "bodyEn": "On June 28, 1778, the Continental Army caught the British army near Monmouth Court House, New Jersey. Washington ordered General Charles Lee, his second-in-command, to attack the British rear. Lee opposed the plan from the start. When the fighting went wrong, he ordered a retreat without telling Washington. Washington arrived, saw his men fleeing, and exploded in anger. He reformed the line, and the Americans fought the British to a standstill through a long, hot afternoon in the largest artillery duel of the war. The battle was indecisive, but the Americans held the field. Lee was later court-martialed for the retreat. Casualties were heavy on both sides: the Americans reported 109 dead, 161 wounded and 140 missing.",
+      "bodyEn": "On June 28, 1778, the Continental Army caught the British army near Monmouth Court House, New Jersey. Washington ordered General Charles Lee, his second-in-command, to attack the British rear. Lee opposed the plan from the start. When the fighting went wrong, he ordered a retreat without telling Washington. Washington arrived, saw his men fleeing, and exploded in anger. He reformed the line, and the Americans fought the British to a standstill through a long, hot afternoon in the largest artillery duel of the war. The battle was indecisive, but the Americans held the field. Lee was later court-martialed for the retreat. Both sides suffered heavy casualties in the heat.",
       "glossary": [
         {
           "w": "court-martialed",
@@ -921,6 +921,10 @@ window.MUSICAL_SONGS["stay-alive"] = {
         {
           "title": "American Battlefield Trust · Monmouth",
           "url": "https://www.battlefields.org/learn/revolutionary-war/battles/monmouth"
+        },
+        {
+          "title": "美国战场信托 · 查尔斯·李",
+          "url": "https://www.battlefields.org/learn/biographies/charles-lee"
         }
       ]
     },
@@ -984,6 +988,10 @@ window.MUSICAL_SONGS["stay-alive"] = {
         {
           "title": "U.S. National Park Service · Lt Colonel John Laurens",
           "url": "https://www.nps.gov/vafo/learn/historyculture/johnlaurens.htm"
+        },
+        {
+          "title": "U.S. National Park Service · Alexander Hamilton and George Washington",
+          "url": "https://www.nps.gov/articles/000/alexander-hamilton-and-george-washington.htm"
         }
       ]
     },

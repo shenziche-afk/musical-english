@@ -19,6 +19,7 @@
       settings: { newPerDay: 12, showZh: false, rate: 1, shadowGap: 2500 },
       lyrics: {},
       bg: {},
+      journey: {},
       daily: {},
       recent: {}
     };
@@ -35,6 +36,7 @@
       base.lines = saved.lines || {};
       base.lyrics = saved.lyrics || {};
       base.bg = saved.bg || {};
+      base.journey = saved.journey || {};
       base.daily = saved.daily || {};
       base.recent = saved.recent || {};
       base.settings = Object.assign(base.settings, saved.settings || {});

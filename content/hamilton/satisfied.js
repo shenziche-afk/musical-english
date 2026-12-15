@@ -1220,7 +1220,7 @@ window.MUSICAL_SONGS["satisfied"] = {
       "title": "并非舞会的会面",
       "titleEn": "The Meeting That Was Not a Ball",
       "kind": "story",
-      "bodyEn": "In February 1780, Elizabeth Schuyler was twenty-two and staying with an aunt in Morristown, New Jersey, while the Continental Army wintered nearby. Her father had sent her there, and the town was crowded with officers. One of them was Alexander Hamilton, George Washington’s chief aide. The National Park Service records that Hamilton was “instantly smitten,” and that by March the two had decided to marry. No ballroom, no string quartet, and no formal introduction by her sister appear in that record. The musical compresses the courtship into a glittering winter ball where Angelica presents Eliza and Hamilton steals the scene. The setting is invented, but the speed is real: within weeks, an orphan with no fortune and a general’s daughter had an understanding, and by December 1780 they were married.",
+      "bodyEn": "In February 1780, Elizabeth Schuyler was twenty-two and staying with an aunt in Morristown, New Jersey, while the Continental Army wintered nearby. Her father had sent her there, and the town was crowded with officers. One of them was Alexander Hamilton, one of George Washington’s aides. The National Park Service records that Hamilton was “instantly smitten,” and that by March the two had decided to marry. No ballroom, no string quartet, and no formal introduction by her sister appear in that record. The musical compresses the courtship into a glittering winter ball where Angelica presents Eliza and Hamilton steals the scene. The setting is invented, but the speed is real: within weeks, an orphan with no fortune and a general’s daughter had an understanding, and by December 1780 they were married.",
       "glossary": [
         {
           "w": "smitten",
@@ -1271,6 +1271,10 @@ window.MUSICAL_SONGS["satisfied"] = {
         {
           "title": "NPS · Elizabeth Schuyler Hamilton",
           "url": "https://www.nps.gov/articles/000/elizabeth-schuyler-hamilton.htm"
+        },
+        {
+          "title": "U.S. National Park Service · Alexander Hamilton and George Washington",
+          "url": "https://www.nps.gov/articles/000/alexander-hamilton-and-george-washington.htm"
         }
       ]
     },
@@ -1279,7 +1283,7 @@ window.MUSICAL_SONGS["satisfied"] = {
       "title": "早已出嫁的姐姐",
       "titleEn": "The Sister Who Was Already Married",
       "kind": "story",
-      "bodyEn": "Angelica Schuyler was born in Albany in 1756, the eldest of Philip and Catharine Schuyler’s many children. In June 1777 she married John Barker Church, an Englishman who had come to her father on wartime business. The couple is said to have eloped, and their first child was born in Boston the following spring. By the time she met Alexander Hamilton, Angelica was already a married woman with a family of her own. The musical rewrites this. In “Satisfied,” she meets Hamilton first, falls for him, and steps aside so that her sister Eliza can have him. The historian Cassandra Good points out that the show never mentions Angelica’s British husband, and that Angelica was married when she first met Hamilton. The choice is dramatically useful, but the real Angelica was not waiting to be chosen.",
+      "bodyEn": "Angelica Schuyler was born in Albany in 1756, the eldest of Philip and Catharine Schuyler’s many children. In June 1777 she married John Barker Church, an Englishman who had come to her father on wartime business. The couple is said to have eloped, and their first child was born in Boston the following spring. By the time she met Alexander Hamilton, Angelica was already a married woman with a family of her own. The musical rewrites this. In “Satisfied,” she meets Hamilton first, falls for him, and steps aside so that her sister Eliza can have him. The historian Cassandra Good points out that the show leaves out Angelica’s 1777 elopement and that Angelica was married when she first met Hamilton. The choice is dramatically useful, but the real Angelica was not waiting to be chosen.",
       "glossary": [
         {
           "w": "eldest",
@@ -1401,7 +1405,7 @@ window.MUSICAL_SONGS["satisfied"] = {
       "title": "奥尔巴尼的婚礼",
       "titleEn": "A Wedding in Albany",
       "kind": "story",
-      "bodyEn": "On December 14, 1780, Alexander Hamilton married Elizabeth Schuyler at the Schuyler family’s mansion in Albany, New York. The house sat on a bluff above the Hudson, surrounded by an eighty-acre working estate; today it is a New York State historic site. The bride’s father, Philip Schuyler, was a major general and one of the wealthiest men in the state. The groom was an orphan from the Caribbean with no land and no family name. The match gave Hamilton both a loving partner and a powerful political connection. The state’s own history also records a harder truth: the mansion’s comfort depended on the labor of more than fifty enslaved people over the family’s years there. The wedding the musical stages is a party; the historical wedding was also an alliance between two very different worlds.",
+      "bodyEn": "On December 14, 1780, Alexander Hamilton married Elizabeth Schuyler at the Schuyler family’s mansion in Albany, New York. The house sat on a bluff above the Hudson, surrounded by an eighty-acre working estate; today it is a New York State historic site. The bride’s father, Philip Schuyler, was a major general and one of the wealthiest men in the state. The groom was an orphan from the Caribbean with no land and no family name. The match gave Hamilton both a loving partner and a powerful political connection. The state’s own history also records a harder truth: the mansion’s comfort depended on the labor of enslaved people over the family’s years there. The wedding the musical stages is a party; the historical wedding was also an alliance between two very different worlds.",
       "glossary": [
         {
           "w": "estate",
@@ -1456,6 +1460,10 @@ window.MUSICAL_SONGS["satisfied"] = {
         {
           "title": "New York State Parks · Schuyler Mansion State Historic Site",
           "url": "https://parks.ny.gov/visit/historic-sites/schuyler-mansion-state-historic-site"
+        },
+        {
+          "title": "National Park Service — Elizabeth Schuyler Hamilton",
+          "url": "https://www.nps.gov/articles/000/elizabeth-schuyler-hamilton.htm"
         }
       ]
     }

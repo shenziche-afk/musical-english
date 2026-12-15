@@ -27,6 +27,8 @@ content = DIST / "content"
 content.mkdir()
 shutil.copy2(ROOT / "content" / "shows.js", content / "shows.js")
 
+for lesson in ("hamilton-guide.js", "poto-guide.js", "burn-readings.js"):
+    shutil.copy2(ROOT / "content" / lesson, content / lesson)
 shows = []
 for folder in sorted((ROOT / "content").iterdir()):
     manifest = folder / "show.json"

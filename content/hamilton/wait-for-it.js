@@ -867,6 +867,10 @@ window.MUSICAL_SONGS["wait-for-it"] = {
         {
           "title": "Princeton Alumni Weekly · Princeton and Slavery: Who Was Who",
           "url": "https://paw.princeton.edu/article/princeton-and-slavery-who-was-who"
+        },
+        {
+          "title": "普林斯顿校友周刊 · 伯尔",
+          "url": "https://paw.princeton.edu/article/aaron-burr-1772s-banker-JPMorgan-Chase"
         }
       ]
     },

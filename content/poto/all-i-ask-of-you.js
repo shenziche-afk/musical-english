@@ -416,7 +416,7 @@ window.MUSICAL_SONGS["all-i-ask-of-you"] = {
       "title": "争吵停止之夜",
       "titleEn": "The Night the Arguing Stopped",
       "kind": "story",
-      "bodyEn": "The argument has run out of words. Christine is still shaking, and Raoul has nothing left to prove, so he does the only useful thing: he stops arguing and starts promising. He tells her that the dark can be discussed later, that her fear is allowed to end tonight, that his voice is warm enough to stand between her and the building beneath their feet. The melody agrees with him. It climbs one step at a time, never jumping, and the orchestra holds a single soft chord underneath. Nothing in the music sounds heroic. That is the point. This is not a rescue; it is a man offering ordinary comfort to someone who has seen something extraordinary, and the restraint is what makes the scene work.",
+      "bodyEn": "The argument has run out of words. Christine is still shaking, and Raoul has nothing left to prove, so he does the only useful thing: he stops arguing and starts promising. He offers light, warmth and protection. Listen to the way Christine answers. She wants freedom from fear, and she wants to know that his promises are true. The melody passes between them. Try following just the voices once, then listen to the orchestra on a second hearing. Nothing in the music sounds heroic. That is the point. This is not a rescue; it is a man offering ordinary comfort to someone who has seen something extraordinary, and the restraint is what makes the scene work.",
       "glossary": [
         {
           "w": "shaking",
@@ -448,18 +448,22 @@ window.MUSICAL_SONGS["all-i-ask-of-you"] = {
           "explain": "前一首还在争辩「有没有魅影」，这一首他放弃说服，改成给承诺——转折就发生在这个动词上。"
         },
         {
-          "q": "How does the melody move?",
+          "q": "What does Christine want to know?",
           "options": [
-            "In large leaps",
-            "One step at a time",
-            "Downward only",
-            "Without accompaniment"
+            "Where the manager is",
+            "Whether she can trust his promises",
+            "Who built the theatre",
+            "How long the opera lasts"
           ],
           "answer": 1,
-          "explain": "旋律几乎不用跳进，一级一级往上走，所以听起来不像英雄气概，而像有人在耳边慢慢说话。"
+          "explain": "她希望确认他许下的承诺是真的。"
         }
       ],
       "sources": [
+        {
+          "title": "澳大利亚歌剧院 · 舞台版剧情导读（各版调度有别）",
+          "url": "https://www.artscentremelbourne.com.au/-/media/acm/files/events/2022/musicals/the-phantom-of-the-opera/opera-australia-phantom-made-easy-final.ashx"
+        },
         {
           "title": "Andrew Lloyd Webber — The Phantom of the Opera",
           "url": "https://www.andrewlloydwebber.com/show/the-phantom-of-the-opera"
@@ -468,7 +472,8 @@ window.MUSICAL_SONGS["all-i-ask-of-you"] = {
           "title": "The Phantom of the Opera — official site",
           "url": "https://www.phantomoftheopera.com/"
         }
-      ]
+      ],
+      "quizVersion": 2
     },
     {
       "id": "what-she-is-really-asking",
@@ -534,15 +539,15 @@ window.MUSICAL_SONGS["all-i-ask-of-you"] = {
       "title": "有人在听",
       "titleEn": "Someone Is Listening",
       "kind": "story",
-      "bodyEn": "High above the stage, a figure in a white mask has followed them onto the roof. He does not interrupt. He listens to the whole song, which is worse than interrupting, because every promise is being counted. When Raoul and Christine go inside, the same melody returns in a minor key, and this time the singer is the man they have just agreed to forget. His version is not a love song; it is an invoice. He gave her music, he says, and made her voice take wing, and this is how she repays him. Then the music stops being tender. Above the audience a chandelier hangs from a chain, and the evening is about to change shape.",
+      "bodyEn": "High above the stage, a figure in a white mask has followed them onto the roof. He does not interrupt. He listens to the whole song, which is worse than interrupting, because every promise is being counted. When Raoul and Christine go inside, the familiar melody returns with a different purpose, and this time the singer is the man they have just agreed to forget. His version is not a love song; it is an invoice. He gave her music, he says, and made her voice take wing, and this is how she repays him. Then the music stops being tender. Above the audience a chandelier hangs from a chain, and the evening is about to change shape.",
       "glossary": [
         {
           "w": "invoice",
           "zh": "账单；发票"
         },
         {
-          "w": "minor",
-          "zh": "小调的；小音阶的"
+          "w": "promise",
+          "zh": "承诺"
         },
         {
           "w": "chandelier",
@@ -566,18 +571,22 @@ window.MUSICAL_SONGS["all-i-ask-of-you"] = {
           "explain": "他一声不响地听完——正因为听见了每一句承诺，后面的重唱才变成清算，而不是突然的发作。"
         },
         {
-          "q": "How does the reprise change the melody?",
+          "q": "Why compare the reprise to an invoice?",
           "options": [
-            "It becomes faster",
-            "It returns in a minor key",
-            "It is sung by a chorus",
-            "It loses the orchestra"
+            "He wants to buy tickets.",
+            "He treats his gift as a debt she owes him.",
+            "He is paying the musicians.",
+            "He loses his bank account."
           ],
           "answer": 1,
-          "explain": "同一条旋律转成小调，甜味立刻变成酸味；调式一变，说话的人就换了。"
+          "explain": "invoice 是账单。魅影把教唱当作恩情，认为克里斯汀有义务回报。"
         }
       ],
       "sources": [
+        {
+          "title": "澳大利亚歌剧院 · 舞台版剧情导读（各版调度有别）",
+          "url": "https://www.artscentremelbourne.com.au/-/media/acm/files/events/2022/musicals/the-phantom-of-the-opera/opera-australia-phantom-made-easy-final.ashx"
+        },
         {
           "title": "Andrew Lloyd Webber — The Phantom of the Opera",
           "url": "https://www.andrewlloydwebber.com/show/the-phantom-of-the-opera"
@@ -586,7 +595,8 @@ window.MUSICAL_SONGS["all-i-ask-of-you"] = {
           "title": "Gaston Leroux, The Phantom of the Opera (Project Gutenberg)",
           "url": "https://www.gutenberg.org/ebooks/175"
         }
-      ]
+      ],
+      "quizVersion": 2
     }
   ],
   "timeline": [

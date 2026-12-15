@@ -254,7 +254,7 @@
   rebuildDerived();
 
   var TYPE_LABEL = { word: "词汇", phrase: "短语", grammar: "语法" };
-  var SONG_VIEWS = ["study", "story", "phrases", "review"];
+  var SONG_VIEWS = ["journey", "study", "story", "phrases", "review"];
 
   function masterKey(id) {
     return song.id + ":" + id;
@@ -513,6 +513,32 @@
     );
   }
 
+  var journey = window.makeJourney({
+    esc: ME.esc, shuffle: shuffle, save: ME.saveState, go: switchView, line: jumpToLine,
+    cue: function(s) { return (window.JOURNEY_CUES || {})[s.id]; },
+    duration: function(n) {return ME.formatClock(trackByN(n).seconds);},
+    pause: function(){stopSegment(true);},
+    play: function(n){
+      stopSegment(true);
+      var t = trackByN(n);
+      if (!audio.el || !t) return;
+      if (audio.track !== t) {
+        audio.track=t; audio.el.src=t.file; audio.ready=true;
+      }
+      ui.lastSeg=null;
+      /* 初听必须从头开始，取消切曲时挂起的旧进度恢复。 */
+      audio.el.__posToken=(audio.el.__posToken||0)+1;
+      audio.el.currentTime=0;
+      if (!audio.el.readyState) {
+        audio.el.addEventListener("loadedmetadata",function() {
+          if (audio.track===t && ui.view==="journey" && !ui.segment) audio.el.currentTime=0;
+        },{once:true});
+      }
+      audio.name="";
+      renderDock(); safePlay(audio.el); watchStall();
+    }
+  });
+
   function renderStudy() {
     if (!song) {
       document.getElementById("view-study").innerHTML =
@@ -586,13 +612,15 @@
     }
 
     var np = nextPack();
-    if (np) {
-      html +=
-        '<div class="next-song"><span>这一首学完了？</span>' +
-        '<button class="primary small" data-action="next-song">下一首 · ' +
-        ME.esc(np.title) +
-        " →</button></div>";
-    }
+    html +=
+      '<div class="next-song lesson-next"><span>读完正文，继续下一站</span>' +
+      '<button class="primary" data-action="tab" data-view="story">下一步 · 阅读背景 →</button>' +
+      (np
+        ? '<button class="link-btn next-song-aux" data-action="next-song">下一首 · ' +
+          ME.esc(np.title) +
+          " →</button>"
+        : "") +
+      "</div>";
 
     html += saveCardHtml();
 
@@ -698,7 +726,7 @@
       return '<option value="' + x.n + '">' + String(x.n).padStart(2, "0") + '. ' + ME.esc(x.title) + '</option>';
     }).join("");
     box.innerHTML =
-      '<div class="home-heading"><h1 class="serif">今天学什么</h1>' +
+      '<div class="home-heading"><div><h1 class="serif">今天学什么</h1><p class="home-motto">听懂一句歌词，读懂一场戏，走进一个时代。</p></div>' +
       '<div class="home-shows" role="group" aria-label="选择剧目">' + shows + '</div></div>' +
       '<section class="playbill ' + SHOW_ID + '">' +
       '<div class="bill-text"><div class="bill-meta">' + (t.act === 1 ? "第一幕" : "第二幕") +
@@ -706,10 +734,11 @@
       '<h2 class="serif">' + ME.esc(t.title) + '</h2>' +
       '<div class="bill-progress"><progress max="' + (p.total || 1) + '" value="' + p.done +
       '" aria-label="本曲已学行数"></progress>已学 ' + p.done + ' / ' + p.total + ' 行</div>' +
-      '<div class="bill-actions"><button class="primary" data-action="open-song" data-n="' + t.n + '">' +
-      (p.done && p.done === p.total ? "重温精读" : recent.length ? "继续学习" : "开始学习") + '　→</button>' +
+      '<div class="bill-actions"><button class="primary" data-action="open-journey" data-n="' + t.n + '">听前导读 →</button>' +
+      '<button class="ghost-btn" data-action="open-song" data-n="' + t.n + '">' + (p.done ? "继续精读" : "正文精读") + '</button>' +
       '<select id="homeSongSelect" aria-label="选择曲目"><option selected disabled value="">选择曲目</option>' +
-      options + '</select></div></div></section>' +
+      options + '</select></div>' +
+      '<p class="bill-flow">导读 → 正文 → 背景 → 复习</p></div></section>' +
       '<div class="home-stats"><span>全剧已学 <b>' + st.learned + '</b> / ' + st.total +
       ' 行</span><span>连续复习 <b>' + st.streak + '</b> 天</span>' +
       '<button data-action="home-new">' + fresh.length + ' 首未开始 ›</button></div>' +
@@ -1116,10 +1145,12 @@
   /* 上次听到哪儿了：整首播放/继续播时接着放 */
   function restorePos(t, silent) {
     var saved = Number((ME.readPos() || {})[String(t.n)] || 0);
-    if (!(saved > 5)) return;
+    if (!(saved > 5) || ui.view === "journey") return;
+    var token = (audio.el.__posToken || 0) + 1;
+    audio.el.__posToken = token;
     var once = function () {
       audio.el.removeEventListener("loadedmetadata", once);
-      if (audio.track !== t || ui.segment) return;
+      if (audio.el.__posToken !== token || audio.track !== t || ui.segment || ui.view === "journey") return;
       var dur = audio.el.duration;
       if (!isFinite(dur) || saved > dur - 8) return;
       try {
@@ -1597,10 +1628,10 @@
         ")(?![A-Za-z0-9])",
       "gi"
     );
-    return ME.esc(text).replace(re, function (all, pre, m) {
+    return String(text).replace(re, function (all, pre, m) {
       var zh = map[m.toLowerCase()];
       if (!zh) return all;
-      return pre + '<span class="w" tabindex="0" data-tip="' + ME.esc(zh) + '">' + m + "</span>";
+      return ME.esc(pre) + '<span class="w" tabindex="0" data-tip="' + ME.esc(zh) + '">' + ME.esc(m) + "</span>";
     });
   }
 
@@ -1609,7 +1640,7 @@
     var text = (b.bodyEn || b.body || "").trim();
     var words = text.match(/[A-Za-zÀ-ÿ0-9]+(?:[’'-][A-Za-zÀ-ÿ0-9]+)*/g) || [];
     var sentences = text.replace(/\b(Mr|Mrs|Dr|St|U\.S)\./g, "$1∎")
-      .split(/(?<=[.!?])\s+(?=[A-Z“"0-9])/).map(function (s) { return s.replace(/∎/g, "."); });
+      .split(/(?<=[.!?][”’"']?)\s+(?=[A-Z“"0-9])/).map(function (s) { return s.replace(/∎/g, "."); });
     var long = words.filter(function (w) { return w.length >= 8; }).length;
     var score = words.length / sentences.length + 40 * long / Math.max(words.length, 1);
     var level = score < 17 ? "轻松" : score < 23 ? "进阶" : "挑战";
@@ -1627,11 +1658,30 @@
         '<p>' + ME.esc(b.body) + '</p></details>' : "");
   }
 
+  function readings(){
+    return (song.background||[]).concat(song.id==="burn" ? window.BURN_READINGS||[] : []);
+  }
+  function bgTags(b) {
+    if (b.tags && b.tags.length) return b.tags;
+    var map = (SHOW_ID === "poto" ? window.POTO_BG_TAGS : window.HAM_BG_TAGS) || {};
+    return map[(song ? song.id : "") + "/" + b.id] || [];
+  }
   function renderStory() {
-    var bgs = song.background || [];
+    var bgs = readings();
+    var special=song.id==="burn" && window.BURN_READINGS;
+    var filter=special ? ui.burnLevel||"" : "";
+    var controls=special ? '<div class="burn-levels"><h3>同一首 Burn，三种读法</h3><p>按写作目标选读，等级未经正式测评。</p>'+
+      ["","B1","B2","C1"].map(function(v,i){
+        return '<button class="ghost-btn" data-action="burn-level" data-level="'+v+'" aria-pressed="'+(filter===v)+'">'+["原有故事","B1 · 入门","B2 · 进阶","C1 · 深读"][i]+'</button>';
+      }).join("")+'</div>' : "";
+    bgs=bgs.filter(function(b){return (b.level||"")===filter;});
     var cards = bgs
       .map(function (b) {
-        var kindText = b.kind === "craft" ? "创作手记" : SHOW_ID === "poto" ? "剧目背景" : "历史故事";
+        var tags = b.level ? [] : bgTags(b);
+        var baseKind = b.kind === "craft" ? "创作手记" : SHOW_ID === "poto" ? "剧目背景" : "历史故事";
+        var kindText = b.level ? b.level+" · 分层阅读" : tags.length
+          ? tags.map(function (t) { return '<span class="bg-tag">' + ME.esc(t) + "</span>"; }).join("")
+          : baseKind;
         var sources =
           b.sources && b.sources.length
             ? '<div class="bg-sources"><span>参考</span>' +
@@ -1673,7 +1723,7 @@
         return n + b.quiz.filter(function (_, i) { return state.bg[bgKey(b, i)] !== undefined; }).length;
       }, 0) + ' / ' + bgs.reduce(function (n, b) { return n + b.quiz.length; }, 0) + ' 题</span></div>' +
       '<p class="lede">难度按句长和长词比例估算。开启助读可分句阅读，查看重点词义。</p></div>' +
-      '<div class="bg-grid">' +
+      controls + '<div class="bg-grid'+(filter?' reading-single':'')+'">' +
       cards +
       "</div>" +
       (song.timeline && song.timeline.length ? '<h3 class="block-title serif">时间线</h3>' : "") +
@@ -1684,6 +1734,11 @@
         })
         .join("") +
       "</ol>";
+
+    html +=
+      '<div class="next-song lesson-next"><span>读完背景，继续下一站</span>' +
+      '<button class="primary" data-action="tab" data-view="review">下一步 · 本曲复习 →</button>' +
+      "</div>";
 
     document.getElementById("view-story").innerHTML = html;
   }
@@ -2527,6 +2582,7 @@
     ui.q = "";
     ui.type = "全部";
     ui.focusLine = null;
+    ui.burnLevel = "";
     rebuildDerived();
     syncDockToSong();
   }
@@ -2536,7 +2592,7 @@
     if (!audio.el || !audio.track) return;
     var t = trackByN(n || (song && song.n));
     if (!t || !t.file) return;
-    if (audio.track && audio.track.n === song.n) return;
+    if (audio.track.n === t.n) return;
     if (audio.el.paused === false) return;
     clearSegmentTimer();
     ui.segment = null;
@@ -2571,7 +2627,7 @@
 
   function updateBrand() {
     var names = { home: "用音乐剧学英语", library: "曲库", lyrics: "歌词", study: "精读",
-      story: "背景", phrases: "短语", review: "复习", settings: "设置" };
+      journey: "导读", study: "正文", story: "背景", phrases: "短语", review: "复习", settings: "设置" };
     var item = ui.view === "lyrics" ? trackByN(ui.lyricsN) : SONG_VIEWS.indexOf(ui.view) >= 0 ? song : null;
     document.title = (item ? item.title + " · " : "") + "剧读 · " + (names[ui.view] || "音乐剧英语");
   }
@@ -2676,7 +2732,7 @@
 
   function switchView(name) {
     ui.view = name;
-    ["home", "study", "library", "lyrics", "phrases", "story", "review", "settings"].forEach(function (v) {
+    ["home", "journey", "study", "library", "lyrics", "phrases", "story", "review", "settings"].forEach(function (v) {
       var el = document.getElementById("view-" + v);
       if (el) el.classList.toggle("is-active", v === name);
     });
@@ -2705,6 +2761,7 @@
     }
     if (name === "lyrics") syncDockToSong(ui.lyricsN);
     if (name === "home") renderHome();
+    else if (name === "journey") journey.render(song,state);
     else if (name === "study") renderStudy();
     else if (name === "library") renderLibrary();
     else if (name === "lyrics") renderLyrics();
@@ -2759,11 +2816,32 @@
   /* ---------------- 事件 ---------------- */
 
   document.addEventListener("click", function (e) {
+    var wordEl = e.target && e.target.closest && e.target.closest(".w");
+    if (document.querySelectorAll) {
+      document.querySelectorAll(".w.is-open").forEach(function (w) {
+        if (w !== wordEl) w.classList.remove("is-open");
+      });
+    }
+    if (wordEl && !(wordEl.closest && wordEl.closest("[data-action]"))) {
+      var wasOpen = wordEl.classList.contains("is-open");
+      if (wasOpen) {
+        wordEl.classList.remove("is-open");
+        try { wordEl.blur(); } catch (err) {}
+      } else {
+        wordEl.classList.add("is-open");
+        try { wordEl.focus(); } catch (err) {}
+      }
+      return;
+    }
     var target = e.target.closest("[data-action]");
     if (!target) return;
     var action = target.getAttribute("data-action");
 
-    if (action === "lib-filter") {
+    if (action.indexOf("journey-")===0 && song && ui.view==="journey") {
+      journey.handle(song,state,action.slice(8),target.getAttribute("data-v"));
+    } else if (action === "open-journey") {
+      switchStudy(packIdFor(Number(target.getAttribute("data-n"))),function(){switchView("journey");});
+    } else if (action === "lib-filter") {
       ui.libFilter = target.getAttribute("data-filter") || "all";
       renderLibrary();
     } else if (action === "peek-zh") {
@@ -2822,7 +2900,11 @@
       var packId = songN ? packIdFor(songN) : null;
       if (packId) switchStudy(packId);
       else switchView("study");
+    } else if (action === "burn-level") {
+      ui.burnLevel=target.getAttribute("data-level");
+      renderStory();
     } else if (action === "open-bg") {
+      ui.burnLevel="";
       openBg(target.getAttribute("data-id"));
     } else if (action === "guide") {
       state.settings.readGuide = !state.settings.readGuide;
@@ -2831,7 +2913,7 @@
     } else if (action === "bg-answer") {
       var bcard = target.getAttribute("data-card");
       var bqi = Number(target.getAttribute("data-q"));
-      var currentCard = song.background.find(function (b) { return b.id === bcard; });
+      var currentCard = readings().find(function (b) { return b.id === bcard; });
       if (!currentCard) return;
       var bkey = bgKey(currentCard, bqi);
       if (state.bg[bkey] === undefined) {

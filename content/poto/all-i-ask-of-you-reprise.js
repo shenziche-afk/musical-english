@@ -11,7 +11,7 @@ window.MUSICAL_SONGS["all-i-ask-of-you-reprise"] = {
   "runtime": "3:20",
   "audioSrc": "audio/poto/14-all-i-ask-of-you-reprise.m4a",
   "tagline": "同一条旋律，换了一个人唱",
-  "intro": "定情曲还没凉，同一条旋律就回来了——这次是魅影在屋顶的暗处唱。克里斯汀与拉乌尔约好离开，他一句句数着她的背叛：我给了你音乐，你给了我什么。远处还飘着二重唱的残响，他就在那残响上落下诅咒，然后大笑。第一幕在这声笑里结束。",
+  "intro": "定情曲还没凉，同一条旋律就回来了——这次是魅影在屋顶的暗处唱。克里斯汀与拉乌尔约好离开，他一句句数着她的背叛：我给了你音乐，你给了我什么。远处还飘着二重唱的残响，他就在那残响上落下诅咒，然后大笑。舞台上，第一幕随吊灯坠落收场。",
   "sections": [
     {
       "id": "s1",
@@ -225,7 +225,7 @@ window.MUSICAL_SONGS["all-i-ask-of-you-reprise"] = {
       "id": "s4",
       "title": "You Will Curse the Day",
       "zh": "诅咒",
-      "note": "诅咒落地、狂笑、一个「去吧」；第一幕以威胁而不是和解收场，吊灯在头顶等着。",
+      "note": "诅咒落地、狂笑、一个「去吧」；第一幕以威胁而不是和解收场，舞台上的吊灯也随之坠落。",
       "lines": [
         {
           "id": "l19",
@@ -280,7 +280,7 @@ window.MUSICAL_SONGS["all-i-ask-of-you-reprise"] = {
       "title": "那个计划",
       "titleEn": "The Plan",
       "kind": "story",
-      "bodyEn": "Christine cannot stay on the roof. Somebody will notice an empty place in the company, and Madame Giry notices everything. So she does what frightened people do when they are also practical: she makes a plan. Raoul is to order the horses and wait at the door, and she will come down when the performance allows. It takes eight short lines, and every one of them is about the future. Listen to how ordinary the words are — horses, door, beside me. There is no music of rescue here, only logistics. That is what makes the next entrance so cruel. The two of them are not singing a love duet any more; they are reading out a schedule, and a schedule is exactly the kind of thing that can be overheard.",
+      "bodyEn": "Christine cannot stay on the roof. Somebody will notice an empty place in the company, and Madame Giry notices everything. So she does what frightened people do when they are also practical: she makes a plan. Raoul is to order the horses and wait at the door, and she will come down when the performance allows. A few short phrases are enough to sketch out their immediate future. Listen to how ordinary the words are — horses, door, beside me. There is no music of rescue here, only logistics. That is what makes the next entrance so cruel. The two of them are not singing a love duet any more; they are reading out a schedule, and a schedule is exactly the kind of thing that can be overheard.",
       "glossary": [
         {
           "w": "logistics",
@@ -395,10 +395,10 @@ window.MUSICAL_SONGS["all-i-ask-of-you-reprise"] = {
     },
     {
       "id": "one-word-to-end-an-act",
-      "title": "一个词结束一幕",
-      "titleEn": "One Word to End an Act",
+      "title": "录音结束，舞台还在继续",
+      "titleEn": "After the Last Word",
       "kind": "story",
-      "bodyEn": "An act has to end on a door closing, and this one ends on a single word. The Phantom has just promised that Christine will curse the day she refused him, and the orchestra has climbed to the loudest point it will reach all evening. Then he laughs, and the laugh is not triumph; it is the sound of a man who has decided to be a monster because being a man did not work. Go, he says, and the word does two jobs at once: it releases her and it throws her out. Above the audience a chandelier waits on its chain, and the act closes on a theatre that is still, technically, in working order.",
+      "bodyEn": "What is the last thing you hear, and what is the last thing you see? Those questions can have different answers in a musical.\n\nOn the recording, the Phantom turns the lovers’ promise into a threat. A laugh follows. The final word is short enough to miss. The stage gives the audience a second ending. As the company takes its bows, the Phantom releases the great chandelier. It comes crashing down at the end of Act One.\n\nThe singers ought to be enjoying a moment of triumph. Instead the theatre itself seems to turn against them. When the interval arrives, the audience has seen just how far the Phantom’s anger can reach.",
       "glossary": [
         {
           "w": "audience",
@@ -419,29 +419,37 @@ window.MUSICAL_SONGS["all-i-ask-of-you-reprise"] = {
       ],
       "quiz": [
         {
-          "q": "How does the act end?",
+          "q": "What happens at the end of Act One on stage?",
           "options": [
-            "With a wedding",
-            "With the Phantom's laugh and one word",
-            "With an aria by Christine",
-            "With the managers' apology"
+            "The auction begins.",
+            "The chandelier crashes down.",
+            "A new manager arrives.",
+            "A masked ball opens."
           ],
           "answer": 1,
-          "explain": "一声笑、一个「去吧」，第一幕就结束了——没有和解，只有威胁被留在空气里。"
+          "explain": "第一幕谢幕时吊灯坠落；录音无法呈现完整舞台动作。"
         },
         {
-          "q": "What does the word 'Go' do?",
+          "q": "Why are the bows a surprising time for the crash?",
           "options": [
-            "It calls the servants",
-            "It releases and expels Christine",
-            "It starts the ballet",
-            "It summons Raoul"
+            "The house is empty.",
+            "The performers expect a moment of triumph.",
+            "The building is closed.",
+            "The orchestra is rehearsing."
           ],
           "answer": 1,
-          "explain": "同一个词既是放行也是驱逐：他可以让她走，但那是在他的许可之下走。"
+          "explain": "谢幕本该享受掌声，意外却在此时发生。"
         }
       ],
       "sources": [
+        {
+          "title": "澳大利亚歌剧院 · 舞台版剧情导读（各版调度有别）",
+          "url": "https://www.artscentremelbourne.com.au/-/media/acm/files/events/2022/musicals/the-phantom-of-the-opera/opera-australia-phantom-made-easy-final.ashx"
+        },
+        {
+          "title": "韦伯官网 · 创作时间线",
+          "url": "https://www.andrewlloydwebber.com/show/the-phantom-of-the-opera?show=The-Phantom-of-the-Opera"
+        },
         {
           "title": "Opéra national de Paris — Palais Garnier",
           "url": "https://www.operadeparis.fr/en/visits/palais-garnier"
@@ -450,7 +458,8 @@ window.MUSICAL_SONGS["all-i-ask-of-you-reprise"] = {
           "title": "Gaston Leroux, The Phantom of the Opera (Project Gutenberg)",
           "url": "https://www.gutenberg.org/ebooks/175"
         }
-      ]
+      ],
+      "quizVersion": 2
     }
   ],
   "timeline": [

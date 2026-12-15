@@ -196,6 +196,13 @@ code {
   background: rgba(var(--gold-rgb), 0.1);
 }
 
+.subtab-aux {
+  margin-left: 8px;
+  padding-left: 14px;
+  border-left: 1px solid var(--line-strong);
+  border-radius: 0 7px 7px 0;
+}
+
 .songnav {
   display: flex;
   gap: 4px;
@@ -988,13 +995,15 @@ main {
 }
 
 .w:hover,
-.w:focus {
+.w:focus,
+.w.is-open {
   color: var(--gold);
 }
 
 /* 提示气泡只在悬停/聚焦时才生成；否则宽度 300px 的绝对定位盒子会把窄屏撑出横向滚动 */
 .w:hover::after,
-.w:focus::after {
+.w:focus::after,
+.w.is-open::after {
   content: attr(data-tip);
 }
 
@@ -1022,7 +1031,8 @@ main {
 }
 
 .w:hover::after,
-.w:focus::after {
+.w:focus::after,
+.w.is-open::after {
   opacity: 1;
   transform: none;
 }
@@ -3526,6 +3536,7 @@ main { padding-bottom:calc(100px + env(safe-area-inset-bottom)); }
 }
 .home-heading,.picks h2 { justify-content:space-between; }
 .home-heading { margin-bottom:20px; gap:12px; }
+.home-motto { margin:5px 0 0; color:var(--text-body); font-size:clamp(12px,3.45vw,15px); line-height:1.6; text-wrap:balance; }
 .home-heading h1 { font-size:29px; font-weight:500; letter-spacing:.04em; margin:0; }
 .home-shows { gap:4px; border:1px solid var(--line-strong); background:var(--bg); padding:3px; border-radius:10px; }
 .show-pill {
@@ -3561,6 +3572,10 @@ main { padding-bottom:calc(100px + env(safe-area-inset-bottom)); }
 progress::-webkit-progress-bar { background:var(--line-strong); }
 progress::-webkit-progress-value { background:var(--gold); }
 .bill-actions { margin-top:24px; gap:12px; }
+.bill-flow { margin:14px 0 0; color:var(--muted); font-size:12px; letter-spacing:.04em; line-height:1.5; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.lesson-next { flex-wrap:wrap; }
+.lesson-next .primary { max-width:100%; }
+.next-song-aux { margin-left:0; }
 .bill-actions .primary { padding:10px 21px; font-size:14px; }
 #homeSongSelect { width:112px; height:44px; background-color:var(--surface-a); border-color:var(--line-strong); }
 .home-stats {
@@ -3663,8 +3678,9 @@ progress::-webkit-progress-value { background:var(--gold); }
   .tab { padding:8px 10px; }
   .songbar-inner { display:grid; grid-template-columns:1fr auto; padding:5px 12px; gap:4px; }
   .song-select { width:100%; max-width:none; height:33px; padding:3px 7px; }
-  .subtabs { grid-row:2; grid-column:1/-1; width:100%; display:grid; grid-template-columns:repeat(4,1fr); }
+  .subtabs { grid-row:2; grid-column:1/-1; width:100%; display:grid; grid-template-columns:repeat(5,1fr); }
   .subtab { padding:7px 0; }
+  .subtab-aux { margin-left:0; padding-left:0; border-left:1px solid var(--line-strong); border-radius:7px; }
   .home-heading { align-items:stretch; flex-direction:column; margin-bottom:12px; }
   .home-heading h1 { font-size:23px; }
   .show-pill { flex:1 auto; font-size:14px; padding:6px 4px; white-space:nowrap; }
@@ -3726,7 +3742,13 @@ progress::-webkit-progress-value { background:var(--gold); }
   .follow-btn { width:41px; }
   .mode-btn { font-size:12px; }
   #rateSel { width:51px; height:36px; padding:0; text-align:center; }
-  .dock-other { display:none; }
+  /* 小屏分行保留曲名和时间，播放曲与页面不一致时也要明确提示。 */
+  .dock-meta { display:grid; grid-template-columns:minmax(0,1fr); gap:1px; line-height:1.25; }
+  .dock-other { margin:0; padding:0; border:none; color:var(--gold); font-size:11px; }
+  .search { font-size:16px; }
+  .songnav-btn { min-width:36px; min-height:36px; }
+  .song-select { min-height:36px; }
+  .type-chip { min-height:36px; }
 }
 @media(max-width:375px) {
   .home-stats { font-size:11px; gap:5px; }
@@ -3738,8 +3760,6 @@ progress::-webkit-progress-value { background:var(--gold); }
   .song-head h1 { font-size:20px; }
   .bill-actions { margin-top:12px; }
   .song-notes summary { font-size:12px; }
-  .dock-meta { display:block; line-height:1.25; }
-  .dock-title { display:block; }
   .dock-inner { gap:5px; }
   .lib-filters { gap:3px; }
   .lib-filters .type-chip { padding:5px 6px; }
@@ -3788,3 +3808,64 @@ progress::-webkit-progress-value { background:var(--gold); }
   .review-card .quiz-opt { padding:9px 11px; }
   .bg-card .bg-en { font-size:16.5px; }
 }
+
+/* 学习旅程与分层阅读 */
+.bill-actions { flex-wrap:wrap; }
+.bill-actions .link-btn, .bill-actions .ghost-btn { min-height:36px; }
+.bill-actions .ghost-btn { background:var(--surface-a); color:var(--text-body); border-color:var(--line-strong); }
+.bill-actions .ghost-btn:hover, .bill-actions .ghost-btn:focus-visible { background:var(--surface-a); color:var(--ink); border-color:var(--gold-dim); }
+.journey { max-width:760px; margin:auto; padding:12px 0 48px; }
+.journey h1 { margin:6px 0 20px; font-weight:500; font-size:clamp(26px,5vw,42px); line-height:1.16; overflow-wrap:anywhere; }
+.journey nav { display:grid; grid-template-columns:repeat(5,1fr); border-bottom:1px solid var(--line-strong); }
+.j-step { color:var(--text-body); border:0; border-bottom:2px solid transparent; padding:12px 0; background:transparent; font-size:14px; }
+.j-step[aria-current=step] { color:var(--gold); border-color:currentColor; background:rgba(var(--gold-rgb),.06); }
+.j-panel,.burn-levels { padding:clamp(16px,3vw,30px); background:var(--panel); border:1px solid var(--line-strong); border-radius:14px; margin:20px 0; color:var(--text-body); overflow-wrap:anywhere; }
+.j-panel h2,.burn-levels h3 { margin:0; color:var(--ink); font-size:20px; font-weight:500; }
+.j-panel p,.burn-levels p { line-height:1.85; margin:12px 0; }
+.j-panel strong,.j-panel p[lang=en] { color:var(--text-en); display:block; font:normal 22px/1.5 var(--reading-font); margin:10px 0; }
+.j-panel article,.j-panel details { margin:16px 0; padding:16px 0 0; border-top:1px solid var(--line-strong); }
+.j-panel summary { cursor:pointer; }
+.j-panel small { color:var(--muted); }
+.journey footer,.j-bank { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+.journey footer { justify-content:space-between; }
+.j-footer-links { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+.j-cta { margin:18px 0 12px; }
+.j-cta .primary { max-width:100%; white-space:normal; }
+.j-secondary,.j-choice { background:var(--surface-a); color:var(--text-body); border-color:var(--line-strong); }
+.j-secondary:hover,.j-secondary:focus-visible,.j-choice:hover:not(:disabled),.j-choice:focus-visible { background:var(--surface-a); color:var(--ink); border-color:var(--gold-dim); }
+.j-choice[aria-pressed=true] { color:var(--gold); border-color:currentColor; background:rgba(var(--gold-rgb),.1); }
+.j-bank { margin:12px 0; }
+.j-picked { padding:12px; background:var(--bg); border:1px dashed var(--line-strong); border-radius:9px; min-height:58px; }
+.j-panel .j-confirm { display:inline-block; margin:0 0 12px; padding:2px 10px; border:1px solid rgba(var(--gold-rgb),.35); border-radius:999px; color:var(--gold); font-size:13px; line-height:1.8; }
+.j-order .j-listen { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+.j-order .j-listen p { margin:8px 0; }
+.j-panel .j-order .j-bank button { max-width:100%; white-space:normal; overflow-wrap:anywhere; }
+.j-panel .j-order .j-picked { flex:1 1 100%; }
+.j-order-result { color:var(--gold); }
+.j-reveal { margin:14px 0 0; padding:12px 14px; background:var(--bg); border-left:3px solid var(--gold); border-radius:0 9px 9px 0; }
+.j-panel .j-reveal strong { margin:0 0 6px; }
+.j-panel .j-reveal p { margin:0; }
+.journey button,.burn-levels button { min-height:40px; }
+.j-bank button:disabled { opacity:.32; }
+.burn-levels button { margin:3px 6px 3px 0; }
+:is(.burn-levels,.j-bank) button[aria-pressed=true] { color:var(--gold); border-color:currentColor; }
+.bg-grid.reading-single { grid-template-columns:minmax(0,1fr); max-width:790px; margin:auto; }
+@media(max-width:540px) {
+  .bill-actions { gap:6px; }
+  .bill-actions .link-btn { font-size:12px; padding:0; }
+  .bill-actions .ghost-btn { padding:8px 12px; font-size:13px; }
+  .j-footer-links { width:100%; }
+  .bill-flow { margin-top:10px; font-size:11px; }
+  .lesson-next { margin-top:28px; padding:14px; gap:10px; }
+  .lesson-next .primary { width:100%; }
+  .j-cta .primary, .journey footer .primary { width:100%; font-size:14px; padding:10px 12px; }
+  .j-step {font-size:13px;}
+  .j-panel { padding:14px 12px; }
+  .j-order .j-listen { align-items:flex-start; }
+  .j-order .j-listen .ghost-btn { width:100%; }
+  .j-bank { gap:6px; }
+  .j-bank button { min-height:38px; padding:8px 10px; }
+  .j-panel .j-confirm { font-size:12px; }
+}
+
+.bg-tag { display:inline-block; margin-right:6px; padding:1px 7px; border:1px solid rgba(var(--gold-rgb),.3); border-radius:999px; color:var(--gold); font-size:11px; line-height:1.7; }

@@ -1070,7 +1070,7 @@ window.MUSICAL_SONGS["the-schuyler-sisters"] = {
       "title": "常识与它的续篇",
       "titleEn": "Common Sense and the Sequel",
       "kind": "story",
-      "bodyEn": "In January 1776, a pamphlet appeared in Philadelphia with no author's name on it. Common Sense, written by Thomas Paine, argued plainly that the colonies should separate from Britain. It sold about 120,000 copies in less than three months, and within a year perhaps one in five colonists owned a copy. Six months later, on July 4, the Continental Congress adopted the Declaration of Independence, which declared that “all men are created equal.” The musical gives Angelica Schuyler this famous line and then sends her after Jefferson: she will force him to “include women in the sequel.” That was no small joke. In March 1776, Abigail Adams had already asked her husband John to “remember the ladies” in the new government. The sequel was being written, and women were demanding a place in it.",
+      "bodyEn": "In January 1776, a pamphlet appeared in Philadelphia with no author's name on it. Common Sense, written by Thomas Paine, argued plainly that the colonies should separate from Britain. Readers passed copies from hand to hand and debated its arguments. Six months later, on July 4, the Continental Congress adopted the Declaration of Independence, which declared that “all men are created equal.” The musical gives Angelica Schuyler this famous line and then sends her after Jefferson: she will force him to “include women in the sequel.” That was no small joke. In March 1776, Abigail Adams had already asked her husband John to “remember the ladies” in the new government. The sequel was being written, and women were demanding a place in it.",
       "glossary": [
         {
           "w": "pamphlet",
@@ -1129,6 +1129,10 @@ window.MUSICAL_SONGS["the-schuyler-sisters"] = {
         {
           "title": "Massachusetts Historical Society — Letter from Abigail Adams to John Adams, 31 March–5 April 1776",
           "url": "https://www.masshist.org/database/viewer.php?item_id=5"
+        },
+        {
+          "title": "美国国家公园管理局 · 亚当斯夫人的信",
+          "url": "https://www.nps.gov/adam/learn/news/remember-the-ladies-250.htm"
         }
       ]
     },
@@ -1137,7 +1141,7 @@ window.MUSICAL_SONGS["the-schuyler-sisters"] = {
       "title": "阔绰的代价",
       "titleEn": "The Price of “Loaded”",
       "kind": "story",
-      "bodyEn": "Philip Schuyler's mansion was beautiful, but it was also a working estate, and its farm, gardens, and household depended on enslaved and paid labor. New York State's own history of the site records that the household included more than fifty enslaved laborers, servants, and artisans between 1763 and 1804. The wealth that made the Schuylers powerful—land, trade, a great house, and a future son-in-law named Hamilton—rested partly on that labor. In the musical, Aaron Burr jokes that Philip Schuyler is “loaded,” and the audience laughs at the sisters' freedom. Historians point out the uncomfortable gap: colonial New York had enslaved people, yet none appear in Hamilton. A musical about 1776 can celebrate the language of liberty; it should also remember who was excluded from it.",
+      "bodyEn": "Philip Schuyler's mansion was beautiful, but it was also a working estate, and its farm, gardens, and household depended on enslaved and paid labor. New York State's own history of the site records that the household included more than fifty enslaved laborers, servants, and artisans between 1763 and 1804. That labor helped to build the wealth and influence of the Schuyler family. In the musical, Aaron Burr jokes that Philip Schuyler is “loaded,” and the audience laughs at the sisters' freedom. Listen for a gap in this particular scene. The sisters can walk through the city and sing about freedom. We never hear from the people whose unpaid labor supported their household. A musical about 1776 can celebrate the language of liberty; it should also remember who was excluded from it.",
       "glossary": [
         {
           "w": "estate",
@@ -1173,15 +1177,15 @@ window.MUSICAL_SONGS["the-schuyler-sisters"] = {
           "explain": "文中说庄园的农场、花园和家户依赖被奴役者和受薪者的劳动。"
         },
         {
-          "q": "What criticism by historians does the passage mention?",
+          "q": "Whose voices are missing from this scene?",
           "options": [
-            "The musical is too long",
-            "Enslaved people in colonial New York are not portrayed in the musical",
-            "The Schuyler family never existed",
-            "The musical uses too much hip-hop"
+            "The three sisters discussing the city",
+            "The enslaved people who helped support the Schuyler household",
+            "Burr commenting on the family’s wealth",
+            "Angelica talking about freedom"
           ],
           "answer": 1,
-          "explain": "文中说历史学家指出：殖民时期的纽约有被奴役的人，但音乐剧里一个都没有出现。"
+          "explain": "这里只讨论姐妹逛街的场景，不能据此判断全剧的人物安排。"
         }
       ],
       "sources": [
@@ -1192,8 +1196,13 @@ window.MUSICAL_SONGS["the-schuyler-sisters"] = {
         {
           "title": "Smithsonian Magazine — The Issue on the Table: Is Hamilton Good for History?",
           "url": "https://www.smithsonianmag.com/history/issue-table-hamilton-good-history-180969192/"
+        },
+        {
+          "title": "美国国家公园管理局 · 斯凯勒庄园",
+          "url": "https://www.nps.gov/places/schuyler-estate.htm"
         }
-      ]
+      ],
+      "quizVersion": 2
     }
   ],
   "timeline": [

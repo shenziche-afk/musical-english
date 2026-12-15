@@ -46,7 +46,7 @@ window.MUSICAL_SONGS["schuyler-defeated"] = {
         {
           "id": "l3",
           "text": "“War hero Philip Schuyler loses senate seat to young upstart Aaron Burr”",
-          "zh": "护国英雄菲利普·斯凯勒在参选中输给了参议院的新贵波尔",
+          "zh": "护国英雄菲利普·斯凯勒在参选中输给了参议院的新贵伯尔",
           "note": "报纸标题：lose sth to sb = 把某物输给某人；upstart = 暴发户、新贵（贬义）。一个词就把伯尔的形象定了调。",
           "words": [
             {
@@ -127,7 +127,7 @@ window.MUSICAL_SONGS["schuyler-defeated"] = {
         {
           "id": "l13",
           "text": "Burr?",
-          "zh": "波尔",
+          "zh": "伯尔",
           "note": "汉密尔顿的惊讶与不悦都在这一个问号里。"
         }
       ]
@@ -449,6 +449,10 @@ window.MUSICAL_SONGS["schuyler-defeated"] = {
         {
           "title": "National Park Service · Elizabeth Schuyler Hamilton",
           "url": "https://www.nps.gov/articles/000/elizabeth-schuyler-hamilton.htm"
+        },
+        {
+          "title": "National Park Service · Philip Schuyler (Saratoga National Historical Park)",
+          "url": "https://www.nps.gov/sara/learn/historyculture/philip-schuyler.htm"
         }
       ]
     },
