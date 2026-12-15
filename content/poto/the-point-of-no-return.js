@@ -60,7 +60,7 @@ window.MUSICAL_SONGS["the-point-of-no-return"] = {
         {
           "id": "l4",
           "text": "abandon thought, and let the dream descend ...",
-          "zh": "抛弃重重思虑，让梦的帷幕降临……",
+          "zh": "抛弃思虑，让梦境降临……",
           "note": "abandon thought 是「抛弃思虑」，let the dream descend 是 let 加宾语加原形；descend 是「降临、落下」。"
         },
         {
@@ -82,7 +82,7 @@ window.MUSICAL_SONGS["the-point-of-no-return"] = {
         {
           "id": "l6",
           "text": "What rich desire unlock its door?",
-          "zh": "何种侈靡欲念，能开启它的门扉？",
+          "zh": "何种浓烈的欲望，能开启它的门扉？",
           "note": "What rich desire unlock its door? 主语是 desire，谓语 unlock 用原形，是古旧虚拟语气的残留；rich 在这里是「浓烈的」。"
         },
         {
@@ -109,13 +109,13 @@ window.MUSICAL_SONGS["the-point-of-no-return"] = {
         {
           "id": "l9",
           "text": "what warm, unspoken secrets will we learn?",
-          "zh": "何种温热密语，将与我们相见？",
+          "zh": "我们将知晓何种温热而未曾言说的秘密？",
           "note": "warm, unspoken secrets 是「温热而说不出口的秘密」；unspoken 是「未曾说出的」，比 silent 更主动。"
         },
         {
           "id": "l10",
           "text": "Beyond the point of no return ...",
-          "zh": "在这不归之路，起点的那边……",
+          "zh": "越过不归点的那一边……",
           "note": "Beyond the point of no return 与开头的 past 呼应；beyond 是「在……那一边」，空间感一下拉开。"
         }
       ]
@@ -214,7 +214,7 @@ window.MUSICAL_SONGS["the-point-of-no-return"] = {
         {
           "id": "l19",
           "text": "Past the point of no return - no going back now:",
-          "zh": "踏上不归之路，不再回看身后：",
+          "zh": "踏上不归之路——如今已无法回头：",
           "note": "no going back now 与第一段的 no backward glances 呼应，从「不要回头」变成「无法回头」。"
         },
         {
@@ -248,7 +248,7 @@ window.MUSICAL_SONGS["the-point-of-no-return"] = {
         {
           "id": "l23",
           "text": "When will the blood begin to race, the sleeping bud burst into bloom?",
-          "zh": "何时，我们的血液，才能开始奔腾？ 沉睡的种子，才能绽放成花？",
+          "zh": "何时，我们的血液才能开始奔腾？ 沉睡的蓓蕾，才能绽放成花？",
           "note": "the blood begin to race 是「血液奔涌」，begin 用原形是虚拟语气；the sleeping bud burst into bloom 是花苞绽放的比喻。",
           "phrases": [
             {
@@ -264,7 +264,7 @@ window.MUSICAL_SONGS["the-point-of-no-return"] = {
         {
           "id": "l24",
           "text": "When will the flames, at last, consume us ... ?",
-          "zh": "熊熊的烈火，才能把我们焚烧殆尽？",
+          "zh": "何时，烈焰最终才能将我们吞噬……？",
           "note": "at last 第二次出现；consume 是「吞没、烧尽」，比 burn 更彻底。"
         },
         {
@@ -276,7 +276,7 @@ window.MUSICAL_SONGS["the-point-of-no-return"] = {
         {
           "id": "l26",
           "text": "the bridge is crossed, so stand and watch it burn ...",
-          "zh": "渡桥已过，伫立静观，任其毁燃……",
+          "zh": "桥已越过，那就站着看它燃烧……",
           "note": "the bridge is crossed 是被动语态，so stand and watch it burn 是两个祈使动词；过桥之后只能看着它烧。",
           "grammar": [
             {
@@ -306,13 +306,13 @@ window.MUSICAL_SONGS["the-point-of-no-return"] = {
         {
           "id": "l28",
           "text": "Say you'll share with me one love, one lifetime ...",
-          "zh": "说你会与我，真爱一生，白首不离",
+          "zh": "说你会与我共享一份爱，一生一世……",
           "note": "Say you'll share with me one love, one lifetime 是 say 加从句的祈使句；one love, one lifetime 用重复数词造誓言感。"
         },
         {
           "id": "l29",
           "text": "Lead me, save me from my solitude ...",
-          "zh": "指引我，拯救我，脱离孤独之海……",
+          "zh": "指引我，把我从孤独中拯救出来……",
           "note": "Lead me, save me from my solitude 是两个祈使句连用；solitude 是「孤独」，比 loneliness 更冷、更中性。",
           "words": [
             {
@@ -327,13 +327,13 @@ window.MUSICAL_SONGS["the-point-of-no-return"] = {
         {
           "id": "l30",
           "text": "Say you want me with you, here beside you ...",
-          "zh": "说你想要我，陪伴如影， 不离不弃……",
+          "zh": "说你想让我陪着你，就在这里，就在你身边……",
           "note": "Say you want me with you, here beside you 与第 28 句同构，beside you 把「在一起」落到具体位置。"
         },
         {
           "id": "l31",
           "text": "Anywhere you go let me go too -",
-          "zh": "若你要去天涯海角，请允许我相随左右",
+          "zh": "无论你去哪里，也让我一起去——",
           "note": "Anywhere you go let me go too 是 anywhere 引导的让步从句；let me go too 是请求许可，不是命令。",
           "grammar": [
             {
@@ -349,7 +349,7 @@ window.MUSICAL_SONGS["the-point-of-no-return"] = {
         {
           "id": "l32",
           "text": "Christine, that's all I ask of ...",
-          "zh": "克里斯汀，除此之外，我别无所求……",
+          "zh": "克里斯汀，这就是我向你要求的全部……",
           "note": "that's all I ask of … 是 all I ask of you 的断句，最后的 you 没有唱完，台上的戏被打断了。"
         }
       ]
@@ -364,7 +364,7 @@ window.MUSICAL_SONGS["the-point-of-no-return"] = {
           "id": "l33",
           "text": "What is it? What has happened? Ubaldo!",
           "zh": "（卡洛塔）怎么了？发生了什么？乌巴乐铎！",
-          "note": "What is it? What has happened? 是两个短问句连抛；Ubaldo 是卡洛塔喊的男高音名字，也就是皮昂吉的角色名。"
+          "note": "What is it? What has happened? 是两个短问句连抛；Ubaldo 是卡洛塔喊的男高音名字，也就是皮安吉的角色名。"
         },
         {
           "id": "l34",
@@ -375,7 +375,7 @@ window.MUSICAL_SONGS["the-point-of-no-return"] = {
         {
           "id": "l35",
           "text": "We're ruined, Andre - ruined!",
-          "zh": "（福尔曼）我们要破产了，安德烈，破产了！",
+          "zh": "（费尔曼）我们完了，安德烈，彻底完了！",
           "note": "We're ruined 用被动结构表示「我们完了、破产了」；ruined 重复一次，是经理的崩溃。"
         },
         {
@@ -387,7 +387,7 @@ window.MUSICAL_SONGS["the-point-of-no-return"] = {
         {
           "id": "l37",
           "text": "Oh, my darling, my darling ... who has done this? You! Why did you let this happen?",
-          "zh": "（卡洛塔）哦，亲爱的，亲爱的……是谁对你痛下狠手？你！你怎么当班的？",
+          "zh": "（卡洛塔）哦，亲爱的，亲爱的……这是谁干的？你！你为什么不阻止这事？",
           "note": "who has done this? 用现在完成时追问「是谁干的」；Why did you let this happen 里的 let 是「任由」，指责对方失职。"
         },
         {
@@ -427,7 +427,7 @@ window.MUSICAL_SONGS["the-point-of-no-return"] = {
         {
           "id": "l42",
           "text": "Why? The Punjab lasso, monsieur. First Buquet. Now Piangi.",
-          "zh": "（吉里夫人）为什么？为了防止“旁遮普套索”，先生。布凯就是这么被杀的，皮昂吉也是这么死的。",
+          "zh": "（吉里夫人）为什么？为了防止“旁遮普套索”，先生。布凯就是这么被杀的，皮安吉也是这么死的。",
           "note": "The Punjab lasso 是「旁遮普套索」，魅影的杀人工具；First Buquet. Now Piangi. 用两个名字对照，说明手法相同。",
           "words": [
             {
@@ -448,7 +448,7 @@ window.MUSICAL_SONGS["the-point-of-no-return"] = {
         {
           "id": "l44",
           "text": "No, Meg! No, you stay here! Come with me, monsieur. Hurry, or we shall be too late ...",
-          "zh": "（吉里夫人）不，麦格，你呆在这儿！先生，跟我来。快点，不然就来不及了……",
+          "zh": "（吉里夫人）不，麦格，你待在这儿！先生，跟我来。快点，不然就来不及了……",
           "note": "Hurry, or we shall be too late 是祈使句加 or 的句型，等于「否则」；shall 用在第一人称表将来，语气正式。",
           "grammar": [
             {

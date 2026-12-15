@@ -57,7 +57,7 @@ window.MUSICAL_SONGS["the-schuyler-sisters"] = {
         {
           "id": "l3",
           "text": "They pull up in their carriages and gawk at the students in the common",
-          "zh": "他们停下马车高高就座，哂笑公园里的学生",
+          "zh": "他们停下马车，高坐在车上，呆呆地盯着公共广场上的学生",
           "note": "pull up 指马车停下；gawk at 是「呆呆地盯着看」；the common 是公共广场，也就是今天市政厅一带。",
           "words": [
             {
@@ -236,7 +236,7 @@ window.MUSICAL_SONGS["the-schuyler-sisters"] = {
         {
           "id": "l24",
           "text": "Like I said, you’re free to go.",
-          "zh": "我说了，你不想来也行",
+          "zh": "就像我说的，你想去就去",
           "note": "like I said = 就像我说的；free to go 表面是「你随意」，其实带着不服管的调皮。"
         },
         {
@@ -338,7 +338,7 @@ window.MUSICAL_SONGS["the-schuyler-sisters"] = {
         {
           "id": "l36",
           "text": "Eliza, I’m lookin’ for a mind at work.",
-          "zh": "伊莱莎，我寻找的人他志在工作",
+          "zh": "伊莱莎，我在寻找一颗正在运转的头脑",
           "note": "mind at work = 一颗正在思考、运转的头脑；这是三姐妹的择偶标准，也是全曲的题眼。",
           "phrases": [
             {
@@ -360,7 +360,7 @@ window.MUSICAL_SONGS["the-schuyler-sisters"] = {
         {
           "id": "l38",
           "text": "I’m lookin for a mind at work!",
-          "zh": "他要勤奋有雄心！",
+          "zh": "我在寻找一颗正在运转的头脑！",
           "note": "重复「我在找一个头脑正在运转的人」，把这句话变成口号。"
         },
         {
@@ -372,7 +372,7 @@ window.MUSICAL_SONGS["the-schuyler-sisters"] = {
         {
           "id": "l40",
           "text": "I’m lookin for a mind at work!",
-          "zh": "他要聪明又上进！",
+          "zh": "我在寻找一颗正在运转的头脑！",
           "note": "「mind at work」第二次完整出现，旋律往上顶。"
         },
         {
@@ -416,7 +416,7 @@ window.MUSICAL_SONGS["the-schuyler-sisters"] = {
         {
           "id": "l46",
           "text": "Someone in a rush next to someone lookin’ pretty.",
-          "zh": "有人脚步焦急有人有人端庄美丽",
+          "zh": "有人脚步匆忙，旁边有人打扮得漂漂亮亮",
           "note": "in a rush = 匆匆忙忙；lookin' pretty = 打扮得漂亮；两个 someone 并置，画城市众生相。",
           "phrases": [
             {
@@ -460,7 +460,7 @@ window.MUSICAL_SONGS["the-schuyler-sisters"] = {
         {
           "id": "l50",
           "text": "You searchin for an urchin who can give you ideals?",
-          "zh": "是否期待来个穷小子帮你开阔思路？",
+          "zh": "你在找一个能给你理想的穷小子吗？",
           "note": "urchin = 小顽童、穷小子；searchin'/urchin 押韵。伯尔在问：你是来找穷小子给你「理想」的吗？",
           "words": [
             {
@@ -481,7 +481,7 @@ window.MUSICAL_SONGS["the-schuyler-sisters"] = {
         {
           "id": "l52",
           "text": "Ah, so you’ve discussed me.",
-          "zh": "啊，那你想必有对我留心",
+          "zh": "啊，这么说你们讨论过我",
           "note": "现在完成时 you've discussed = 你们讨论过我；伯尔把嫌弃解读成「关注」。",
           "grammar": [
             {
@@ -551,7 +551,7 @@ window.MUSICAL_SONGS["the-schuyler-sisters"] = {
         {
           "id": "l56",
           "text": "You want a revolution? I want a revelation",
-          "zh": "你希望爆发革命？我想将真相阐明",
+          "zh": "你想要一场革命？我想要一个启示",
           "note": "revolution / revelation 押韵；revelation = 启示、被揭示的真相。革命是改变世界，启示是看清世界。",
           "phrases": [
             {
@@ -582,7 +582,7 @@ window.MUSICAL_SONGS["the-schuyler-sisters"] = {
         {
           "id": "l58",
           "text": "“We hold these truths to be self-evident That all men are created equal”",
-          "zh": "“我们相信所有男性公民生而平等是真理不证自明”",
+          "zh": "“我们认为这些真理是不言而喻的：人人生而平等”",
           "note": "《独立宣言》名句：self-evident = 不证自明的；注意原句在 self-evident 后有逗号。",
           "grammar": [
             {
@@ -742,7 +742,7 @@ window.MUSICAL_SONGS["the-schuyler-sisters"] = {
         {
           "id": "l72",
           "text": "You want a revolution? I want a revelation",
-          "zh": "你希望爆发革命？我想将真相阐明",
+          "zh": "你想要一场革命？我想要一个启示",
           "note": "revolution / revelation 的对仗重复，听众已经会跟着喊。"
         },
         {

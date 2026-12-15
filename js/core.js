@@ -14,6 +14,7 @@
   function defaultState() {
     return {
       v: 2,
+      shelf: {},
       srs: {},
       lines: {},
       settings: { newPerDay: 12, showZh: false, rate: 1, shadowGap: 2500 },
@@ -32,6 +33,7 @@
       if (!raw) return base;
       var saved = JSON.parse(raw);
       if (!saved || typeof saved !== "object") return base;
+      base.shelf = saved.shelf && typeof saved.shelf === "object" && !Array.isArray(saved.shelf) ? saved.shelf : {};
       base.srs = saved.srs || {};
       base.lines = saved.lines || {};
       base.lyrics = saved.lyrics || {};

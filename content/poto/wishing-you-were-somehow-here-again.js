@@ -22,7 +22,7 @@ window.MUSICAL_SONGS["wishing-you-were-somehow-here-again"] = {
         {
           "id": "l1",
           "text": "Little Lotte thought of everything and nothing",
-          "zh": "小洛蒂心乱如麻",
+          "zh": "小洛蒂什么都想，又什么都没想",
           "note": "Little Lotte 是父亲给她起的昵称；thought of everything and nothing 是「什么都想、又什么都没想」，一句写出心神不宁。",
           "phrases": [
             {
@@ -110,7 +110,7 @@ window.MUSICAL_SONGS["wishing-you-were-somehow-here-again"] = {
         {
           "id": "l8",
           "text": "You were once a friend and father",
-          "zh": "你在时于我亦师亦友",
+          "zh": "你曾是我的朋友，也是我的父亲",
           "note": "friend and father 并列，说明父亲在她生命里身兼两职；这一句解释了上一句的「一切」。"
         },
         {
@@ -161,13 +161,13 @@ window.MUSICAL_SONGS["wishing-you-were-somehow-here-again"] = {
         {
           "id": "l12",
           "text": "Sometimes it seemed if I just dreamed,",
-          "zh": "仿佛时不时地在梦里",
+          "zh": "有时只要我做梦，就仿佛",
           "note": "Sometimes it seemed if I just dreamed：seemed 后面像省略了 that；if I just dreamed 是「只要我做做梦」，把愿望说成条件。"
         },
         {
           "id": "l13",
           "text": "somehow you would be here",
-          "zh": "你会回来我身边",
+          "zh": "你不知怎的就会在这里",
           "note": "somehow you would be here 用 would，是虚拟条件句的主句形式；整句意思是「要是梦一梦，你就会在」。"
         },
         {
@@ -225,13 +225,13 @@ window.MUSICAL_SONGS["wishing-you-were-somehow-here-again"] = {
         {
           "id": "l18",
           "text": "Passing bells and sculpted angels,",
-          "zh": "钟声杳杳 颓垣敝雕",
+          "zh": "报丧的钟声与雕刻的天使，",
           "note": "Passing bells 是「正在敲的钟」，sculpted angels 是「雕出来的天使」；墓园里的两样东西都被写成跟她作对。"
         },
         {
           "id": "l19",
           "text": "cold and monumental,",
-          "zh": "凄冷寒切 阴森肃穆",
+          "zh": "冰冷而宏伟沉重，",
           "note": "cold and monumental 是两个形容词并列作补语；monumental 是「纪念碑式的、宏大而冰冷」。",
           "words": [
             {
@@ -246,13 +246,13 @@ window.MUSICAL_SONGS["wishing-you-were-somehow-here-again"] = {
         {
           "id": "l20",
           "text": "seem for you the wrong companions",
-          "zh": "看起来和你格格不入",
+          "zh": "对你来说似乎是极不相称的伙伴",
           "note": "seem for you the wrong companions：seem 加形容词，for you 表示「对你来说」；companions 指陪伴她的这些东西。"
         },
         {
           "id": "l21",
           "text": "You were warm and gentle",
-          "zh": "你曾经慈爱又温暖",
+          "zh": "你曾温暖而温柔",
           "note": "You were warm and gentle 用过去时，一句把父亲和石像区分开；warm 与前面的 cold 正好对照。"
         },
         {
@@ -274,7 +274,7 @@ window.MUSICAL_SONGS["wishing-you-were-somehow-here-again"] = {
         {
           "id": "l23",
           "text": "Why can't the past just die?",
-          "zh": "为何往事就不能止息",
+          "zh": "为什么往事就不能彻底死去？",
           "note": "Why can't the past just die? 用 can't 而不是 doesn't，把往事当成一个不肯死去的活物；just 加重了疲惫。",
           "grammar": [
             {
@@ -296,7 +296,7 @@ window.MUSICAL_SONGS["wishing-you-were-somehow-here-again"] = {
         {
           "id": "l25",
           "text": "knowing we must say goodbye",
-          "zh": "明知道早晚要说再见",
+          "zh": "明知我们必须告别",
           "note": "knowing we must say goodbye 与上句的 wishing 构成矛盾：愿望和现实同时在场，这就是这首歌的张力。"
         }
       ]
@@ -332,13 +332,13 @@ window.MUSICAL_SONGS["wishing-you-were-somehow-here-again"] = {
         {
           "id": "l28",
           "text": "Give me the strength to try",
-          "zh": "给我前进的勇气",
+          "zh": "给我去尝试的力量",
           "note": "Give me the strength to try 是祈使句加不定式作定语；strength 后面省了关系词 that。"
         },
         {
           "id": "l29",
           "text": "No more memories",
-          "zh": "不再绊于旧事",
+          "zh": "不再有回忆",
           "note": "No more memories 是三句排比的第一句；no more 加名词表示「不再有」，语气从恳求变成决心。",
           "phrases": [
             {

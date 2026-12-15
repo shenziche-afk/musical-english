@@ -50,7 +50,7 @@ window.MUSICAL_SONGS["whatd-i-miss"] = {
         {
           "id": "l4",
           "text": "How does the bastard orphan",
-          "zh": "一个独生子，孤儿",
+          "zh": "一个私生子，孤儿",
           "note": "回扣全剧第一首歌的开头 How does a bastard, orphan...；这次用的是现在时，把汉密尔顿的故事重新抛给观众。",
           "words": [
             {
@@ -81,7 +81,7 @@ window.MUSICAL_SONGS["whatd-i-miss"] = {
         {
           "id": "l6",
           "text": "Unite the colonies through more debt?",
-          "zh": "如何运用债务建立了个国家？",
+          "zh": "如何靠更多债务把各州联合起来？",
           "note": "through more debt 靠更多债务：汉密尔顿要把各州战债合并成联邦债务，用「共同欠债」把国家绑在一起。反问句延续第一首歌的句式。"
         },
         {
@@ -305,7 +305,7 @@ window.MUSICAL_SONGS["whatd-i-miss"] = {
         {
           "id": "l34",
           "text": "Now the work at home begins…",
-          "zh": "在家工作的日子开始了",
+          "zh": "回国后的工作开始了",
           "note": "work at home 回国后的工作；home 既是「家」也是「国内」。"
         },
         {
@@ -366,7 +366,7 @@ window.MUSICAL_SONGS["whatd-i-miss"] = {
         {
           "id": "l41",
           "text": "I traveled the wide, wide world and came back to this…",
-          "zh": "我走遍了大千世界，满载而归",
+          "zh": "我走遍广阔世界，回来却要面对这些……",
           "note": "the wide, wide world 叠词强调世界的广阔；came back to this 回到眼前这一摊事，话没说完。"
         },
         {
@@ -445,7 +445,7 @@ window.MUSICAL_SONGS["whatd-i-miss"] = {
         {
           "id": "l48",
           "text": "And that I’m already Senate-approved...",
-          "zh": "参议院已经一致通过了",
+          "zh": "而且我已获参议院批准……",
           "note": "Senate-approved 已获参议院批准；美国宪法规定总统提名、参议院确认。历史上参议院在 1789 年 9 月确认了对杰斐逊的提名。",
           "words": [
             {
@@ -496,13 +496,13 @@ window.MUSICAL_SONGS["whatd-i-miss"] = {
         {
           "id": "l55",
           "text": "Whatever’s awaiting",
-          "zh": "任何在纽约城",
+          "zh": "无论什么在等着",
           "note": "whatever's awaiting 是 whatever is awaiting 的缩写；await 比 wait for 更正式。"
         },
         {
           "id": "l56",
           "text": "Me in N.Y.C.",
-          "zh": "等待我的事物",
+          "zh": "在纽约城等着我",
           "note": "Me in N.Y.C. 纽约城里等着他的一切。"
         },
         {
@@ -552,7 +552,7 @@ window.MUSICAL_SONGS["whatd-i-miss"] = {
         {
           "id": "l61",
           "text": "“What’s goin’ on?”",
-          "zh": "“这是发生什么了？”",
+          "zh": "“发生什么事了？”",
           "note": "What's goin' on? 发生什么了？goin' = going。"
         },
         {
@@ -580,7 +580,7 @@ window.MUSICAL_SONGS["whatd-i-miss"] = {
         {
           "id": "l64",
           "text": "Can you get us out of the mess we’re in?",
-          "zh": "你是否能助我们一臂之力？",
+          "zh": "你能把我们从这个烂摊子里救出来吗？",
           "note": "get sb out of the mess we're in 把我们从这个烂摊子里弄出来；mess 口语「一团糟」。"
         },
         {
@@ -592,7 +592,7 @@ window.MUSICAL_SONGS["whatd-i-miss"] = {
         {
           "id": "l66",
           "text": "Hamilton’s new financial plan is nothing less",
-          "zh": "汉密尔顿的新财政策略",
+          "zh": "汉密尔顿的新财政方案简直不亚于",
           "note": "nothing less than 是「简直是、不亚于」，用于强调严重程度；后面与下一行连读。",
           "grammar": [
             {
@@ -608,7 +608,7 @@ window.MUSICAL_SONGS["whatd-i-miss"] = {
         {
           "id": "l67",
           "text": "Than government control",
-          "zh": "跟让政府掌握主权差不了多少",
+          "zh": "政府控制",
           "note": "government control 政府控制；麦迪逊把汉密尔顿的财政方案说成中央集权的开端。"
         },
         {
@@ -658,7 +658,7 @@ window.MUSICAL_SONGS["whatd-i-miss"] = {
         {
           "id": "l74",
           "text": "Wha? Wha? What’d I miss?",
-          "zh": "什？什？错过了什么？",
+          "zh": "什？什？我错过了什么？",
           "note": "Wha? Wha? 结巴式重复，表现他被信息洪流冲懵了。"
         },
         {
@@ -724,13 +724,13 @@ window.MUSICAL_SONGS["whatd-i-miss"] = {
         {
           "id": "l82",
           "text": "I’m already on my way",
-          "zh": "我已经走在了这条迷途上",
+          "zh": "我已经在路上了",
           "note": "be on one's way 已在路上；身不由己的推进感。"
         },
         {
           "id": "l83",
           "text": "Let’s get to the bottom of this…",
-          "zh": "咱们来看看它到底通向哪里",
+          "zh": "咱们把这件事查个水落石出……",
           "note": "get to the bottom of sth 是习语「弄清真相、查到底」；字面上 bottom 也暗合「深渊」，一语双关。",
           "phrases": [
             {
@@ -782,7 +782,7 @@ window.MUSICAL_SONGS["whatd-i-miss"] = {
         {
           "id": "l90",
           "text": "Sir, you’ve been off in Paris for so long!",
-          "zh": "先生，您真是在巴黎待的时间太长了！",
+          "zh": "先生，您都在巴黎待了这么久了！",
           "note": "you've been off in Paris for so long 你在巴黎待太久了；表面客气，实际提醒他错过了国内的一切。",
           "phrases": [
             {

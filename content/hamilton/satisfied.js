@@ -179,19 +179,19 @@ window.MUSICAL_SONGS["satisfied"] = {
         {
           "id": "l22",
           "text": "And the hope that you provide",
-          "zh": "和你们光明的未来！",
+          "zh": "以及你们带来的希望！",
           "note": "and the hope that you provide = 以及你们带来的希望；provide = 提供、给予。"
         },
         {
           "id": "l23",
           "text": "You provide",
-          "zh": "光明的未来！",
+          "zh": "你们带来的希望！",
           "note": "「你们提供」的重复，主语的 you 既是新人，也可以听成整个国家。"
         },
         {
           "id": "l24",
           "text": "You provide",
-          "zh": "光明的未来！",
+          "zh": "你们带来的希望！",
           "note": "第二遍重复，情绪继续上扬。"
         },
         {
@@ -293,7 +293,7 @@ window.MUSICAL_SONGS["satisfied"] = {
         {
           "id": "l38",
           "text": "I remember that night I just might",
-          "zh": "回忆里的那个夜晚，让我可能",
+          "zh": "我记得那晚，我也许会",
           "note": "第三次开口，这次句子终于能说下去。"
         },
         {
@@ -333,13 +333,13 @@ window.MUSICAL_SONGS["satisfied"] = {
         {
           "id": "l43",
           "text": "Like a dream that you can't quite place",
-          "zh": "像不知如何是好的梦",
+          "zh": "像一场你记不太清的梦",
           "note": "can’t quite place = 记不太清、说不上来（place 作动词指「回想起」）。别的都模糊了。"
         },
         {
           "id": "l44",
           "text": "But Alexander I'll never forget the first",
-          "zh": "但是，亚历山大，从我第一次看到你时",
+          "zh": "但是，亚历山大，我永远不会忘记第一次",
           "note": "but = 转折：其他细节都模糊，只有第一次见你清楚得像昨天。"
         },
         {
@@ -357,7 +357,7 @@ window.MUSICAL_SONGS["satisfied"] = {
         {
           "id": "l47",
           "text": "Intelligent eyes in a hunger-pang frame",
-          "zh": "你那睿智的双眼 精瘦的体格",
+          "zh": "你那睿智的双眼，饿得干瘦的身架",
           "note": "hunger-pang frame = 饿得发慌的身架；frame 指身体骨架。说他瘦得厉害，眼睛却亮得吓人。",
           "words": [
             {
@@ -482,7 +482,7 @@ window.MUSICAL_SONGS["satisfied"] = {
         {
           "id": "l60",
           "text": "Where's your family from",
-          "zh": "你从哪里来？",
+          "zh": "你家是哪里人？",
           "note": "她问：你家里是哪里的？在 18 世纪，家世决定了婚姻的可行性。"
         },
         {
@@ -512,7 +512,7 @@ window.MUSICAL_SONGS["satisfied"] = {
         {
           "id": "l65",
           "text": "So this is what it feels like to match wits",
-          "zh": "所以这就是人们说的",
+          "zh": "所以这就是斗智的感觉",
           "note": "match wits = 与某人斗智；她第一次遇到能接住自己话头的人。",
           "phrases": [
             {
@@ -630,7 +630,7 @@ window.MUSICAL_SONGS["satisfied"] = {
         {
           "id": "l80",
           "text": "He's penniless he's flying by the seat of his pants",
-          "zh": "他没有钱，白手起家",
+          "zh": "他身无分文，只能走一步看一步",
           "note": "penniless = 身无分文；fly by the seat of one’s pants = 凭感觉硬撑、走一步看一步。",
           "phrases": [
             {
@@ -715,7 +715,7 @@ window.MUSICAL_SONGS["satisfied"] = {
         {
           "id": "l91",
           "text": "Three fundamental truths at the exact same time",
-          "zh": "我就意识到了三个清晰无比的事实",
+          "zh": "我就意识到了三个根本事实",
           "note": "three fundamental truths = 三个基本事实；at the exact same time = 在同一瞬间。她一下子看清了一切。"
         }
       ]
@@ -753,7 +753,7 @@ window.MUSICAL_SONGS["satisfied"] = {
         {
           "id": "l96",
           "text": "I'm a girl in a world in which",
-          "zh": "我是一个世家女孩",
+          "zh": "我是一个女孩，在这个世界里",
           "note": "in which 引导定语从句：在一个……的世界里。语气冷静得像在写社会分析。"
         },
         {
@@ -817,7 +817,7 @@ window.MUSICAL_SONGS["satisfied"] = {
           "id": "l105",
           "text": "Elizabeth Schuyler It's a pleasure to meet you",
           "zh": "伊丽莎白•斯凯勒，很高兴认识你",
-          "note": "她介绍妹妹：伊莱莎·斯凯勒，很高兴认识你。pleasure to meet you 是正式客套。"
+          "note": "伊莱莎自我介绍：伊丽莎白·斯凯勒，很高兴认识你。pleasure to meet you 是正式客套。"
         },
         {
           "id": "l106",
@@ -892,13 +892,13 @@ window.MUSICAL_SONGS["satisfied"] = {
           "id": "l116",
           "text": "Thank you for all your service",
           "zh": "感谢你为国家服役",
-          "note": "她转向汉密尔顿：谢谢你为国家服役。她用一个体面的理由把对话交给妹妹。"
+          "note": "伊莱莎转向汉密尔顿：谢谢你为国家服役。"
         },
         {
           "id": "l117",
           "text": "If it takes fighting a war for us to meet it will have been worth it",
           "zh": "如果一场战争能让你我邂逅，那它也算有价值",
-          "note": "条件句：如果非要打一场仗我们才能相遇，那这场仗也值了。她给自己找了一个漂亮的退场词。",
+          "note": "条件句：如果非要打一场仗我们才能相遇，那这场仗也值了。这是汉密尔顿对伊莱莎说的。",
           "grammar": [
             {
               "t": "If it takes… it will have been worth it",
@@ -939,13 +939,13 @@ window.MUSICAL_SONGS["satisfied"] = {
         {
           "id": "l121",
           "text": "You will never find anyone as trusting or as kind",
-          "zh": "你再也找不到一个像她一样诚实而善良的人了",
+          "zh": "你再也找不到一个像她一样信任别人、一样善良的人了",
           "note": "as trusting or as kind = 像她一样信任别人、一样善良（as…as 比较结构）。"
         },
         {
           "id": "l122",
           "text": "If I tell her that I love him she'd be silently resigned",
-          "zh": "如果我告诉她我爱他，她会沉默地离开",
+          "zh": "如果我告诉她我爱他，她会默默地认命",
           "note": "虚拟条件句：如果我告诉她我爱他，她会默默接受、悄悄退让。resigned = 认命的、顺从的。",
           "words": [
             {
@@ -978,7 +978,7 @@ window.MUSICAL_SONGS["satisfied"] = {
         {
           "id": "l126",
           "text": "But when I fantasize at night",
-          "zh": "但，当我每次幻想起那个夜晚",
+          "zh": "但每当我夜里幻想",
           "note": "fantasize = 幻想、遐想；at night = 在夜里。她只允许自己在夜里想这件事。"
         },
         {
@@ -996,7 +996,7 @@ window.MUSICAL_SONGS["satisfied"] = {
         {
           "id": "l129",
           "text": "Have been if I hadn't sized him",
-          "zh": "如果我没有那么快做出抉择",
+          "zh": "如果我没有那么快把他看透",
           "note": "size sb up = 打量、判断某人。她承认自己当时看得太快、太透。"
         },
         {
@@ -1124,19 +1124,19 @@ window.MUSICAL_SONGS["satisfied"] = {
         {
           "id": "l149",
           "text": "And the hope that you provide",
-          "zh": "敬你所许诺的希望",
+          "zh": "敬你们带来的希望",
           "note": "「敬你们带来的希望」，她的声音在希望里退场。"
         },
         {
           "id": "l150",
           "text": "You provide",
-          "zh": "光明的未来！",
+          "zh": "你们带来的希望！",
           "note": "「你们提供」的重复。"
         },
         {
           "id": "l151",
           "text": "You provide",
-          "zh": "光明的未来！",
+          "zh": "你们带来的希望！",
           "note": "第二遍重复。"
         },
         {

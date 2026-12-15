@@ -44,7 +44,7 @@ window.MUSICAL_SONGS["yorktown"] = {
         {
           "id": "l4",
           "text": "In command where you belong",
-          "zh": "听您指挥",
+          "zh": "坐上了你该坐的指挥位",
           "note": "in command where you belong = 你终于站到了属于你的指挥位。拉法叶在恭喜汉密尔顿拿到兵权。"
         },
         {
@@ -134,7 +134,7 @@ window.MUSICAL_SONGS["yorktown"] = {
         {
           "id": "l13",
           "text": "Go lead your men",
-          "zh": "你该领导你的人民",
+          "zh": "你该去带领你的部下",
           "speaker": "HAMILTON",
           "note": "Go lead your men = 去带领你的人吧。战友情谊里最干脆的告别。"
         },
@@ -190,7 +190,7 @@ window.MUSICAL_SONGS["yorktown"] = {
         {
           "id": "l17",
           "text": "I am not throwin’ away my shot!",
-          "zh": "绝不弃之如草履！",
+          "zh": "绝不弃之如敝履！",
           "speaker": "HAMILTON",
           "note": "重复第一句，节奏加速；这是舞台上的「蓄力」。"
         },
@@ -273,7 +273,7 @@ window.MUSICAL_SONGS["yorktown"] = {
         {
           "id": "l24",
           "text": "I imagine death so much it feels more like a memory",
-          "zh": "我多次想象死亡的情形，模糊不堪似回忆",
+          "zh": "我太常想象死亡，以至于它更像一段回忆",
           "speaker": "HAMILTON",
           "note": "把死亡想得太多，反而像回忆一样熟悉；so much 后面省略了 that。imagine death 是本剧反复出现的主题。",
           "grammar": [
@@ -320,7 +320,7 @@ window.MUSICAL_SONGS["yorktown"] = {
           "text": "Then I remember my Eliza’s expecting me...",
           "zh": "突然，我想到伊莱萨在等我回家",
           "speaker": "HAMILTON",
-          "note": "Then I remember my Eliza's expecting me = 然后我想起伊莱莎在等我。expecting 在这里不是「期待」，而是「怀孕」。",
+          "note": "Then I remember my Eliza's expecting me = 然后我想起伊莱莎在等我。这里的 expecting me 是「盼我回家」；下一句单独的 expecting 才双关「怀孕」。",
           "words": [
             {
               "w": "expecting",
@@ -334,7 +334,7 @@ window.MUSICAL_SONGS["yorktown"] = {
         {
           "id": "l30",
           "text": "Not only that, my Eliza’s expecting",
-          "zh": "不单单是她，还有那腹中的孩儿",
+          "zh": "不止如此，我的伊莱莎还怀着孩子",
           "speaker": "HAMILTON",
           "note": "my Eliza's expecting 重复并点破：不只是等他回家，是怀着孩子。"
         },
@@ -348,7 +348,7 @@ window.MUSICAL_SONGS["yorktown"] = {
         {
           "id": "l32",
           "text": "Gotta start a new nation, gotta meet my son!",
-          "zh": "完了还要回家看儿子！",
+          "zh": "得建立新国家，还得回家见儿子！",
           "speaker": "HAMILTON",
           "note": "start a new nation 建国；meet my son 见儿子——最宏大的愿望和最私人的愿望并排出现。"
         },
@@ -422,7 +422,7 @@ window.MUSICAL_SONGS["yorktown"] = {
         {
           "id": "l40",
           "text": "We will fight up close, seize the moment and stay in it",
-          "zh": "深入敌营，抓住时机，伺机而动",
+          "zh": "近身作战，抓住时机，咬住不放",
           "speaker": "HAMILTON",
           "note": "fight up close = 近身作战；seize the moment = 抓住时机；stay in it = 咬住不放、坚持住。"
         },
@@ -575,7 +575,7 @@ window.MUSICAL_SONGS["yorktown"] = {
           "id": "l55",
           "text": "A tailor spyin’ on the British government!",
           "zh": "一个盯着英国政府的裁缝间谍！",
-          "note": "a tailor spyin' on the British government = 一个给英国政府做衣服的裁缝间谍。"
+          "note": "a tailor spyin' on the British government = 一个监视（刺探）英国政府的裁缝间谍。"
         },
         {
           "id": "l56",
@@ -862,7 +862,7 @@ window.MUSICAL_SONGS["yorktown"] = {
           "grammar": [
             {
               "t": "省略式并列（ellipsis）",
-              "d": "Freedom for America, freedom for France! 完整的说法是 Freedom for America, freedom for France! 第二句省略了重复的动词，只留介词短语，口号感更强。",
+              "d": "Freedom for America, freedom for France! 完整的说法是 Freedom for America, freedom for France! 两句都是口号式名词短语，第二句省略了重复的 freedom for 和连词 and，口号感更强。",
               "card": {
                 "front": "Freedom for America, freedom for France!",
                 "back": "并列结构可省略重复成分：Freedom for America, freedom for France! = 为美国自由，也为法国自由！"
@@ -886,7 +886,7 @@ window.MUSICAL_SONGS["yorktown"] = {
           "id": "l89",
           "text": "Gotta meet my son",
           "zh": "还要回家去看儿子！",
-          "note": "Gotta meet my son：还要回家见儿子——刚出生不久的菲利普。"
+          "note": "Gotta meet my son：还要回家见儿子——尚未出生的菲利普。"
         },
         {
           "id": "l90",

@@ -51,7 +51,7 @@ window.MUSICAL_SONGS["down-once-more"] = {
         {
           "id": "l3",
           "text": "Down that path into darkness deep as hell!",
-          "zh": "共没入深如地狱的黑暗",
+          "zh": "沿着那条路，沉入深如地狱的黑暗！",
           "note": "as deep as hell 是最简单的同级比较，把抽象的黑暗量成「地狱的深度」；path 与 darkness 并置，路本身就是黑暗。",
           "grammar": [
             {
@@ -67,7 +67,7 @@ window.MUSICAL_SONGS["down-once-more"] = {
         {
           "id": "l4",
           "text": "Why, you ask, was I bound and chained in this cold and dismal place?",
-          "zh": "你问我为何被拘禁于这冰冷阴沉的桎梏？",
+          "zh": "你问，我为何被捆绑上锁链，困在这冰冷阴森的地方？",
           "note": "Why, you ask, was I...? 把插入语 you ask 塞进疑问句，等于替观众发问；bound and chained 是「被捆上锁链」的固定搭配。",
           "grammar": [
             {
@@ -99,20 +99,20 @@ window.MUSICAL_SONGS["down-once-more"] = {
         {
           "id": "l6",
           "text": "Track down this murderer!",
-          "zh": "众人：稽捕杀人凶手",
+          "zh": "众人：追捕这个杀人凶手！",
           "speaker": "MOB",
           "note": "众人第一次插入：track down 是「追踪缉拿」，比 find 更有猎捕的血腥味；这是追捕主题在全曲的第一次出现。"
         },
         {
           "id": "l7",
           "text": "He must be found!",
-          "zh": "必将其绳之以法",
+          "zh": "必须找到他！",
           "note": "He must be found 用 must 表强制，被动语态把他变成猎物；四个词一句，像贴在墙上的通缉令。"
         },
         {
           "id": "l8",
           "text": "Hounded out by everyone!",
-          "zh": "魅影：人人喊打",
+          "zh": "魅影：被所有人追猎驱逐！",
           "speaker": "PHANTOM",
           "note": "hound 作动词是「像猎犬一样追」，常用被动 be hounded out；一个词就把整条街的人写成狗群。",
           "words": [
@@ -128,13 +128,13 @@ window.MUSICAL_SONGS["down-once-more"] = {
         {
           "id": "l9",
           "text": "Met with hatred everywhere!",
-          "zh": "人人憎恨",
+          "zh": "处处遭遇憎恨！",
           "note": "meet with 是「遭遇」，比 meet 多一层「迎面相撞」的意思；everywhere 与上一句的 everyone 排比，空间和人一起围上来。"
         },
         {
           "id": "l10",
           "text": "No kind word from anyone!",
-          "zh": "冷言恶语",
+          "zh": "没有谁说过一句好话！",
           "note": "word 在这里是「一句话」，不是「词」；No...from anyone 用双重否定式排除，等于说全城没有一个人。"
         },
         {
@@ -161,7 +161,7 @@ window.MUSICAL_SONGS["down-once-more"] = {
         {
           "id": "l13",
           "text": "Why, why...?",
-          "zh": "为什么，这到底是为什么啊",
+          "zh": "为什么，为什么……？",
           "note": "只留下疑问词，句子被情绪截断；Why, why...? 是全剧他第一次不以「天使」的身份说话，而是一个想不通的人。"
         }
       ]
@@ -175,7 +175,7 @@ window.MUSICAL_SONGS["down-once-more"] = {
         {
           "id": "l14",
           "text": "Keep your hand at the level of your eyes!",
-          "zh": "吉莉夫人：手举至齐眼高",
+          "zh": "吉里夫人：手举至齐眼高",
           "speaker": "MADAME GIRY",
           "note": "keep + 宾语 + 介词短语表示「保持某种姿势」，at the level of your eyes 是「与眼睛齐平」；这是吉里夫人对付套索的唯一办法。",
           "phrases": [
@@ -206,14 +206,14 @@ window.MUSICAL_SONGS["down-once-more"] = {
         {
           "id": "l17",
           "text": "Track down this murderer, he must be found!(x2)",
-          "zh": "众人：稽捕杀人凶手 必将之绳之以法",
+          "zh": "众人：追捕这个杀人凶手，必须找到他！",
           "speaker": "MOB",
           "note": "主题句第二次出现并标注 x2，重复就是人群的执念；track down 与 found 押头韵，口号越喊越像咒语。"
         },
         {
           "id": "l18",
           "text": "Hunt out this animal, who runs to ground!",
-          "zh": "捕杀这头遁入地下的野兽",
+          "zh": "搜出这头逃回洞穴的野兽！",
           "note": "hunt out 是「搜出」，animal 把人降格为兽；who runs to ground 是狩猎术语，指猎物钻回洞穴、无处可逃。",
           "phrases": [
             {
@@ -245,13 +245,13 @@ window.MUSICAL_SONGS["down-once-more"] = {
         {
           "id": "l20",
           "text": "the Phantom of the Opera lives here deep down below!",
-          "zh": "剧院魅影就在这地下深处",
+          "zh": "歌剧魅影就在这地下深处",
           "note": "剧名第一次由人群喊出，deep down below 三个词都在往下坠；这句和第一行的 dungeon 遥相呼应，追捕终于落到地理上。"
         },
         {
           "id": "l21",
           "text": "He's here: the Phantom of the Opera . . .(x2)",
-          "zh": "他就在这：是剧院魅影！",
+          "zh": "他就在这：是歌剧魅影！",
           "note": "He's here 两个词宣告，冒号后才是称号；x2 让这句话像回声在剧院穹顶下滚，越滚越多人。"
         }
       ]
@@ -265,7 +265,7 @@ window.MUSICAL_SONGS["down-once-more"] = {
         {
           "id": "l22",
           "text": "Have you gorged yourself at last, in your lust for blood?",
-          "zh": "克里斯汀：你嗜血的欲望满足了没有？",
+          "zh": "克里斯汀：你终于在嗜血的欲望中饱餐一顿了吗？",
           "speaker": "CHRISTINE",
           "note": "gorge 是「狼吞虎咽」，lust for blood 是「嗜血」；克里斯汀用质问开场，把审判者的位置抢了过来。",
           "words": [
@@ -297,7 +297,7 @@ window.MUSICAL_SONGS["down-once-more"] = {
         {
           "id": "l24",
           "text": "That fate, which condemns me to wallow in blood",
-          "zh": "魅影：悲惨命运将我推入血海",
+          "zh": "魅影：那判决我在血泊中打滚的命运",
           "speaker": "PHANTOM",
           "note": "which 引导非限定定语从句，condemn 是「判决」，wallow 是「在泥水里打滚」；他把命运写成法官，把自己写成受害者。"
         },
@@ -310,13 +310,13 @@ window.MUSICAL_SONGS["down-once-more"] = {
         {
           "id": "l26",
           "text": "this face - the infection which poisons our love",
-          "zh": "这张脸 -- 这玷污你我爱情的毒物",
+          "zh": "这张脸——这毒害我们爱情的病源",
           "note": "破折号后是同位语，把脸比作 infection（感染），poison 作动词是「毒害」；他认定自己的脸是这段爱情的病原体。"
         },
         {
           "id": "l27",
           "text": "This face, which earned a mother's fear and loathing",
-          "zh": "这张脸招来了亲生母亲恐惧厌恶",
+          "zh": "这张脸招来了亲生母亲的恐惧与厌恶",
           "note": "earn 在这里不是「赚得」，而是「招来、换来」；a mother's fear and loathing 是全剧最痛的一刀——连母亲都怕他。"
         },
         {
@@ -356,7 +356,7 @@ window.MUSICAL_SONGS["down-once-more"] = {
         {
           "id": "l32",
           "text": "It's in your soul that the true distortion lies",
-          "zh": "真正扭曲的是你灵魂",
+          "zh": "真正的扭曲就在你的灵魂里",
           "note": "It's in your soul that... 是强调句，把地点状语 in your soul 提到 that 之前，强调「扭曲」发生的地方。",
           "grammar": [
             {
@@ -414,7 +414,7 @@ window.MUSICAL_SONGS["down-once-more"] = {
         {
           "id": "l37",
           "text": "you have truly made my night!",
-          "zh": "你助我成就了今晚呐",
+          "zh": "你让我的今晚真正完美了！",
           "note": "make one's night 是口语「让某人这一晚变得完美」；魅影说得像道谢，实际是在庆祝猎物上门。",
           "phrases": [
             {
@@ -437,7 +437,7 @@ window.MUSICAL_SONGS["down-once-more"] = {
         {
           "id": "l39",
           "text": "Do what you like only free her!",
-          "zh": "只要你放了她 我就任你处置",
+          "zh": "你想怎样都行，只要放了她！",
           "note": "only 在这里是「只要」，不是「仅仅」；一个条件句被压成四个词，语法本身就是「我什么都不要，只要她走」。"
         },
         {
@@ -449,7 +449,7 @@ window.MUSICAL_SONGS["down-once-more"] = {
         {
           "id": "l41",
           "text": "PHANTOM (to Christine):Your lover makes a passionate plea!",
-          "zh": "魅影：（对克里斯汀）你这小情人恳求得情深意切啊",
+          "zh": "魅影：（对克里斯汀）你的情人发出了热烈的恳求！",
           "note": "passionate plea 是「热烈的恳求」，plea 是法律用语「申诉」；魅影用第三人称评论拉乌尔，像在点评一出戏。"
         },
         {
@@ -503,14 +503,14 @@ window.MUSICAL_SONGS["down-once-more"] = {
         {
           "id": "l48",
           "text": "Christine . . .Christine . . .(to PHANTOM)Let me see her . . .",
-          "zh": "劳尔：克里斯汀...克里斯汀（对魅影）让我见她",
+          "zh": "劳尔：克里斯汀……克里斯汀……（对魅影）让我见她……",
           "speaker": "RAOUL",
           "note": "Let me see her 的 see 是「见她一面」，不是「看见」；省略号表示他的声音在抖，硬气到这里断了一次。"
         },
         {
           "id": "l49",
           "text": "Be my guest, sir . .",
-          "zh": "魅影：请便咯 先生",
+          "zh": "魅影：请便，先生",
           "speaker": "PHANTOM",
           "note": "Be my guest 字面「请便」，实际常带「你试试看」的挑衅；sir 保持着一贯的礼貌，礼貌正是他的武器。",
           "phrases": [
@@ -567,7 +567,7 @@ window.MUSICAL_SONGS["down-once-more"] = {
         {
           "id": "l55",
           "text": "(The thing he pulled out of the water was the PunJab lasso.",
-          "zh": "（魅影拿出的是旁遮普套索",
+          "zh": "（他从水里拿出来的是旁遮普套索。",
           "note": "舞台指示点明那是旁遮普套索（Punjab lasso），全剧最著名的凶器；一个道具名就把东方的想象和恐惧一起带进来。"
         },
         {
@@ -591,13 +591,13 @@ window.MUSICAL_SONGS["down-once-more"] = {
         {
           "id": "l59",
           "text": "and ties the lasso around the gate and tighter around Raoul's neck)",
-          "zh": "魅影套住劳尔的脖子把他栓在门上）",
+          "zh": "把套索系在门上，又勒紧劳尔的脖子）",
           "note": "tie sth around sth 是「把……拴在……上」；绳子同时拴住人和门，拉乌尔成了门上的一部分。"
         },
         {
           "id": "l60",
           "text": "(Taunting)Order your fine horses now!",
-          "zh": "嘲讽）备好你的骏马啊",
+          "zh": "（嘲讽）备好你的骏马吧！",
           "note": "Order your fine horses now! 是命令句，fine horses 是贵族逃亡的意象；他在催拉乌尔备马，其实是在笑他无路可逃。"
         },
         {
@@ -621,7 +621,7 @@ window.MUSICAL_SONGS["down-once-more"] = {
         {
           "id": "l64",
           "text": "Buy his freedom with your love!",
-          "zh": "用你的爱换他的命",
+          "zh": "用你的爱换取他的自由！",
           "note": "buy sth with sth 是「用……换取……」；freedom 被标了价，这是全剧最赤裸的一笔交易。",
           "phrases": [
             {
@@ -680,7 +680,7 @@ window.MUSICAL_SONGS["down-once-more"] = {
         {
           "id": "l69",
           "text": "grow cold, and turn to tears of hate . . .",
-          "zh": "转而降温 成了憎恨的冰冷泪滴",
+          "zh": "渐渐变冷，化作仇恨的泪水……",
           "note": "grow 表逐渐变化，turn to 是「变成」；泪从同情转成恨，两个动词完成一次情感转向。"
         },
         {
@@ -771,14 +771,14 @@ window.MUSICAL_SONGS["down-once-more"] = {
         {
           "id": "l80",
           "text": "Past the point of no return(CHRISTINE:Angel of Music . . .)",
-          "zh": "魅影：越过不归点（克里斯汀：音乐天使...）",
+          "zh": "魅影：越过不归点（克里斯汀：音乐天使……）",
           "speaker": "PHANTOM",
           "note": "标题句第二次出现，这次由魅影唱，克里斯汀的 Angel of Music 从上方飘进来；两条旋律一条往下压，一条往上飘。"
         },
         {
           "id": "l81",
           "text": "For pity's sake Christine, say no!(Christine:Who deserves this?)",
-          "zh": "劳尔：求你了 克里斯汀 别答应他（克里斯汀：没人命该如此）",
+          "zh": "劳尔：求你了，克里斯汀，别答应他（克里斯汀：谁该承受这一切？）",
           "speaker": "RAOUL",
           "note": "for pity's sake 与 for God's sake 同构，是祈求语；say no 是拉乌尔最后的请求，克里斯汀的插句 Who deserves this? 却在替魅影说话。"
         },
@@ -814,14 +814,14 @@ window.MUSICAL_SONGS["down-once-more"] = {
         {
           "id": "l85",
           "text": "You've passed the point of no...(CHRISTINE:Angel of Music)",
-          "zh": "魅影：你已越过...（克里斯汀：音乐天使）",
+          "zh": "魅影：你已越过不归……（克里斯汀：音乐天使）",
           "speaker": "PHANTOM",
           "note": "魅影故意把标题句拆开，停在 point of no 上；克里斯汀的 Angel of Music 在这道缝里插进来，两条线开始互相干扰。"
         },
         {
           "id": "l86",
           "text": "...return!(CHRISTINE:...you deceived me)",
-          "zh": "...不归点!（克里斯汀：你骗了我）",
+          "zh": "……不归点！（克里斯汀：……你欺骗了我）",
           "note": "...return! 落地的同时，克里斯汀唱的是 you deceived me；「不归点」和「你骗了我」撞在一起，全剧的道德账一次结清。"
         },
         {
@@ -874,7 +874,7 @@ window.MUSICAL_SONGS["down-once-more"] = {
         {
           "id": "l93",
           "text": "God give me courage to show you: you are not alone...",
-          "zh": "主赐我勇气告诉你 你并不孤单",
+          "zh": "主啊，赐我勇气告诉你：你并不孤单……",
           "note": "God give me courage 是省略 may 的虚拟祈愿句，动词用原形；you are not alone 只有四个词，却是整部音乐剧的题眼。",
           "grammar": [
             {
@@ -890,7 +890,7 @@ window.MUSICAL_SONGS["down-once-more"] = {
         {
           "id": "l94",
           "text": "(Kisses him long and full on the lips.",
-          "zh": "（克里斯汀给了魅影一个长吻",
+          "zh": "（克里斯汀深深地长吻他的双唇。",
           "note": "舞台指示：一个长吻；人声在这里全部撤掉，只剩弦乐，转折交给身体而不是台词。"
         },
         {
@@ -902,7 +902,7 @@ window.MUSICAL_SONGS["down-once-more"] = {
         {
           "id": "l96",
           "text": "RAOUL watches in horror and wonder.)",
-          "zh": "劳尔惊恐地看着他们",
+          "zh": "劳尔惊恐又惊奇地看着他们）",
           "note": "horror and wonder 两个抽象名词并列，旁观者的震惊代替了解说；拉乌尔看到的不只是吻，是他完全不懂的另一种东西。"
         },
         {
@@ -914,44 +914,44 @@ window.MUSICAL_SONGS["down-once-more"] = {
         {
           "id": "l98",
           "text": "(Then she leans toward him and embraces him again.",
-          "zh": "克里斯汀再次拥吻魅影",
+          "zh": "（随后她向他倾身，再次拥抱他。",
           "note": "lean toward 是「向……倾身」，again 说明这不是一时冲动；第二次靠近，是她在确认自己真的要做这件事。"
         },
         {
           "id": "l99",
           "text": "But this time the kiss is long and deep. A lover's kiss)",
-          "zh": "但这次多了深情 这是个恋人的吻",
+          "zh": "但这一次，这个吻漫长而深沉。这是一个恋人的吻）",
           "note": "A lover's kiss 用所有格加名词，四个词定性；第一次是怜悯，这一次是爱，剧本用两个句子区分得很清楚。"
         },
         {
           "id": "l100",
           "text": "MOB a:Track down this murderer - he must be found!",
-          "zh": "众人a：稽捕杀人凶手 必将之绳之以法",
+          "zh": "众人a：追捕这个杀人凶手——必须找到他！",
           "note": "众人的歌声重新压上来，Track down this murderer 第三次出现；外面的追捕与里面的救赎同时进行，两条线在这一刻交叉。"
         },
         {
           "id": "l101",
           "text": "Take her - forget me - forget all of this . . .",
-          "zh": "魅影：带她走 忘了我 忘了这一切...",
+          "zh": "魅影：带她走——忘了我——忘了这一切……",
           "speaker": "PHANTOM",
           "note": "Take her - forget me - forget all of this：三个祈使句用破折号切开，每一个都在把克里斯汀往外推。"
         },
         {
           "id": "l102",
           "text": "MOB b:Who is this monster, this murdering beast?",
-          "zh": "众人b:这索命的畜生是谁?",
+          "zh": "众人b：这个怪物、这头杀人的野兽是谁？",
           "note": "Who is this monster, this murdering beast? 两个同位语叠加，monster 与 beast 把人彻底非人化；问句其实不需要答案。"
         },
         {
           "id": "l103",
           "text": "MOB a:Hunt out this animal,",
-          "zh": "众人a:捕杀这头--",
+          "zh": "众人a：搜出这头野兽，",
           "note": "Hunt out this animal 与第 18 行同句，但这次唱在魅影的巢穴上方；同一句口号换一个空间，压迫感完全不同。"
         },
         {
           "id": "l104",
           "text": "Leave me alone - forget all you've seen (MOB a: who runs to ground!)",
-          "zh": "魅影：别管我 忘记今晚所见（众人a:--遁入地下的野兽）",
+          "zh": "魅影：别管我——忘记你所看到的一切（众人a：这头逃回洞穴的野兽！）",
           "speaker": "PHANTOM",
           "note": "Leave me alone 是「别管我」，forget all you've seen 是「忘记你看到的一切」；他要抹掉的不只是自己，还有今晚。"
         },
@@ -964,7 +964,7 @@ window.MUSICAL_SONGS["down-once-more"] = {
         {
           "id": "l106",
           "text": "MOB b: Revenge for Piangi!",
-          "zh": "众人b：为皮昂吉报仇",
+          "zh": "众人b：为皮安吉报仇",
           "note": "Revenge for Piangi! 是「为皮安吉报仇」，revenge for sb 是固定搭配；皮安吉的死在这里被群众点名。"
         },
         {
@@ -976,14 +976,14 @@ window.MUSICAL_SONGS["down-once-more"] = {
         {
           "id": "l108",
           "text": "Take the boat, leave me here...go now, don't wait",
-          "zh": "魅影：上船 别管我 快走 别耽搁",
+          "zh": "魅影：上船，把我留在这里……快走，别等",
           "speaker": "PHANTOM",
           "note": "Take the boat, leave me here 用 take 与 leave 对照，一个走一个留；位置就是命运，他把船让出去，等于把生路让出去。"
         },
         {
           "id": "l109",
           "text": "MOB a:Too long he's preyed on us - but now we know:(MOB b:This creature must never go free)",
-          "zh": "众人a:这畜生为害多年 但我们总算明白了 (众人b:这畜生必须归案)",
+          "zh": "众人a：这畜生为害多年，但我们总算明白了（众人b：绝不能让这畜生逃脱）",
           "note": "与第 19 行同一句，群众的记忆很短，口号却很长；众人 b 的 This creature must never go free 把「报仇」变成「预防」。"
         },
         {
@@ -996,7 +996,7 @@ window.MUSICAL_SONGS["down-once-more"] = {
         {
           "id": "l111",
           "text": "the Phantom of the Opera is there deep down below . .",
-          "zh": "众人：剧院魅影就在这深深地地下",
+          "zh": "众人：歌剧魅影就在这下面深处……",
           "speaker": "MOB",
           "note": "剧名句第三次出现，这次是众人对着地下喊；deep down below 已经变成一句咒语，谁也不知道下面正在发生什么。"
         },
@@ -1028,13 +1028,13 @@ window.MUSICAL_SONGS["down-once-more"] = {
         {
           "id": "l116",
           "text": "Paper faces on parade . . .",
-          "zh": "戴起面具 盛装集会...",
+          "zh": "纸做的面孔列队游行……",
           "note": "paper faces 是「纸做的面孔」，parade 是「游行」；面具成了人群的本质，也成了他一生被围观的样子。"
         },
         {
           "id": "l117",
           "text": "Masquerade . . .",
-          "zh": "化妆舞会...",
+          "zh": "化妆舞会……",
           "note": "Masquerade 重复，音乐盒的机械重复正好模拟记忆的回圈；同一个词第二次出现，已经带了哭腔。"
         },
         {
@@ -1056,25 +1056,25 @@ window.MUSICAL_SONGS["down-once-more"] = {
         {
           "id": "l119",
           "text": "(He turns and sees Christine standing at the bedroom door.",
-          "zh": "(魅影转身 发现克里斯汀站在房间门口",
+          "zh": "（魅影转身，看见克里斯汀站在卧室门口。",
           "note": "舞台指示：他转身看见克里斯汀站在门口，turn and see 是典型的舞台「发现」瞬间；音乐在这里几乎停住。"
         },
         {
           "id": "l120",
           "text": "His look is of immense longing and helplessness)",
-          "zh": "他神情里透着无限的向往和无助",
+          "zh": "他神情里透着无限的渴望与无助）",
           "note": "immense longing and helplessness 两个抽象名词并列，longing 是「渴望」，helplessness 是「无力」；他一生只会前者。"
         },
         {
           "id": "l121",
           "text": "Christine I love you....",
-          "zh": "克里斯汀 我爱你...",
+          "zh": "克里斯汀，我爱你……",
           "note": "Christine I love you 没有冠词、没有修饰，主谓宾齐全；这是全剧他唯一一次把这句话说出口。"
         },
         {
           "id": "l122",
           "text": "(Christine puts the ring in his hand and exits.",
-          "zh": "(克里斯汀把戒指放到魅影手里 离开",
+          "zh": "（克里斯汀把戒指放到魅影手里，转身离开。",
           "note": "舞台指示：她把戒指放回他手里；ring 是第一幕他给她的信物，物归原主就是告别。"
         },
         {
@@ -1086,14 +1086,14 @@ window.MUSICAL_SONGS["down-once-more"] = {
         {
           "id": "l124",
           "text": "Say you'll share with me, one love, one lifetime . . .",
-          "zh": "克里斯汀：说你将与我分享一生 白首不离",
+          "zh": "克里斯汀：说你愿与我共享一份爱，一生一世……",
           "speaker": "CHRISTINE",
           "note": "say + 宾语从句，one love, one lifetime 是排比；这是拉乌尔在婚礼上会说的话，现在由克里斯汀唱给他听。"
         },
         {
           "id": "l125",
           "text": "say the word and I will follow you . .",
-          "zh": "誓言既出 我必相随",
+          "zh": "只要你一句话，我就会跟随你……",
           "note": "say the word 是「只要你说一声」，follow 是婚礼誓言里的用词；两句合起来就是一句完整的誓词。"
         },
         {
@@ -1106,14 +1106,14 @@ window.MUSICAL_SONGS["down-once-more"] = {
         {
           "id": "l127",
           "text": "each night,",
-          "zh": "克里斯汀：相伴--",
+          "zh": "克里斯汀：每一夜，",
           "speaker": "CHRISTINE",
           "note": "each night 只有两个词，把时间切到最小单位；克里斯汀接的这半句，音区比拉乌尔高，像在往上飞。"
         },
         {
           "id": "l128",
           "text": "each morning . . .",
-          "zh": "克&劳：朝朝暮暮",
+          "zh": "克&劳：每一个清晨……",
           "speaker": "CHRISTINE & RAOUL",
           "note": "each morning 与 each night 成对，克&劳的合唱在这里把「一生」具体化成日与夜；和声第一次完全协和。"
         },
@@ -1133,14 +1133,14 @@ window.MUSICAL_SONGS["down-once-more"] = {
         {
           "id": "l131",
           "text": "(He smashes all the mirrors he sees his face in.",
-          "zh": "（魅影拿着烛台打碎了能映出他脸的所有镜子",
+          "zh": "（他打碎了所有映出他脸孔的镜子。",
           "note": "这份文本采用碎镜的舞台指示，并非唱词。另有演出用宝座和披风表现消失。"
         },
         {
           "id": "l132",
           "text": "After he smashes the last mirror, he drops the goblet and walks into the last mirror)",
-          "zh": "打碎了最后一面后 他扔下烛台 走进了最后一面镜子",
-          "note": "walk into 是「走进」，最后一面镜子成了他的门；他扔掉烛台，等于扔掉最后一点光。"
+          "zh": "打碎最后一面镜子后，他丢下高脚杯，走进了最后一面镜子）",
+          "note": "walk into 是「走进」，最后一面镜子成了他的门；他扔掉高脚杯，等于扔掉最后一点光。"
         },
         {
           "id": "l133",
@@ -1151,7 +1151,7 @@ window.MUSICAL_SONGS["down-once-more"] = {
         {
           "id": "l134",
           "text": "They enter the lair. MEG crosses to the throne and picks up his mask)",
-          "zh": "他们进入了魅影的地下巢穴 梅格找到了魅影的面具并拿了起来）",
+          "zh": "他们进入地下巢穴。梅格走向宝座，捡起他的面具）",
           "note": "全剧最后一个动作是捡起面具，picks up 是最普通的动词；魅影消失，只留下一个物件和一段传说。"
         }
       ]

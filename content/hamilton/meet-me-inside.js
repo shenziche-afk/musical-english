@@ -109,7 +109,7 @@ window.MUSICAL_SONGS["meet-me-inside"] = {
         {
           "id": "l9",
           "text": "What is the meaning of this?",
-          "zh": "这样做的意义是什么？",
+          "zh": "这到底是怎么回事？",
           "note": "What is the meaning of this? = 这到底是怎么回事？华盛顿用正式、压人的问句。",
           "grammar": [
             {
@@ -264,7 +264,7 @@ window.MUSICAL_SONGS["meet-me-inside"] = {
         {
           "id": "l24",
           "text": "Lee called you out. We called his bluff",
-          "zh": "李向你挑战，我们就回应",
+          "zh": "李向你挑战，我们戳穿了他的虚张声势",
           "note": "call sb out = 向某人挑战、点名；call sb's bluff = 戳穿某人的虚张声势。",
           "phrases": [
             {
@@ -363,7 +363,7 @@ window.MUSICAL_SONGS["meet-me-inside"] = {
         {
           "id": "l31",
           "text": "I am not a maiden in need of defending, I am grown",
-          "zh": "我不需要你的辩护，我成熟了",
+          "zh": "我不是需要保护的小姑娘，我长大了",
           "note": "maiden = 少女、未婚女子；in need of = 需要；grown = 长大了、成年了。汉密尔顿在说：我不是需要保护的小姑娘。",
           "words": [
             {
@@ -410,7 +410,7 @@ window.MUSICAL_SONGS["meet-me-inside"] = {
         {
           "id": "l34",
           "text": "My name’s been through a lot, I can take it",
-          "zh": "我的名声经过考验，我能接受",
+          "zh": "我的名声经历过不少风浪，我承受得住",
           "note": "have been through a lot = 经历了很多（坏事）；take it = 承受得住。",
           "phrases": [
             {

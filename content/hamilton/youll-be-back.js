@@ -30,7 +30,7 @@ window.MUSICAL_SONGS["youll-be-back"] = {
         {
           "id": "l2",
           "text": "The price of my love’s not a price that you’re willing to pay",
-          "zh": "你担负不起我爱的代价",
+          "zh": "我这份爱的代价并不是你愿意付的价",
           "note": "the price of my love = 我这份爱的代价；not a price (that) you’re willing to pay = 是你不愿付的价。把「爱」说成一笔交易，是国王视角的傲慢。",
           "grammar": [
             {
@@ -92,7 +92,7 @@ window.MUSICAL_SONGS["youll-be-back"] = {
         {
           "id": "l6",
           "text": "Remember we made an arrangement when you went away",
-          "zh": "当初我们不分开 你却要分开",
+          "zh": "记得你离开时我们有过约定",
           "note": "make an arrangement = 达成约定、说好；arrangement 有「安排」也有「协议」的意思，双关殖民地对母国的从属关系。",
           "words": [
             {
@@ -208,7 +208,7 @@ window.MUSICAL_SONGS["youll-be-back"] = {
         {
           "id": "l16",
           "text": "Empires fall",
-          "zh": "朝代更迭日新月异",
+          "zh": "帝国陨落，王朝覆灭",
           "note": "empire = 帝国；fall = 陷落。oceans rise / empires fall 用自然与历史的意象说「世事无常」，也暗暗指向大英帝国。"
         },
         {
@@ -230,13 +230,13 @@ window.MUSICAL_SONGS["youll-be-back"] = {
         {
           "id": "l18",
           "text": "And when push",
-          "zh": "不过若是你太过火",
+          "zh": "而当事情",
           "note": "把 when push comes to shove 拆开，先说 when push，故意吊住听众。"
         },
         {
           "id": "l19",
           "text": "Comes to shove",
-          "zh": "从爱抚变成了推搡",
+          "zh": "到了紧要关头",
           "note": "when push comes to shove = 到了紧要关头、非做不可的时候；push/shove 本义是推搡，为下一句「动武」埋伏笔。",
           "phrases": [
             {
@@ -305,7 +305,7 @@ window.MUSICAL_SONGS["youll-be-back"] = {
         {
           "id": "l26",
           "text": "You say our love is draining and you can’t go on",
-          "zh": "现在你说我出卖你的爱背着你离开",
+          "zh": "现在你说我们的爱正在耗尽，你快撑不下去了",
           "note": "drain = 耗尽、流干；can’t go on = 撑不下去了。第二封分手信：你嫌我们的爱被耗尽。",
           "words": [
             {
@@ -320,7 +320,7 @@ window.MUSICAL_SONGS["youll-be-back"] = {
         {
           "id": "l27",
           "text": "You’ll be the one complaining when I am gone...",
-          "zh": "可我走了你还不是让我把你哄回来",
+          "zh": "等我一走，到时候抱怨的人就会是你……",
           "note": "the one complaining = 那个抱怨的人；when I am gone = 等我走了。国王反将一军：到时候后悔的是你。"
         },
         {
@@ -347,7 +347,7 @@ window.MUSICAL_SONGS["youll-be-back"] = {
         {
           "id": "l30",
           "text": "My sweet, submissive subject",
-          "zh": "我甜蜜温顺的从属",
+          "zh": "我甜蜜温顺的臣民",
           "note": "submissive = 顺从的；subject = 臣民。sweet / submissive / subject 三个 s 头韵，听着像情话，其实是「听话的臣民」。",
           "words": [
             {
@@ -362,7 +362,7 @@ window.MUSICAL_SONGS["youll-be-back"] = {
         {
           "id": "l31",
           "text": "My loyal, royal subject",
-          "zh": "我最忠实的小宝贝儿",
+          "zh": "我忠诚又高贵的臣民",
           "note": "loyal = 忠诚的；royal = 王室的；两个词押韵又对举：你的忠诚（loyal）配我的王室身份（royal），玩的是文字对称。",
           "words": [
             {
@@ -460,7 +460,7 @@ window.MUSICAL_SONGS["youll-be-back"] = {
         {
           "id": "l40",
           "text": "I’ll go mad",
-          "zh": "我可没心情把你好好哄回来哟",
+          "zh": "我会发疯的",
           "note": "go mad = 发疯；mad 也可指「生气」。这句暗合乔治三世晚年精神疾病的传闻，剧中把它唱成失恋。",
           "phrases": [
             {
@@ -476,7 +476,7 @@ window.MUSICAL_SONGS["youll-be-back"] = {
         {
           "id": "l41",
           "text": "So don’t throw away this thing we had",
-          "zh": "所以别说要分开 分开就分开",
+          "zh": "所以别白白丢掉我们曾经拥有的这段感情",
           "note": "throw away = 扔掉、浪费；this thing we had = 我们曾经有过的这段感情（省略 that 的定语从句）。",
           "phrases": [
             {
@@ -492,7 +492,7 @@ window.MUSICAL_SONGS["youll-be-back"] = {
         {
           "id": "l42",
           "text": "Cuz when push comes to shove",
-          "zh": "因为要是你做得太过火",
+          "zh": "因为到了紧要关头",
           "note": "前面拆开唱的习语，这里一次说完，宣告「紧要关头到了」。"
         },
         {
@@ -780,7 +780,7 @@ window.MUSICAL_SONGS["youll-be-back"] = {
       "title": "分手情歌里的国王",
       "titleEn": "A Breakup Song from a King",
       "kind": "craft",
-      "bodyEn": "The song sounds like a hit from the British Invasion, not a Broadway rap number. Miranda said he wanted it to feel like a Beatles song, and at about forty-five seconds a harpsichord enters — a wink at the Baroque music of the king’s own century. That sound separates George from everyone else: they rap, he croons. The lyrics work by double meaning. “When push comes to shove” begins as a romantic cliché and ends as a threat. The king calls the colonies “my sweet, submissive subject,” turning “subject” from a topic into a person, and promises to “fight the fight and win the war.” Love language and empire language become the same thing. The audience laughs at the silly dance and the “da da da” chorus, then hears what he actually says: I will kill your friends and family. That is the trick — the most charming song hides the ugliest promise.",
+      "bodyEn": "The song sounds like a hit from the British Invasion, not a Broadway rap number. Miranda said he wanted it to feel like a Beatles song, and, according to Classic FM’s analysis, at about forty-five seconds a harpsichord enters — a wink at the Baroque music of the king’s own century. That sound separates George from everyone else: they rap, he croons. The lyrics work by double meaning. “When push comes to shove” begins as a romantic cliché and ends as a threat. The king calls the colonies “my sweet, submissive subject,” turning “subject” from a topic into a person, and promises to “fight the fight and win the war.” Love language and empire language become the same thing. The audience laughs at the silly dance and the “da da da” chorus, then hears what he actually says: I will kill your friends and family. That is the trick — the most charming song hides the ugliest promise.",
       "glossary": [
         {
           "w": "invasion",

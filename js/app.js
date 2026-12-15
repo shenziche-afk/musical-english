@@ -155,6 +155,21 @@
   }
 
   var state = ME.loadState();
+  var desk = window.makeDesk && window.makeDesk(function () { return state; }, SHOW_ID, {
+    navigate: function (show, n, lineId) {
+      if (show && show !== SHOW_ID) {
+        try { localStorage.setItem("musical-show", show); } catch (e) {}
+        location.href = location.pathname + "?show=" + encodeURIComponent(show) +
+          "&n=" + encodeURIComponent(n) + "&view=study" +
+          (lineId ? "&line=" + encodeURIComponent(lineId) : "");
+        return;
+      }
+      var pid = packIdFor(n);
+      if (!pid) { toast("这首还没有精读内容"); return; }
+      switchStudy(pid, function () { if (lineId) jumpToLine(lineId); });
+    },
+    toast: toast
+  });
   /* 启动时的地址栏参数要先存下来：后面 switchView 会把地址栏改写成当前视图 */
   var BOOT_QUERY = (typeof location !== "undefined" && location.search) || "";
 
@@ -409,6 +424,7 @@
       '" aria-label="标记本行已学" title="标记本行已学">✓</button>' +
       "</span>" +
       "</div>" +
+      (open && desk ? desk.tools(song, line) : "") +
       (open && hasDetail ? '<div class="line-detail">' + detailHtml(line) + "</div>" : "") +
       "</article>"
     );
@@ -1718,7 +1734,7 @@
       '<div class="page-head">' +
       '<p class="kicker">背景阅读</p>' +
       '<h2 class="serif">' + (SHOW_ID === "poto" ? "从舞台到故事" : "从歌词读历史") + '</h2>' +
-      '<div class="reading-tools"><button class="ghost-btn" data-action="guide" aria-pressed="' +
+      '<div class="reading-tools"><button class="ghost-btn" id="atlasOpen">剧目地图</button><button class="ghost-btn" data-action="guide" aria-pressed="' +
       !!state.settings.readGuide + '">分句助读</button><span>已答 ' + bgs.reduce(function (n, b) {
         return n + b.quiz.filter(function (_, i) { return state.bg[bgKey(b, i)] !== undefined; }).length;
       }, 0) + ' / ' + bgs.reduce(function (n, b) { return n + b.quiz.length; }, 0) + ' 题</span></div>' +
@@ -3123,6 +3139,7 @@
 
 
   document.addEventListener("keydown", function (e) {
+    if (document.querySelector("dialog.reader[open]")) return;
     var tag = (document.activeElement && document.activeElement.tagName) || "";
     if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
 

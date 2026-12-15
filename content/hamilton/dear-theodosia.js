@@ -156,7 +156,7 @@ window.MUSICAL_SONGS["dear-theodosia"] = {
         {
           "id": "l13",
           "text": "And you'll blow us all away…",
-          "zh": "而彼时你将会超越我们，将我们都甩于身后",
+          "zh": "而彼时你将会让我们所有人惊叹",
           "speaker": "BURR",
           "note": "blow sb away = 让某人大吃一惊、彻底折服（俚语，本义是「吹走」）。这个词组在剧末还有一次残酷的回响。",
           "phrases": [
@@ -180,7 +180,7 @@ window.MUSICAL_SONGS["dear-theodosia"] = {
         {
           "id": "l15",
           "text": "Yeah, you'll blow us all away",
-          "zh": "是的，你会将我们甩于身后",
+          "zh": "是的，你会让我们所有人惊叹",
           "speaker": "BURR",
           "note": "yeah 起头，把上一句再说一遍：是的，你会让我们所有人惊叹。"
         },
@@ -323,7 +323,7 @@ window.MUSICAL_SONGS["dear-theodosia"] = {
         {
           "id": "l28",
           "text": "I'll do whatever it takes",
-          "zh": "无论付出什么代价，我一直会在",
+          "zh": "无论付出什么代价，我都会去做",
           "speaker": "HAMILTON",
           "note": "whatever it takes = 不惜一切代价，需要什么就做什么。汉密尔顿式承诺：全力做到。",
           "phrases": [
@@ -331,7 +331,7 @@ window.MUSICAL_SONGS["dear-theodosia"] = {
               "p": "whatever it takes",
               "type": "固定搭配",
               "zh": "不惜一切代价",
-              "d": "作状语或表语：I'll do whatever it takes. 我会不惜一切代价。",
+              "d": "作宾语（从句）：I'll do whatever it takes.（也可作表语） 我会不惜一切代价。",
               "ex": "She will do whatever it takes to win.",
               "exZh": "为了赢，她会不惜一切代价。"
             }
@@ -400,7 +400,7 @@ window.MUSICAL_SONGS["dear-theodosia"] = {
         {
           "id": "l35",
           "text": "And you'll blow us all away...",
-          "zh": "而彼时你将会超越我们，将我们都甩于身后",
+          "zh": "而彼时你将会让我们所有人惊叹",
           "speaker": "BURR & HAMILTON",
           "note": "and you'll blow us all away：你会让我们所有人惊叹。首尾呼应，也把「blow away」留给观众回味。"
         },
@@ -414,7 +414,7 @@ window.MUSICAL_SONGS["dear-theodosia"] = {
         {
           "id": "l37",
           "text": "Yeah, you'll blow us all away",
-          "zh": "是的，你会将我们甩于身后",
+          "zh": "是的，你会让我们所有人惊叹",
           "speaker": "BURR & HAMILTON",
           "note": "yeah, you'll blow us all away：再次肯定。"
         },
@@ -556,7 +556,7 @@ window.MUSICAL_SONGS["dear-theodosia"] = {
       "title": "孤儿与父亲的誓言",
       "titleEn": "The Orphan's Promise",
       "kind": "craft",
-      "bodyEn": "Alexander Hamilton's father, James Hamilton, abandoned the family in 1766, and his mother, Rachel Faucette, died two years later. Hamilton was orphaned in the Caribbean as a boy, raised by relatives and working for a trading firm, and he carried that absence with him for life. Aaron Burr was also orphaned young: his father died in 1757 and his mother in 1758, and he was raised by an uncle. In Dear Theodosia, both men sing, My father wasn't around, then promise their children, I swear that I'll be around for you. The song turns two ambitious politicians into two frightened sons deciding to be better fathers. The musical shows Philip dying young. Outside the story told on stage, Burr also lost a child. His daughter disappeared at sea.",
+      "bodyEn": "Alexander Hamilton's father, James Hamilton, abandoned the family in 1766, and his mother, Rachel Faucette, died two years later. Hamilton was orphaned in the Caribbean as a boy, raised by relatives and working for a trading firm, and he carried that absence with him for life. Aaron Burr was also orphaned young: his father died in 1757 and his mother in 1758, and he was raised by an uncle. In Dear Theodosia, both men sing, My father wasn't around, then promise their children, I swear that I'll be around for you. The song turns two ambitious politicians into two frightened sons deciding to be better fathers. The musical shows Philip dying young. Outside the story told on stage, Burr also lost a child. His daughter, Theodosia Burr Alston, disappeared at sea in January 1813.",
       "glossary": [
         {
           "w": "orphaned",

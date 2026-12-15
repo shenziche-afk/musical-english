@@ -46,7 +46,7 @@ window.MUSICAL_SONGS["schuyler-defeated"] = {
         {
           "id": "l3",
           "text": "“War hero Philip Schuyler loses senate seat to young upstart Aaron Burr”",
-          "zh": "护国英雄菲利普·斯凯勒在参选中输给了参议院的新贵伯尔",
+          "zh": "护国英雄菲利普·斯凯勒把参议院席位输给了年轻的暴发户阿伦·伯尔",
           "note": "报纸标题：lose sth to sb = 把某物输给某人；upstart = 暴发户、新贵（贬义）。一个词就把伯尔的形象定了调。",
           "words": [
             {
@@ -91,7 +91,7 @@ window.MUSICAL_SONGS["schuyler-defeated"] = {
         {
           "id": "l7",
           "text": "I’m sure he already knows",
-          "zh": "不，我确定他已了然于胸",
+          "zh": "我确定他早就知道了",
           "note": "伊莱莎的回答：她太了解丈夫，知道他早就盯着政治新闻了。"
         },
         {
@@ -109,7 +109,7 @@ window.MUSICAL_SONGS["schuyler-defeated"] = {
         {
           "id": "l10",
           "text": "Let’s meet the newest senator from New York",
-          "zh": "我们去见见纽约新来的议员",
+          "zh": "让我们见见纽约最新当选的参议员",
           "note": "newest senator = 最新当选的参议员；这句一转场，把伯尔推到台前。"
         },
         {
@@ -213,7 +213,7 @@ window.MUSICAL_SONGS["schuyler-defeated"] = {
         {
           "id": "l21",
           "text": "You’ll always be adored by the things you create",
-          "zh": "总是被你的创造物环绕簇拥",
+          "zh": "你创造的东西会永远崇拜你",
           "note": "adore = 崇拜、喜爱；the things you create 指银行、国债体系这些他亲手造出来的机构。",
           "words": [
             {
@@ -242,7 +242,7 @@ window.MUSICAL_SONGS["schuyler-defeated"] = {
         {
           "id": "l24",
           "text": "—people think you’re crooked",
-          "zh": "——人们认为你卑鄙下流",
+          "zh": "人们认为你手脚不干净",
           "note": "crooked = 不正当的、腐败的，与前面华尔街的「伟大」形成对照。",
           "words": [
             {
@@ -259,7 +259,7 @@ window.MUSICAL_SONGS["schuyler-defeated"] = {
         {
           "id": "l25",
           "text": "Schuyler’s seat was up for grabs so I took it",
-          "zh": "斯凯勒的位席唾手可得所以我顺手取过",
+          "zh": "斯凯勒的席位成了公开争夺的目标，我就拿下了",
           "note": "up for grabs = 谁都能抢、待争夺；take it 说得像顺手拿走一样轻松。",
           "phrases": [
             {
@@ -281,7 +281,7 @@ window.MUSICAL_SONGS["schuyler-defeated"] = {
         {
           "id": "l27",
           "text": "I don’t see why that has to end",
-          "zh": "不懂为什么走到尽头",
+          "zh": "我不明白这交情为什么非得结束",
           "note": "I don't see why = 我不明白为什么；that 指两人的交情。"
         },
         {
@@ -315,7 +315,7 @@ window.MUSICAL_SONGS["schuyler-defeated"] = {
         {
           "id": "l31",
           "text": "Beware, it goeth before the fall",
-          "zh": "当心了，傲慢是七罪宗之首",
+          "zh": "当心了，骄傲在跌倒之前",
           "note": "出自《圣经·箴言》16:18「骄傲在败坏以先，狂心在跌倒之前」；goeth 是古英语第三人称形式，也让这句像一句咒语。",
           "phrases": [
             {
@@ -337,8 +337,8 @@ window.MUSICAL_SONGS["schuyler-defeated"] = {
       "title": "1791年参议院选举",
       "titleEn": "The 1791 Senate Election",
       "kind": "story",
-      "body": "1791 年，纽约州的联邦参议员不是选民直接选的，而是由州议会推选。1 月 19 日，州议会审议菲利普·斯凯勒——汉密尔顿的岳父——所持的席位。时任纽约州总检察长的亚伦·伯尔在参众两院都拿到明显多数。同一天，罗伯特·特鲁普从奥尔巴尼写信给汉密尔顿：「大约一小时前，参议员选举在议会里开始，伯尔以决定性多数胜出。」特鲁普还说，促成这个结果的各种运作和交易「不可思议」，并警告纽约州正走向对联邦政府「最激烈的反对」。对汉密尔顿来说，这是家事也是政事：他指望斯凯勒在参议院为他的财政方案投票。这是汉密尔顿与伯尔第一次真正的交手。",
-      "bodyEn": "New York's state legislature, not the voters, chose United States senators in 1791. On January 19 the assembly took up the seat held by Philip Schuyler, Hamilton's father-in-law. Aaron Burr, then the state's attorney general, won a clear majority in both houses. That same day Robert Troup wrote to Hamilton from Albany: 'About an hour ago the election of Senator was brought on in the assembly. Burr succeeded by a decided majority.' Troup added that 'the twistings, combinations, and maneuvers' behind the result were incredible, and warned that New York was heading into 'the bitterest opposition' to the federal government. For Hamilton the defeat was personal and political: he had counted on Schuyler's vote in the Senate for his financial program. It was the first real battle between Hamilton and Burr.",
+      "body": "1791 年，纽约州的联邦参议员不是选民直接选的，而是由州议会推选。1 月 19 日，州议会审议菲利普·斯凯勒——汉密尔顿的岳父——所持的席位。时任纽约州总检察长的亚伦·伯尔在参众两院都拿到明显多数。同一天，罗伯特·特鲁普从奥尔巴尼写信给汉密尔顿：「大约一小时前，参议员选举在议会里开始，伯尔以决定性多数胜出。」特鲁普还说，促成这个结果的各种运作和交易「不可思议」，并警告纽约州正走向对联邦政府「最激烈的反对」。对汉密尔顿来说，这是家事也是政事：他指望斯凯勒在参议院为他的财政方案投票。这常被视为汉密尔顿与伯尔第一次真正的交手。",
+      "bodyEn": "New York's state legislature, not the voters, chose United States senators in 1791. On January 19 the assembly took up the seat held by Philip Schuyler, Hamilton's father-in-law. Aaron Burr, then the state's attorney general, won a clear majority in both houses. That same day Robert Troup wrote to Hamilton from Albany: 'About an hour ago the election of Senator was brought on in the assembly. Burr succeeded by a decided majority.' Troup added that 'the twistings, combinations, and maneuvers' behind the result were incredible, and warned that New York was heading into 'the bitterest opposition' to the federal government, adding: 'We are going headlong into the bitterest opposition to the Gen’l Government.' For Hamilton the defeat was personal and political: he had counted on Schuyler's vote in the Senate for his financial program. It is often seen as the first real battle between Hamilton and Burr.",
       "glossary": [
         {
           "w": "legislature",
@@ -461,8 +461,8 @@ window.MUSICAL_SONGS["schuyler-defeated"] = {
       "title": "联邦党人、共和党人与转党",
       "titleEn": "Federalists, Republicans, and a Party Switch",
       "kind": "story",
-      "body": "到 1791 年，新生的共和国正在分成两派。汉密尔顿的支持者主张强大的中央政府和国民银行，被称为联邦党人。杰斐逊与麦迪逊的追随者担心行政权过大、主张各州权利，自称共和党人；后来的历史学家在前面加上「民主」，以区别于现代的民主党。伯尔竞选参议员时得到反政府一方的支持，其中包括斯凯勒的老对手克林顿家族和利文斯顿家族。汉密尔顿把这看作背叛：「你为反对我的岳父改换党籍。」伯尔的回答——「我改换党籍只为抓住良机」——就是音乐剧对他的刻画：一个没有固定信念的政客。实际上 1791 年的党派界线还在形成，伯尔与其说是改宗者，不如说是个喜欢独来独往的人。",
-      "bodyEn": "By 1791 the new republic was splitting into two camps. Hamilton's supporters, who wanted a strong central government and a national bank, were called Federalists. Jefferson's and Madison's followers, who feared executive power and favored the states, called themselves Republicans; later historians added 'Democratic-' to avoid confusion with the modern party. Burr ran for the Senate with the support of the anti-administration side, including the Clinton and Livingston families who were Schuyler's old enemies. Hamilton saw this as betrayal: 'You changed parties to run against my father-in-law.' Burr's answer—'I changed parties to seize the opportunity I saw'—is the musical's portrait of a politician with no fixed creed. In reality, party lines in 1791 were still forming, and Burr was less a convert than a man who liked to stand alone.",
+      "body": "到 1791 年，新生的共和国正在分成两派。汉密尔顿的支持者主张强大的中央政府和国民银行，被称为联邦党人。杰斐逊与麦迪逊的追随者担心行政权过大、主张各州权利，自称共和党人；后来的历史学家在前面加上「民主」，以区别于现代的民主党。伯尔竞选参议员时得到反政府一方的支持；音乐剧点名斯凯勒的老对手克林顿家族和利文斯顿家族，这属于常见史述而非一手引文。音乐剧让汉密尔顿把这看作背叛：「你为反对我的岳父改换党籍。」伯尔在歌词里的回答——「我改换党籍只为抓住良机」——就是音乐剧对他的刻画（两句引文均出自音乐剧《Schuyler Defeated》，并非史料原话）：一个没有固定信念的政客。实际上 1791 年的党派界线还在形成，伯尔与其说是改宗者，不如说是个喜欢独来独往的人。",
+      "bodyEn": "By 1791 the new republic was splitting into two camps. Hamilton's supporters, who wanted a strong central government and a national bank, were called Federalists. Jefferson's and Madison's followers, who feared executive power and favored the states, called themselves Republicans; later historians added 'Democratic-' to avoid confusion with the modern party. Burr ran for the Senate with support from the anti-administration side; the musical names the Clinton and Livingston families, old adversaries of Schuyler, though this detail belongs to broad historical accounts rather than a documented quote. In the musical, Hamilton calls it betrayal: 'You changed parties to run against my father-in-law.' Burr's lyric answer—'I changed parties to seize the opportunity I saw'—is the show's portrait of a politician with no fixed creed. Both quoted lines come from the song 'Schuyler Defeated,' not from historical writings by Hamilton or Burr. In reality, party lines in 1791 were still forming, and Burr was less a convert than a man who liked to stand alone.",
       "glossary": [
         {
           "w": "Federalists",
@@ -512,7 +512,11 @@ window.MUSICAL_SONGS["schuyler-defeated"] = {
         },
         {
           "title": "National Park Service · Alexander Hamilton",
-          "url": "https://home.nps.gov/articles/000/alexander-hamilton.htm"
+          "url": "https://www.nps.gov/articles/000/alexander-hamilton.htm"
+        },
+        {
+          "title": "The Musical Lyrics · Hamilton: Schuyler Defeated",
+          "url": "https://themusicallyrics.com/h/351-hamilton-the-musical/3678-schuyler-defeated-lyrics.html"
         }
       ]
     }

@@ -126,7 +126,7 @@ window.MUSICAL_SONGS["take-a-break"] = {
         {
           "id": "l14",
           "text": "My dearest, Angelica",
-          "zh": "我的挚爱，Angelica",
+          "zh": "我最亲爱的，安洁莉卡",
           "note": "书信称呼语。dearest 后面这个逗号是全曲的关键：没有逗号是「最亲爱的安洁莉卡」，有逗号就变成「我最亲爱的，安洁莉卡」。",
           "grammar": [
             {
@@ -166,13 +166,13 @@ window.MUSICAL_SONGS["take-a-break"] = {
         {
           "id": "l18",
           "text": "Another Scottish tragedy without my having to name the play",
-          "zh": "不用我明说的又一场苏格兰伤悲",
+          "zh": "又一场苏格兰悲剧，我甚至不必点出剧名",
           "note": "another Scottish tragedy = 又一出苏格兰悲剧，暗指《麦克白》；without my having to name the play = 不用我点名是哪出戏。"
         },
         {
           "id": "l19",
           "text": "They think me Macbeth, and ambition is my folly",
-          "zh": "他们说我是麦克白 被胸中志向所累",
+          "zh": "他们视我为麦克白，而野心就是我的愚蠢",
           "note": "think me Macbeth = 认为我是麦克白；ambition 野心；folly /ˈfɒli/ 愚蠢、蠢事。",
           "words": [
             {
@@ -194,7 +194,7 @@ window.MUSICAL_SONGS["take-a-break"] = {
         {
           "id": "l20",
           "text": "I’m a polymath, a pain in the ass, a massive pain",
-          "zh": "我学识渊博却遭人厌恶 自己也感到痛彻心扉",
+          "zh": "我是博学之才，是个讨人嫌的家伙，天大的讨厌鬼",
           "note": "polymath = 博学者、通才；a pain in the ass 是粗俗说法，指讨人嫌的家伙。",
           "words": [
             {
@@ -219,7 +219,7 @@ window.MUSICAL_SONGS["take-a-break"] = {
         {
           "id": "l21",
           "text": "Madison is Banquo, Jefferson’s Macduff",
-          "zh": "Madison是班戈，Jefferson是麦克特夫",
+          "zh": "麦迪逊是班柯，杰斐逊是麦克达夫",
           "note": "班柯和麦克达夫都是《麦克白》里的人物：班柯被麦克白杀害，麦克达夫最终杀死麦克白。",
           "words": [
             {
@@ -241,7 +241,7 @@ window.MUSICAL_SONGS["take-a-break"] = {
         {
           "id": "l22",
           "text": "And Birnam Wood is Congress on its way to Dunsinane",
-          "zh": "前往邓锡南的路上，伯南森林化为国会",
+          "zh": "而伯南森林就是正开往邓锡南的国会",
           "note": "女巫预言麦克白不会失败，除非伯南森林移到邓锡南；最后士兵举着树枝前进，预言成真。汉密尔顿把国会比作那片森林。",
           "words": [
             {
@@ -263,13 +263,13 @@ window.MUSICAL_SONGS["take-a-break"] = {
         {
           "id": "l23",
           "text": "And there you are, an ocean away",
-          "zh": "而你却在 天南海北",
+          "zh": "而你却在 大洋彼岸",
           "note": "there you are = 你就在那里；an ocean away = 隔着一片大西洋。"
         },
         {
           "id": "l24",
           "text": "Do you have to live an ocean away?",
-          "zh": "为何你偏要在天南海北",
+          "zh": "你非得住在隔海相望的大洋彼岸吗？",
           "note": "Do you have to...? = 你非得……吗？带抱怨和思念。",
           "phrases": [
             {
@@ -297,7 +297,7 @@ window.MUSICAL_SONGS["take-a-break"] = {
         {
           "id": "l27",
           "text": "I cannot put the notion away…",
-          "zh": "一字一句仍在心头",
+          "zh": "我无法把这个念头抛开……",
           "note": "put the notion away = 把这个念头收起来、不再想它；省略号表示思绪不断。"
         }
       ]
@@ -409,13 +409,13 @@ window.MUSICAL_SONGS["take-a-break"] = {
         {
           "id": "l39",
           "text": "Daddy, daddy, look—",
-          "zh": "老爸 老爸 你听我说——",
+          "zh": "爸爸，爸爸，你看——",
           "note": "孩子连叫两声 daddy，兴奋得等不及；look 在这里是「你看、你听」。"
         },
         {
           "id": "l40",
           "text": "My name is Philip",
-          "zh": "我的大名叫Philip",
+          "zh": "我叫菲利普",
           "note": "自我介绍开场，模仿正式演讲的腔调，孩子气的郑重。"
         },
         {
@@ -427,13 +427,13 @@ window.MUSICAL_SONGS["take-a-break"] = {
         {
           "id": "l42",
           "text": "I wrote this poem just",
-          "zh": "我写下这首诗是为了",
+          "zh": "我写下这首诗只是为了",
           "note": "just 在这里表示「刚刚」，也起连接作用，下面接目的。"
         },
         {
           "id": "l43",
           "text": "To show it",
-          "zh": "作为佐证",
+          "zh": "把它展示出来",
           "note": "to show it = 为了展示它（这首诗）；不定式表目的。"
         },
         {
@@ -472,13 +472,13 @@ window.MUSICAL_SONGS["take-a-break"] = {
         {
           "id": "l48",
           "text": "I practice French",
-          "zh": "我和我的妈妈",
+          "zh": "我练习法语",
           "note": "practice + 名词 = 练习某项技能；practice French 指练法语。"
         },
         {
           "id": "l49",
           "text": "And play piano with my mother",
-          "zh": "练习法语和钢琴",
+          "zh": "还和妈妈一起弹钢琴",
           "note": "play + 乐器：通常说 play the piano，歌词里省略了 the，是口语和歌词节奏的灵活用法。",
           "grammar": [
             {
@@ -508,7 +508,7 @@ window.MUSICAL_SONGS["take-a-break"] = {
         {
           "id": "l53",
           "text": "My daddy’s trying to start America’s bank",
-          "zh": "我爸爸要建立国家银行",
+          "zh": "我爸爸正试图创办美国银行",
           "note": "start a bank = 创办银行；孩子把国家银行说成爸爸在做的大事，政治议题进了童诗。",
           "words": [
             {
@@ -561,7 +561,7 @@ window.MUSICAL_SONGS["take-a-break"] = {
         {
           "id": "l59",
           "text": "Let’s go upstate",
-          "zh": "我们一路向北",
+          "zh": "我们去纽约州北部",
           "note": "go upstate = 去纽约州北部（upstate New York）；舒勒家在奥尔巴尼，正是「北上」。"
         },
         {
@@ -583,13 +583,13 @@ window.MUSICAL_SONGS["take-a-break"] = {
         {
           "id": "l61",
           "text": "We can all go stay with my father",
-          "zh": "我们一起去拜会我的父亲",
+          "zh": "我们都去和我父亲住一阵",
           "note": "stay with sb = 住在某人家；my father 指菲利普·舒勒将军。"
         },
         {
           "id": "l62",
           "text": "There’s a lake I know…",
-          "zh": "去我熟悉的那片湖水",
+          "zh": "我知道有一个湖……",
           "note": "There's a lake I know = 我知道有个湖；I know 是省略了关系代词 that/which 的定语从句。",
           "grammar": [
             {
@@ -607,19 +607,19 @@ window.MUSICAL_SONGS["take-a-break"] = {
         {
           "id": "l64",
           "text": "In a nearby park",
-          "zh": "赏尽园中花",
+          "zh": "就在附近的一座公园里",
           "note": "nearby = 附近的；伊莱莎继续描绘度假的画面。"
         },
         {
           "id": "l65",
           "text": "I’d love to go",
-          "zh": "我也想闲游",
+          "zh": "我很想去",
           "note": "I'd love to = I would love to，表示很愿意；to 后面省略了 go。"
         },
         {
           "id": "l66",
           "text": "You and I can go when the night gets dark…",
-          "zh": "跟我一起走，看夜幕落下",
+          "zh": "天黑下来时，你和我可以一起去……",
           "note": "when the night gets dark = 天黑的时候；get + 形容词表示状态变化。"
         },
         {
@@ -653,7 +653,7 @@ window.MUSICAL_SONGS["take-a-break"] = {
         {
           "id": "l70",
           "text": "Sit down with him and compromise",
-          "zh": "坐下商谈，妥协绥靖",
+          "zh": "坐下来和他达成妥协",
           "note": "sit down with sb = 与某人坐下来谈；compromise 在这里是动词「妥协」。",
           "words": [
             {
@@ -668,7 +668,7 @@ window.MUSICAL_SONGS["take-a-break"] = {
         {
           "id": "l71",
           "text": "Don’t stop ‘til you agree",
-          "zh": "直到意见不再相悖",
+          "zh": "不达成一致别罢休",
           "note": "'til = until；don't stop until... = 不到……不罢休。"
         },
         {
@@ -694,13 +694,13 @@ window.MUSICAL_SONGS["take-a-break"] = {
         {
           "id": "l74",
           "text": "There’s someone in your corner all the way across the sea",
-          "zh": "海峡那边有个人与你心相随",
+          "zh": "大洋彼岸有个人始终站在你这边",
           "note": "in your corner = 站在你这边、支持你；all the way across the sea = 远隔重洋。"
         },
         {
           "id": "l75",
           "text": "In a letter I received from you two weeks ago",
-          "zh": "两周以前你那封来信的开头",
+          "zh": "在两周前我收到你的一封信里",
           "note": "a letter I received from you = 我收到的你的信，关系代词 that/which 作宾语被省略。",
           "grammar": [
             {
@@ -712,7 +712,7 @@ window.MUSICAL_SONGS["take-a-break"] = {
         {
           "id": "l76",
           "text": "I noticed a comma in the middle of a phrase",
-          "zh": "我发现一个逗号，在句子中出现",
+          "zh": "我注意到一个短语中间有个逗号",
           "note": "notice a comma = 注意到一个逗号；in the middle of a phrase = 在一个短语中间。",
           "words": [
             {
@@ -727,13 +727,13 @@ window.MUSICAL_SONGS["take-a-break"] = {
         {
           "id": "l77",
           "text": "It changed the meaning. Did you intend this?",
-          "zh": "这句话的意思就此改变 你可是故意而为？",
+          "zh": "它改变了意思。你是故意的吗？",
           "note": "intend = 打算、有意；Did you intend this? 是半开玩笑的追问。"
         },
         {
           "id": "l78",
           "text": "One stroke and you’ve consumed my waking days",
-          "zh": "一个笔画，就使我彻夜难眠",
+          "zh": "一笔之差，就占据了我醒着的全部时日",
           "note": "one stroke = 一笔（写逗号的动作）；consume my waking days = 占据我醒着的所有时间。"
         },
         {
@@ -751,7 +751,7 @@ window.MUSICAL_SONGS["take-a-break"] = {
         {
           "id": "l81",
           "text": "With a comma after “dearest.” You’ve written",
-          "zh": "在“最亲爱的”后面加个逗号，意思就变成了",
+          "zh": "在“dearest”后面加了个逗号。你写的是",
           "note": "with a comma after “dearest” 是介词短语作状语；引号内的句号放在引号里面，是美式标点习惯。",
           "grammar": [
             {
@@ -775,37 +775,37 @@ window.MUSICAL_SONGS["take-a-break"] = {
         {
           "id": "l84",
           "text": "I’m coming home this summer",
-          "zh": "在我妹妹的邀请下",
+          "zh": "我今年夏天要回家",
           "note": "come home = 回家；this summer 指今年夏天。"
         },
         {
           "id": "l85",
           "text": "At my sister’s invitation",
-          "zh": "这个夏天我将回到北美",
+          "zh": "应我妹妹的邀请",
           "note": "at sb's invitation = 应某人的邀请；my sister 指伊莱莎。"
         },
         {
           "id": "l86",
           "text": "I’ll be there with your fam’ly",
-          "zh": "如果你计划一同向北",
+          "zh": "我会和你家人一起在那儿",
           "note": "fam'ly = family，省略了 i，为了节奏；your family 指汉密尔顿一家。"
         },
         {
           "id": "l87",
           "text": "If you make your way upstate",
-          "zh": "我将会伴你们同行",
+          "zh": "如果你也北上来",
           "note": "make one's way = 前往、动身；upstate 再次出现，指纽约州北部。"
         },
         {
           "id": "l88",
           "text": "I know you’re very busy",
-          "zh": "我知道你日夜劳累",
+          "zh": "我知道你很忙",
           "note": "I know you're very busy = 我知道你很忙；先体贴一句，再说请求。"
         },
         {
           "id": "l89",
           "text": "I know your work’s important",
-          "zh": "我知道你工作为重",
+          "zh": "我知道你的工作很重要",
           "note": "work's = work is；安洁莉卡承认他的工作重要，为下一句转折做铺垫。"
         },
         {
@@ -817,13 +817,13 @@ window.MUSICAL_SONGS["take-a-break"] = {
         {
           "id": "l91",
           "text": "You won’t be an ocean away",
-          "zh": "你即将来到我身边",
+          "zh": "你就不再隔着大洋",
           "note": "won't = will not；与前文的 an ocean away 呼应，形成情绪反转。"
         },
         {
           "id": "l92",
           "text": "You will only be a moment away…",
-          "zh": "不再远在天涯海角",
+          "zh": "只隔着片刻的距离……",
           "note": "a moment away = 片刻就能到、近在眼前；与 ocean away 形成距离上的对照。"
         }
       ]
@@ -957,7 +957,7 @@ window.MUSICAL_SONGS["take-a-break"] = {
         {
           "id": "l113",
           "text": "There’s a lake I know",
-          "zh": "去我熟悉的那片湖水",
+          "zh": "我知道有个湖",
           "note": "lake 指舒勒家在萨拉托加一带的乡间庄园；这是全曲最温柔的意象。"
         },
         {
@@ -969,7 +969,7 @@ window.MUSICAL_SONGS["take-a-break"] = {
         {
           "id": "l115",
           "text": "In a nearby park",
-          "zh": "赏尽园中花",
+          "zh": "就在附近的公园里",
           "note": "nearby park 指庄园附近的园地；伊莱莎继续描绘假期。"
         },
         {
@@ -1033,7 +1033,7 @@ window.MUSICAL_SONGS["take-a-break"] = {
         {
           "id": "l124",
           "text": "Where we can stay",
-          "zh": "在那你我相随",
+          "zh": "在那里我们可以住下",
           "note": "where we can stay = 我们可以待着的地方；stay 是不及物动词。"
         },
         {
@@ -1057,7 +1057,7 @@ window.MUSICAL_SONGS["take-a-break"] = {
         {
           "id": "l128",
           "text": "You will make your mark",
-          "zh": "历史将会把你铭记",
+          "zh": "你将会留下自己的印记",
           "note": "make one's mark = 留下印记、出人头地。",
           "phrases": [
             {
@@ -1073,7 +1073,7 @@ window.MUSICAL_SONGS["take-a-break"] = {
         {
           "id": "l129",
           "text": "At how lucky we are to be alive right now—",
-          "zh": "生在此时如此美妙",
+          "zh": "我们生于当下多么幸运——",
           "note": "how lucky we are to be alive right now 是《The Schuyler Sisters》的名句，伊莱莎的乐观哲学。"
         },
         {
@@ -1085,7 +1085,7 @@ window.MUSICAL_SONGS["take-a-break"] = {
         {
           "id": "l131",
           "text": "We can go—",
-          "zh": "你我同游",
+          "zh": "我们可以去——",
           "note": "can 表示可能、可以；省略句，省略 go 之后的地点。"
         },
         {

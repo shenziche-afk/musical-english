@@ -2682,9 +2682,6 @@ main {
   .dock-meta span:first-child {
     max-width: 140px;
   }
-  .ghost-btn.small {
-    display: none;
-  }
   .timeline li {
     grid-template-columns: 66px 1fr;
     gap: 10px;
@@ -3869,3 +3866,402 @@ progress::-webkit-progress-value { background:var(--gold); }
 }
 
 .bg-tag { display:inline-block; margin-right:6px; padding:1px 7px; border:1px solid rgba(var(--gold-rgb),.3); border-radius:999px; color:var(--gold); font-size:11px; line-height:1.7; }
+
+/* ---------- 学习工具：搜索与收藏 ---------- */
+.desk-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  padding: 0 16px 14px 64px;
+}
+.desk-tools-label {
+  color: var(--muted-2);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+}
+.desk-tools .ghost-btn.small,
+.desk-chip-btn {
+  padding: 3px 10px;
+  font-size: 12px;
+  line-height: 1.6;
+  border-radius: 999px;
+}
+.desk-chip-btn {
+  border: 1px solid var(--line);
+  background: var(--surface-b);
+  color: var(--text-body);
+}
+.desk-chip-btn:hover {
+  border-color: var(--gold-dim);
+  color: var(--ink);
+}
+.desk-chip-btn.is-on,
+.desk-chip-btn[aria-pressed="true"] {
+  color: var(--gold);
+  border-color: rgba(var(--gold-rgb), 0.45);
+  background: rgba(var(--gold-rgb), 0.1);
+}
+.desk-dialog {
+  width: min(880px, calc(100vw - 28px));
+  max-width: none;
+  max-height: min(88vh, 840px);
+  margin: auto;
+  padding: 0;
+  border: 1px solid var(--line-strong);
+  border-radius: 16px;
+  background: var(--bg);
+  color: var(--ink);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+.desk-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.62);
+}
+.desk-dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+.desk-shell {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 0;
+  max-height: inherit;
+}
+.desk-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 20px 10px;
+  border-bottom: 1px solid var(--line-soft);
+}
+.desk-head .kicker {
+  margin: 0;
+  color: var(--gold-dim);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.desk-head h2 {
+  margin: 2px 0 0;
+  font-size: 24px;
+  font-weight: 500;
+}
+.desk-tabs {
+  display: flex;
+  gap: 4px;
+  padding: 0 20px;
+  border-bottom: 1px solid var(--line);
+  overflow-x: auto;
+}
+.desk-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  color: var(--muted);
+  padding: 10px 12px;
+  font-size: 13px;
+  white-space: nowrap;
+}
+.desk-tab:hover {
+  color: var(--ink);
+}
+.desk-tab.is-active {
+  color: var(--gold);
+  border-bottom-color: var(--gold);
+}
+.desk-tab em {
+  font-style: normal;
+  font-size: 11px;
+  color: var(--muted-2);
+}
+.desk-searchbar {
+  display: flex;
+  gap: 8px;
+  padding: 12px 20px 10px;
+}
+.desk-query {
+  flex: 1;
+  min-width: 0;
+  background: var(--panel);
+  border: 1px solid var(--line-strong);
+  border-radius: 9px;
+  padding: 9px 12px;
+  color: var(--ink);
+  font-size: 14px;
+  outline: none;
+}
+.desk-query:focus {
+  border-color: var(--gold-dim);
+}
+.desk-panel {
+  flex: 1 1 auto;
+  min-height: 140px;
+  overflow-y: auto;
+  padding: 2px 20px 16px;
+}
+.desk-empty {
+  color: var(--muted);
+  font-size: 13.5px;
+  line-height: 1.9;
+  padding: 16px 0;
+}
+.desk-empty p {
+  margin: 4px 0;
+}
+.desk-stats,
+.desk-hint {
+  color: var(--muted-2);
+  font-size: 12px;
+}
+.desk-count {
+  color: var(--muted);
+  font-size: 12.5px;
+  margin: 4px 0 12px;
+}
+.desk-section {
+  margin: 6px 0 18px;
+}
+.desk-sec-title {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin: 14px 0 8px;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  color: var(--gold);
+  font-weight: 600;
+}
+.desk-sec-title em {
+  font-style: normal;
+  color: var(--muted-2);
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.desk-term,
+.desk-line,
+.desk-fav-card,
+.desk-word-card {
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: var(--surface-b);
+  padding: 11px 12px;
+  margin: 8px 0;
+}
+.desk-term-head,
+.desk-word-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.desk-term-title,
+.desk-word-title {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+  min-width: 0;
+}
+.desk-term-title b,
+.desk-word-title b {
+  font-family: var(--reading-font);
+  font-size: 17px;
+  color: var(--text-en);
+  overflow-wrap: anywhere;
+}
+.desk-kind {
+  border: 1px solid rgba(var(--gold-rgb), 0.35);
+  color: var(--gold);
+  border-radius: 999px;
+  padding: 1px 7px;
+  font-size: 10.5px;
+  line-height: 1.6;
+  white-space: nowrap;
+}
+.desk-zh {
+  color: var(--text-body);
+  font-size: 13px;
+}
+.desk-assoc {
+  color: var(--muted);
+  font-size: 11.5px;
+  margin: 6px 0 4px;
+}
+.desk-occ-list {
+  border-top: 1px dashed var(--line);
+  margin-top: 8px;
+  padding-top: 6px;
+}
+.desk-occ {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line-soft);
+}
+.desk-occ:last-child {
+  border-bottom: 0;
+  padding-bottom: 2px;
+}
+.desk-occ-meta,
+.desk-line-meta {
+  color: var(--muted-2);
+  font-size: 11px;
+  margin-bottom: 4px;
+}
+.desk-occ-en,
+.desk-line-en {
+  display: block;
+  margin: 0;
+  color: var(--text-en);
+  font-family: var(--reading-font);
+  font-size: 15px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.desk-occ-zh,
+.desk-line-zh {
+  display: block;
+  margin: 2px 0 0;
+  color: var(--text-body);
+  font-size: 12.5px;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+.desk-occ-actions,
+.desk-line-actions,
+.desk-word-actions {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-top: 7px;
+}
+.desk-line-text {
+  display: block;
+  width: 100%;
+  text-align: left;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  color: inherit;
+}
+.desk-line-text:hover .desk-line-en {
+  color: var(--gold);
+}
+.desk-more {
+  width: 100%;
+  margin-top: 6px;
+}
+.desk-word-source {
+  margin: 8px 0 0;
+  padding-left: 10px;
+  border-left: 2px solid var(--gold-dim);
+  color: var(--text-body);
+  font-size: 12.5px;
+  line-height: 1.7;
+}
+.desk-word-source span {
+  color: var(--muted);
+}
+.desk-occ-head {
+  margin-top: 8px;
+  color: var(--muted-2);
+  font-size: 11px;
+}
+.desk-dialog .ghost-btn {
+  color: var(--text-body);
+  border-color: var(--line-strong);
+  background: var(--surface-a);
+}
+.desk-dialog .ghost-btn:hover {
+  color: var(--ink);
+  border-color: var(--gold-dim);
+}
+.desk-dialog .ghost-btn.is-on,
+.desk-dialog .ghost-btn[aria-pressed="true"] {
+  color: var(--gold);
+  border-color: rgba(var(--gold-rgb), 0.5);
+  background: rgba(var(--gold-rgb), 0.1);
+}
+.desk-dialog .ghost-btn.danger:hover {
+  color: var(--rust);
+  border-color: var(--rust);
+}
+.desk-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 10px 20px;
+  border-top: 1px solid var(--line);
+  background: var(--surface-b);
+}
+.desk-backup {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.desk-persist {
+  color: var(--muted-2);
+  font-size: 11.5px;
+}
+
+@media (max-width: 560px) {
+  .desk-dialog {
+    width: 100vw;
+    max-width: 100vw;
+    height: 100vh;
+    height: 100dvh;
+    max-height: 100vh;
+    max-height: 100dvh;
+    margin: 0;
+    border: 0;
+    border-radius: 0;
+  }
+  .desk-shell {
+    height: 100%;
+    max-height: 100vh;
+    max-height: 100dvh;
+  }
+  .desk-head {
+    padding: 14px 14px 8px;
+  }
+  .desk-head h2 {
+    font-size: 21px;
+  }
+  .desk-tabs {
+    padding: 0 12px;
+  }
+  .desk-searchbar {
+    padding: 10px 12px 8px;
+  }
+  .desk-panel {
+    padding: 2px 12px 12px;
+  }
+  .desk-foot {
+    padding: 8px 12px calc(8px + env(safe-area-inset-bottom));
+  }
+  .desk-persist {
+    width: 100%;
+  }
+  .desk-tools {
+    padding: 0 10px 12px;
+  }
+  .desk-term,
+  .desk-line,
+  .desk-fav-card,
+  .desk-word-card {
+    padding: 10px;
+  }
+  .desk-occ-actions .ghost-btn,
+  .desk-line-actions .ghost-btn,
+  .desk-word-actions .ghost-btn {
+    min-height: 34px;
+  }
+}

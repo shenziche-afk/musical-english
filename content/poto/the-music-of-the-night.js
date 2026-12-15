@@ -28,7 +28,7 @@ window.MUSICAL_SONGS["the-music-of-the-night"] = {
         {
           "id": "l2",
           "text": "Darkness stirs and wakes imagination",
-          "zh": "黑暗骚动唤醒了无限想像",
+          "zh": "黑暗搅动并唤醒想象",
           "note": "stirs 是「搅动」，与 wakes 并列。黑暗在这首歌里不是空的，而是会动的。"
         },
         {
@@ -46,13 +46,13 @@ window.MUSICAL_SONGS["the-music-of-the-night"] = {
         {
           "id": "l5",
           "text": "Grasp it, sense it, tremulous and tender",
-          "zh": "紧握它，感受它，战战兢兢地",
+          "zh": "紧握它，感受它，颤抖而温柔",
           "note": "两个祈使动词连打：grasp、sense，后面再接两个形容词。tremulous and tender 既写她的状态，也写他的语气。"
         },
         {
           "id": "l6",
           "text": "Turn your face away from the garish light of day",
-          "zh": "将你的脸庞移离白昼的灿烂光芒",
+          "zh": "把脸转开，避开白昼俗艳刺眼的光",
           "note": "garish 是「俗艳、刺眼」的，比 bright 多一层贬义。白昼在这里被说成了廉价的舞台灯。",
           "words": [
             {
@@ -87,7 +87,7 @@ window.MUSICAL_SONGS["the-music-of-the-night"] = {
         {
           "id": "l9",
           "text": "Close your eyes and surrender to your darkest dreams",
-          "zh": "闭上双眼，臣服于你最深沉的梦中",
+          "zh": "闭上双眼，臣服于你最黑暗的梦境",
           "note": "Close your eyes 是条件，surrender to 才是要求。darkest dreams 用最高级，把诱惑推到边界。",
           "phrases": [
             {
@@ -103,7 +103,7 @@ window.MUSICAL_SONGS["the-music-of-the-night"] = {
         {
           "id": "l10",
           "text": "Purge your thoughts of the life you knew before",
-          "zh": "涤净你过往生活的思绪",
+          "zh": "把旧日生活的记忆从思绪中清除干净",
           "note": "purge A of B 是「把 B 从 A 里清除」，这里是「把旧生活的念头清干净」，语气近乎仪式。",
           "phrases": [
             {
@@ -139,7 +139,7 @@ window.MUSICAL_SONGS["the-music-of-the-night"] = {
         {
           "id": "l13",
           "text": "Softly, deftly, music shall surround you",
-          "zh": "轻柔地，灵巧地，音乐将抚慰你",
+          "zh": "轻柔地，灵巧地，音乐将环绕你",
           "note": "两个副词开头，句子像被抚过。shall 在这里不是将来时，而是「必将」的宣告。",
           "grammar": [
             {
@@ -155,7 +155,7 @@ window.MUSICAL_SONGS["the-music-of-the-night"] = {
         {
           "id": "l14",
           "text": "Feel it, hear it, closing in around you",
-          "zh": "倾听它，体会它，悄悄地占有你",
+          "zh": "感受它，倾听它，从四面朝你围拢",
           "note": "closing in around you 是现在分词短语作伴随状语。close in 是「从四面收拢」，和上一行的 surround 呼应。"
         },
         {
@@ -176,7 +176,7 @@ window.MUSICAL_SONGS["the-music-of-the-night"] = {
         {
           "id": "l16",
           "text": "In this darkness which you know you cannot fight",
-          "zh": "在你熟悉的黑暗中，你无法抗拒",
+          "zh": "在这片你明知无法抗拒的黑暗里",
           "note": "which you know you cannot fight 里，you know 是插入语，从句真正的主干是 you cannot fight the darkness。",
           "grammar": [
             {
@@ -193,7 +193,7 @@ window.MUSICAL_SONGS["the-music-of-the-night"] = {
           "id": "l17",
           "text": "The darkness of the music of the night",
           "zh": "夜之乐章的黑暗",
-          "note": "两个 of 叠加：夜的黑暗、夜之乐章，一层套一层，正好是这首歌的包裹感。"
+          "note": "两个 of 叠加：the darkness of (the music of the night)，即「夜之乐章」的黑暗，把音乐写成可以包裹人的暗处。"
         }
       ]
     },
@@ -212,7 +212,7 @@ window.MUSICAL_SONGS["the-music-of-the-night"] = {
         {
           "id": "l19",
           "text": "Leave all thoughts of the world you knew before",
-          "zh": "抛开你过往生活的所有思绪",
+          "zh": "抛开关于从前那个世界的所有念头",
           "note": "the world you knew before 省略了关系代词 that。before 是副词，指「从前那个世界」。"
         },
         {
@@ -248,7 +248,7 @@ window.MUSICAL_SONGS["the-music-of-the-night"] = {
         {
           "id": "l22",
           "text": "Floating, falling, sweet intoxication",
-          "zh": "时起时落，心醉神迷",
+          "zh": "漂浮，下坠，甜蜜的醉意",
           "note": "三个短语并列，没有谓语：两个分词加一个名词短语。句子碎掉，人也跟着失重。",
           "words": [
             {
@@ -263,13 +263,13 @@ window.MUSICAL_SONGS["the-music-of-the-night"] = {
         {
           "id": "l23",
           "text": "Touch me, trust me, savor each sensation",
-          "zh": "触摸我，信赖我，品尝每种情感",
+          "zh": "触摸我，信任我，细细品味每一种感受",
           "note": "savor 是「细细品味」，本来多用来说食物。用在这里，感官成了可以慢慢吃下去的东西。"
         },
         {
           "id": "l24",
           "text": "Let the dream begin, let your darker side give in",
-          "zh": "让梦再度开启，让你的阴暗面臣服",
+          "zh": "让梦境开始，让你更阴暗的一面屈服",
           "note": "give in 是「让步、投降」，后面接 to。your darker side 是「你更暗的那一面」，比「黑暗面」具体。",
           "phrases": [
             {
@@ -321,7 +321,7 @@ window.MUSICAL_SONGS["the-music-of-the-night"] = {
         {
           "id": "l28",
           "text": "Help me make the music of the night",
-          "zh": "助我共谱夜之乐章",
+          "zh": "帮我谱写夜之乐章",
           "note": "从命令退回请求：help me 是整首歌第一次示弱，也是这段关系的真相——他需要她。"
         }
       ]
@@ -397,7 +397,7 @@ window.MUSICAL_SONGS["the-music-of-the-night"] = {
       "title": "最后两行歌词",
       "titleEn": "The Last Two Lines",
       "kind": "story",
-      "bodyEn": "The Phantom sings to Christine about what the night can offer her. In the darkness, he says, she can let her imagination take over. One instruction follows another. Close your eyes, turn your face, let your mind start a journey. The Phantom never asks a question, because a question would admit that she has a choice.\n\nThen the tone changes. In the last two lines he stops commanding and starts asking. The verb help still begins an imperative sentence. Yet an imperative can express a request as well as an order. He tells her that only she can make his music fly, then admits that he needs her help. The mask of the teacher slips, and what is left is a man who has built an entire underground world and still needs one girl to make it mean anything.\n\nChristine does not answer. She is asleep, or pretending to be. The audience hears the request, and that is enough.",
+      "bodyEn": "The Phantom sings to Christine about what the night can offer her. In the darkness, he says, she can let her imagination take over. One instruction follows another. Close your eyes, turn your face, let your mind start a journey. The Phantom never asks a question, because a question would admit that she has a choice.\n\nThen the tone changes. In the last two lines he stops commanding and starts asking. The verb help still begins an imperative sentence. Yet an imperative can express a request as well as an order. He tells her that only she can make his music fly, then admits that he needs her help. The mask of the teacher slips, and what is left is a man who has built an entire underground world and still needs one girl to make it mean anything.\n\nChristine does not answer. She has fainted, and the Phantom lays her on a bed. The audience hears the request, and that is enough.",
       "glossary": [
         {
           "w": "instruction",
@@ -452,6 +452,14 @@ window.MUSICAL_SONGS["the-music-of-the-night"] = {
         {
           "title": "音乐剧官网 phantomoftheopera.com",
           "url": "https://www.phantomoftheopera.com/"
+        },
+        {
+          "title": "KaraFun · The Music of the Night (lyrics)",
+          "url": "https://www.karafun.com/karaoke/the-phantom-of-the-opera-musical/the-music-of-the-night/"
+        },
+        {
+          "title": "Internet Archive · The Phantom of the Opera 25th Anniversary (plot summary)",
+          "url": "https://archive.org/details/phantom25th"
         }
       ]
     }

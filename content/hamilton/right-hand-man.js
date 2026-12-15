@@ -25,7 +25,7 @@ window.MUSICAL_SONGS["right-hand-man"] = {
         {
           "id": "l1",
           "text": "British Admiral Howe’s got troops on the water",
-          "zh": "英海军将领何奥的部队靠岸",
+          "zh": "英军海军上将何奥的部队正在海上",
           "note": "开场像战报：英国海军上将理查德·豪（Admiral Howe）的舰队载着陆军在纽约港外待命。豪家两兄弟——海军理查德与陆军威廉——正是 1776 年纽约战役的英军指挥。",
           "phrases": [
             {
@@ -62,7 +62,7 @@ window.MUSICAL_SONGS["right-hand-man"] = {
         {
           "id": "l4",
           "text": "When they surround our troops!",
-          "zh": "我方寡不敌众",
+          "zh": "他们包围了我军",
           "note": "when 引导时间状语从句；surround 是「包围」。台上用多声部轮唱，制造被围困的压迫感。"
         },
         {
@@ -279,7 +279,7 @@ window.MUSICAL_SONGS["right-hand-man"] = {
         {
           "id": "l29",
           "text": "We are outgunned",
-          "zh": "我们装备告急",
+          "zh": "我们火力不如对方",
           "note": "out- 前缀表示「被对方压过」：outgun = 火力不如对方。接下来四个 out- 排比是本曲名场面。",
           "grammar": [
             {
@@ -313,13 +313,13 @@ window.MUSICAL_SONGS["right-hand-man"] = {
         {
           "id": "l33",
           "text": "Outnumbered",
-          "zh": "人手告急",
+          "zh": "我们人数处于劣势",
           "note": "outnumbered = 人数处于劣势；和上一句 outmanned 意思接近，但更强调数量。"
         },
         {
           "id": "l34",
           "text": "Outplanned",
-          "zh": "失去先机",
+          "zh": "在谋略上被对方压过",
           "note": "outplanned = 在谋略上被对方算得死死的。四个 out- 排比把绝望写成节奏。"
         },
         {
@@ -347,7 +347,7 @@ window.MUSICAL_SONGS["right-hand-man"] = {
         {
           "id": "l37",
           "text": "Ayo, I’m gonna need a right-hand man.",
-          "zh": "嘿呦，我需要一位得力“作”将",
+          "zh": "嘿呦，我需要一位得力干将",
           "note": "全曲标题句：right-hand man = 最得力的副手、左右手。华盛顿第一次承认「我需要帮手」，故事从此转向汉密尔顿。",
           "phrases": [
             {
@@ -439,7 +439,7 @@ window.MUSICAL_SONGS["right-hand-man"] = {
         {
           "id": "l46",
           "text": "Writin’ letters to relatives",
-          "zh": "给大伙写的信",
+          "zh": "给亲戚们写信",
           "note": "字面是「给亲戚写信」，其实指华盛顿不停地写信经营声望——和副官们天天写信的工作相呼应。"
         },
         {
@@ -479,7 +479,7 @@ window.MUSICAL_SONGS["right-hand-man"] = {
         {
           "id": "l51",
           "text": "Any hope of success is fleeting",
-          "zh": "一丝胜利的希望正支离破碎",
+          "zh": "一丝胜利的希望转瞬即逝",
           "note": "fleeting = 转瞬即逝的；any hope 在否定/疑问语境里表示「任何希望」。"
         },
         {
@@ -497,7 +497,7 @@ window.MUSICAL_SONGS["right-hand-man"] = {
         {
           "id": "l54",
           "text": "We put a stop to the bleeding as the British take Brooklyn",
-          "zh": "当英军占领布鲁克林后，我们得以休整",
+          "zh": "在英军占领布鲁克林之际，我们制止了流血伤亡",
           "note": "put a stop to = 制止；bleeding 指伤亡流血。史实：1776 年 8 月 27 日长岛（布鲁克林）之战后，华盛顿趁夜撤军，布鲁克林落入英军之手。",
           "phrases": [
             {
@@ -519,7 +519,7 @@ window.MUSICAL_SONGS["right-hand-man"] = {
         {
           "id": "l56",
           "text": "We are outgunned",
-          "zh": "我们装备告急",
+          "zh": "我们火力不如对方",
           "note": "第二段的 out- 排比整段回归，把将军的独白接回战场。"
         },
         {
@@ -549,7 +549,7 @@ window.MUSICAL_SONGS["right-hand-man"] = {
         {
           "id": "l61",
           "text": "Outplanned",
-          "zh": "失去先机",
+          "zh": "在谋略上被对方压过",
           "note": "四个 out- 再次排完，这次更像是将军自己承认。"
         },
         {
@@ -567,7 +567,7 @@ window.MUSICAL_SONGS["right-hand-man"] = {
         {
           "id": "l64",
           "text": "Ayo, I’m gonna need a right-hand man",
-          "zh": "嘿呦，我需要一位得力“作”将",
+          "zh": "嘿呦，我需要一位得力干将",
           "note": "主题句第二次出现，但这次没有句号，像是一句还没说完的命令。"
         }
       ]
@@ -609,7 +609,7 @@ window.MUSICAL_SONGS["right-hand-man"] = {
         {
           "id": "l68",
           "text": "We gotta stop 'em and rob 'em of their advantages",
-          "zh": "我们得阻止他们，抢得优势",
+          "zh": "我们得阻止他们，剥夺他们的优势",
           "note": "rob sb of sth = 剥夺某人的某物；'em = them。要阻止英军，并把他们的优势抢过来。",
           "grammar": [
             {
@@ -631,7 +631,7 @@ window.MUSICAL_SONGS["right-hand-man"] = {
         {
           "id": "l70",
           "text": "Let’s take a stand with the stamina God has granted us",
-          "zh": "让我们坚信神助的一边必胜",
+          "zh": "让我们凭着上帝赐予我们的耐力挺身抗争",
           "note": "take a stand = 站定抗争；stamina = 耐力、持久力；God has granted us 是定语从句，指上帝赐予的。"
         },
         {
@@ -665,7 +665,7 @@ window.MUSICAL_SONGS["right-hand-man"] = {
         {
           "id": "l74",
           "text": "Goes the cannon, watch the blood and the shit spray and…",
-          "zh": "开炮，看炮弹钻心剜骨",
+          "zh": "开炮，看着鲜血和秽物喷溅",
           "note": "倒装句 Goes the cannon，把炮声放在句首；spray 是「喷溅」。歌词粗粝，带脏话，故意不修饰战争。"
         },
         {
@@ -740,7 +740,7 @@ window.MUSICAL_SONGS["right-hand-man"] = {
         {
           "id": "l85",
           "text": "My forces, they’re skittish as the British cut the city up",
-          "zh": "英军入侵之际，我方却军心溃散",
+          "zh": "英军正在把这座城市分割开来，我的部队却惊惶不安",
           "note": "skittish = 易受惊的、惊惶的；cut up = 分割、切碎。士兵像受惊的马，英军却在肢解这座城市。",
           "words": [
             {
@@ -755,13 +755,13 @@ window.MUSICAL_SONGS["right-hand-man"] = {
         {
           "id": "l86",
           "text": "This close to giving up, facing mad scrutiny",
-          "zh": "濒临溃败",
+          "zh": "差一点就要放弃，还要面对严厉的审视",
           "note": "this close to = 差一点就；mad scrutiny = 严厉的审视、盯着看。"
         },
         {
           "id": "l87",
           "text": "I scream in the face of this mass mutiny:",
-          "zh": "面对这群乌合之众，我大吼道：",
+          "zh": "面对这场大规模哗变，我大吼道：",
           "note": "mutiny = 哗变、集体抗命；in the face of = 面对。华盛顿当场爆发。"
         },
         {
@@ -788,7 +788,7 @@ window.MUSICAL_SONGS["right-hand-man"] = {
               "zh": "分身乏术，同时顾到所有地方",
               "d": "常用于解释为什么做不到所有事。",
               "ex": "I can’t be everywhere at once.",
-              "exZh": "我没法分身乏术。"
+              "exZh": "我不可能同时出现在所有地方。"
             }
           ]
         },
@@ -909,13 +909,13 @@ window.MUSICAL_SONGS["right-hand-man"] = {
         {
           "id": "l102",
           "text": "I admire how you keep firing on the British",
-          "zh": "我对您在后方开火",
+          "zh": "我很钦佩您一直向英军开火",
           "note": "表面是恭维，其实是暗讽：admire how... 听起来客气，下半句「From a distance」才是刀。"
         },
         {
           "id": "l103",
           "text": "From a distance",
-          "zh": "痛击英军的谋略深表钦佩",
+          "zh": "远远地",
           "note": "补刀句：远远地开火。弦外之音是「你根本不敢近战」，华盛顿当然听得懂。"
         },
         {
@@ -1170,7 +1170,7 @@ window.MUSICAL_SONGS["right-hand-man"] = {
         {
           "id": "l136",
           "text": "I’m working with a third of what our Congress has promised",
-          "zh": "国会只给我当初许之诺经费的三分之一",
+          "zh": "国会只给我当初所承诺经费的三分之一",
           "note": "a third of = 三分之一；what our Congress has promised 是名词性从句，指国会承诺的东西。"
         },
         {
@@ -1192,7 +1192,7 @@ window.MUSICAL_SONGS["right-hand-man"] = {
         {
           "id": "l138",
           "text": "I need someone like you to lighten the load. So?",
-          "zh": "我需要像你一样的同志来帮我缓解冲突。怎么样？",
+          "zh": "我需要像你这样的人来替我减轻负担。怎么样？",
           "note": "lighten the load = 减轻负担；So? 是口语「怎么样、答不答应」。华盛顿把话说到底了。"
         },
         {
@@ -1220,7 +1220,7 @@ window.MUSICAL_SONGS["right-hand-man"] = {
         {
           "id": "l141",
           "text": "Ayo, I’m just like my country, I’m young scrappy and hungry!",
-          "zh": "嘿看，我就和这个国家一样——白纸一张，斗志昂扬！",
+          "zh": "嘿，我就像我的国家一样——年轻、敢拼、充满渴望！",
           "note": "直接引用《My Shot》的自我介绍：我像这个国家一样，年轻、敢斗、渴望。scrappy = 好斗的、不服输的。",
           "words": [
             {
@@ -1254,7 +1254,7 @@ window.MUSICAL_SONGS["right-hand-man"] = {
         {
           "id": "l144",
           "text": "We are outgunned, outmanned!",
-          "zh": "我们装备告急，寡不敌众！",
+          "zh": "我们火力不如对方，寡不敌众！",
           "note": "华盛顿接回开头的排比，但这次不是绝望，而是两个人一起面对。"
         },
         {
@@ -1278,7 +1278,7 @@ window.MUSICAL_SONGS["right-hand-man"] = {
         {
           "id": "l148",
           "text": "Outnumbered, outplanned!",
-          "zh": "我们人手告急，失去先机！",
+          "zh": "我们我们人数处于劣势，在谋略上被对方压过！",
           "note": "排比收尾，与开头的 out- 形成闭环。"
         },
         {
@@ -1290,7 +1290,7 @@ window.MUSICAL_SONGS["right-hand-man"] = {
         {
           "id": "l150",
           "text": "Some King’s men who might let some things slide",
-          "zh": "有些英国人也愿意通风报信",
+          "zh": "有些保皇派可能会对某些事睁一只眼闭一只眼",
           "note": "King’s men = 效忠英王的保皇派；let things slide = 睁一只眼闭一只眼、放任不管。",
           "phrases": [
             {
@@ -1306,7 +1306,7 @@ window.MUSICAL_SONGS["right-hand-man"] = {
         {
           "id": "l151",
           "text": "I’ll write to Congress and tell 'em we need supplies,",
-          "zh": "我要上书国会，请求财务支持",
+          "zh": "我要写信给国会，告诉他们我们需要补给",
           "note": "写信向大陆会议要补给——这正是副官的真实工作；tell 'em = tell them。"
         },
         {
@@ -1318,7 +1318,7 @@ window.MUSICAL_SONGS["right-hand-man"] = {
         {
           "id": "l153",
           "text": "I’ll rise above my station, organize your information,",
-          "zh": "我登高观局，收集情报",
+          "zh": "我要超越自己的出身，整理你的情报",
           "note": "rise above one’s station = 超越自己的出身与地位；station 指社会阶层。这里也双关全曲的 rise。",
           "phrases": [
             {
@@ -1334,7 +1334,7 @@ window.MUSICAL_SONGS["right-hand-man"] = {
         {
           "id": "l154",
           "text": "'til we rise to the occasion of our new nation. Sir!",
-          "zh": "直到我们迎来转机。长官！",
+          "zh": "直到我们为我们的新国家挺身而出。长官！",
           "note": "rise to the occasion = 把握时机、迎难而上；同时接住全曲的 rise up 主题。'til = until。",
           "phrases": [
             {
@@ -1398,7 +1398,7 @@ window.MUSICAL_SONGS["right-hand-man"] = {
         {
           "id": "l163",
           "text": "And his right hand man!",
-          "zh": "和他的得力“作”将！",
+          "zh": "和他的得力干将！",
           "note": "全曲终点：将军，和他的左右手。right-hand man 第三次出现，完成从「我需要」到「我有了」的闭环。"
         },
         {

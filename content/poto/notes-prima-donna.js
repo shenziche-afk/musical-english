@@ -22,21 +22,21 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l1",
           "text": "\"Mystery after gala night\"",
-          "zh": "\"盛会之后的离奇事件“",
+          "zh": "“盛会之后的离奇事件”",
           "speaker": "FIRMIN",
           "note": "费尔曼念出报纸标题：gala night 是「首演晚会」，整首歌从后台读报的视角开场。报纸成了这场戏的第一件道具。"
         },
         {
           "id": "l2",
           "text": "It says \"Mystery of soprano's flight\"",
-          "zh": "报纸上写着”女高音不翼而飞“",
+          "zh": "报纸上写着“女高音不翼而飞”",
           "speaker": "FIRMIN",
           "note": "标题里的 flight 不是「飞行」，而是「逃走、失踪」；女高音不翼而飞，一句话就把丑闻说清。"
         },
         {
           "id": "l3",
           "text": "\"Mystified\", baffled Sûreté say",
-          "zh": "”令人迷惑 令人不解“",
+          "zh": "“大惑不解，”困惑的警方说",
           "speaker": "FIRMIN",
           "note": "Sûreté 是巴黎警察厅的法文名，baffled 是「被难住了」；念报人把警方的官腔当成笑话念出来。"
         },
@@ -50,14 +50,14 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l5",
           "text": "Bad news on soprano scene",
-          "zh": "女高音总是噩耗不断",
+          "zh": "女高音圈子里的坏消息",
           "speaker": "FIRMIN",
           "note": "soprano scene 里的 scene 指「圈子、行当」，不是舞台场景；整句是「女高音这一行没好消息」。"
         },
         {
           "id": "l6",
           "text": "First Carlotta, now Christine",
-          "zh": "先是卡洛塔现在又是克里斯汀",
+          "zh": "先是卡洛塔，现在又是克里斯汀",
           "speaker": "FIRMIN",
           "note": "First... now... 是英语里列举坏消息的常用节奏：先是卡洛塔，现在轮到克里斯汀。两个名字一出口，观众立刻知道谁缺席了。"
         },
@@ -104,7 +104,7 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l10",
           "text": "Spare me these unending trials",
-          "zh": "虽有无数的指责",
+          "zh": "饶了我吧，这些没完没了的磨难",
           "speaker": "FIRMIN",
           "note": "Spare me 是「饶了我吧」，trials 是「磨难」；他转向观众抱怨自己被这些事折腾。"
         },
@@ -132,7 +132,7 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l14",
           "text": "It's a scandal that'll pack them in the aisles!",
-          "zh": "这个绯闻能带来的价值能把他们通通比下去",
+          "zh": "这桩丑闻能把观众塞满过道！",
           "speaker": "FIRMIN",
           "note": "pack them in 是「把观众塞满场」，aisles 是座位间的过道。丑闻不但没砸生意，反而成了票房。",
           "phrases": [
@@ -164,7 +164,7 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l16",
           "text": "Will they all walk out?",
-          "zh": "难道他们都罢工了？",
+          "zh": "他们会全都罢演吗？",
           "speaker": "ANDRE",
           "note": "walk out 是「罢工、退场」；他担心的是全团跟着罢演，而不是某一个人。"
         },
@@ -185,7 +185,7 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l19",
           "text": "It's publicity, and the take is vast",
-          "zh": "这是炒作",
+          "zh": "这是宣传，而且票房收入可观",
           "speaker": "FIRMIN",
           "note": "publicity 是「曝光、宣传」，the take 是行话「进账、票房收入」；丑闻在他嘴里成了营收报表。",
           "words": [
@@ -208,7 +208,7 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l20",
           "text": "Free publicity",
-          "zh": "免费炒作 效果立现",
+          "zh": "免费宣传",
           "speaker": "FIRMIN",
           "note": "两个词成句，像广告口号。free publicity 是公关术语：不花钱买来的版面。"
         },
@@ -236,7 +236,7 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l24",
           "text": "\"Dear Andre, what a charming gala",
-          "zh": "“亲爱的安德烈，多么成功的一场歌剧",
+          "zh": "“亲爱的安德烈，多么迷人的一场盛会",
           "speaker": "ANDRE",
           "note": "安德烈开始念自己收到的信：what a charming gala，先夸晚会，礼貌得可疑。"
         },
@@ -250,7 +250,7 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l26",
           "text": "We were hardly bereft when Carlotta left",
-          "zh": "卡洛塔离开也无伤大雅",
+          "zh": "卡洛塔离开时我们一点也不觉得惋惜",
           "speaker": "ANDRE",
           "note": "bereft 是「失去亲人般的失落」，hardly bereft 即「一点也不觉得可惜」；信的作者在替他们表态。"
         },
@@ -264,14 +264,14 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l28",
           "text": "But the dancing was a lamentable mess\"",
-          "zh": "但伴舞实在是不敢恭维”",
+          "zh": "但伴舞简直是一团糟，糟得可悲”",
           "speaker": "ANDRE",
           "note": "最后一句翻脸：lamentable 是「糟糕透顶的」，mess 是「一团糟」。前面全是捧，落点却是否定。"
         },
         {
           "id": "l29",
           "text": "\"Dear Firmin, just a brief reminder",
-          "zh": "”亲爱的费明，再简单地提醒下",
+          "zh": "“亲爱的费尔曼，只是简短地提醒一下",
           "speaker": "FIRMIN",
           "note": "换费尔曼念他那封：a brief reminder 是公函腔的「简短提醒」，客气里带着不耐烦。"
         },
@@ -325,7 +325,7 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l33",
           "text": "So it's better if my orders are obeyed\"",
-          "zh": "希望阁下能遵循我的指示“",
+          "zh": "所以你们最好服从我的命令”",
           "speaker": "FIRMIN",
           "note": "条件句 if my orders are obeyed：只要我的命令被服从。被动语态让威胁听起来冷静而不可商量。"
         },
@@ -346,35 +346,35 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l36",
           "text": "These are both signed \"O.G.\"",
-          "zh": "两封信上都署名”O.G“",
+          "zh": "两封信上都署名“O.G.”",
           "speaker": "ANDRE/FIRMIN",
           "note": "O.G. 是 Opera Ghost 的首字母，也是签名。悬念就吊在这两个字母上：是谁在信末这样落款？"
         },
         {
           "id": "l37",
           "text": "Who the hell is he?",
-          "zh": "这到底是谁？",
+          "zh": "他到底是谁？",
           "speaker": "ANDRE",
           "note": "口语 who the hell is he：the hell 加强语气，表示恼火。一句粗话把神秘书信拉回日常。"
         },
         {
           "id": "l38",
           "text": "Opera Ghost!",
-          "zh": "剧院幽灵！",
+          "zh": "歌剧幽灵！",
           "speaker": "ANDRE/FIRMIN",
-          "note": "答案由两人同时喊出：Opera Ghost。三个词就是全剧的核心名词，也是这一段的笑点落处。"
+          "note": "答案由两人同时喊出：Opera Ghost。两个词就是全剧的核心名词，也是这一段的笑点落处。"
         },
         {
           "id": "l39",
           "text": "It's really not amusing",
-          "zh": "这实在是太离谱",
+          "zh": "这一点也不好笑",
           "speaker": "ANDRE",
           "note": "amusing 是「好笑的」，not amusing 是英式轻描淡写的「一点也不好笑」；越平静越显得心虚。"
         },
         {
           "id": "l40",
           "text": "He's abusing our position",
-          "zh": "他在侮辱我们的身份",
+          "zh": "他在滥用我们的地位",
           "speaker": "FIRMIN",
           "note": "abuse 是「滥用」，abusing our position 指「借我们的地位胡来」；他把冒犯理解成身份问题。"
         },
@@ -388,21 +388,21 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l42",
           "text": "He's a funny sort of spectre",
-          "zh": "真是个无理取闹的鬼魂",
+          "zh": "他是个古怪的幽灵",
           "speaker": "FIRMIN",
           "note": "spectre 是「幽灵」的英式拼写（美式 specter）；funny 在这里是「古怪的」，不是「好笑的」。"
         },
         {
           "id": "l43",
           "text": "To expect a large retainer",
-          "zh": "妄想不劳而获的小人",
+          "zh": "竟指望拿一大笔聘用费",
           "speaker": "ANDRE/FIRMIN",
           "note": "retainer 是「预付的聘用费、顾问费」；幽灵把自己当成按月领钱的顾问，这是全曲最冷的笑话。"
         },
         {
           "id": "l44",
           "text": "Nothing plainer, he is clearly quite insane",
-          "zh": "他真是疯了",
+          "zh": "再清楚不过了，他显然完全疯了",
           "speaker": "ANDRE/FIRMIN",
           "note": "Nothing plainer 是「再清楚不过」，nothing 加比较级表示最高程度；三人齐唱，把这段推理收束成一句判决。",
           "grammar": [
@@ -448,7 +448,7 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l48",
           "text": "Well, how should we know?",
-          "zh": "我们怎么知道",
+          "zh": "我们怎么会知道？",
           "speaker": "FIRMIN",
           "note": "how should we know 是反问「我们怎么会知道」，带被冒犯的意味；should 在这里表「理应」。"
         },
@@ -469,14 +469,14 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l51",
           "text": "I take it that you sent me this note?",
-          "zh": "这封信该不会是你们送的吧？",
+          "zh": "这么说，这封信是你们送来的？",
           "speaker": "FIRMIN",
           "note": "take it that 是「我认为、我理解为」，note 指「便条、短信」；拉乌尔把信举到他们面前。"
         },
         {
           "id": "l52",
           "text": "What's all this nonsense?",
-          "zh": "无稽之谈",
+          "zh": "这都是些什么胡话？",
           "speaker": "FIRMIN",
           "note": "nonsense 是「胡说八道」；what's all this nonsense 是「这都什么乱七八糟的」。"
         },
@@ -497,7 +497,7 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l55",
           "text": "She's not with you, then?",
-          "zh": "意思说她没和你们在一起？",
+          "zh": "这么说她没和你们在一起？",
           "speaker": "RAOUL",
           "note": "then 表示推论：这么说她不在你们这儿？一个副词就把对话从否认推进到下一个问题。"
         },
@@ -518,21 +518,21 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l58",
           "text": "Monsieur, don't argue",
-          "zh": "先生们，别吵了",
+          "zh": "先生，别争了",
           "speaker": "RAOUL",
           "note": "Monsieur 是法语「先生」；don't argue 是「别争了」，拉乌尔反倒成了调解人。"
         },
         {
           "id": "l59",
           "text": "Isn't this the letter you wrote?",
-          "zh": "这到底是不是你们写的？",
+          "zh": "这不就是你们写的信吗？",
           "speaker": "RAOUL",
           "note": "Isn't this the letter you wrote? 否定疑问句带逼问意味：这不就是你们写的吗？"
         },
         {
           "id": "l60",
           "text": "And what is it that we're meant to have wrote?",
-          "zh": "我们到底“鞋”了些什么",
+          "zh": "我们到底“写”了些什么？",
           "speaker": "FIRMIN",
           "note": "这句故意用了错的过去分词 wrote；吵架途中还被纠正语法，是韦伯式的笑点。",
           "grammar": [
@@ -692,28 +692,28 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l80",
           "text": "You dare to tell me",
-          "zh": "你敢告诉我",
+          "zh": "你竟敢对我说",
           "speaker": "CARLOTTA",
-          "note": "You dare to tell me 是「你竟敢告诉我」，dare 在这里是实义动词，后接不带 to 的不定式。"
+          "note": "You dare to tell me 是「你竟敢告诉我」，dare 在这里是实义动词，后接带 to 的不定式。"
         },
         {
           "id": "l81",
           "text": "That this is not the letter you sent?",
-          "zh": "这封信真不是你写的？",
+          "zh": "这封信不是你寄来的？",
           "speaker": "CARLOTTA",
           "note": "完整的质问：这封信真不是你写的？她需要一个具体的人来承担怒火。"
         },
         {
           "id": "l82",
           "text": "And what is it",
-          "zh": "那我",
+          "zh": "那到底是什么",
           "speaker": "RAOUL",
           "note": "拉乌尔接过信反问：那我究竟写了什么。And what is it 是半句停顿，等下一行补完。"
         },
         {
           "id": "l83",
           "text": "That I'm meant to have sent?",
-          "zh": "究竟写了封什么信？",
+          "zh": "我被说成寄出了什么信？",
           "speaker": "RAOUL",
           "note": "meant to have sent 是「据说我寄出的」，be meant to 表「被认为、应该」；一句话里两层被动。"
         },
@@ -744,14 +744,14 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l86",
           "text": "Be prepared for a great misfortune",
-          "zh": "若想取代她",
+          "zh": "准备好迎接一场大灾祸",
           "speaker": "RAOUL",
           "note": "Be prepared for 是「做好……的准备」，祈使句像军事命令，不像同行来信。"
         },
         {
           "id": "l87",
           "text": "Should you attempt to take her place\"",
-          "zh": "就准备好大难临头吧“",
+          "zh": "如果你胆敢取代她”",
           "speaker": "RAOUL",
           "note": "should you attempt 是省略 if 的倒装条件句，等于 if you should attempt；take her place 是「取代她」。"
         }
@@ -794,7 +794,7 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l92",
           "text": "I trust her midnight oil is well and truly burned?",
-          "zh": "那她昨晚一定很忙到很晚咯",
+          "zh": "我想她昨晚一定熬夜熬得够彻底吧？",
           "speaker": "ANDRE",
           "note": "burn the midnight oil 是「熬夜苦干」的成语；安德烈阴阳怪气地问她昨晚是不是「用功到很晚」。",
           "grammar": [
@@ -917,7 +917,7 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
               "ipa": "/ˈdiːteɪl/",
               "pos": "v.",
               "zh": "详细说明、逐条列出",
-              "d": "动词重音在前；作名词时英式读 /ˈdiːteɪl/，美式常读 /dɪˈteɪl/。"
+              "d": "英式英语名词、动词都常读 /ˈdiːteɪl/；美式英语名词常读 /ˈdiːteɪl/，动词常读 /dɪˈteɪl/。"
             }
           ]
         },
@@ -931,14 +931,14 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l106",
           "text": "\"I shall give you one last chance...\"",
-          "zh": "“我最后再给你们一次机会......\"",
+          "zh": "“我最后再给你们一次机会……”",
           "speaker": "FIRMIN/THE PHANTOM",
           "note": "one last chance 是「最后一次机会」；shall 用于第一人称，语气古老而正式，像在宣判。"
         },
         {
           "id": "l107",
           "text": "Christine Daae has returned to you",
-          "zh": "克里斯汀已经送回给你们",
+          "zh": "克里斯汀已经回到你们身边",
           "speaker": "THE PHANTOM",
           "note": "条件交换：我把克里斯汀还给你们了。has returned 是完成时，暗示「是我放她回来的」。"
         },
@@ -959,7 +959,7 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l110",
           "text": "You will therefore cast Carlotta as the pageboy",
-          "zh": "你们必须要让卡洛塔扮演哑仆",
+          "zh": "你们必须让卡洛塔扮演侍童",
           "speaker": "THE PHANTOM",
           "note": "therefore 是公文的「因此」；cast sb as 是「让某人演某个角色」。"
         },
@@ -987,14 +987,14 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l114",
           "text": "The role of the pageboy is silent",
-          "zh": "哑仆的角色没有台词",
+          "zh": "侍童的角色没有台词",
           "speaker": "THE PHANTOM",
           "note": "silent 是关键：这个角色没有台词。幽灵的报复全压在这个形容词上。"
         },
         {
           "id": "l115",
           "text": "Which makes my casting in a word, ideal",
-          "zh": "我的选角 毫无瑕疵",
+          "zh": "这让我的选角，一句话，堪称理想",
           "speaker": "THE PHANTOM",
           "note": "in a word 是「一句话、简言之」；ideal 是「理想的」。他把羞辱包装成「完美选角」。"
         },
@@ -1017,7 +1017,7 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l117",
           "text": "which will be kept empty for me.",
-          "zh": "希望务必为我保留",
+          "zh": "它必须为我保持空着",
           "speaker": "THE PHANTOM",
           "note": "which will be kept empty：be to do 表「必须、安排」，这是一句命令，不是请求。"
         },
@@ -1038,7 +1038,7 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l120",
           "text": "\"I remain, gentlemen, your obedient servant. O.G.\"",
-          "zh": "“目前为止，先生们，我仍是你们忠实的仆人---剧院幽灵”",
+          "zh": "“谨上，先生们，你们忠实的仆人。O.G.”",
           "speaker": "FIRMIN",
           "note": "obedient servant 是旧式书信的落款「您忠实的仆人」；越客气越可怕，全曲的黑色幽默在此收束。"
         }
@@ -1088,7 +1088,7 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l126",
           "text": "The Vicomte, her lover",
-          "zh": "她的情人，子爵先生",
+          "zh": "子爵，她的情人",
           "speaker": "CARLOTTA",
           "note": "Vicomte 是法语「子爵」，拉乌尔的头衔；她干脆把他说成「她的情人」，一句话完成定罪。",
           "words": [
@@ -1104,14 +1104,14 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l127",
           "text": "Indeed!",
-          "zh": "难以置信",
+          "zh": "可不是嘛！",
           "speaker": "RAOUL",
           "note": "Indeed 是「可不是嘛」，这里用作反讽的惊叹；拉乌尔被这句指控噎住了。"
         },
         {
           "id": "l128",
           "text": "Can you believe this?",
-          "zh": "不可理喻",
+          "zh": "你们能相信吗？",
           "speaker": "RAOUL",
           "note": "Can you believe this 是「你能信吗」，他想拉一个同盟，但没人接。"
         },
@@ -1132,7 +1132,7 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l131",
           "text": "O traditori!",
-          "zh": "你们背叛了我！",
+          "zh": "哦，叛徒们！",
           "speaker": "ANDRE",
           "note": "O traditori 是意大利语「哦，叛徒们」，歌剧女主角的经典台词腔；一开口就换了语种。"
         },
@@ -1160,7 +1160,7 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l135",
           "text": "O traditori!",
-          "zh": "背叛者！",
+          "zh": "哦，叛徒们！",
           "speaker": "ANDRE",
           "note": "重复 O traditori，第二次比第一次更响，也更像咏叹调；同一句话从指责升级成表演。"
         },
@@ -1188,7 +1188,7 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l139",
           "text": "And always will be!",
-          "zh": "一直都是！",
+          "zh": "而且永远都会是！",
           "speaker": "ANDRE",
           "note": "And always will be 是「而且永远是」，will 后面省略了 our star；承诺说得越绝对，越像生意。"
         },
@@ -1202,14 +1202,14 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l141",
           "text": "We don't take orders",
-          "zh": "我们不会听他的",
+          "zh": "我们不接受命令",
           "speaker": "ANDRE",
           "note": "We don't take orders 是「我们不接受命令」，摆出经理的架子，其实是在给自己壮胆。"
         },
         {
           "id": "l142",
           "text": "Miss Daae will be playing the pageboy!",
-          "zh": "戴耶小姐会饰演哑仆一角",
+          "zh": "戴耶小姐会饰演侍童一角！",
           "speaker": "FIRMIN",
           "note": "经理们把角色对调了。魅影原本要求克里斯汀唱伯爵夫人，卡洛塔演没有唱词的侍童。"
         },
@@ -1230,21 +1230,21 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l145",
           "text": "It's useless trying to appease me",
-          "zh": "安慰我是没用的！",
+          "zh": "想安抚我是没用的！",
           "speaker": "CARLOTTA",
           "note": "appease 是「安抚、平息」；她说安抚没用，其实是等着被哄得更用力。"
         },
         {
           "id": "l146",
           "text": "You're only saying this to please me",
-          "zh": "你们说的这些只是为了安慰我！",
+          "zh": "你们说这些只是为了讨好我！",
           "speaker": "CARLOTTA",
           "note": "please me 与 appease 呼应：你们说这些只是为了讨好我。她一眼看穿话术，却仍要听。"
         },
         {
           "id": "l147",
           "text": "Signor, è vero?",
-          "zh": "是吧先生们",
+          "zh": "先生，是真的吗？",
           "speaker": "CARLOTTA",
           "note": "è vero 是意大利语「是真的吗」；她半信半疑，要他们再保证一次。"
         },
@@ -1258,7 +1258,7 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l149",
           "text": "Lasciatemi morire!",
-          "zh": "让我",
+          "zh": "让我死吧！",
           "speaker": "CARLOTTA",
           "note": "Lasciatemi morire 是「让我死吧」，出自蒙特威尔第《阿丽安娜的哀歌》，歌剧史上最著名的哀叹。",
           "words": [
@@ -1274,49 +1274,49 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l150",
           "text": "O padre mio! Dio!",
-          "zh": "我的天啊！天啊！",
+          "zh": "哦，我的父亲！天啊！",
           "speaker": "CARLOTTA",
           "note": "O padre mio! Dio! 是「我的父亲！天啊！」；她把自己直接演成了悲剧女主角。"
         },
         {
           "id": "l151",
           "text": "Who scorn his word",
-          "zh": "那些无视他的话的人",
+          "zh": "那些藐视他话语的人",
           "speaker": "GIRY",
           "note": "吉里的低音插进来：those who scorn his word，那些藐视他话的人。警告从这里开始。"
         },
         {
           "id": "l152",
           "text": "Beware to those",
-          "zh": "准备好迎接灾难",
+          "zh": "要当心！",
           "speaker": "GIRY",
           "note": "Beware 是「当心」，后面省略了 of；警告的对象被拆到下一行，句子被合唱切碎。"
         },
         {
           "id": "l153",
           "text": "You have reviled me!",
-          "zh": "你们斥责我",
+          "zh": "你们辱骂我！",
           "speaker": "CARLOTTA",
           "note": "卡洛塔继续控诉：revile 是「辱骂、斥责」，比 blame 重得多。"
         },
         {
           "id": "l154",
           "text": "The angel sees,",
-          "zh": "天使能看见....",
+          "zh": "天使看得见……",
           "speaker": "GIRY",
           "note": "The angel sees 是「天使看得见」；吉里把「音乐天使」变成了一个监视者。"
         },
         {
           "id": "l155",
           "text": "Why did Christine fly from my arms",
-          "zh": "为什么克里斯汀离开我？",
+          "zh": "为什么克里斯汀要从我怀中逃走？",
           "speaker": "RAOUL",
           "note": "拉乌尔第一次说出自己的困惑：她为什么从我的怀里逃走。整场戏里他只有这一条线。"
         },
         {
           "id": "l156",
           "text": "The angel knows",
-          "zh": "天使都知道",
+          "zh": "天使知道",
           "speaker": "GIRY",
           "note": "The angel knows 是「天使都知道」；吉里用同一句式回答所有人，像念咒。"
         },
@@ -1365,7 +1365,7 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l163",
           "text": "Abbandonata! Deseredata!",
-          "zh": "你们多么无情!你们多么冷漠!",
+          "zh": "被抛弃了！被遗弃了！",
           "speaker": "CARLOTTA",
           "note": "Abbandonata 是「被抛弃的」；Deseredata 是「被遗弃的」，意大利语拼写带着舞台腔。",
           "words": [
@@ -1381,14 +1381,14 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l164",
           "text": "This hour shall see your darkest fears",
-          "zh": "这时能看到你最深层的恐惧",
+          "zh": "这一刻将见证你们最深的恐惧",
           "speaker": "GIRY",
           "note": "This hour shall see your darkest fears 是「这一刻将见证你最深的恐惧」，shall 表预言，主语是时间。"
         },
         {
           "id": "l165",
           "text": "The angel sees, the angel hears",
-          "zh": "天使都知道，天使都能听到",
+          "zh": "天使看得见，天使听得见",
           "speaker": "GIRY",
           "note": "The angel sees, the angel hears 是吉里的箴言，see 与 hear 押头韵，两句合成一句咒语。"
         }
@@ -1410,14 +1410,14 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l167",
           "text": "O, sventurata! Disgraziata!",
-          "zh": "哦，我多么可怜!你们多么无情！",
+          "zh": "哦，不幸的女人！可悲的女人！",
           "speaker": "CARLOTTA",
           "note": "sventurata 是「不幸的女人」，disgraziata 是「倒霉的、可悲的」；卡洛塔把意大利语当情绪出口。"
         },
         {
           "id": "l168",
           "text": "Signora, sing for us! Don't be a matyr.",
-          "zh": "夫人，请为我们歌唱。请不要如此绝情！",
+          "zh": "夫人，请为我们歌唱。请不要扮演殉道者。",
           "speaker": "ANDRE/FIRMAN",
           "note": "martyr 在原文里拼作 matyr；Don't be a martyr 是「别当殉道者」，这里是劝她别用自我牺牲的姿态逼人。"
         },
@@ -1431,7 +1431,7 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l170",
           "text": "Your public needs you!",
-          "zh": "观众们   需要你",
+          "zh": "你的观众需要你！",
           "speaker": "ANDRE",
           "note": "Your public needs you 是「你的观众需要你」；他们不谈艺术，只谈观众。"
         },
@@ -1445,7 +1445,7 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l172",
           "text": "Would you not rather have your precious little ingenue?",
-          "zh": "难道你们不想要你们那个宝贝新星了吗？",
+          "zh": "你们难道不更想要你们那个宝贝的纯真小女伶吗？",
           "speaker": "CARLOTTA",
           "note": "ingenue 是「天真少女型角色」，剧院行话；rather 构成 would rather 的比较结构，问句带刺。",
           "words": [
@@ -1468,14 +1468,14 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l174",
           "text": "The world wants you!",
-          "zh": "我们只要你！",
+          "zh": "全世界都需要你！",
           "speaker": "ANDRE/FIRMIN",
           "note": "The world wants you 是夸张的恭维；越说越大，越显得没有诚意。"
         },
         {
           "id": "l175",
           "text": "Prima donna",
-          "zh": "红顶女伶",
+          "zh": "首席女郎",
           "speaker": "ANDRE/FIRMIN",
           "note": "Prima donna 是意大利语「首席女郎」，字面「第一女士」，也是这首歌的曲名。",
           "words": [
@@ -1498,28 +1498,28 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l177",
           "text": "Your devotees are on their knees",
-          "zh": "崇拜者们跪着",
+          "zh": "你的崇拜者们正跪在地上",
           "speaker": "ANDRE/FIRMIN",
           "note": "devotees 是「崇拜者」，on their knees 是「跪着」；画面化的奉承，把观众写成信徒。"
         },
         {
           "id": "l178",
           "text": "To implore you!",
-          "zh": "恳求您歌唱",
+          "zh": "恳求你！",
           "speaker": "ANDRE/FIRMIN",
           "note": "implore 是「恳求」，比 ask 更戏剧化；这一行是上一行的目的状语，说明他们跪着做什么。"
         },
         {
           "id": "l179",
           "text": "Can you bow out",
-          "zh": "千呼万唤",
+          "zh": "你怎能就这样退场",
           "speaker": "ANDRE",
           "note": "bow out 是「谢幕退场」，也指「退出」；反问句把它变成挽留。"
         },
         {
           "id": "l180",
           "text": "When they're shouting your name?",
-          "zh": "你怎么舍得离场？",
+          "zh": "当人们都在呼喊你的名字？",
           "speaker": "ANDRE",
           "note": "shout your name 是「喊你的名字」；when 从句给出挽留的理由，也把观众写成一群喊名字的人。"
         },
@@ -1533,28 +1533,28 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l182",
           "text": "Prima donna,",
-          "zh": "红顶女伶",
+          "zh": "首席女郎",
           "speaker": "BOTH",
           "note": "副歌主题再现：prima donna，这次由两人合唱，语气从恳求变成合唱式的宣告。"
         },
         {
           "id": "l183",
           "text": "Enchant us once again!",
-          "zh": "请再次为我们歌唱",
+          "zh": "请再次让我们陶醉！",
           "speaker": "BOTH",
           "note": "Enchant us once again 是「再让我们着迷一次」；祈使句在这里是请求，不是命令。"
         },
         {
           "id": "l184",
           "text": "Think of your muse...",
-          "zh": "想想你的天赋",
+          "zh": "想想你的缪斯……",
           "speaker": "ANDRE",
           "note": "muse 是「缪斯」，指艺术灵感的来源；think of your muse 是提醒她自己的天分。"
         },
         {
           "id": "l185",
           "text": "And of the queues round the theatre!",
-          "zh": "还有那在剧院外的人山人海",
+          "zh": "还有绕着剧院排起的长队！",
           "speaker": "FIRMIN",
           "note": "queues round the theatre 是「绕剧院一圈的长队」；费尔曼永远忘不了票房，连劝人都劝到排队上。"
         },
@@ -1568,21 +1568,21 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l187",
           "text": "Sing, prima donna, once more!",
-          "zh": "请再次为我们歌唱吧，红顶女伶",
+          "zh": "请再唱一次吧，首席女郎！",
           "speaker": "BOTH",
           "note": "Sing, prima donna, once more 是全曲的中心句：再唱一次吧。请求、命令和生意在这一句里合成一体。"
         },
         {
           "id": "l188",
           "text": "Christine spoke of an angel...",
-          "zh": "克里斯汀提到过一位天使....",
+          "zh": "克里斯汀提到过一位天使……",
           "speaker": "RAOUL",
           "note": "拉乌尔抓住线索：克里斯汀提到过一位天使。他的独白开始和众人的劝唱交错。"
         },
         {
           "id": "l189",
           "text": "Prima donna",
-          "zh": "红顶女伶",
+          "zh": "首席女郎",
           "speaker": "CARLOTTA",
           "note": "卡洛塔把这句唱成自己的：prima donna。她只听见头衔，听不见问题。"
         },
@@ -1603,7 +1603,7 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l192",
           "text": "You took a snub",
-          "zh": "你虽受过冷落",
+          "zh": "你受过冷落",
           "speaker": "CARLOTTA",
           "note": "snub 是「冷落、怠慢」；她说你虽然被冷落过。反讽的是，冷落她的正是这几个人。"
         },
@@ -1617,7 +1617,7 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l194",
           "text": "She has heard the voice of the angel of music...",
-          "zh": "她听过音乐天使的声音...",
+          "zh": "她听过音乐天使的声音……",
           "speaker": "GIRY",
           "note": "吉里的线继续：她听过音乐天使的声音；这里的「她」指克里斯汀。"
         },
@@ -1641,7 +1641,7 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l196",
           "text": "Think of their cry of undying support!",
-          "zh": "想想他们经久不息的欢呼",
+          "zh": "想想他们那永不熄灭的支持呼声！",
           "speaker": "CARLOTTA",
           "note": "undying support 是「不灭的支持」，cry 指欢呼声；一句广告词，越夸张越顺口。"
         },
@@ -1669,7 +1669,7 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l200",
           "text": "Follow where the limelight leads you!",
-          "zh": "万众目光将会指引着你！",
+          "zh": "跟着聚光灯的指引走吧！",
           "speaker": "CARLOTTA",
           "note": "Follow where the limelight leads you 是「跟着聚光灯走」，祈使句把选择说成命运。"
         },
@@ -1683,7 +1683,7 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l202",
           "text": "Prima Donna",
-          "zh": "红顶女伶",
+          "zh": "首席女郎",
           "speaker": "CARLOTTA",
           "note": "卡洛塔再次唱出曲名，语气已经从被冒犯变成自我加冕，同一个词换了主人。"
         },
@@ -1697,14 +1697,14 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l204",
           "text": "Heaven help you, those who doubt...",
-          "zh": "上帝保佑你，那些质疑的人",
+          "zh": "愿上天保佑你们，那些怀疑的人……",
           "speaker": "GIRY",
           "note": "Heaven help you 是「愿上帝帮你」，也可以是威胁；吉里这句话两面都能读。"
         },
         {
           "id": "l205",
           "text": "You'll sing again,",
-          "zh": "你会再次歌唱...",
+          "zh": "你会再次歌唱……",
           "speaker": "CARLOTTA",
           "note": "You'll sing again 是承诺式的预言：你还会再唱；will 在这里几乎等于「一定会」。"
         },
@@ -1718,21 +1718,21 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l207",
           "text": "And to unending ovation!",
-          "zh": "迎来无数喝彩",
+          "zh": "并迎来无尽的喝彩！",
           "speaker": "CARLOTTA",
           "note": "unending ovation 是「无尽的喝彩」；to 引导结果，把演唱和掌声绑成一笔交易。"
         },
         {
           "id": "l208",
           "text": "Lunatic demands!",
-          "zh": "无理的要求！",
+          "zh": "疯狂的要求！",
           "speaker": "RAOUL",
           "note": "Lunatic demands 是「疯狂的要求」；拉乌尔把这封信念成了罪证，语气比经理们硬得多。"
         },
         {
           "id": "l209",
           "text": "Tears...oaths...Iunatic demands... are regular occurrences!",
-          "zh": "泪水，誓言，无理要求都是家常便饭",
+          "zh": "泪水……誓言……疯狂的要求……都是家常便饭！",
           "speaker": "ANDRE/FIRMIN",
           "note": "tears、oaths、lunatic demands 三个名词并列作主语，are 用复数；原文把 lunatic 拼成 Iunatic，是排印之误。",
           "grammar": [
@@ -1759,21 +1759,21 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l210",
           "text": "Think how you'll shine in that final encore!",
-          "zh": "想想在谢幕时你会有多么光彩照人",
+          "zh": "想想在最后加演时你会多么光彩照人！",
           "speaker": "CARLOTTA",
           "note": "final encore 是「最后的加演」，shine 是「发光、出彩」；她已经被自己的画面说服了。"
         },
         {
           "id": "l211",
           "text": "Surely, for her sake...",
-          "zh": "当然，如果是为了她的话....",
+          "zh": "当然，看在她的份上……",
           "speaker": "RAOUL",
           "note": "Surely, for her sake 是「看在她的份上」；拉乌尔开始用克里斯汀当理由，立场在松动。"
         },
         {
           "id": "l212",
           "text": "Sing, prima donna, once more!",
-          "zh": "再次歌唱吧，红顶女伶！",
+          "zh": "再唱一次吧，首席女郎！",
           "speaker": "CARLOTTA",
           "note": "又一次 Sing, prima donna, once more，这次是卡洛塔自己唱的，她已经被劝服，还唱得比谁都投入。"
         }
@@ -1809,49 +1809,49 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l216",
           "text": "...if his threats",
-          "zh": "如果他的要求",
+          "zh": "……如果他的威胁",
           "speaker": "MEG",
           "note": "梅格接上条件句的前半：如果他的威胁……句子被切在半空，等下一行补完。"
         },
         {
           "id": "l217",
           "text": "and demands are rejected!",
-          "zh": "遭到拒绝！",
+          "zh": "……和要求遭到拒绝！",
           "speaker": "MEG",
           "note": "……和要求被拒绝。两句合成一句，是被打断的合唱写法，也是群像戏的典型手法。"
         },
         {
           "id": "l218",
           "text": "Who'd believe a diva",
-          "zh": "谁愿相信她会甘于",
+          "zh": "谁会相信一位女高音",
           "speaker": "ANDRE/FIRMIN",
           "note": "diva 是「女高音、天后」；Who'd believe 是 who would believe 的缩写，反问句带着冷笑。"
         },
         {
           "id": "l219",
           "text": "happy to relieve a chorus girl,",
-          "zh": "被一个和赞助人度过一夜春宵的",
+          "zh": "会乐意替下一个合唱团女孩，",
           "speaker": "ANDRE/FIRMIN",
           "note": "relieve 是「替下、换下」，chorus girl 是「合唱团女孩」；他们用行话把克里斯汀降了级。"
         },
         {
           "id": "l220",
           "text": "who's gone and slept with the patron?",
-          "zh": "伴舞取代",
+          "zh": "而那女孩竟跟赞助人上了床？",
           "speaker": "ANDRE/FIRMIN",
           "note": "gone and slept 是 go and do 的口语结构，带责备；patron 再次出现，这次是丑闻的男主角。"
         },
         {
           "id": "l221",
           "text": "Raoul and the soubrette,",
-          "zh": "劳尔和这轻浮女子",
+          "zh": "劳尔和那个俏女仆，",
           "speaker": "ANDRE/FIRMIN",
           "note": "soubrette 是轻歌剧里机灵的贴身女仆角色，引申为「轻浮的女演员」；一个行当名被当成骂人的词。"
         },
         {
           "id": "l222",
           "text": "entwined in love's duet!",
-          "zh": "琴弦和鸣",
+          "zh": "在爱的二重唱里缠绵交织！",
           "speaker": "ANDRE/FIRMIN",
           "note": "entwined 是「缠绕在一起的」，love's duet 把恋爱说成二重唱；八卦被写成歌剧剧情。",
           "words": [
@@ -1867,21 +1867,21 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l223",
           "text": "Although he may demur,",
-          "zh": "也许他会否认",
+          "zh": "尽管他可能会推辞，",
           "speaker": "ANDRE/FIRMIN",
           "note": "demur 是「表示异议、推辞」；although 让步，后面才是他们真正的结论。"
         },
         {
           "id": "l224",
           "text": "he must have been with her!",
-          "zh": "但他们一定在一起",
+          "zh": "他一定曾和她在一起！",
           "speaker": "ANDRE/FIRMIN",
           "note": "must have been 是推测的完成式：他们一定在一起过。语气笃定，证据却只有传闻。"
         },
         {
           "id": "l225",
           "text": "You'd never get away with all this in a play,",
-          "zh": "剧里难免有这些儿女情长",
+          "zh": "在戏里，这种事儿你可别想蒙混过关，",
           "speaker": "ANDRE/FIRMIN",
           "note": "get away with 是「做了坏事而不被追究」；in a play 指「在戏里」，这句开始把现实和舞台并置。",
           "phrases": [
@@ -1898,28 +1898,28 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l226",
           "text": "but if it's loudly sung",
-          "zh": "若有异国声调",
+          "zh": "但如果它被大声唱出来",
           "speaker": "ANDRE/FIRMIN",
           "note": "loudly sung 是「被大声唱出来」，过去分词短语作条件；同样的丑闻，唱出来就不算丑闻。"
         },
         {
           "id": "l227",
           "text": "and in a foreign tongue",
-          "zh": "大声的唱出来",
+          "zh": "而且用的是外语",
           "speaker": "ANDRE/FIRMIN",
           "note": "in a foreign tongue 是「用外语」，tongue 在这里指语言；听不懂就成了艺术。"
         },
         {
           "id": "l228",
           "text": "it's just the sort of story",
-          "zh": "便成了观众",
+          "zh": "这正是那种故事，",
           "speaker": "ANDRE/FIRMIN",
           "note": "the sort of story 是「那一类故事」，后面接 audiences adore 的定语从句，省略了关系代词。"
         },
         {
           "id": "l229",
           "text": "audiences adore,",
-          "zh": "喜爱的剧情",
+          "zh": "观众们最喜爱，",
           "speaker": "ANDRE/FIRMIN",
           "note": "adore 再次出现，这次说的是观众爱看八卦；一个词把艺术口味和窥私欲连在一起。"
         },
@@ -1933,7 +1933,7 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l231",
           "text": "Prima donna",
-          "zh": "红顶女伶",
+          "zh": "首席女郎",
           "speaker": "ANDRE/FIRMIN",
           "note": "曲名最后一次出现，由两个经理唱，语气已经从劝说变成生意经。"
         },
@@ -1954,7 +1954,7 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l234",
           "text": "and how it hates",
-          "zh": "莫让他们",
+          "zh": "而它又是多么痛恨",
           "speaker": "ANDRE/FIRMIN",
           "note": "it 指上一行的 a nation；hate 后面接不定式，真正的宾语 to be cheated 被推到下一行才说出来。语气在「举国期待」之后突然转冷。",
           "grammar": [
@@ -1971,49 +1971,49 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l235",
           "text": "to be cheated!",
-          "zh": "等待",
+          "zh": "被骗！",
           "speaker": "ANDRE/FIRMIN",
           "note": "to be cheated 是被动不定式，作 hate 的宾语：观众最恨被骗。整句到这一行才落地。"
         },
         {
           "id": "l236",
           "text": "Light up the stage",
-          "zh": "用往日的默契演绎",
+          "zh": "点亮舞台",
           "speaker": "ALL",
           "note": "Light up the stage 是「把舞台点亮」，全团加入；从劝说变成集体口号。"
         },
         {
           "id": "l237",
           "text": "with that age old",
-          "zh": "照亮整个",
+          "zh": "以那种由来已久的",
           "speaker": "ALL",
           "note": "age old 是「由来已久的」，rapport 是「默契」；剧院和观众之间那种老交情。"
         },
         {
           "id": "l238",
           "text": "rapport!",
-          "zh": "舞台！",
+          "zh": "默契！",
           "speaker": "ALL",
           "note": "rapport 在这一行单独占一拍，是全曲的和声落点；它是法语借词，读 /ræˈpɔː/，意思是「默契」。"
         },
         {
           "id": "l239",
           "text": "Sing, prima donna,",
-          "zh": "再次歌唱吧！",
+          "zh": "唱吧，首席女郎，",
           "speaker": "ALL",
           "note": "Sing, prima donna 又一次出现，这次是所有人一起唱，请求变成了仪式。"
         },
         {
           "id": "l240",
           "text": "once more!",
-          "zh": "红顶女伶！",
+          "zh": "再来一次！",
           "speaker": "ALL",
           "note": "once more 收尾，与曲名合成一句完整的请求；台上台下都在这两个字上停住。"
         },
         {
           "id": "l241",
           "text": "So, it is to be war between us!",
-          "zh": "那么，我们之间的战斗一触即发！",
+          "zh": "那么，我们之间就注定要开战了！",
           "speaker": "PHANTOM'S VOICE",
           "note": "幽灵的声音插进来：it is to be war between us，我们之间要开战了。be to do 在这里表注定。",
           "grammar": [
@@ -2030,7 +2030,7 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l242",
           "text": "If these demands are not met",
-          "zh": "如果我的要求都没有能满足",
+          "zh": "如果这些要求得不到满足",
           "speaker": "PHANTOM'S VOICE",
           "note": "If these demands are not met 是条件句，重复信里的措辞；威胁又回到了公文语气。"
         },
@@ -2044,7 +2044,7 @@ window.MUSICAL_SONGS["notes-prima-donna"] = {
         {
           "id": "l244",
           "text": "Once more!",
-          "zh": "再次歌唱吧！",
+          "zh": "再来一次！",
           "speaker": "ALL",
           "note": "全曲在 Once more 中结束：台上还在唱，台下已经宣战。最后两个词留给观众的，是一句没唱完的请求。"
         }

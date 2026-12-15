@@ -88,7 +88,7 @@ window.MUSICAL_SONGS["think-of-me"] = {
         {
           "id": "l7",
           "text": "that once again, you long",
-          "zh": "再次发现，你渴望着",
+          "zh": "再一次，你渴望着",
           "note": "long to do：渴望做某事，比 want 更文学化。"
         },
         {
@@ -100,7 +100,7 @@ window.MUSICAL_SONGS["think-of-me"] = {
         {
           "id": "l9",
           "text": "(scream)",
-          "zh": "（尖叫预警）",
+          "zh": "（尖叫）",
           "note": "(scream)：舞台提示，不是歌词。卡洛塔的高音破了。"
         }
       ]
@@ -178,7 +178,7 @@ window.MUSICAL_SONGS["think-of-me"] = {
         {
           "id": "l19",
           "text": "spare a thought for me...",
-          "zh": "就分我一点想念",
+          "zh": "就分一点心思想想我",
           "note": "spare a thought for me：分一点想念给我。spare 是「匀出、抽出」。"
         }
       ]
@@ -231,13 +231,13 @@ window.MUSICAL_SONGS["think-of-me"] = {
         {
           "id": "l25",
           "text": "don't think about the things -",
-          "zh": "忽略那些",
+          "zh": "别去想那些——",
           "note": "don't think about the things -：话说到一半停住，破折号表示犹豫。"
         },
         {
           "id": "l26",
           "text": "which might have been...",
-          "zh": "也许已改变的",
+          "zh": "本来可能实现的事……",
           "note": "which might have been：本来可能发生的事。虚拟语气的省略形式。",
           "grammar": [
             {
@@ -273,7 +273,7 @@ window.MUSICAL_SONGS["think-of-me"] = {
         {
           "id": "l29",
           "text": "silent and resigned",
-          "zh": "沉默又温驯",
+          "zh": "沉默而认命",
           "note": "silent and resigned：沉默而顺从。resigned 是「认命的」。"
         },
         {
@@ -285,7 +285,7 @@ window.MUSICAL_SONGS["think-of-me"] = {
         {
           "id": "l31",
           "text": "trying too hard to put you from my mind.",
-          "zh": "竭力想要忘却你",
+          "zh": "太用力地想把你从脑海里赶走",
           "note": "trying too hard to put you from my mind：拼命想把你从脑海里赶走。try too hard＝用力过猛。",
           "phrases": [
             {
@@ -301,13 +301,13 @@ window.MUSICAL_SONGS["think-of-me"] = {
         {
           "id": "l32",
           "text": "Recall those days",
-          "zh": "回忆那些",
+          "zh": "回忆那些日子",
           "note": "Recall those days：回忆那些日子。Recall 比 remember 更正式。"
         },
         {
           "id": "l33",
           "text": "look back on all those times",
-          "zh": "曾有过的时光",
+          "zh": "回顾所有那些时光",
           "note": "look back on：回顾。固定短语。"
         },
         {
@@ -355,7 +355,7 @@ window.MUSICAL_SONGS["think-of-me"] = {
         {
           "id": "l38",
           "text": "Can it be Christine?",
-          "zh": "那会不会是Christine？",
+          "zh": "那会不会是克里斯汀？",
           "note": "Can it be Christine?：补上名字，疑问变成确认。"
         },
         {

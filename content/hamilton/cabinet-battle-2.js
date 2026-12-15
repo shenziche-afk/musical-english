@@ -140,7 +140,7 @@ window.MUSICAL_SONGS["cabinet-battle-2"] = {
         {
           "id": "l10",
           "text": "Uh, who provided those funds?",
-          "zh": "哦，是谁施予了我们援手呢？",
+          "zh": "哦，是谁提供了那些资金？",
           "speaker": "JEFFERSON",
           "note": "funds = 资金。杰斐逊用一句反问把话题抛给听众：当年这些钱是谁给的？"
         },
@@ -183,21 +183,21 @@ window.MUSICAL_SONGS["cabinet-battle-2"] = {
         {
           "id": "l15",
           "text": "If they fought against oppressors",
-          "zh": "如果他们与镇压者发生战斗，",
+          "zh": "如果他们正与压迫者作战，",
           "speaker": "JEFFERSON",
           "note": "oppressor = 压迫者，指欧洲的君主国；if 条件句在说「万一他们跟压迫者打起来」。"
         },
         {
           "id": "l16",
           "text": "And revolution is messy",
-          "zh": "革命也进行的一团糟的话。",
+          "zh": "而革命本就是一团糟。",
           "speaker": "JEFFERSON",
           "note": "messy = 混乱的、一团糟的。杰斐逊承认法国革命血腥混乱，但认为这不能成为背弃盟友的理由。"
         },
         {
           "id": "l17",
           "text": "But now is the time to stand!",
-          "zh": "但现在是时候站起来了!",
+          "zh": "但现在正是挺身而出的时刻！",
           "speaker": "JEFFERSON",
           "note": "now is the time to do sth = 正是做某事的时候；感叹号把辩论推向高潮。"
         },
@@ -248,7 +248,7 @@ window.MUSICAL_SONGS["cabinet-battle-2"] = {
         {
           "id": "l23",
           "text": "Smells like new money, dresses like fake royalty",
-          "zh": "充斥着暴发户的铜臭，打扮得像个假皇室",
+          "zh": "一身暴发户的铜臭，打扮得像个假皇室",
           "speaker": "JEFFERSON",
           "note": "new money = 暴发户、新钱，指不是继承来的财富；fake royalty = 假贵族。两个比喻都在嘲笑汉密尔顿的出身与做派。",
           "phrases": [
@@ -310,7 +310,7 @@ window.MUSICAL_SONGS["cabinet-battle-2"] = {
         {
           "id": "l28",
           "text": "HAMILTON — You must be out of your goddamn mind",
-          "zh": "你该死的一定是脑子进水了吧！",
+          "zh": "你他妈一定是疯了！",
           "note": "be out of one's mind = 疯了、脑子进水了；goddamn 加强语气。汉密尔顿一开口就爆粗，这是全剧最出圈的一句。",
           "phrases": [
             {
@@ -333,7 +333,7 @@ window.MUSICAL_SONGS["cabinet-battle-2"] = {
         {
           "id": "l30",
           "text": "The President is going to bring the nation to the brink of meddling in the middle of a military mess,",
-          "zh": "总统先生会把我们国家带到深陷军事斗争漩涡中心的边缘",
+          "zh": "如果你以为总统会把国家带到插手一场军事乱局的边缘",
           "speaker": "HAMILTON",
           "note": "bring sb to the brink of = 把某人带到……的边缘；meddle in = 插手、干预；military mess = 军事烂摊子。",
           "phrases": [
@@ -403,7 +403,7 @@ window.MUSICAL_SONGS["cabinet-battle-2"] = {
         {
           "id": "l36",
           "text": "\"Uh, do whatever you want I'm super dead!\"\"",
-          "zh": "哦，难道你们还不知道我已经死透了吗！\"",
+          "zh": "呃，你们爱怎样怎样，我已经死得不能再死了！",
           "speaker": "HAMILTON",
           "note": "汉密尔顿模仿死去的路易十六说话，super dead 是现代口语，故意制造滑稽效果。源文件此处引号有错位，保留原样。"
         }
@@ -480,7 +480,7 @@ window.MUSICAL_SONGS["cabinet-battle-2"] = {
         {
           "id": "l44",
           "text": "Frankly it's a little disquieting you would let your ideals blind you to reality!",
-          "zh": "老实说，你让理想蒙蔽现实的行为实在令人有点不安！",
+          "zh": "老实说，你竟让理想蒙蔽了自己对现实的判断，有点令人不安！",
           "speaker": "WASHINGTON",
           "note": "it's a little disquieting (that)… = 有点令人不安的是……；blind sb to sth = 使某人看不见某事。disquieting 比 annoying 更书面、更克制。",
           "grammar": [
@@ -551,7 +551,7 @@ window.MUSICAL_SONGS["cabinet-battle-2"] = {
         {
           "id": "l51",
           "text": "You accumulate debt, you accumulate power.",
-          "zh": "你欠着他们越来越多的债，积聚着靠他们得来的力量",
+          "zh": "你累积债务，也累积权力。",
           "speaker": "JEFFERSON",
           "note": "accumulate = 积累。两个 accumulate 构成平行结构，杰斐逊指控汉密尔顿靠法国的钱和债积累自己的权力。"
         },
@@ -581,7 +581,7 @@ window.MUSICAL_SONGS["cabinet-battle-2"] = {
         {
           "id": "l54",
           "text": "And before he was your friend, he was mine.",
-          "zh": "以及他不仅你的朋友，更是我的",
+          "zh": "而且他先是我朋友，才成了你朋友。",
           "speaker": "HAMILTON",
           "note": "before he was your friend, he was mine = 他先是我朋友，才轮到你。汉密尔顿强调自己和拉法叶在约克镇并肩作战的交情。"
         },
@@ -632,13 +632,13 @@ window.MUSICAL_SONGS["cabinet-battle-2"] = {
         {
           "id": "l59",
           "text": "JEFFERSON — I bet you were quite a lawyer.",
-          "zh": "我想你一定是个彻头彻尾的律师",
+          "zh": "我想你当年一定是个相当出色的律师",
           "note": "I bet = 我敢说；quite a = 相当不错的。杰斐逊把话题转到汉密尔顿的律师经历。"
         },
         {
           "id": "l60",
           "text": "HAMILTON — My defendants got acquitted",
-          "zh": "但大功告成，我的被告人已经宣告无罪了",
+          "zh": "我的被告们都被判无罪",
           "note": "defendant = 被告；acquit = 宣判无罪。汉密尔顿确实做过律师，还替战后被针对的保皇派打过官司。",
           "words": [
             {

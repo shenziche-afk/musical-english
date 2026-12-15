@@ -172,7 +172,7 @@ window.MUSICAL_SONGS["the-story-of-tonight"] = {
               "zh": "我们四个",
               "ex": "The four of us made a pact.",
               "exZh": "我们四个定了个约定。",
-              "d": "of us 后面接数词。"
+              "d": "数词放在 of us 前面（the + 数词 + of us）。"
             }
           ]
         },
@@ -307,7 +307,7 @@ window.MUSICAL_SONGS["the-story-of-tonight"] = {
       "title": "战争前夜",
       "titleEn": "The Night Before the War",
       "kind": "story",
-      "bodyEn": "On a summer night in 1776, four young men sat in a tavern in New York and drank to a revolution they might not survive. The musical invents the scene, but the feeling was real. The Continental Army was short of everything—money, shoes, ammunition—and Britain was the most powerful empire on earth. The song’s promise is simple: even if they die, their children will tell the story. That is how the revolution survives: not only on the battlefield, but in the stories people choose to repeat.",
+      "bodyEn": "On a summer night in 1776, four young men sat in a tavern in New York and drank to a revolution they might not survive. The musical invents the scene: Lafayette did not reach America until 1777, and there is no evidence that the four men ever drank together. The feeling, however, was real. The Continental Army was short of supplies and money—food, clothing, shoes and ammunition—and Britain was the most powerful empire on earth. The song’s promise is simple: even if they die, their children will tell the story. That is how the revolution survives: not only on the battlefield, but in the stories people choose to repeat.",
       "glossary": [
         {
           "w": "tavern",
@@ -354,6 +354,10 @@ window.MUSICAL_SONGS["the-story-of-tonight"] = {
         {
           "title": "American Battlefield Trust · Revolutionary War",
           "url": "https://www.battlefields.org/learn/revolutionary-war"
+        },
+        {
+          "title": "Lafayette Magazine · Does Hamilton Teach History or Heritage?",
+          "url": "https://magazine.lafayette.edu/summer2021/2021/07/19/does-hamilton-teach-history-or-heritage/"
         }
       ]
     },
@@ -362,7 +366,7 @@ window.MUSICAL_SONGS["the-story-of-tonight"] = {
       "title": "谁讲述你的故事",
       "titleEn": "Who Tells Your Story",
       "kind": "story",
-      "bodyEn": "The question of who will tell the story returns in the final song of the musical, when the company asks who will tell Hamilton’s story. The answer is Eliza, his wife, who spends the rest of her life preserving his papers. In this early song, the four men imagine their children telling the story. At the end, it is not their children but a widow—and, eventually, a musical. The show keeps asking the same question: who gets to write the story, and who gets left out?",
+      "bodyEn": "The question of who will tell the story returns in the final song of the musical, when the company asks who will tell Hamilton’s story. The answer is Eliza, his wife, who spends the rest of her life collecting and preserving his papers; the papers were later edited and published with the help of her son John Church Hamilton. In this early song, the four men imagine their children telling the story. At the end, it is not their children but a widow—and, eventually, a musical. The show keeps asking the same question: who gets to write the story, and who gets left out?",
       "glossary": [
         {
           "w": "preserve",

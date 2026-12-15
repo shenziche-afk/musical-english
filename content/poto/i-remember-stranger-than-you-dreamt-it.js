@@ -22,13 +22,13 @@ window.MUSICAL_SONGS["i-remember-stranger-than-you-dreamt-it"] = {
         {
           "id": "l1",
           "text": "I remember there was a mist",
-          "zh": "我记得在睡梦中迷雾重重",
+          "zh": "我记得那里有一片迷雾",
           "note": "I remember 起句，整段都是她的回忆。there was a mist 用 there be 句型铺背景，先给雾，再给物。"
         },
         {
           "id": "l2",
           "text": "Swiring mist up upon a vast glassy lake",
-          "zh": "烟雾缭绕 湖水清如明镜",
+          "zh": "雾气升腾，笼罩着广阔如镜的湖面",
           "note": "glassy 是「像玻璃一样的」，写湖面平得反光。这行原文的 Swiring 是转写留下的拼写错误，意思仍是 swirling，盘旋的雾气。",
           "words": [
             {
@@ -43,7 +43,7 @@ window.MUSICAL_SONGS["i-remember-stranger-than-you-dreamt-it"] = {
         {
           "id": "l3",
           "text": "There were candles all around",
-          "zh": "周围烛光倒影坏绕",
+          "zh": "四周亮着蜡烛",
           "note": "这里的 there were 与前面的 there was 交替，短句一盏一盏亮起来。",
           "phrases": [
             {
@@ -59,19 +59,19 @@ window.MUSICAL_SONGS["i-remember-stranger-than-you-dreamt-it"] = {
         {
           "id": "l4",
           "text": "And on the lake there was a boat",
-          "zh": "在湖中央飘着一艘船",
+          "zh": "湖上有一艘船",
           "note": "湖上有船、船里有人的三层推进从这里开始：on the lake、in the boat 一层套一层。"
         },
         {
           "id": "l5",
           "text": "And in the boat there was a man",
-          "zh": "有一人孤立船中",
+          "zh": "船里有一个人",
           "note": "第三层落在 a man 上，句子短得只剩一个信息，因为这一整段要说的就是「一个人」。"
         },
         {
           "id": "l6",
           "text": "Who is in the shape in the shadows?",
-          "zh": "在树荫下隐藏的是谁",
+          "zh": "暗影中的那个轮廓是谁？",
           "note": "问句把节奏收紧：in the shape in the shadows 用两个 in 套着，影子里的轮廓说不清楚。",
           "grammar": [
             {
@@ -87,7 +87,7 @@ window.MUSICAL_SONGS["i-remember-stranger-than-you-dreamt-it"] = {
         {
           "id": "l7",
           "text": "Who is the face in the mask?",
-          "zh": "在面具下的又是何人",
+          "zh": "面具下的那张脸又是谁？",
           "note": "the face in the mask 与上一句的 shape 对应：先看见轮廓，再看见面具下的脸。问题问完，动作就到了。"
         }
       ]
@@ -122,7 +122,7 @@ window.MUSICAL_SONGS["i-remember-stranger-than-you-dreamt-it"] = {
         {
           "id": "l10",
           "text": "You little demon",
-          "zh": "你这个魔鬼",
+          "zh": "你这个小魔鬼",
           "note": "这一句里的 little 不是「小」，是轻蔑的降格，相当于「你这个小东西」。"
         },
         {
@@ -140,7 +140,7 @@ window.MUSICAL_SONGS["i-remember-stranger-than-you-dreamt-it"] = {
         {
           "id": "l13",
           "text": "you little lying Delilah",
-          "zh": "你这个爱偷窥的戴丽拉",
+          "zh": "你这个满口谎言的黛丽拉",
           "note": "Delilah 是参孙的情人，套出他力量的秘密再出卖他。第二个名字把「好奇」升级成了「背叛」。",
           "words": [
             {
@@ -155,7 +155,7 @@ window.MUSICAL_SONGS["i-remember-stranger-than-you-dreamt-it"] = {
         {
           "id": "l14",
           "text": "You little viper",
-          "zh": "你这个蛇蝎心肠的女人",
+          "zh": "你这条小毒蛇",
           "note": "viper 本义是毒蛇。说人是 viper，等于骂他阴毒、会咬人。",
           "words": [
             {
@@ -170,7 +170,7 @@ window.MUSICAL_SONGS["i-remember-stranger-than-you-dreamt-it"] = {
         {
           "id": "l15",
           "text": "now you cannot ever be free",
-          "zh": "我不会再让你重获自由",
+          "zh": "如今你永远无法获得自由",
           "note": "这一行是宣判：ever 加强否定，意思是永远别想。",
           "grammar": [
             {
@@ -222,7 +222,7 @@ window.MUSICAL_SONGS["i-remember-stranger-than-you-dreamt-it"] = {
         {
           "id": "l19",
           "text": "Can you even dare to look or bear to think of me",
-          "zh": "可能你会不敢看我甚至不敢想起我",
+          "zh": "你甚至敢看我，甚至受得了想起我吗",
           "note": "dare to look 与 bear to think 两个不定式并列：敢不敢看，受不受得住想。dare 和 bear 都带试探意味。",
           "phrases": [
             {
@@ -238,13 +238,13 @@ window.MUSICAL_SONGS["i-remember-stranger-than-you-dreamt-it"] = {
         {
           "id": "l20",
           "text": "this loathsome gargoyle who burns in hell",
-          "zh": "我这个来自地狱的令人厌恶的怪兽",
+          "zh": "这个在地狱中燃烧的可憎滴水兽",
           "note": "loathsome 表示「令人厌恶的」。gargoyle 是教堂檐口的滴水兽，蹲在高处看人。"
         },
         {
           "id": "l21",
           "text": "but secretly yearns for heaven secretly",
-          "zh": "却依旧偷偷地向往着天堂",
+          "zh": "却仍偷偷地渴望着天堂，偷偷地",
           "note": "yearn for 是「渴望」。副词「偷偷地」在一句里出现两次，把这两个字变成了节奏。",
           "phrases": [
             {
@@ -260,7 +260,7 @@ window.MUSICAL_SONGS["i-remember-stranger-than-you-dreamt-it"] = {
         {
           "id": "l22",
           "text": "secretly",
-          "zh": "偷偷地....",
+          "zh": "偷偷地……",
           "note": "整行只剩「偷偷地」三个字，重复到像自言自语。舞台上的处理通常是声音越来越低。"
         }
       ]
@@ -280,13 +280,13 @@ window.MUSICAL_SONGS["i-remember-stranger-than-you-dreamt-it"] = {
         {
           "id": "l24",
           "text": "Fear can turn to love",
-          "zh": "恐惧也可以变成爱的对吗",
+          "zh": "恐惧也能化为爱",
           "note": "这一行是整段的核心许诺：恐惧可以变成爱。can 表示「有可能」，不是「一定」，他其实在求一个机会。"
         },
         {
           "id": "l25",
           "text": "You 'll learn to see to find the man behind the monster",
-          "zh": "你不要因为这个像怪物一样的外表而害怕",
+          "zh": "你会学会去看，去发现怪物背后的那个男人",
           "note": "learn to see 后面接 to find，两个不定式串起来：先学会看，才能找到面具后面的人。",
           "grammar": [
             {
@@ -302,7 +302,7 @@ window.MUSICAL_SONGS["i-remember-stranger-than-you-dreamt-it"] = {
         {
           "id": "l26",
           "text": "This repulsive carcass who seems a beast",
-          "zh": "这个丑陋的身躯虽然像个野兽",
+          "zh": "这具形似野兽的令人作呕的躯壳",
           "note": "repulsive 是「令人作呕的」，carcass 是「尸体、躯壳」。他把自己说得比野兽还不如。",
           "words": [
             {

@@ -24,7 +24,7 @@ window.MUSICAL_SONGS["your-obedient-servant"] = {
         {
           "id": "l1",
           "text": "How does Hamilton",
-          "zh": "为什么汉密尔顿",
+          "zh": "汉密尔顿怎么会",
           "note": "伯尔开场就问：汉密尔顿怎么会（How does...）。用 how does + 主语 + 动词，把质问唱成 rap 的第一拍。"
         },
         {
@@ -78,7 +78,7 @@ window.MUSICAL_SONGS["your-obedient-servant"] = {
         {
           "id": "l7",
           "text": "A man he’s despised since the beginning",
-          "zh": "他从开始就对其哂之以鼻",
+          "zh": "他从一开始就鄙视的人",
           "note": "despise 是「鄙视、看不起」；since the beginning 是「从一开始」。",
           "words": [
             {
@@ -99,7 +99,7 @@ window.MUSICAL_SONGS["your-obedient-servant"] = {
         {
           "id": "l9",
           "text": "I wanna be in the room where it happens—",
-          "zh": "我想进入命运之屋——",
+          "zh": "我想置身那个做决定的房间——",
           "note": "回扣《The Room Where It Happens》——伯尔一生的心结：他始终进不了真正做决定的房间。",
           "phrases": [
             {
@@ -121,7 +121,7 @@ window.MUSICAL_SONGS["your-obedient-servant"] = {
         {
           "id": "l11",
           "text": "The room where it happens",
-          "zh": "那个创造历史的房间",
+          "zh": "那个做决定的房间",
           "note": "第三次重复，声音层层叠加。"
         },
         {
@@ -133,7 +133,7 @@ window.MUSICAL_SONGS["your-obedient-servant"] = {
         {
           "id": "l13",
           "text": "The room where it happens",
-          "zh": "命运之屋的门外",
+          "zh": "那个房间的门外",
           "note": "第四次出现，从回忆猛地切回现实。"
         },
         {
@@ -175,7 +175,7 @@ window.MUSICAL_SONGS["your-obedient-servant"] = {
         {
           "id": "l17",
           "text": "But I toe the line",
-          "zh": "但该干就干",
+          "zh": "但我守规矩",
           "note": "「但我踩在线上」。toe the line 是「严守规矩、不越界」。",
           "phrases": [
             {
@@ -191,13 +191,13 @@ window.MUSICAL_SONGS["your-obedient-servant"] = {
         {
           "id": "l18",
           "text": "As I reckon with the effects",
-          "zh": "当我自省人生轨迹",
+          "zh": "当我面对",
           "note": "reckon with 是「清算、面对」；effects 是影响、后果。"
         },
         {
           "id": "l19",
           "text": "Of your life on mine",
-          "zh": "到处是你在阻碍",
+          "zh": "你的人生对我人生造成的影响",
           "note": "「你的人生加在我身上的那些后果」。"
         },
         {
@@ -237,7 +237,7 @@ window.MUSICAL_SONGS["your-obedient-servant"] = {
         {
           "id": "l24",
           "text": "A “dangerous disgrace,”",
-          "zh": "是个“危险小人”",
+          "zh": "一个“危险的耻辱”",
           "note": "dangerous disgrace 是「危险的耻辱」，两个词都极重；伯尔复述汉密尔顿骂他的话。"
         },
         {
@@ -287,7 +287,7 @@ window.MUSICAL_SONGS["your-obedient-servant"] = {
         {
           "id": "l29",
           "text": "A dot Burr",
-          "zh": "A·波",
+          "zh": "A·伯尔",
           "note": "「A dot Burr」：唱出缩写 A. Burr，dot 就是缩写字母后的那个点。"
         }
       ]
@@ -313,7 +313,7 @@ window.MUSICAL_SONGS["your-obedient-servant"] = {
         {
           "id": "l32",
           "text": "No one knows what you believe",
-          "zh": "有谁知道你心居何处",
+          "zh": "没人知道你到底信什么",
           "note": "「没人知道你到底信什么」。这是全剧对伯尔最核心的批评。"
         },
         {
@@ -334,7 +334,7 @@ window.MUSICAL_SONGS["your-obedient-servant"] = {
         {
           "id": "l34",
           "text": "I have always worn it on my sleeve",
-          "zh": "我总是直言不讳",
+          "zh": "我一直把立场摆在明面上",
           "note": "wear one's heart on one's sleeve 是「把心事写在脸上」；这里改成把 opinion 挂在袖子上，意思是立场从不隐藏。",
           "phrases": [
             {
@@ -350,13 +350,13 @@ window.MUSICAL_SONGS["your-obedient-servant"] = {
         {
           "id": "l35",
           "text": "Even if I said what you think I said",
-          "zh": "即便你说的确有其事",
+          "zh": "即便我真的说了你以为我说过的话",
           "note": "even if 表示让步：即使你说的那句话我真的说过。"
         },
         {
           "id": "l36",
           "text": "You would need to cite a more specific grievance",
-          "zh": "你需要指明详细出处",
+          "zh": "你也得举出更具体的委屈",
           "note": "「你需要举出更具体的委屈」。cite 是引用、举出；grievance 是委屈、不满。",
           "words": [
             {
@@ -371,7 +371,7 @@ window.MUSICAL_SONGS["your-obedient-servant"] = {
         {
           "id": "l37",
           "text": "Here’s an itemized list of thirty years of disagreements",
-          "zh": "这里有份清单列了我们三十年份的不和睦",
+          "zh": "这是一份三十年来的分歧清单",
           "note": "「这是一份三十年的分歧清单」。itemized 是「逐条列出的」；三十年是夸张说法——两人相识于 1770 年代，真正的政治交恶约十五年。",
           "words": [
             {
@@ -454,7 +454,7 @@ window.MUSICAL_SONGS["your-obedient-servant"] = {
         {
           "id": "l48",
           "text": "Answer for the accusations I lay at your feet or",
-          "zh": "回答我送上门的指控不然",
+          "zh": "回答我摆在你面前的指控，否则",
           "note": "answer for 是「为……负责、回应」；lay something at someone's feet 是「把责任归到某人身上」。",
           "phrases": [
             {
@@ -482,7 +482,7 @@ window.MUSICAL_SONGS["your-obedient-servant"] = {
         {
           "id": "l51",
           "text": "I stand by what I said, every bit of it",
-          "zh": "我所言字字出自真心",
+          "zh": "我坚持我说过的每一个字",
           "note": "stand by 是「坚持、支持（说过的话）」；every bit of it 是「每一个字」。"
         },
         {
@@ -522,7 +522,7 @@ window.MUSICAL_SONGS["your-obedient-servant"] = {
         {
           "id": "l56",
           "text": "Weehawken. Dawn",
-          "zh": "天亮前，维霍肯见",
+          "zh": "维霍肯。黎明。",
           "note": "Weehawken 是新泽西对岸的决斗场地；Dawn 指 1804 年 7 月 11 日黎明。",
           "words": [
             {
@@ -537,7 +537,7 @@ window.MUSICAL_SONGS["your-obedient-servant"] = {
         {
           "id": "l57",
           "text": "Guns. Drawn",
-          "zh": "别忘了，带上武器",
+          "zh": "枪。已拔出。",
           "note": "Guns. Drawn. 两个词一顿：枪已拔出/上膛。drawn 是 draw 的过去分词。"
         },
         {
@@ -571,7 +571,7 @@ window.MUSICAL_SONGS["your-obedient-servant"] = {
         {
           "id": "l61",
           "text": "A dot Burr",
-          "zh": "A·波",
+          "zh": "A·伯尔",
           "note": "「A dot Burr」，伯尔的签名收尾。两个名字并排，决斗已不可避免。"
         }
       ]

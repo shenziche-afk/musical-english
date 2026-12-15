@@ -48,19 +48,19 @@ window.MUSICAL_SONGS["burn"] = {
         {
           "id": "l5",
           "text": "I thought you were mine",
-          "zh": "现在我以为你仍然属于我",
+          "zh": "我以为你属于我",
           "note": "I thought you were mine = 我以为你是我的。thought 把想法放在过去。过去时本身不能证明她现在改了主意。这里听出怀疑，是因为同一段从 knew 转到 said，最后才落到 thought。"
         },
         {
           "id": "l6",
           "text": "Do you know what Angelica said",
-          "zh": "你知道我收到你的第一封信之后",
+          "zh": "你知道安洁莉卡说了什么吗",
           "note": "do you know what Angelica said：反问句，不是真的在问他，而是在替自己回忆一句警告。"
         },
         {
           "id": "l7",
           "text": "when we saw your first letter arrive",
-          "zh": "安洁莉卡对我说了什么吗",
+          "zh": "当初我们看到你的第一封信寄到时",
           "note": "when we saw your first letter arrive：第一封信送到时，安吉莉卡就在她身边。see sth arrive 看着某物抵达。"
         },
         {
@@ -134,7 +134,7 @@ window.MUSICAL_SONGS["burn"] = {
         {
           "id": "l13",
           "text": "You built me palaces out of paragraphs",
-          "zh": "你在字里行间建起空中楼阁",
+          "zh": "你用一段段文字为我建起宫殿",
           "note": "build sth out of sth = 用……造出……；paragraphs = 段落。他用一段段情话给她造出宫殿。",
           "phrases": [
             {
@@ -150,7 +150,7 @@ window.MUSICAL_SONGS["burn"] = {
         {
           "id": "l14",
           "text": "you built cathedrals",
-          "zh": "画出镜花水月",
+          "zh": "你建起大教堂",
           "note": "cathedral = 大教堂。从宫殿升级到教堂：他把情话写成了信仰，她也真的信了。"
         }
       ]
@@ -170,7 +170,7 @@ window.MUSICAL_SONGS["burn"] = {
         {
           "id": "l16",
           "text": "I'm searching and scanning for answers",
-          "zh": "渴望得到答案",
+          "zh": "我在字里行间搜寻、扫视答案",
           "note": "search and scan = 反复搜寻、扫视；for answers = 为了找答案。她在信里寻找他是否爱过她的证据。"
         },
         {
@@ -266,7 +266,7 @@ window.MUSICAL_SONGS["burn"] = {
         {
           "id": "l26",
           "text": "In clearing your name",
-          "zh": "你洗清了你的名誉",
+          "zh": "为了洗清你的名声",
           "note": "in doing sth = 在……的过程中；clear one's name = 洗清名声。他为了洗清自己，把家毁了。",
           "phrases": [
             {
@@ -288,13 +288,13 @@ window.MUSICAL_SONGS["burn"] = {
         {
           "id": "l28",
           "text": "Do you know what Angelica said",
-          "zh": "你知道安洁莉卡知道你的所作所为之后",
+          "zh": "你知道安洁莉卡说了什么吗",
           "note": "与第 6 行同一句，但这次是『她读到你的所作所为之后』。同样的问题，答案更重。"
         },
         {
           "id": "l29",
           "text": "When she read what you'd done",
-          "zh": "她说了什么吗",
+          "zh": "当她读到你做的事",
           "note": "what you'd done = what you had done（你做过的事）。'd 是 had 的缩写，过去的过去。"
         },
         {
@@ -306,7 +306,7 @@ window.MUSICAL_SONGS["burn"] = {
         {
           "id": "l31",
           "text": "“You have married an Icarus",
-          "zh": "你的丈夫就像神话中的伊卡洛斯",
+          "zh": "你嫁给了一个伊卡洛斯",
           "note": "marry sb = 嫁给某人；Icarus 伊卡洛斯：希腊神话中戴着蜡制翅膀飞行的少年，飞得太高，翅膀被太阳融化。",
           "words": [
             {
@@ -368,7 +368,7 @@ window.MUSICAL_SONGS["burn"] = {
         {
           "id": "l35",
           "text": "and you are paranoid in every paragraph",
-          "zh": "每段文字中你都在",
+          "zh": "而且在每一段里你都偏执多疑",
           "note": "paranoid = 偏执多疑的；in every paragraph = 每一段里。他总在猜别人怎么看他。",
           "words": [
             {
@@ -383,7 +383,7 @@ window.MUSICAL_SONGS["burn"] = {
         {
           "id": "l36",
           "text": "how they perceive you",
-          "zh": "偏执于他人如何评价你",
+          "zh": "在于别人怎么看你",
           "note": "how they perceive you = 他们怎么看你。perceive = 感知、看待，比 see 更强调主观印象。"
         },
         {
@@ -424,13 +424,13 @@ window.MUSICAL_SONGS["burn"] = {
         {
           "id": "l40",
           "text": "how Eliza reacted when you broke her heart",
-          "zh": "好奇在你伤透了她的心后，伊莱沙做了什么吧",
+          "zh": "就让后世的历史学家好奇，你伤透她的心时伊莱莎作何反应吧",
           "note": "break sb's heart = 伤透某人的心；how Eliza reacted = 伊莱莎当时是什么反应。她要让这个答案永远空缺。"
         },
         {
           "id": "l41",
           "text": "You have torn it all apart",
-          "zh": "你把那颗心撕得四分五裂",
+          "zh": "你把这一切撕得粉碎",
           "note": "tear sth apart = 把某物撕碎、拆散；现在完成时 you have torn it all apart：你把一切撕碎了。"
         },
         {
@@ -454,7 +454,7 @@ window.MUSICAL_SONGS["burn"] = {
         {
           "id": "l45",
           "text": "The world has no right to my heart",
-          "zh": "其他所有人在我心中全无地位",
+          "zh": "这个世界无权占有我的心",
           "note": "have no right to = 对……没有权利；my heart = 我的心（我的感情）。她把公共世界挡在门外。",
           "phrases": [
             {
@@ -470,7 +470,7 @@ window.MUSICAL_SONGS["burn"] = {
         {
           "id": "l46",
           "text": "The world has no place in our bed",
-          "zh": "这个世界在我们的床上不占一隅",
+          "zh": "这个世界在我们的床上没有位置",
           "note": "have no place in = 在……里没有位置；our bed = 我们的床。私人空间不接受公众围观。"
         },
         {
@@ -503,7 +503,7 @@ window.MUSICAL_SONGS["burn"] = {
         {
           "id": "l50",
           "text": "You forfeit all rights to my heart",
-          "zh": "你背弃了你在我心中的地位",
+          "zh": "你丧失了对我这颗心的一切权利",
           "note": "forfeit = 丧失、被剥夺（权利、资格）；all rights to my heart = 对我心的一切权利。法律词，用在婚姻上格外冷。",
           "words": [
             {
@@ -518,7 +518,7 @@ window.MUSICAL_SONGS["burn"] = {
         {
           "id": "l51",
           "text": "You forfeit the place in our bed",
-          "zh": "你舍弃了我们床上的一隅",
+          "zh": "你失去了我们床上的位置",
           "note": "the place in our bed = 我们床上的位置。第 46 行的『没有位置』，这一句变成正式裁决。"
         },
         {

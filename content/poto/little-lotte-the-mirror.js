@@ -30,20 +30,20 @@ window.MUSICAL_SONGS["little-lotte-the-mirror"] = {
               "ipa": "/ˈwɒndə(r)/",
               "pos": "v.",
               "zh": "漫游、（心思）飘走",
-              "d": "本义是「无目的地走」，用于心思时表示走神：let her mind wander＝任她想入非非。"
+              "d": "本义是「无目的地走」，用于心思时表示走神：let her mind wander＝任思绪漫游。"
             }
           ]
         },
         {
           "id": "l2",
           "text": "You remember that, too...",
-          "zh": "你还记得！...",
+          "zh": "你也还记得那些……",
           "note": "You remember that, too...：too 表示「也」，指的是「你也记得」；省略号是拉乌尔试探的停顿。他要确认两人共享同一段记忆。"
         },
         {
           "id": "l3",
           "text": "... Little Lotte thought: Am I fonder of dolls...",
-          "zh": "小洛蒂心想，“我喜欢洋娃娃呢”",
+          "zh": "小洛蒂心想：我是更爱洋娃娃……",
           "note": "Am I fonder of dolls：fond of 是「喜爱」，fonder 是 fond 的比较级；这句是童书里的自问「我是不是更喜欢洋娃娃」。排比句式从这里开始。",
           "grammar": [
             {
@@ -108,7 +108,7 @@ window.MUSICAL_SONGS["little-lotte-the-mirror"] = {
         {
           "id": "l9",
           "text": "As we read to each other dark stories of the North...",
-          "zh": "我们轮流读北方的幽暗故事给对方听……",
+          "zh": "我们彼此读着北方那些幽暗的故事……",
           "note": "As we read to each other dark stories of the North：as 表「一边……一边」，read to each other 是「互相读给对方听」。dark stories of the North 指北欧的阴森传说，也是幽灵气质的来源。",
           "phrases": [
             {
@@ -234,7 +234,7 @@ window.MUSICAL_SONGS["little-lotte-the-mirror"] = {
         {
           "id": "l19",
           "text": "sharing in my triumph !",
-          "zh": "竟妄想侵占我的心血成果",
+          "zh": "竟想分沾我的胜利成果！",
           "note": "sharing in my triumph!：triumph 是「成功、胜利」，share in 是「分享、分沾」。幽灵把克里斯汀的成功算成自己的成果。",
           "words": [
             {
@@ -297,7 +297,7 @@ window.MUSICAL_SONGS["little-lotte-the-mirror"] = {
         {
           "id": "l25",
           "text": "enter at last, Master !",
-          "zh": "终于等到您了，导师！",
+          "zh": "终于进来吧，我的主人！",
           "note": "enter at last, Master!：enter 是「进来」，at last 是「终于」；Master 首字母大写，是「主人、导师」。这句把「天使」正式请进了房间。",
           "words": [
             {
@@ -320,7 +320,7 @@ window.MUSICAL_SONGS["little-lotte-the-mirror"] = {
         {
           "id": "l26",
           "text": "Flattering child, you shall know me,",
-          "zh": "乖巧的孩子你应明白",
+          "zh": "嘴甜的孩子，你一定会认识我",
           "note": "Flattering child, you shall know me：flattering 是「奉承的、会说话的」，shall 在这里不是将来时，而是承诺，「你会认识我的」。幽灵第一次直接对克里斯汀说话。",
           "grammar": [
             {
@@ -348,7 +348,7 @@ window.MUSICAL_SONGS["little-lotte-the-mirror"] = {
         {
           "id": "l29",
           "text": "I am there inside !",
-          "zh": "就能看到我就在这里",
+          "zh": "我就在那里面！",
           "note": "I am there inside!：there inside 是「就在里面」，副词 there 加 inside 强调位置。五个词，把镜像变成了入口。",
           "phrases": [
             {
@@ -396,7 +396,7 @@ window.MUSICAL_SONGS["little-lotte-the-mirror"] = {
         {
           "id": "l34",
           "text": "Hide no longer !",
-          "zh": "毋须再躲藏",
+          "zh": "别再躲藏了！",
           "note": "Hide no longer!：no longer 是「不再」，等于 hide no more。祈使句从请求升级成了命令。"
         },
         {
@@ -408,13 +408,13 @@ window.MUSICAL_SONGS["little-lotte-the-mirror"] = {
         {
           "id": "l36",
           "text": "I am your Angel...",
-          "zh": "我 就是你的音乐天使",
+          "zh": "我就是你的天使……",
           "note": "I am your Angel...：幽灵第一次用第一人称认领这个称呼；I am 后面一个省略号，温柔得可怕。"
         },
         {
           "id": "l37",
           "text": "Come to me: Angel of Music...",
-          "zh": "来我身边 ，音乐天使",
+          "zh": "来我身边，音乐天使……",
           "note": "Come to me: Angel of Music...：同一句召唤换到幽灵口中，冒号把「来」和称谓分开。两个角色的台词开始互换。"
         },
         {
@@ -442,7 +442,7 @@ window.MUSICAL_SONGS["little-lotte-the-mirror"] = {
         {
           "id": "l40",
           "text": "I am your Angel of Music...",
-          "zh": "我 就是你的音乐天使",
+          "zh": "我就是你的音乐天使……",
           "note": "I am your Angel of Music...：幽灵把整句说全，your 一字不让。他已经在替克里斯汀定义她自己。",
           "grammar": [
             {
@@ -458,13 +458,13 @@ window.MUSICAL_SONGS["little-lotte-the-mirror"] = {
         {
           "id": "l41",
           "text": "Come to me: Angel of Music...",
-          "zh": "来我身边 ，音乐天使",
+          "zh": "来我身边，音乐天使……",
           "note": "Come to me: Angel of Music...：同一句第三次出现，重复构成催眠。拉乌尔的追问被彻底盖了过去。"
         },
         {
           "id": "l42",
           "text": "Christine ! Angel !",
-          "zh": "克莉丝汀！天使！",
+          "zh": "克里斯汀！天使！",
           "note": "Christine! Angel!：两个感叹呼语并置，拉乌尔已经分不清自己在叫谁。这段二重唱在这里被切断，下一首《The Phantom of the Opera》紧接上来。"
         }
       ]

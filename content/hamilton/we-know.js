@@ -79,7 +79,7 @@ window.MUSICAL_SONGS["we-know"] = {
         {
           "id": "l7",
           "text": "To a Mr. James Reynolds way back in",
-          "zh": "付给一个詹姆斯.雷诺兹先生",
+          "zh": "付给一位詹姆斯·雷诺兹先生，时间要追溯到",
           "note": "to a Mr. James Reynolds = 付给一位詹姆斯·雷诺兹先生；way back in 后面要接年份，把时间往五年前推。"
         },
         {
@@ -97,7 +97,7 @@ window.MUSICAL_SONGS["we-know"] = {
         {
           "id": "l10",
           "text": "You are uniquely situated by virtue of your position—",
-          "zh": "你利用职位之便－－",
+          "zh": "你因职位而处于独特的位置——",
           "note": "uniquely situated = 处在独一无二的位置；by virtue of = 凭借、由于。指控的核心是：他利用财长职位谋私。",
           "grammar": [
             {
@@ -113,7 +113,7 @@ window.MUSICAL_SONGS["we-know"] = {
         {
           "id": "l11",
           "text": "Though ‘virtue’ is not a word I’d apply to this situation—",
-          "zh": "尽管我不想在这种情况下使用职位（道德）一词－－",
+          "zh": "不过“美德”这个词可不适用于这种情况——",
           "note": "双关：virtue 既是『美德』，也藏在 by virtue of（凭借）这个短语里。说话人等于说：这局面里没有美德可言。",
           "words": [
             {
@@ -128,13 +128,13 @@ window.MUSICAL_SONGS["we-know"] = {
         {
           "id": "l12",
           "text": "To seek financial gain, to stray from your sacred mission—",
-          "zh": "来赚取收益，糟践你的神圣使命－－",
+          "zh": "谋取私利，偏离你神圣的使命——",
           "note": "两个 to 不定式排比：牟取私利（seek financial gain）、偏离使命（stray from your sacred mission）。控诉一层层加码。"
         },
         {
           "id": "l13",
           "text": "And the evidence suggests you’ve engaged in speculation—",
-          "zh": "证据显示你已经被怀疑－－",
+          "zh": "证据显示你从事了投机买卖——",
           "note": "speculation 投机：买卖政府债券、赌行情。注意这才是真正严重的指控，比婚外情严重得多。",
           "words": [
             {
@@ -176,7 +176,7 @@ window.MUSICAL_SONGS["we-know"] = {
         {
           "id": "l17",
           "text": "Ya best g'wan run back where ya come from!",
-          "zh": "你最好还是希望跑回老家去吧哈哈",
+          "zh": "你最好还是滚回你来的地方去！",
           "note": "口语连读：ya = you，best = had better（最好），g'wan = go on。『滚回你来的地方去』，针对的是他的加勒比出身。",
           "phrases": [
             {
@@ -212,7 +212,7 @@ window.MUSICAL_SONGS["we-know"] = {
         {
           "id": "l20",
           "text": "You have nothing. I don’t have to tell you anything at all",
-          "zh": "你们什么都不知道，我根本没必要搭理你们哥仨",
+          "zh": "你们什么都没有。我根本不必告诉你们任何事",
           "note": "摊牌：你们手里只有存根，没有证据，我一句话都不用说。"
         },
         {
@@ -252,7 +252,7 @@ window.MUSICAL_SONGS["we-know"] = {
         {
           "id": "l25",
           "text": "No one else was in the room where it happened",
-          "zh": "事发地点无他人",
+          "zh": "当时房间里没有别人",
           "note": "呼应前面那首 The Room Where It Happens：『事发时没有别人在场』。这里是把封闭空间变成一纸保密协议。",
           "grammar": [
             {
@@ -274,7 +274,7 @@ window.MUSICAL_SONGS["we-know"] = {
         {
           "id": "l27",
           "text": "Um, yes",
-          "zh": "额，好吧",
+          "zh": "呃，是的",
           "note": "犹豫的『嗯，好吧』。历史上三位议员确实答应保密，故事才压了下去。"
         }
       ]
@@ -304,25 +304,25 @@ window.MUSICAL_SONGS["we-know"] = {
         {
           "id": "l29",
           "text": "And in a prosperous enough position to put wealth",
-          "zh": "同时也足够富有",
+          "zh": "而且处境足够优渥，能把财富",
           "note": "prosperous enough = 足够富裕；put wealth in the pockets of = 把钱放进……的口袋。勒索信的语气又软又狠。"
         },
         {
           "id": "l30",
           "text": "In the pockets of people like me: down on their luck",
-          "zh": "来把钱放到我这样的人的口袋里面：正不走运",
+          "zh": "塞进像我这样时运不济的人的口袋里",
           "note": "down on their luck = 运气不好、落魄。雷诺兹用自怜当筹码。"
         },
         {
           "id": "l31",
           "text": "You see, it was my wife who you decided to—”",
-          "zh": "你看，毕竟那是我的老婆你决定来－－",
+          "zh": "要知道，你决定勾搭的是我妻子——",
           "note": "信写到一半被截断：『你决定勾搭的是我妻子——』破折号表示话没说完、场面尴尬。"
         },
         {
           "id": "l32",
           "text": "Whaaaat—",
-          "zh": "槽－－",
+          "zh": "什么——",
           "note": "拖长的『什么——』：三人组震惊的喜剧效果，也是全剧最出名的一个反应音。"
         },
         {
@@ -334,7 +334,7 @@ window.MUSICAL_SONGS["we-know"] = {
         {
           "id": "l34",
           "text": "Escorted me to bed and when she had me in a corner",
-          "zh": "把我护送到床上，在她有我把柄的时候",
+          "zh": "把我带上床，趁我被逼到墙角",
           "note": "escort sb to bed = 陪某人上床；have sb in a corner = 把某人逼到角落、抓住把柄。两个短语把整件事说成一场设局。",
           "phrases": [
             {
@@ -365,7 +365,7 @@ window.MUSICAL_SONGS["we-know"] = {
         {
           "id": "l36",
           "text": "For a sordid fee",
-          "zh": "为了一笔卑鄙的费用",
+          "zh": "为了一笔肮脏的钱",
           "note": "sordid = 肮脏卑劣的；fee = 费用。明明是被敲诈，却用『费用』这个词，语气冷得刺人。"
         },
         {
@@ -386,19 +386,19 @@ window.MUSICAL_SONGS["we-know"] = {
         {
           "id": "l38",
           "text": "I may have mortally wounded my prospects",
-          "zh": "可能我在道德上伤害了我的前途",
+          "zh": "我可能已经致命地毁掉了自己的前途",
           "note": "mortally wound = 给予致命伤；prospects = 前途。他承认自己的政治前途可能已经被自己毁了。"
         },
         {
           "id": "l39",
           "text": "But my papers are orderly!",
-          "zh": "但我开的支票是合法的",
+          "zh": "但我的文件井井有条！",
           "note": "orderly = 有条理、干净。这是他真正想守住的东西：私人道德可以破产，公共账目必须清楚。"
         },
         {
           "id": "l40",
           "text": "As you can see I kept a record of every check in my checkered",
-          "zh": "如你所见，我每张支票都记录在案",
+          "zh": "如你所见，我把每一张支票都记在案，记在那部斑驳的",
           "note": "keep a record of = 记录；checkered 是双关：checkered history 指『有污点的、多波折的历史』，而 check 又是支票。",
           "grammar": [
             {
@@ -414,7 +414,7 @@ window.MUSICAL_SONGS["we-know"] = {
         {
           "id": "l41",
           "text": "History. Check it again against your list n’ see consistency",
-          "zh": "你们再看看，和你们的清单一不一致？",
+          "zh": "历史里。再拿它和你们的清单核对一下，看是否一致",
           "note": "check it against = 拿它和……核对；consistency = 前后一致。他把辩论变成查账。"
         },
         {
@@ -438,7 +438,7 @@ window.MUSICAL_SONGS["we-know"] = {
         {
           "id": "l45",
           "text": "But I have not committed treason and sullied my good name",
-          "zh": "但我从来没有背叛过谁还玷污我的英名",
+          "zh": "但我没有叛国，也没有玷污我的好名声",
           "note": "treason = 叛国；sully one's good name = 玷污名声。私德 vs 公罪，一句话分得干干净净。",
           "phrases": [
             {
@@ -536,7 +536,7 @@ window.MUSICAL_SONGS["we-know"] = {
         {
           "id": "l55",
           "text": "Alexander, rumors only grow. And we both",
-          "zh": "亚历山大，谣言只会渐渐生长",
+          "zh": "亚历山大，谣言只会越传越大。而我们俩",
           "note": "rumors only grow = 谣言只会越长越大。伯尔不否认、不承诺，只陈述一条规律。"
         },
         {

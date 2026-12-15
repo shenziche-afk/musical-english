@@ -130,7 +130,7 @@ window.MUSICAL_SONGS["stay-alive"] = {
         {
           "id": "l9",
           "text": "The cavalry’s not coming",
-          "zh": "骑士团久久不到",
+          "zh": "骑兵不会来了",
           "note": "cavalry = 骑兵；「not coming」是冷冰冰的判断：不会有援军。",
           "words": [
             {
@@ -167,7 +167,7 @@ window.MUSICAL_SONGS["stay-alive"] = {
         {
           "id": "l12",
           "text": "Provoke outrage, outright",
-          "zh": "引起公愤，现在",
+          "zh": "引起公愤，彻底地",
           "note": "provoke = 激起；outrage = 公愤。outright 在这里作副词，意思是「彻底地、干脆」。",
           "words": [
             {
@@ -307,7 +307,7 @@ window.MUSICAL_SONGS["stay-alive"] = {
         {
           "id": "l23",
           "text": "Stay alive ‘til this horror show is past",
-          "zh": "活下来，直到恐慌过去",
+          "zh": "活下来，直到这场恐怖的血战结束",
           "note": "‘til = until；horror show 指这场血腥的战争。主题句第一次完整出现。",
           "phrases": [
             {
@@ -359,7 +359,7 @@ window.MUSICAL_SONGS["stay-alive"] = {
         {
           "id": "l27",
           "text": "I ask for French aid, I pray that France has sent a ship",
-          "zh": "我去法国求援，希望他们送来舰队",
+          "zh": "我去法国求援，希望他们送来一艘船",
           "note": "拉法叶回法国争取援助。历史上他 1779 年 1 月登船返法，为法国远征军铺路，1780 年 4 月回到美国。",
           "words": [
             {
@@ -380,13 +380,13 @@ window.MUSICAL_SONGS["stay-alive"] = {
         {
           "id": "l29",
           "text": "We write essays against slavery",
-          "zh": "我们写下废奴的宣言",
+          "zh": "我们写下反对奴隶制的文章",
           "note": "历史上劳伦斯与汉密尔顿都反对奴隶制；劳伦斯还主张组建黑人参战，以获得自由。"
         },
         {
           "id": "l30",
           "text": "And every day’s a test of our camaraderie",
-          "zh": "而我们的友谊日益升华",
+          "zh": "而每一天都在考验我们的情谊",
           "note": "camaraderie = 同伴之间深厚的友谊；a test of = 对……的考验。",
           "words": [
             {
@@ -407,7 +407,7 @@ window.MUSICAL_SONGS["stay-alive"] = {
         {
           "id": "l32",
           "text": "We cut supply lines, we steal contraband",
-          "zh": "我们拦下敌方物资，偷走禁断品",
+          "zh": "我们切断补给线，劫走违禁品",
           "note": "supply lines = 补给线；contraband = 违禁品、走私货。",
           "words": [
             {
@@ -551,7 +551,7 @@ window.MUSICAL_SONGS["stay-alive"] = {
         {
           "id": "l45",
           "text": "He shits the bed at the Battle of Monmouth",
-          "zh": "因为蒙茅斯战役就让他吓尿了裤子",
+          "zh": "他在蒙茅斯战役中彻底搞砸了",
           "note": "shit the bed 是粗俗俚语「彻底搞砸」；历史上李在蒙茅斯下令撤退，后来被军事法庭审判。",
           "phrases": [
             {
@@ -613,7 +613,7 @@ window.MUSICAL_SONGS["stay-alive"] = {
         {
           "id": "l52",
           "text": "I’m sorry, is this not your speed?!",
-          "zh": "抱歉，这就是你的速度？！",
+          "zh": "抱歉，这不是你的速度吗？！",
           "note": "讽刺：is this not your speed? = 这不是你该有的速度吗？华盛顿在骂他磨蹭。",
           "phrases": [
             {
@@ -700,7 +700,7 @@ window.MUSICAL_SONGS["stay-alive"] = {
         {
           "id": "l60",
           "text": "Without a pot to piss in",
-          "zh": "生活都没法自理",
+          "zh": "一无所有，穷得叮当响",
           "note": "粗俗习语，字面「连个尿壶都没有」，形容一无所有、狼狈不堪。",
           "phrases": [
             {
@@ -732,7 +732,7 @@ window.MUSICAL_SONGS["stay-alive"] = {
         {
           "id": "l62",
           "text": "Washington cannot be left alone to his devices",
-          "zh": "华盛顿才生活不能自理呢",
+          "zh": "华盛顿不能没人管束、任他自行其是",
           "note": "leave sb to his own devices = 让某人自行其是、无人管束；李反过来说华盛顿不该独断。",
           "phrases": [
             {
@@ -748,7 +748,7 @@ window.MUSICAL_SONGS["stay-alive"] = {
         {
           "id": "l63",
           "text": "Indecisive, from crisis to crisis",
-          "zh": "他懦弱到无法面对危机",
+          "zh": "优柔寡断，危机一个接一个",
           "note": "indecisive = 优柔寡断；from crisis to crisis = 一个危机接一个危机。",
           "words": [
             {
@@ -807,7 +807,7 @@ window.MUSICAL_SONGS["stay-alive"] = {
         {
           "id": "l70",
           "text": "Strong words from Lee, someone oughta hold him to it",
-          "zh": "可他口出狂言，总有人得管管",
+          "zh": "李说得倒是硬气，总得有人让他兑现这话",
           "note": "hold sb to sth = 要某人兑现说过的话；oughta = ought to 的口语。",
           "phrases": [
             {

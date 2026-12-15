@@ -149,7 +149,7 @@ window.MUSICAL_SONGS["that-would-be-enough"] = {
         {
           "id": "l12",
           "text": "You knew you’d fight until the war was won.",
-          "zh": "我知道你会战斗到战争结束",
+          "zh": "你知道你会一直战斗到战争胜利",
           "note": "you'd = you would；until the war was won 用过去时表将来（间接引语式的叙述）。",
           "grammar": [
             {
@@ -395,7 +395,7 @@ window.MUSICAL_SONGS["that-would-be-enough"] = {
         {
           "id": "l31",
           "text": "the words you keep erasing",
-          "zh": "那些一直在你脑中擦去",
+          "zh": "那些你不断擦掉的字句",
           "note": "keep doing = 一直做；erase = 擦掉、删除。写又删，是汉密尔顿的日常。",
           "words": [
             {
@@ -495,7 +495,7 @@ window.MUSICAL_SONGS["that-would-be-enough"] = {
         {
           "id": "l40",
           "text": "if I could grant you a peace of mind,",
-          "zh": "如果我能给你一个主意",
+          "zh": "如果我能给你一份内心的安宁",
           "note": "grant sb sth = 给予某人某物；peace of mind = 内心的安宁。",
           "phrases": [
             {
@@ -553,7 +553,7 @@ window.MUSICAL_SONGS["that-would-be-enough"] = {
         {
           "id": "l45",
           "text": "where you decided to stay.",
-          "zh": "在你决定留下的地方",
+          "zh": "（在这一章里）你决定留下",
           "note": "where 引导定语从句修饰 chapter：在这一章里，你决定留下。"
         },
         {

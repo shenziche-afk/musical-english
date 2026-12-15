@@ -126,7 +126,7 @@ window.MUSICAL_SONGS["hurricane"] = {
         {
           "id": "l10",
           "text": "Wrote everything down far as I could see",
-          "zh": "把目所能及的生灵涂炭，写成篇章",
+          "zh": "目之所及的一切都写下来",
           "note": "write everything down = 把一切都记下来；far as I could see = 目之所及。他要把眼前的灾难全部写成文字。"
         },
         {
@@ -208,13 +208,13 @@ window.MUSICAL_SONGS["hurricane"] = {
         {
           "id": "l19",
           "text": "I wrote my way to revolution",
-          "zh": "我的文笔谱写了革命的辉煌",
+          "zh": "我一路写到革命",
           "note": "write one's way to revolution = 一路写到革命。笔先到，枪才到。"
         },
         {
           "id": "l20",
           "text": "I was louder than the crack in the bell",
-          "zh": "我呼喊的能量 比自由之钟更强",
+          "zh": "我比那口钟上的裂缝更响亮",
           "note": "louder than the crack in the bell：crack in the bell 指自由钟上的裂缝，是美国独立的象征。他说自己的文字比钟声更响。",
           "words": [
             {
@@ -235,7 +235,7 @@ window.MUSICAL_SONGS["hurricane"] = {
         {
           "id": "l22",
           "text": "I wrote about The Constitution and defended it well",
-          "zh": "宪法威严得以捍卫，也因我写下的浩瀚篇章",
+          "zh": "我撰文论述宪法，并出色地捍卫了它",
           "note": "the Constitution = 美国宪法；defend it well = 出色地捍卫它。他写了《联邦党人文集》八十五篇中的五十一篇。"
         },
         {
@@ -269,7 +269,7 @@ window.MUSICAL_SONGS["hurricane"] = {
         {
           "id": "l26",
           "text": "I picked up a pen, I wrote my own deliverance",
-          "zh": "我拿起笔, 写出自我救赎的方向",
+          "zh": "写下我自己的救赎",
           "note": "pick up a pen = 拿起笔；deliverance = 拯救、解脱。末句把『写作』升级成『自救』。",
           "words": [
             {
@@ -292,7 +292,7 @@ window.MUSICAL_SONGS["hurricane"] = {
         {
           "id": "l27",
           "text": "In the eye of a hurricane",
-          "zh": "台风眼里",
+          "zh": "飓风眼里",
           "note": "副歌重现，但语境变了：这一次的『飓风』是他自己惹出的雷诺兹危机。"
         },
         {
@@ -328,7 +328,7 @@ window.MUSICAL_SONGS["hurricane"] = {
         {
           "id": "l33",
           "text": "We were sick and she was holding me",
-          "zh": "我们满身疾病，她抱着我",
+          "zh": "我们都病了，她抱着我",
           "note": "we were sick：两人都染了病。据记载母亲死于热病，汉密尔顿也病倒了，却被救活。"
         },
         {
@@ -360,7 +360,7 @@ window.MUSICAL_SONGS["hurricane"] = {
         {
           "id": "l37",
           "text": "Write everything down, far as I can see…",
-          "zh": "把能想到的一切，写成篇章",
+          "zh": "把目之所及的一切都记下来",
           "note": "write everything down 重复 1772 年的动作；far as I can see 重复上一段——同样的方法，不同的危机。"
         },
         {
@@ -399,7 +399,7 @@ window.MUSICAL_SONGS["hurricane"] = {
         {
           "id": "l42",
           "text": "Way I can protect my legacy",
-          "zh": "我的功绩 方可万世流芳",
+          "zh": "保护我身后遗产的唯一方式",
           "note": "protect one's legacy = 保住自己身后的名声。这是他给自己找到的唯一理由。",
           "phrases": [
             {
@@ -421,7 +421,7 @@ window.MUSICAL_SONGS["hurricane"] = {
         {
           "id": "l44",
           "text": "The Reynolds Pamphlet",
-          "zh": "雷诺兹手册",
+          "zh": "雷诺兹小册子",
           "note": "最后一行直接报出下一首歌的名字《The Reynolds Pamphlet》：他所谓的『飓风眼』，就是那本小册子。"
         }
       ]

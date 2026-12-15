@@ -167,7 +167,7 @@ window.MUSICAL_SONGS["i-know-him"] = {
         {
           "id": "l14",
           "text": "What was it, eighty-five?",
-          "zh": "多少年，85年？",
+          "zh": "是哪一年来着，八五年？",
           "note": "What was it, …? = 那是哪年来着？1785 年亚当斯在伦敦觐见乔治三世，距离 1796 年大选已十一年。"
         },
         {
@@ -197,13 +197,13 @@ window.MUSICAL_SONGS["i-know-him"] = {
         {
           "id": "l16",
           "text": "Oceans rise",
-          "zh": "潮起潮落",
+          "zh": "海洋升起",
           "note": "Oceans rise = 海洋升起；夸张的自然意象，与下一行形成对仗。"
         },
         {
           "id": "l17",
           "text": "Empires fall",
-          "zh": "王朝更迭",
+          "zh": "帝国覆灭",
           "note": "Empires fall = 帝国覆灭；暗示连大英帝国也逃不过兴衰，美国更不在话下。",
           "grammar": [
             {
@@ -215,7 +215,7 @@ window.MUSICAL_SONGS["i-know-him"] = {
         {
           "id": "l18",
           "text": "Next to Washington, they all look small",
-          "zh": "继华盛顿之后，无人能与其比肩",
+          "zh": "跟华盛顿一比，他们都显得渺小",
           "note": "next to = 与……相比；look small = 显得渺小。"
         },
         {
@@ -227,7 +227,7 @@ window.MUSICAL_SONGS["i-know-him"] = {
         {
           "id": "l20",
           "text": "Watch them run",
-          "zh": "看着他们执政",
+          "zh": "看他们四处奔逃",
           "note": "watch sb do sth = 看着某人做某事；run 在这里既可理解为「执政、运作国家」，也有「四处奔逃」的双关。",
           "grammar": [
             {

@@ -91,7 +91,7 @@ window.MUSICAL_SONGS["my-shot"] = {
         {
           "id": "l6",
           "text": "I'm 'a get a scholarship to King's College",
-          "zh": "国王学院的奖学金我已获得",
+          "zh": "我要拿到国王学院的奖学金",
           "note": "I’m ’a = I’m gonna；scholarship 奖学金；King’s College 即后来的哥伦比亚大学。",
           "grammar": [
             {
@@ -107,7 +107,7 @@ window.MUSICAL_SONGS["my-shot"] = {
         {
           "id": "l7",
           "text": "I probroly shouldn't brag, but dag, I amaze and astonish",
-          "zh": "我不该自夸，但是我真是天才难得",
+          "zh": "我不该自夸，但天哪，我真是令人惊叹",
           "note": "prolly = probably 的口语；dag 是感叹词；amaze and astonish 同义叠加，也押韵。"
         },
         {
@@ -140,7 +140,7 @@ window.MUSICAL_SONGS["my-shot"] = {
         {
           "id": "l11",
           "text": "I'm a diamond in the rough, a shiny piece of coal",
-          "zh": "如同沙中的黄金，未雕琢的钻石",
+          "zh": "如同未经打磨的钻石，一块发亮的煤",
           "note": "a diamond in the rough = 未经打磨的钻石；a shiny piece of coal 是自嘲版。",
           "phrases": [
             {
@@ -180,7 +180,7 @@ window.MUSICAL_SONGS["my-shot"] = {
         {
           "id": "l16",
           "text": "I have learned to manage, I don't have a gun to brandish",
-          "zh": "我一肩扛起，没有资本可言说",
+          "zh": "我学会了应对，手里没有枪可挥舞",
           "note": "manage = 应对；brandish = 挥舞（武器）。他没有枪，只有一张嘴。"
         },
         {
@@ -425,13 +425,13 @@ window.MUSICAL_SONGS["my-shot"] = {
         {
           "id": "l48",
           "text": "The unrest in France will lead to 'onarchy?",
-          "zh": "法国的动乱会引向无政府主义么",
+          "zh": "法国的动乱会引向君主制吗？",
           "note": "the unrest in France：法国大革命前夜；’onarchy 是 monarchy 吞音。"
         },
         {
           "id": "l49",
           "text": "'Onarchy? How you say, how you say, 'anarchy?'“",
-          "zh": "没政府？该怎么说，无政府？",
+          "zh": "君主制？怎么说，怎么说，'无政府'？",
           "note": "’anarchy’ 无政府状态；拉法叶带口音的梗。"
         },
         {
@@ -477,7 +477,7 @@ window.MUSICAL_SONGS["my-shot"] = {
         {
           "id": "l55",
           "text": "I'm joining the rebellion cuz I know it's my chance",
-          "zh": "我加入革命是因为我不想再缝补衣裤",
+          "zh": "我加入革命是因为我知道这是我的机会",
           "note": "joining the rebellion cuz I know it’s my chance。"
         },
         {
@@ -535,7 +535,7 @@ window.MUSICAL_SONGS["my-shot"] = {
         {
           "id": "l62",
           "text": "On a stallion with the first black battalion",
-          "zh": "等我带领第一只黑人部队",
+          "zh": "等我带领第一支黑人部队",
           "note": "first black battalion：历史上劳伦斯主张组建黑人士兵营。"
         },
         {
@@ -643,7 +643,7 @@ window.MUSICAL_SONGS["my-shot"] = {
         {
           "id": "l76",
           "text": "Poppin' a squat on conventional wisdom, like it or not",
-          "zh": "思想碰撞，火花四溅",
+          "zh": "不管别人爱不爱听，都要颠覆传统观念",
           "note": "poppin’ a squat = 蹲着占地方；conventional wisdom = 传统观点。"
         },
         {
@@ -655,7 +655,7 @@ window.MUSICAL_SONGS["my-shot"] = {
         {
           "id": "l78",
           "text": "Give me a position, show me where the ammunition is!",
-          "zh": "给我个职位，告诉我在哪装载弹药",
+          "zh": "给我个职位，告诉我弹药在哪里",
           "note": "give me a position, show me where the ammunition is：给我位置和弹药。"
         },
         {
@@ -931,7 +931,7 @@ window.MUSICAL_SONGS["my-shot"] = {
         {
           "id": "l117",
           "text": "In my sleep? Seven feet ahead of me?",
-          "zh": "在睡梦之中？或是只有七步之遥？",
+          "zh": "在睡梦之中？或在七英尺之外？",
           "note": "in my sleep? seven feet ahead of me? 具体的想象。"
         },
         {
@@ -955,7 +955,7 @@ window.MUSICAL_SONGS["my-shot"] = {
         {
           "id": "l121",
           "text": "Where I come from some get half as many",
-          "zh": "我的故乡，活不到十岁的人也不少",
+          "zh": "我的故乡，有人只活到十岁",
           "note": "some get half as many：有人只活到十岁。"
         },
         {
@@ -1055,7 +1055,7 @@ window.MUSICAL_SONGS["my-shot"] = {
         {
           "id": "l135",
           "text": "But Jesus, between all the bleedin' 'n fightin",
-          "zh": "不管怎样，在流血抗争中",
+          "zh": "可是天哪，在流血和战斗之间",
           "note": "between all the bleedin’ ’n fightin：在流血和战斗之间。"
         },
         {

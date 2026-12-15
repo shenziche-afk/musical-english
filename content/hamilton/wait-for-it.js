@@ -56,7 +56,7 @@ window.MUSICAL_SONGS["wait-for-it"] = {
         {
           "id": "l3",
           "text": "He's on the British side in Georgia",
-          "zh": "她丈夫是英驻乔治亚的首领",
+          "zh": "她丈夫在乔治亚站在英国一边",
           "note": "on the British side = 站在英国那边；Georgia = 乔治亚，当时是英属殖民地之一。",
           "phrases": [
             {
@@ -72,7 +72,7 @@ window.MUSICAL_SONGS["wait-for-it"] = {
         {
           "id": "l4",
           "text": "He's trying to keep the colonies in line",
-          "zh": "试图统领残存的殖民地",
+          "zh": "试图让殖民地俯首听命",
           "note": "keep the colonies in line = 让殖民地守规矩、受控制；in line 指听话、归位。",
           "phrases": [
             {
@@ -127,7 +127,7 @@ window.MUSICAL_SONGS["wait-for-it"] = {
         {
           "id": "l10",
           "text": "It takes and it takes and it takes",
-          "zh": "爱一个人需要付出勇气、耐心和努力",
+          "zh": "它不断索取，索取，索取",
           "note": "it takes and it takes and it takes = 爱不断索取、索取、索取。三连重复是这首歌的核心节奏。",
           "phrases": [
             {
@@ -143,7 +143,7 @@ window.MUSICAL_SONGS["wait-for-it"] = {
         {
           "id": "l11",
           "text": "And we keep loving anyway",
-          "zh": "路途再险，从不言弃",
+          "zh": "尽管如此，我们仍继续去爱",
           "note": "anyway = 尽管如此。we keep loving anyway = 我们还是一样去爱。"
         },
         {
@@ -155,7 +155,7 @@ window.MUSICAL_SONGS["wait-for-it"] = {
         {
           "id": "l13",
           "text": "And we break",
-          "zh": "也有分分合合",
+          "zh": "也会崩溃心碎",
           "note": "and we break = 我们也会崩溃、心碎。break 在这里是不及物动词。"
         },
         {
@@ -173,7 +173,7 @@ window.MUSICAL_SONGS["wait-for-it"] = {
         {
           "id": "l16",
           "text": "When so many have tried",
-          "zh": "就像那么多人都跟我一样苦苦追寻",
+          "zh": "尽管那么多人都尝试过",
           "note": "when so many have tried = 尽管那么多人追求过她。when 在这里表让步。"
         },
         {
@@ -199,7 +199,7 @@ window.MUSICAL_SONGS["wait-for-it"] = {
         {
           "id": "l19",
           "text": "My grandfather was a fire and brimstone preacher",
-          "zh": "家祖讲传基督的福音",
+          "zh": "我祖父是个满口地狱硫磺之火的布道者",
           "note": "fire and brimstone = 地狱的硫磺与火，指吓唬人的布道风格；他的祖父是神学家乔纳森·爱德华兹。",
           "phrases": [
             {
@@ -602,7 +602,7 @@ window.MUSICAL_SONGS["wait-for-it"] = {
         {
           "id": "l66",
           "text": "Time",
-          "zh": "做汉密尔顿是什么滋味？",
+          "zh": "时间",
           "note": "第三遍「时间」，然后突然转成问句。"
         },
         {
@@ -630,7 +630,7 @@ window.MUSICAL_SONGS["wait-for-it"] = {
         {
           "id": "l69",
           "text": "He exhibits no restraint",
-          "zh": "他直言直语，毫无保留",
+          "zh": "他毫无克制",
           "note": "exhibit no restraint = 毫不克制。exhibit = 表现出；restraint = 克制、约束。",
           "words": [
             {
@@ -645,7 +645,7 @@ window.MUSICAL_SONGS["wait-for-it"] = {
         {
           "id": "l70",
           "text": "He takes and he takes and he takes",
-          "zh": "他抓紧每分每秒",
+          "zh": "他不断索取，索取，索取",
           "note": "he takes and he takes and he takes = 他不断索取、索取、索取。照抄前面「爱/死亡」的句式，把汉密尔顿也写成一种自然力。"
         },
         {
@@ -685,7 +685,7 @@ window.MUSICAL_SONGS["wait-for-it"] = {
         {
           "id": "l75",
           "text": "He seems to thrive when so few survive, then Goddamnit—",
-          "zh": "众人败下阵来，唯独他乘胜追击——天煞也！",
+          "zh": "当很少人能活下来时，他似乎反而活得风生水起，然后——妈的——",
           "note": "thrive = 茁壮成长、兴旺；when so few survive = 在很少有人活下来的时候。goddamnit 是感叹词。",
           "words": [
             {
@@ -720,7 +720,7 @@ window.MUSICAL_SONGS["wait-for-it"] = {
         {
           "id": "l78",
           "text": "Life doesn't discriminate",
-          "zh": "人生而平等",
+          "zh": "生活同样不区别对待",
           "note": "life doesn’t discriminate = 人生也不区别对待。主语从爱、死亡换成了人生。"
         },
         {
@@ -768,7 +768,7 @@ window.MUSICAL_SONGS["wait-for-it"] = {
         {
           "id": "l86",
           "text": "Then I'm willin' to",
-          "zh": "那我必定",
+          "zh": "那我愿意",
           "note": "then I’m willin’ to = 那么我愿意……。willin’ = willing 的口语省音，句子悬在半空。"
         },
         {

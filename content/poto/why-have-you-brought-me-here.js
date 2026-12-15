@@ -22,7 +22,7 @@ window.MUSICAL_SONGS["why-have-you-brought-me-here"] = {
         {
           "id": "l1",
           "text": "Raoul: Why have you brought us here?",
-          "zh": "劳尔：我们为什么来这里？",
+          "zh": "劳尔：你为什么把我们带到这儿？",
           "note": "拉乌尔开口就是质问：你为什么把我们带到这儿？语言点：bring 是朝说话人方向「带来」，与 take（带走）方向相反。",
           "words": [
             {
@@ -37,7 +37,7 @@ window.MUSICAL_SONGS["why-have-you-brought-me-here"] = {
         {
           "id": "l2",
           "text": "Christine: Don't take me back there!",
-          "zh": "克里斯汀：别带我回去！",
+          "zh": "克里斯汀：别把我带回那儿去！",
           "note": "克里斯汀的回应是求他别送她回去。语言点：take me back there 里一个 there 就说清了方向，也点明了恐惧的来源。"
         },
         {
@@ -80,13 +80,13 @@ window.MUSICAL_SONGS["why-have-you-brought-me-here"] = {
         {
           "id": "l6",
           "text": "Raoul: Christine, don't say that",
-          "zh": "劳：克里斯汀 别瞎说了",
+          "zh": "劳：克里斯汀，别说这种话",
           "note": "拉乌尔想让她住口：别说这种话。语言点：don't say that 是最直接的制止，比 you're wrong 温和，却更急。"
         },
         {
           "id": "l7",
           "text": "Christine: Those eyes that burn!",
-          "zh": "克：那怒火迸发的双眼",
+          "zh": "克：那双灼烧的眼睛！",
           "note": "她不肯停：那双灼人的眼睛。语言点：those eyes that burn 用定语从句把形容词变成动作，眼睛在「烧」。",
           "words": [
             {
@@ -101,7 +101,7 @@ window.MUSICAL_SONGS["why-have-you-brought-me-here"] = {
         {
           "id": "l8",
           "text": "Raoul: Don't even think it",
-          "zh": "劳：别疑神疑鬼了",
+          "zh": "劳：想都别想",
           "note": "他继续否认：想都别想。语言点：Don't even think it 比 Don't think about it 更强势，even 加强了禁止的力度。"
         }
       ]
@@ -121,7 +121,7 @@ window.MUSICAL_SONGS["why-have-you-brought-me-here"] = {
         {
           "id": "l10",
           "text": "Raoul: Forget this waking nightmare",
-          "zh": "劳：忘了这不眠梦魇吧",
+          "zh": "劳：忘了这清醒时的噩梦吧",
           "note": "他换了个说法：把这醒着的噩梦忘掉。语言点：waking nightmare 是矛盾修辞——梦却醒着，说明恐惧无处可躲。",
           "words": [
             {
@@ -136,7 +136,7 @@ window.MUSICAL_SONGS["why-have-you-brought-me-here"] = {
         {
           "id": "l11",
           "text": "Christine: The Phantom of the Opera will kill...and kill again! Raoul: This phantom is a fable. Believe me, there is no Phantom of the Opera",
-          "zh": "克：剧院魅影也绝不会迟疑;劳：都是子虚无有 相信我 哪有什么剧院魅影",
+          "zh": "克：歌剧魅影会杀人……还会一杀再杀！劳：歌剧魅影只是寓言。相信我，根本没有什么歌剧魅影",
           "note": "两人的句子第一次正面撞上：她说他会一杀再杀，他说魅影只是寓言。语言点：fable 是「寓言、编出来的故事」，比 lie 体面得多。",
           "words": [
             {
@@ -151,7 +151,7 @@ window.MUSICAL_SONGS["why-have-you-brought-me-here"] = {
         {
           "id": "l12",
           "text": "Christine/Raoul: My God, who is this man",
-          "zh": "劳/克：老天 到底是谁——",
+          "zh": "天啊，这个男人到底是谁？",
           "note": "同一个问句由两个人唱出：天啊，这个人到底是谁。语言点：who is this man 用 this 而不是 that，把人拉到眼前。",
           "grammar": [
             {
@@ -167,25 +167,25 @@ window.MUSICAL_SONGS["why-have-you-brought-me-here"] = {
         {
           "id": "l13",
           "text": "Christine: ...who hunts to kill? Raoul: ...this mask of death?",
-          "zh": "克：在猎杀别人？劳：在这死亡面具下？",
+          "zh": "克：……那个猎杀他人的人？劳：……这张死亡的面具？",
           "note": "两个半句互相接续：一个问他在猎杀谁，一个问面具下是谁。语言点：hunt to kill 用不定式表目的，把「猎」和「杀」焊在一起。"
         },
         {
           "id": "l14",
           "text": "-I can't escape fromhim...I never will!",
-          "zh": "克：我无法摆脱他...永远逃不掉！Raoul: Whose is this voice you hear...with every breath?劳：时刻纠缠你的到底是谁的声音？",
+          "zh": "克：我无法摆脱他……永远逃不掉！劳：你每次呼吸都听见的，到底是谁的声音……？",
           "note": "她说逃不掉；他问那声音为什么每次呼吸都在。语言点：with every breath 是时间状语，把纠缠写成生理节奏。"
         },
         {
           "id": "l15",
           "text": "Both: And in this labyrinth,where light is blind",
-          "zh": "合：在这黑夜也盲目的迷宫中",
+          "zh": "合：在这连光也失明的迷宫中",
           "note": "两人终于唱在同一句上：在这迷宫里，连光都是盲的。语言点：labyrinth 比 maze 更书面，暗示地下通道像神话里的迷宫。"
         },
         {
           "id": "l16",
           "text": "the Phantom of the Opera is here(there) inside my(your) mind",
-          "zh": "剧院魅影就在这里（那里）潜藏于我（你）脑海",
+          "zh": "歌剧魅影就在这（那）里，在我（你）脑海深处",
           "note": "同一句歌词分给两个视角：魅影在「我」的脑中，也在「你」的脑中。语言点：括号里的替换词是给另一个声部的，和声因此变成了对话。",
           "phrases": [
             {
@@ -201,7 +201,7 @@ window.MUSICAL_SONGS["why-have-you-brought-me-here"] = {
         {
           "id": "l17",
           "text": "Raoul: There is no Phantom of the Opera",
-          "zh": "劳：根本就没有剧院魅影",
+          "zh": "劳：根本就没有歌剧魅影",
           "note": "拉乌尔最后一次否认，短句像关门。语言点：There is no... 是存在句的否定式，干脆、没有余地。"
         }
       ]
@@ -221,7 +221,7 @@ window.MUSICAL_SONGS["why-have-you-brought-me-here"] = {
         {
           "id": "l19",
           "text": "To a world where the daylight dissolves into darkness, darkness",
-          "zh": "那里 日光消于暗夜",
+          "zh": "那里，白昼一点点溶入黑暗，黑暗",
           "note": "她描述那个世界：日光一点点溶进黑暗。语言点：dissolve into 是「溶解成」，比 turn into 更有渐变的过程感。",
           "words": [
             {
@@ -248,7 +248,7 @@ window.MUSICAL_SONGS["why-have-you-brought-me-here"] = {
         {
           "id": "l22",
           "text": "Can I ever escape from that face?",
-          "zh": "他的容貌烙印在心挥之不去",
+          "zh": "我怎么可能逃开那张脸？",
           "note": "第二问：我怎么可能逃开那张脸。语言点：escape from 后接具体对象，from 表示「脱离」的来源。"
         },
         {
@@ -493,7 +493,7 @@ window.MUSICAL_SONGS["why-have-you-brought-me-here"] = {
       "title": "两种证明",
       "titleEn": "Two Kinds of Proof",
       "kind": "story",
-      "bodyEn": "Raoul is not a coward. He is a man with a simple theory, and the theory is that the world behaves. Ghosts belong to nursemaids; a theatre belongs to managers, contracts and gas lamps. Christine has come back from somewhere his theory does not cover, and every sentence she speaks costs him something. So he offers her the kindest word he has: a dream. She refuses it. Try listening for one phrase at a time. Raoul wants to explain away her fear. Christine keeps returning to what she saw. They want to be in harmony, but neither can accept the other’s account. The form says what the words cannot: one event, two sides, and neither side will move.",
+      "bodyEn": "Raoul is not a coward. He is a man with a simple theory, and the theory is that the world behaves. Ghosts belong to nursemaids; a theatre belongs to managers, contracts and gas lamps. Christine has come back from somewhere his theory does not cover, and every sentence she speaks costs him something. So he offers her the kindest word he has: a dream. She refuses it. Try listening for one phrase at a time. Raoul wants to explain away her fear. Christine keeps returning to what she saw and heard (Raoul’s lyric calls it “what you heard”; Christine insists “I’ve seen him”). They want to be in harmony, but neither can accept the other’s account. The form says what the words cannot: one event, two sides, and neither side will move.",
       "glossary": [
         {
           "w": "theory",
@@ -544,6 +544,10 @@ window.MUSICAL_SONGS["why-have-you-brought-me-here"] = {
         {
           "title": "Gaston Leroux, The Phantom of the Opera (Project Gutenberg)",
           "url": "https://www.gutenberg.org/ebooks/175"
+        },
+        {
+          "title": "Vagalume · Why Have You Brought Me Here? (lyrics)",
+          "url": "https://www.vagalume.com.br/the-phantom-of-the-opera/why-have-you-brought-me-here.html"
         }
       ],
       "quizVersion": 2

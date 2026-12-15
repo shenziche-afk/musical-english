@@ -46,7 +46,7 @@ window.MUSICAL_SONGS["prologue"] = {
         {
           "id": "l5",
           "text": "A papier-mâché musical box in the shape of a barrel organ",
-          "zh": "一个纸质手摇风琴音乐盒",
+          "zh": "一个做成手摇风琴形状的纸浆音乐盒",
           "note": "papier-mâché 纸浆；barrel organ 手摇风琴。音乐盒的外壳是纸浆做的，很轻，也很旧。",
           "words": [
             {
@@ -91,7 +91,7 @@ window.MUSICAL_SONGS["prologue"] = {
           "id": "l8",
           "text": "still in working order",
           "zh": "如今还能正常演奏",
-          "note": "still in working order：几十年过去，它还能转、还能响。"
+          "note": "still in working order：二十多年过去，它还能转、还能响。"
         },
         {
           "id": "l9",
@@ -154,7 +154,7 @@ window.MUSICAL_SONGS["prologue"] = {
         {
           "id": "l17",
           "text": "to the Vicomte de Chagny. Thank you, sir",
-          "zh": "由劳尔·夏尼子爵拍得",
+          "zh": "由劳尔·夏尼子爵拍得。谢谢您，先生",
           "note": "the Vicomte de Chagny 夏尼子爵，也就是老年的拉乌尔——买下音乐盒的人正是他。",
           "words": [
             {
@@ -199,7 +199,7 @@ window.MUSICAL_SONGS["prologue"] = {
         {
           "id": "l20",
           "text": "She often spoke of you, my friend",
-          "zh": "朋友 她常谈及你的过往",
+          "zh": "朋友 她常提起你",
           "note": "my friend 是拉乌尔对音乐盒说话——把人称给了物件，孤独感就出来了。"
         },
         {
@@ -296,13 +296,13 @@ window.MUSICAL_SONGS["prologue"] = {
         {
           "id": "l30",
           "text": "and fitted all parts of it with wiring for the new electric light",
-          "zh": "并且装上了新型电灯",
+          "zh": "并为它的各个部件装好电线，以接上新型电灯",
           "note": "fit ... with wiring：给它装上电线；new electric light 电灯，1905 年正是电气化的年代。"
         },
         {
           "id": "l31",
           "text": "so that we may get a hint of what it may look like when reassembled",
-          "zh": "以便我们一睹它当年的风采",
+          "zh": "好让我们略微窥见它重新组装后的样子",
           "note": "get a hint of：窥见一点；what it may look like 它可能是什么样子。"
         },
         {

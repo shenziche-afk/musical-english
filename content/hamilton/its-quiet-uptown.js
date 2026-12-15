@@ -24,7 +24,7 @@ window.MUSICAL_SONGS["its-quiet-uptown"] = {
         {
           "id": "l1",
           "text": "IT’S QUIET UPTOWN",
-          "zh": "城郊静悄悄",
+          "zh": "上城静悄悄",
           "note": "曲名直接点出「上城很安静」。全大写是标题式写法，像一块字幕把场景钉在纽约上城。"
         },
         {
@@ -45,7 +45,7 @@ window.MUSICAL_SONGS["its-quiet-uptown"] = {
         {
           "id": "l3",
           "text": "There is suffering too terrible to name.",
-          "zh": "也有难以名状的打击",
+          "zh": "也有太可怕而无法言说的痛苦",
           "note": "有些痛苦太可怕，无法命名。too...to... 结构表示「太……以致不能……」；name 作动词是「说出名字、形容」。",
           "grammar": [
             {
@@ -67,7 +67,7 @@ window.MUSICAL_SONGS["its-quiet-uptown"] = {
         {
           "id": "l5",
           "text": "and push away the unimaginable.",
-          "zh": "强忍伤痛",
+          "zh": "把难以想象的事推开",
           "note": "并把「难以想象的事」推开。push away 是「推拒、不愿面对」；unimaginable 由此成为全曲的关键词。",
           "words": [
             {
@@ -88,7 +88,7 @@ window.MUSICAL_SONGS["its-quiet-uptown"] = {
         {
           "id": "l7",
           "text": "it feels easier to just swim down.",
-          "zh": "不如干脆放手",
+          "zh": "感觉不如干脆沉下去",
           "note": "感觉不如干脆往下游。swim down 是溺水意象：与其挣扎，不如沉下去。",
           "phrases": [
             {
@@ -104,7 +104,7 @@ window.MUSICAL_SONGS["its-quiet-uptown"] = {
         {
           "id": "l8",
           "text": "The Hamiltons move uptown",
-          "zh": "汉密尔顿一家搬走了",
+          "zh": "汉密尔顿一家搬去上城",
           "note": "汉密尔顿一家搬去上城。历史上他们于 1802 年搬进上曼哈顿的乡村宅邸 The Grange。"
         },
         {
@@ -146,13 +146,13 @@ window.MUSICAL_SONGS["its-quiet-uptown"] = {
         {
           "id": "l12",
           "text": "and it’s quiet uptown.",
-          "zh": "城郊静悄悄",
+          "zh": "上城静悄悄",
           "note": "而且上城很安静。quiet 作表语；uptown 作地点副词，前面不加介词。"
         },
         {
           "id": "l13",
           "text": "I never liked the quiet before.",
-          "zh": "我从不喜欢安静的感觉",
+          "zh": "我以前从不喜欢安静",
           "note": "我以前从不喜欢安静。never...before 是「以前从未」；这句对比说明她现在不得不习惯的正是她最怕的东西。"
         },
         {
@@ -164,7 +164,7 @@ window.MUSICAL_SONGS["its-quiet-uptown"] = {
         {
           "id": "l15",
           "text": "a sign of the cross at the door,",
-          "zh": "看到门前的十字架",
+          "zh": "在门口画个十字",
           "note": "在门口画一个十字。sign of the cross 是画十字的固定说法，是圣公会/天主教的礼仪动作。"
         },
         {
@@ -192,7 +192,7 @@ window.MUSICAL_SONGS["its-quiet-uptown"] = {
         {
           "id": "l18",
           "text": "If you see him in the street, walking by",
-          "zh": "你要是看到他走在街上",
+          "zh": "你要是看到他在街上，独自走着，",
           "note": "如果你在街上看见他，独自走着。see sb doing sth 表示看见某人正在做某事；in the street 在街上。",
           "grammar": [
             {
@@ -208,7 +208,7 @@ window.MUSICAL_SONGS["its-quiet-uptown"] = {
         {
           "id": "l19",
           "text": "himself, talking to himself, have pity.",
-          "zh": "自言自语，请心怀怜悯",
+          "zh": "一个人自言自语，请怜悯他。",
           "note": "一个人、自言自语，请怜悯他。walk by oneself 独自走；talk to oneself 自言自语；have pity 怜悯。",
           "phrases": [
             {
@@ -232,7 +232,7 @@ window.MUSICAL_SONGS["its-quiet-uptown"] = {
         {
           "id": "l20",
           "text": "Philip, you would like it uptown.",
-          "zh": "菲利普，你会喜欢这儿的",
+          "zh": "菲利普，你会喜欢上城的",
           "note": "「菲利普，你会喜欢上城的」。对着逝去的儿子说话，是丧亲者常见的独白；would 表推测「你会喜欢的」。"
         },
         {
@@ -260,13 +260,13 @@ window.MUSICAL_SONGS["its-quiet-uptown"] = {
         {
           "id": "l23",
           "text": "His hair has gone grey. He passes every day.",
-          "zh": "他一夜白头，日日在街上徘徊",
+          "zh": "他的头发已经白了。他每天都从这儿经过。",
           "note": "他的头发已经变灰，他每天都经过。go grey 变灰白；pass 是路过。"
         },
         {
           "id": "l24",
           "text": "They say he walks the length of the city.",
-          "zh": "有人说他横穿了这座城",
+          "zh": "有人说他走遍整座城",
           "note": "人们说他走完整座城。walk the length of the city 是「走遍城市的长度」；they say 表示传闻。"
         },
         {
@@ -314,7 +314,7 @@ window.MUSICAL_SONGS["its-quiet-uptown"] = {
         {
           "id": "l29",
           "text": "I know I don’t deserve you, Eliza.",
-          "zh": "伊莱萨，我知道我配不上你",
+          "zh": "伊莱莎，我知道我配不上你",
           "note": "「我知道我配不上你，伊莱莎」。deserve 是应得、配得上；旧歌词原封不动地回来。"
         },
         {
@@ -380,7 +380,7 @@ window.MUSICAL_SONGS["its-quiet-uptown"] = {
         {
           "id": "l35",
           "text": "I don’t pretend to know",
-          "zh": "说实话，我不会不懂装懂",
+          "zh": "我不会假装自己懂",
           "note": "「我不假装自己懂」。pretend to do 是假装做某事；don't pretend to know 是「不装懂」。"
         },
         {
@@ -408,7 +408,7 @@ window.MUSICAL_SONGS["its-quiet-uptown"] = {
         {
           "id": "l38",
           "text": "and you need time.",
-          "zh": "你需要时间的治愈",
+          "zh": "而你需要时间",
           "note": "「而你需要时间」。全曲最短、最实在的一句安慰。"
         },
         {
@@ -420,7 +420,7 @@ window.MUSICAL_SONGS["its-quiet-uptown"] = {
         {
           "id": "l40",
           "text": "I know who I married.",
-          "zh": "我了解我的妻子",
+          "zh": "我了解我娶的人",
           "note": "「我了解我娶的人」。know 后接宾语从句，等于「我知道她是什么样的人」。"
         },
         {
@@ -468,19 +468,19 @@ window.MUSICAL_SONGS["its-quiet-uptown"] = {
         {
           "id": "l45",
           "text": "Eliza, do you like it uptown? It’s quiet uptown.",
-          "zh": "伊莱萨，你喜欢这儿吗？这儿静悄悄的",
+          "zh": "伊莱莎，你喜欢上城吗？上城静悄悄的",
           "note": "「伊莱莎，你喜欢上城吗？这里很安静」。汉密尔顿把当年对儿子说的话改问妻子。"
         },
         {
           "id": "l46",
           "text": "He is trying to do the unimaginable.",
-          "zh": "他正努力走出阴霾",
+          "zh": "他正努力做那件难以想象的事",
           "note": "「他正在努力做那件难以想象的事」。do the unimaginable 指活下去、也指原谅。"
         },
         {
           "id": "l47",
           "text": "See them walking in the park, long after dark,",
-          "zh": "看他们在公园漫步 漫漫长夜里",
+          "zh": "看他们在公园里散步，天黑很久以后",
           "note": "「看他们在公园里散步，天黑很久以后」。see sb doing；long after dark 是「天黑后很久」。"
         },
         {
@@ -492,13 +492,13 @@ window.MUSICAL_SONGS["its-quiet-uptown"] = {
         {
           "id": "l49",
           "text": "Look around, look around, Eliza.",
-          "zh": "伊莱萨，瞧瞧四周吧",
+          "zh": "看看四周，看看四周，伊莱莎",
           "note": "「看看四周，看看四周，伊莱莎」。回扣伊莱莎在《That Would Be Enough》里说过的 Look around, look around，现在由汉密尔顿还给她。"
         },
         {
           "id": "l50",
           "text": "They are trying to do the unimaginable.",
-          "zh": "试着承受不可言喻的悲伤",
+          "zh": "他们正努力做那件难以想象的事",
           "note": "「他们正在做那件难以想象的事」。主语从 he 变成 they：不是一个人，而是两个人一起承受。"
         },
         {
@@ -516,13 +516,13 @@ window.MUSICAL_SONGS["its-quiet-uptown"] = {
         {
           "id": "l53",
           "text": "We push away what we can never understand,",
-          "zh": "我们放下难解的痛",
+          "zh": "我们推开永远无法理解的东西",
           "note": "「我们推开永远无法理解的东西」。what we can never understand 是名词性从句，作 push away 的宾语。"
         },
         {
           "id": "l54",
           "text": "we push away the unimaginable.",
-          "zh": "我们抛下无由的苦",
+          "zh": "我们推开难以想象的事",
           "note": "「我们推开难以想象的事」。与第 5 行同一句，但此刻「推开」已经变成「接受之后仍要活下去」。"
         },
         {
@@ -534,7 +534,7 @@ window.MUSICAL_SONGS["its-quiet-uptown"] = {
         {
           "id": "l56",
           "text": "Alexander by Eliza’s side.",
-          "zh": "伊莱萨身边是汉密尔顿",
+          "zh": "伊莱莎身边是汉密尔顿",
           "note": "「亚历山大在伊莱莎身边」。by her side 是「在她身旁」，与前文形成呼应。"
         },
         {
@@ -546,7 +546,7 @@ window.MUSICAL_SONGS["its-quiet-uptown"] = {
         {
           "id": "l58",
           "text": "It’s quiet uptown.",
-          "zh": "城郊静悄悄",
+          "zh": "上城静悄悄",
           "note": "「上城很安静」。安静终于不再可怕。"
         },
         {
@@ -570,13 +570,13 @@ window.MUSICAL_SONGS["its-quiet-uptown"] = {
         {
           "id": "l62",
           "text": "talking by her side, have pity.",
-          "zh": "对她说着话，请心存怜悯",
+          "zh": "在她身边说着话，请怜悯他们",
           "note": "「在她身边说着话，请怜悯他们」。怜悯的对象从一个人变成两个人。"
         },
         {
           "id": "l63",
           "text": "They are going through the unimaginable",
-          "zh": "他们正努力承受难以言喻的悲伤",
+          "zh": "他们正经历那件难以想象的事",
           "note": "「他们正在熬过那件难以想象的事」。go through 是经历、承受；全曲在「仍在进行」的时态里结束。",
           "phrases": [
             {

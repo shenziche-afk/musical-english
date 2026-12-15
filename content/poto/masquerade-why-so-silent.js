@@ -22,7 +22,7 @@ window.MUSICAL_SONGS["masquerade-why-so-silent"] = {
         {
           "id": "l1",
           "text": "Masquerade! Paper faces on parade ...",
-          "zh": "化妆舞会！遮蔽的面孔成群结队",
+          "zh": "化妆舞会！纸做的面孔列队游行……",
           "note": "开场第一句就把场景钉住：Masquerade 是「化妆舞会」，也指「伪装」。paper faces 是纸面具，on parade 是「列队游行」，一下把满台人变成会走的面具。",
           "words": [
             {
@@ -37,13 +37,13 @@ window.MUSICAL_SONGS["masquerade-why-so-silent"] = {
         {
           "id": "l2",
           "text": "Masquerade! Hide your face, so the world will never find you!",
-          "zh": "化妆舞会！遮住面容,世人绝不会发现你",
+          "zh": "化妆舞会！遮住面容，世人绝不会找到你",
           "note": "祈使句 Hide your face 加 so 引导的目的从句，语气像命令又像许诺：藏好脸，世界就找不到你。这一句后面还会原样回来。"
         },
         {
           "id": "l3",
           "text": "Masquerade! Every face a different shade ...",
-          "zh": "化妆舞会！每张脸孔风貌各异其趣",
+          "zh": "化妆舞会！每张面孔都是不同的色调……",
           "note": "shade 这里不是「阴影」而是「色调」，every face a different shade 是省略了 is 的独立结构，歌词常用这种压缩句式。",
           "words": [
             {
@@ -72,7 +72,7 @@ window.MUSICAL_SONGS["masquerade-why-so-silent"] = {
         {
           "id": "l5",
           "text": "Flash of mauve, splash of puce ...",
-          "zh": "紫红色闪光，深褐色斑痕",
+          "zh": "淡紫红一闪，深紫褐一抹……",
           "note": "mauve（淡紫红）和 puce（深紫褐）都是法语借来的颜色词，日常少用，却是十九世纪布料色谱的常用词；flash 与 splash 压头韵。",
           "words": [
             {
@@ -94,7 +94,7 @@ window.MUSICAL_SONGS["masquerade-why-so-silent"] = {
         {
           "id": "l6",
           "text": "Fool and king, ghoul and ghost ...",
-          "zh": "傻瓜与国王，饿鬼与鹅肉",
+          "zh": "傻瓜与国王，食尸鬼与幽灵……",
           "note": "四种身份排成对句：fool 与 king、ghoul（食尸鬼）与 ghost。ghoul 比 ghost 更阴森，指盗尸、食尸的怪物。",
           "words": [
             {
@@ -115,7 +115,7 @@ window.MUSICAL_SONGS["masquerade-why-so-silent"] = {
         {
           "id": "l8",
           "text": "Trace of rouge, face of beast ...",
-          "zh": "勾勒与胭脂，野兽之面貌",
+          "zh": "一抹胭脂，一张野兽的面孔……",
           "note": "rouge 是胭脂，也是法语里的「红」；trace of rouge（一抹胭脂）接 face of beast（野兽的脸），美与兽只隔一层粉。",
           "words": [
             {
@@ -130,13 +130,13 @@ window.MUSICAL_SONGS["masquerade-why-so-silent"] = {
         {
           "id": "l9",
           "text": "Faces ... take your turn, take a ride",
-          "zh": "面貌...轮到你乘坐旋转木马",
+          "zh": "面孔……轮到你了，来兜一圈",
           "note": "take your turn 是「轮到你」，take a ride 是「上去玩一趟」；两句都省了主语，像有人在耳边催你加入。"
         },
         {
           "id": "l10",
           "text": "on the merry-go-round ... in an inhuman race ...",
-          "zh": "无情的竞赛",
+          "zh": "在旋转木马上……进行着一场非人的竞赛……",
           "note": "merry-go-round 是旋转木马，inhuman race 是「非人的竞赛」，把舞会写成一场没有终点、也不像人间的赛跑。"
         },
         {
@@ -164,25 +164,25 @@ window.MUSICAL_SONGS["masquerade-why-so-silent"] = {
         {
           "id": "l13",
           "text": "Curl of lip, swirl of gown ...",
-          "zh": "微扬嘴唇，旋转长袍",
+          "zh": "嘴角一撇，裙摆飞旋……",
           "note": "curl of lip 是「嘴角一撇」的轻蔑，swirl of gown 是「裙摆一转」；两个名词短语就画出一对跳舞的人。"
         },
         {
           "id": "l14",
           "text": "Ace of hearts, face of clown ...",
-          "zh": "红心皇后，小丑面貌",
+          "zh": "红心 A，小丑的面孔……",
           "note": "Ace of hearts 本是一张扑克牌（红心 A），配上 face of clown（小丑的脸），把纸牌、面具、人脸三层叠在一起。"
         },
         {
           "id": "l15",
           "text": "Faces ... drink it in, drink it up,",
-          "zh": "面貌...纵情狂饮",
+          "zh": "面孔……尽情沉浸其中，一饮而尽，",
           "note": "drink it in 是「尽情吸收、看个够」，drink it up 是「喝干」；两个短语连用，把观看写成贪饮。"
         },
         {
           "id": "l16",
           "text": "till you've drowned in the light ... in the sound ...",
-          "zh": "直至醉卧沉溺于五光十色之中，声色犬马之中",
+          "zh": "直到你沉溺于光中……沉溺于声音中……",
           "note": "till 引导时间从句，drowned in the light … in the sound 是被动式的比喻：人被光与声音淹没。",
           "grammar": [
             {
@@ -198,7 +198,7 @@ window.MUSICAL_SONGS["masquerade-why-so-silent"] = {
         {
           "id": "l17",
           "text": "But who can name the face ...",
-          "zh": "但谁能点名道姓指出哪张脸来",
+          "zh": "但谁又能叫出那张脸的名字……",
           "note": "but 一转，问句收尾：谁又能叫出那张脸的名字？这是整首歌真正的问题，也是下一段剧情的引子。"
         }
       ]
@@ -212,13 +212,13 @@ window.MUSICAL_SONGS["masquerade-why-so-silent"] = {
         {
           "id": "l18",
           "text": "Masquerade! Grinning yellows, spinning reds ...",
-          "zh": "化妆舞会！金碧辉煌，诧紫嫣红",
+          "zh": "化妆舞会！咧嘴笑的黄色，打转的红色……",
           "note": "副歌回来，形容词换了：grinning yellows（咧嘴笑的黄）、spinning reds（打转的红），颜色被写成会动的人。"
         },
         {
           "id": "l19",
           "text": "Masquerade! Take your fill - let the spectacle astound you!",
-          "zh": "化妆舞会！尽情吃喝玩乐，令此情此景让你大开眼界",
+          "zh": "化妆舞会！尽情享受吧——让这奇观令你惊叹！",
           "note": "take your fill 是「尽情取用、吃个够」；let the spectacle astound you 是 let 加宾语加动词原形，祈使语气里带着邀请。",
           "phrases": [
             {
@@ -234,13 +234,13 @@ window.MUSICAL_SONGS["masquerade-why-so-silent"] = {
         {
           "id": "l20",
           "text": "Masquerade! Burning glances, turning heads ...",
-          "zh": "化妆舞会！热情的瞥视，旋转的头颅",
+          "zh": "化妆舞会！灼热的目光，令人回头的转身……",
           "note": "burning glances 是灼人的目光，turning heads 是「让人回头」；两个现在分词短语并列，舞会的动感全靠它们。"
         },
         {
           "id": "l21",
           "text": "Masquerade! Stop and stare at the sea of smiles around you!",
-          "zh": "化妆舞会！停下来凝视周围汹涌般的笑容",
+          "zh": "化妆舞会！停下来凝视你周围那片笑容的海洋！",
           "note": "Stop and stare 是两个祈使动词连用；a sea of smiles 是暗喻，把满场笑容说成一片海。",
           "phrases": [
             {
@@ -256,25 +256,25 @@ window.MUSICAL_SONGS["masquerade-why-so-silent"] = {
         {
           "id": "l22",
           "text": "Masquerade! Seething shadows, breathing lies ...",
-          "zh": "化妆舞会！骚动的影子，飘散的谎言",
+          "zh": "化妆舞会！沸腾的暗影，会呼吸的谎言……",
           "note": "seething 是「沸腾的、暗涌的」，breathing lies 是「会呼吸的谎言」；这两句之后，欢庆彻底变味。"
         },
         {
           "id": "l23",
           "text": "Masquerade! You can fool and friend who ever knew you!",
-          "zh": "化妆舞会！你可尽管愚弄熟识的朋友",
+          "zh": "化妆舞会！你可尽管愚弄、结交任何曾认识你的人！",
           "note": "you can fool and friend 这里 friend 被当动词用，等于「与……交朋友」；面具让你连老朋友都能骗过去。"
         },
         {
           "id": "l24",
           "text": "Masquerade! Leering satyrs, peering eyes ...",
-          "zh": "化妆舞会！秋波频频送，窥刺的眼神",
+          "zh": "化妆舞会！不怀好意瞟视的半羊人，紧盯窥探的眼睛……",
           "note": "satyr 是希腊神话里好色贪欢的半羊人；leering 是「不怀好意地瞟」，peering 是「紧盯」，两个分词把窥视写成群像。"
         },
         {
           "id": "l25",
           "text": "Masquerade! Run and hide - but a face will still pursue you!",
-          "zh": "化妆舞会！纵使跑去躲起来，却依然有张脸会去追赶你",
+          "zh": "化妆舞会！纵使跑去躲起来，却依然有张脸会追赶你",
           "note": "run and hide 是两个祈使动词，but 后面反转：你躲得再远，那张脸还是会追上来。will still pursue 用将来时把威胁说成必然。"
         }
       ]
@@ -294,7 +294,7 @@ window.MUSICAL_SONGS["masquerade-why-so-silent"] = {
         {
           "id": "l27",
           "text": "What a crowd!",
-          "zh": "真是门庭若市！",
+          "zh": "人真多啊！",
           "note": "crowd 指满场宾客；What a crowd! 与上句同构，短促的喝彩，像几个人同时开口。"
         },
         {
@@ -312,7 +312,7 @@ window.MUSICAL_SONGS["masquerade-why-so-silent"] = {
         {
           "id": "l30",
           "text": "All the creme de la creme!",
-          "zh": "一切曼妙至极！",
+          "zh": "全是精英中的精英！",
           "note": "crème de la crème 是法语借来的固定说法，「精华中的精华」，指全场最体面的一群人；歌词里写作 creme，省了重音符。",
           "phrases": [
             {
@@ -328,7 +328,7 @@ window.MUSICAL_SONGS["masquerade-why-so-silent"] = {
         {
           "id": "l31",
           "text": "Watching us watching them!",
-          "zh": "看看我们、看看他们",
+          "zh": "我们看他们，他们看我们！",
           "note": "Watching us watching them 是分词套分词：我们看他们，他们也看我们，谁在看谁说不清，正合面具的主题。"
         },
         {
@@ -358,7 +358,7 @@ window.MUSICAL_SONGS["masquerade-why-so-silent"] = {
         {
           "id": "l36",
           "text": "Of Elysian peace!",
-          "zh": "极乐和平！",
+          "zh": "天堂般的安宁！",
           "note": "Elysian 来自希腊神话的 Elysium（极乐之地），意思是「天堂般的」；用词夸张，正好反衬后面的崩塌。",
           "words": [
             {
@@ -407,7 +407,7 @@ window.MUSICAL_SONGS["masquerade-why-so-silent"] = {
         {
           "id": "l41",
           "text": "Here's a toast: to a prosperous year!",
-          "zh": "一饮而尽：敬辉煌灿烂的一年！",
+          "zh": "在此提议干杯：敬繁荣兴旺的一年！",
           "note": "Here's a toast 是更常见的祝酒句，后面接 to 加祝酒对象；prosperous 是「兴旺的」。"
         },
         {
@@ -441,7 +441,7 @@ window.MUSICAL_SONGS["masquerade-why-so-silent"] = {
         {
           "id": "l45",
           "text": "What a joy!",
-          "zh": "欢欣鼓舞 ！",
+          "zh": "多么令人欣喜啊！",
           "note": "What a joy! 与前面的 What a night 同构；joy 比 glad 更饱满，是「喜不自胜」。"
         },
         {
@@ -453,7 +453,7 @@ window.MUSICAL_SONGS["masquerade-why-so-silent"] = {
         {
           "id": "l47",
           "text": "What a blessed release!",
-          "zh": "多么恩赐的解脱啊！",
+          "zh": "多么天赐的解脱啊！",
           "note": "blessed 读作 /ˈblesɪd/，意思是「蒙福的、天赐的」；release 是「解脱」，比 relief 更重，像从囚禁里放出来。"
         },
         {
@@ -473,13 +473,13 @@ window.MUSICAL_SONGS["masquerade-why-so-silent"] = {
         {
           "id": "l49",
           "text": "Think of it! A secret engagement!",
-          "zh": "想想看，私订终身",
+          "zh": "想想看，秘密订婚！",
           "note": "Think of it! 是「你想想看」，用来引出话题；a secret engagement 是「秘密婚约」，秘密是这段关系的痛点。"
         },
         {
           "id": "l50",
           "text": "Look - your future bride! Just think of it!",
-          "zh": "瞧，你未来的新娘，就想一下",
+          "zh": "瞧——你未来的新娘！想想看吧！",
           "note": "your future bride 是「你未来的新娘」，拉乌尔对克里斯汀说；Just think of it 重复上句的催促，语气更像哄。"
         },
         {
@@ -519,7 +519,7 @@ window.MUSICAL_SONGS["masquerade-why-so-silent"] = {
         {
           "id": "l55",
           "text": "When will you that be? It's an engagement, not a crime!",
-          "zh": "就让别人看吧，这是订婚，不是罪孽！",
+          "zh": "那要到什么时候？这是订婚，又不是犯罪！",
           "note": "When will you that be? 这一句原词应是 When will that be?（要到什么时候？）；It's an engagement, not a crime 用 not 对照，把保密说成不合理。",
           "phrases": [
             {
@@ -535,7 +535,7 @@ window.MUSICAL_SONGS["masquerade-why-so-silent"] = {
         {
           "id": "l56",
           "text": "Christine, What are you afraid of?",
-          "zh": "克莉丝汀，你在害怕什么？",
+          "zh": "克里斯汀，你在害怕什么？",
           "note": "What are you afraid of? 介词 of 留在句尾，是英语疑问句的常规；afraid of 后面接的正是她说不出口的东西。"
         },
         {
@@ -553,25 +553,25 @@ window.MUSICAL_SONGS["masquerade-why-so-silent"] = {
         {
           "id": "l59",
           "text": "Please pretend ...",
-          "zh": "敬请假装...",
+          "zh": "请假装……",
           "note": "Please pretend … 话没说完，省略号表示被打断；pretend 是「假装」，正是整场舞会的动词。"
         },
         {
           "id": "l60",
           "text": "I can only hope I'll ...",
-          "zh": "我只希望我会..",
+          "zh": "我只能希望我会……",
           "note": "I can only hope I'll … 也断在半句；can only hope 是「只能指望」，语气里全是没把握。"
         },
         {
           "id": "l61",
           "text": "You will ...",
-          "zh": "假以时日",
+          "zh": "你会的……",
           "note": "You will … 是接上句的答话：你会的。省略号让这句保证听起来像安慰，而不是承诺。"
         },
         {
           "id": "l62",
           "text": "... understand in time ...",
-          "zh": "你便会明了",
+          "zh": "……终有一天会明白……",
           "note": "understand in time 是「早晚会明白」；in time 在这里是「终有一天」，日常也常表示「及时赶上」。"
         }
       ]
@@ -585,19 +585,19 @@ window.MUSICAL_SONGS["masquerade-why-so-silent"] = {
         {
           "id": "l63",
           "text": "Masquerade! Paper faces on parade!",
-          "zh": "化妆舞会！遮蔽的面孔成群结队！",
+          "zh": "化妆舞会！纸做的面孔列队游行！",
           "note": "副歌第三次回来，标点从省略号变成感叹号；同样的词，这次是全场在魅影出现前最后的齐唱。"
         },
         {
           "id": "l64",
           "text": "Masquerade! Hide your face, so the world will never find you!",
-          "zh": "化妆舞会！遮住面容，世人绝不会发现你",
+          "zh": "化妆舞会！遮住面容，世人绝不会找到你",
           "note": "Hide your face 第二次出现，第一次是玩闹，这一次是真的在躲；同一句歌词被剧情重新上色。"
         },
         {
           "id": "l65",
           "text": "Masquerade! Every face a different shade!",
-          "zh": "化妆舞会！每张脸孔风貌各异其趣",
+          "zh": "化妆舞会！每张面孔都是不同的色调！",
           "note": "every face a different shade 再次出现，此时台下每张面具后都藏着惊慌。"
         },
         {
@@ -609,31 +609,31 @@ window.MUSICAL_SONGS["masquerade-why-so-silent"] = {
         {
           "id": "l67",
           "text": "Masquerade! Burning glances! turning heads ...",
-          "zh": "化妆舞会！热情的瞥视，旋转的头颅",
+          "zh": "化妆舞会！灼热的目光！令人回头的转身……",
           "note": "这两句把第二波的词挪回来，顺序换了：先 burning glances，再 turning heads，节奏更急。"
         },
         {
           "id": "l68",
           "text": "Masquerade! Stop and stare at the sea of smiles around you!",
-          "zh": "化妆舞会！停下来凝视周围汹涌般的笑容",
+          "zh": "化妆舞会！停下来凝视你周围那片笑容的海洋！",
           "note": "a sea of smiles 再出现时，笑容已经僵在脸上；重复的副歌靠语境改变意思。"
         },
         {
           "id": "l69",
           "text": "Masquerade! Grinning yellows, spinning reds ...",
-          "zh": "化妆舞会！金碧辉煌，诧紫嫣红",
+          "zh": "化妆舞会！咧嘴笑的黄色，打转的红色……",
           "note": "grinning yellows, spinning reds 再度旋转，音乐在这里被推到最强，然后骤然切断。"
         },
         {
           "id": "l70",
           "text": "Masquerade! Take your fill - let the spectacle astound you!",
-          "zh": "化妆舞会！尽情吃喝玩乐，令此情此景让你大开眼界",
+          "zh": "化妆舞会！尽情享受吧——让这奇观令你惊叹！",
           "note": "let the spectacle astound you 是最后的邀请；紧接着的一声巨响，让这句话变成反讽。"
         },
         {
           "id": "l71",
           "text": "Why so silent, good monsieurs?",
-          "zh": "为何鸦雀无声，诸君?",
+          "zh": "为何鸦雀无声，诸位先生？",
           "note": "Why so silent, good monsieurs? 魅影开口第一句就是反问；monsieurs 是法语尊称的复数，讽刺这群绅士。"
         },
         {
@@ -655,7 +655,7 @@ window.MUSICAL_SONGS["masquerade-why-so-silent"] = {
         {
           "id": "l73",
           "text": "Have you missed me, good monsieurs?",
-          "zh": "可否想念我呢，诸君？",
+          "zh": "你们想我了吗，诸位先生？",
           "note": "Have you missed me? 现在完成时问「这半年有没有想我」，礼貌得可怕；miss 是「想念」，也暗含「失去」。"
         },
         {
@@ -667,7 +667,7 @@ window.MUSICAL_SONGS["masquerade-why-so-silent"] = {
         {
           "id": "l75",
           "text": "Here I bring the finished score! Don Juan Triumphant!",
-          "zh": "在此我带来了完成的曲谱，胜利的《唐璜》！",
+          "zh": "在此我带来了写完的总谱！《唐璜的胜利》！",
           "note": "the finished score 是「写完的总谱」；score 指乐谱，和前面的 notes（字条）形成双关。Don Juan Triumphant 是他新歌剧的名字。",
           "words": [
             {
@@ -682,7 +682,7 @@ window.MUSICAL_SONGS["masquerade-why-so-silent"] = {
         {
           "id": "l76",
           "text": "I advise you to comply, my instructions should be clear,",
-          "zh": "我劝各位遵从我明确的指示",
+          "zh": "我劝各位照办，我的指示应该够清楚了，",
           "note": "I advise you to comply 是 advise sb to do 结构；comply 是「照办、服从」，用商务腔说威胁。",
           "grammar": [
             {
@@ -714,7 +714,7 @@ window.MUSICAL_SONGS["masquerade-why-so-silent"] = {
         {
           "id": "l78",
           "text": "Your chains are still mine You will sing for me ... !",
-          "zh": "你的链子还是我的，你属于我",
+          "zh": "你的锁链仍归我所有，你仍要为我歌唱……！",
           "note": "Your chains are still mine 把锁链当作所有权的比喻；will sing for me 用将来时宣告：你仍然得为我唱。",
           "words": [
             {

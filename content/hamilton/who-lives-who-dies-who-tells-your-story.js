@@ -24,7 +24,7 @@ window.MUSICAL_SONGS["who-lives-who-dies-who-tells-your-story"] = {
         {
           "id": "l1",
           "text": "Let me tell you what I wish I’d known",
-          "zh": "请容许我溯我应想",
+          "zh": "让我告诉你我真希望自己当年就知道的事",
           "note": "终曲开场，以过来人的口吻说话：让我告诉你我真希望自己当年就知道的事。wish + had known 是对过去的遗憾。",
           "grammar": [
             {
@@ -46,7 +46,7 @@ window.MUSICAL_SONGS["who-lives-who-dies-who-tells-your-story"] = {
         {
           "id": "l3",
           "text": "You have no control:",
-          "zh": "世事无常无法控制",
+          "zh": "你无法掌控：",
           "note": "have no control (over sth) = 对……无能为力；冒号引出下面三个问句，像一份清醒的结论。",
           "phrases": [
             {
@@ -62,7 +62,7 @@ window.MUSICAL_SONGS["who-lives-who-dies-who-tells-your-story"] = {
         {
           "id": "l4",
           "text": "Who lives",
-          "zh": "谁能留下",
+          "zh": "谁活着",
           "note": "名词性从句：谁活着。三个 who 从句并列，构成全剧的核心问句。"
         },
         {
@@ -137,7 +137,7 @@ window.MUSICAL_SONGS["who-lives-who-dies-who-tells-your-story"] = {
         {
           "id": "l10",
           "text": "And I tried",
-          "zh": "我欲翻转 却坚如磐石",
+          "zh": "而且我真的试过",
           "note": "短短三个词，承认杰斐逊真的动手试过拆掉汉密尔顿的财政体系。",
           "words": [
             {
@@ -208,7 +208,7 @@ window.MUSICAL_SONGS["who-lives-who-dies-who-tells-your-story"] = {
         {
           "id": "l16",
           "text": "I hate to admit it, but he doesn’t get enough credit",
-          "zh": "纵我不愿也该承认",
+          "zh": "我讨厌承认，但他确实没有得到足够的认可",
           "note": "I hate to admit it = 我很不想承认；get credit (for sth) = 得到应有的认可。",
           "phrases": [
             {
@@ -224,7 +224,7 @@ window.MUSICAL_SONGS["who-lives-who-dies-who-tells-your-story"] = {
         {
           "id": "l17",
           "text": "For all the credit he gave us",
-          "zh": "他未得到自己应得的赞赏",
+          "zh": "尽管他把功劳都给了我们",
           "note": "credit 双关：他给同僚的「功劳」很多，轮到自己却没得到应有的认可。"
         },
         {
@@ -273,19 +273,19 @@ window.MUSICAL_SONGS["who-lives-who-dies-who-tells-your-story"] = {
         {
           "id": "l22",
           "text": "Every other founding father gets to grow old",
-          "zh": "但凡国父都能儿孙满堂",
+          "zh": "其他开国元勋都能活到老",
           "note": "get to do = 有机会做；grow old = 变老。别的国父都活到了老年。"
         },
         {
           "id": "l23",
           "text": "But when you’re gone, who remembers your name?",
-          "zh": "可你走后又有几人不将你遗忘？",
+          "zh": "可你走后，谁还记得你的名字？",
           "note": "be gone = 去世、不在了（委婉说法）；who remembers your name 是反问。"
         },
         {
           "id": "l24",
           "text": "Who keeps your flame?",
-          "zh": "又有几人将你热血回想？",
+          "zh": "谁让你的火焰不灭？",
           "note": "keep the flame = 让火种不灭，比喻让记忆与精神延续下去。",
           "phrases": [
             {
@@ -333,7 +333,7 @@ window.MUSICAL_SONGS["who-lives-who-dies-who-tells-your-story"] = {
         {
           "id": "l29",
           "text": "I put myself back in the narrative",
-          "zh": "我重新又拾起旁白的篇章",
+          "zh": "我把自己重新写回故事里",
           "note": "put oneself back in = 把自己重新放回（叙述中）；narrative = 叙事、故事。她把叙述权夺了回来。",
           "words": [
             {
@@ -354,7 +354,7 @@ window.MUSICAL_SONGS["who-lives-who-dies-who-tells-your-story"] = {
         {
           "id": "l31",
           "text": "I stop wasting time on tears",
-          "zh": "我不再沉溺于泪水和绝望",
+          "zh": "我不再把时间浪费在眼泪上",
           "note": "waste time on sth = 把时间浪费在……；stop doing = 停止做某事。",
           "phrases": [
             {
@@ -386,7 +386,7 @@ window.MUSICAL_SONGS["who-lives-who-dies-who-tells-your-story"] = {
         {
           "id": "l33",
           "text": "It’s not enough",
-          "zh": "但那还不够长",
+          "zh": "但那还不够",
           "note": "not enough = 还不够；她仍觉得五十年不够用。"
         },
         {
@@ -398,7 +398,7 @@ window.MUSICAL_SONGS["who-lives-who-dies-who-tells-your-story"] = {
         {
           "id": "l35",
           "text": "I interview every soldier who fought by your side",
-          "zh": "我将与你并肩的每一个战友采访",
+          "zh": "我采访每一个曾在你身边作战的士兵",
           "note": "interview = 采访；who 引导定语从句修饰 every soldier；by your side = 在你身边并肩作战。"
         },
         {
@@ -410,7 +410,7 @@ window.MUSICAL_SONGS["who-lives-who-dies-who-tells-your-story"] = {
         {
           "id": "l37",
           "text": "I try to make sense of your thousands of pages of writings",
-          "zh": "我试图去理解你笔下的文字茫茫",
+          "zh": "我试图理清你留下的数千页文字",
           "note": "make sense of = 弄懂、理出头绪；thousands of pages of writings = 数千页文字。",
           "phrases": [
             {
@@ -426,19 +426,19 @@ window.MUSICAL_SONGS["who-lives-who-dies-who-tells-your-story"] = {
         {
           "id": "l38",
           "text": "You really do write like you’re running out of—",
-          "zh": "你写下它们时仿佛真的",
+          "zh": "你写得真像你正用尽——",
           "note": "do 在这里表强调：你确实写得像……；running out of 后面被截断，下一句才补上 time。"
         },
         {
           "id": "l39",
           "text": "Time",
-          "zh": "余日不长",
+          "zh": "时间",
           "note": "单字「时间」补完上一句，也是全曲反复出现的关键词。"
         },
         {
           "id": "l40",
           "text": "I rely on—",
-          "zh": "我将安吉莉卡",
+          "zh": "我依靠——",
           "note": "rely on = 依靠；破折号又把人名留到下一句。",
           "phrases": [
             {
@@ -454,7 +454,7 @@ window.MUSICAL_SONGS["who-lives-who-dies-who-tells-your-story"] = {
         {
           "id": "l41",
           "text": "Angelica",
-          "zh": "依靠在身旁",
+          "zh": "安吉莉卡",
           "note": "姐姐安吉莉卡（Angelica Schuyler Church）；伊莱莎说，她依靠的是姐姐。"
         },
         {
@@ -484,25 +484,25 @@ window.MUSICAL_SONGS["who-lives-who-dies-who-tells-your-story"] = {
         {
           "id": "l46",
           "text": "When I needed her most, she was right on—",
-          "zh": "当我最需要她的时候",
+          "zh": "当我最需要她的时候，她总是准时——",
           "note": "when I needed her most = 我最需要她的时候；right on 后面被截断，等 time 补完。"
         },
         {
           "id": "l47",
           "text": "Time",
-          "zh": "她的时间总是足够长",
+          "zh": "出现",
           "note": "补完 right on time（总是准时），同时与上一段的 time 形成押韵。"
         },
         {
           "id": "l48",
           "text": "And I’m still not through",
-          "zh": "但我还远远未达期望",
+          "zh": "而我还没做完",
           "note": "be through = 做完、结束；她说自己还没做完。"
         },
         {
           "id": "l49",
           "text": "I ask myself, “What would you do if you had more—”",
-          "zh": "我问自己 若是来日方长",
+          "zh": "我问自己：“如果你有更多——",
           "note": "虚拟条件句：如果你有更多（时间），你会怎么做？would + 动词原形。",
           "grammar": [
             {
@@ -518,7 +518,7 @@ window.MUSICAL_SONGS["who-lives-who-dies-who-tells-your-story"] = {
         {
           "id": "l50",
           "text": "Time",
-          "zh": "你又会如何将故事传唱？",
+          "zh": "时间",
           "note": "补完 more time；time 第三次作为答案出现。"
         },
         {
@@ -546,7 +546,7 @@ window.MUSICAL_SONGS["who-lives-who-dies-who-tells-your-story"] = {
         {
           "id": "l53",
           "text": "He gives me more—",
-          "zh": "给予了我",
+          "zh": "他给了我更多——",
           "note": "more 后面又留一个空，等最后那个词。"
         },
         {
@@ -588,7 +588,7 @@ window.MUSICAL_SONGS["who-lives-who-dies-who-tells-your-story"] = {
         {
           "id": "l57",
           "text": "I speak out against slavery",
-          "zh": "我将反奴隶制的想法宣扬",
+          "zh": "我公开反对奴隶制",
           "note": "speak out against = 公开反对；历史材料记载伊莱莎晚年公开表达反奴隶制立场。",
           "phrases": [
             {
@@ -604,7 +604,7 @@ window.MUSICAL_SONGS["who-lives-who-dies-who-tells-your-story"] = {
         {
           "id": "l58",
           "text": "You could have done so much more if you only had—",
-          "zh": "而你能做更多",
+          "zh": "你本可以做得更多，如果你有更多——",
           "note": "could have done = 本可以做（对过去的虚拟）；if only = 要是……就好了。",
           "grammar": [
             {
@@ -620,13 +620,13 @@ window.MUSICAL_SONGS["who-lives-who-dies-who-tells-your-story"] = {
         {
           "id": "l59",
           "text": "Time",
-          "zh": "若是来日方长",
+          "zh": "时间",
           "note": "再次补上 time：如果你有更多时间。"
         },
         {
           "id": "l60",
           "text": "And when my time is up, have I done enough?",
-          "zh": "而我离开时是否可以满足期望",
+          "zh": "而当我的时间到了，我做得够多吗？",
           "note": "one's time is up = 大限到了、时间到了；have I done enough 是现在完成时的疑问句。",
           "phrases": [
             {
@@ -642,13 +642,13 @@ window.MUSICAL_SONGS["who-lives-who-dies-who-tells-your-story"] = {
         {
           "id": "l61",
           "text": "Will they tell our story? (Will they tell your story?)",
-          "zh": "他们是否会将你的故事传唱？",
+          "zh": "他们会讲述我们的故事吗？（他们会讲述你的故事吗？）",
           "note": "our story 与 your story 交替，伊莱莎把「我」和「你」合成「我们」。"
         },
         {
           "id": "l62",
           "text": "Oh. Can I show you what I’m proudest of?",
-          "zh": "噢 容许我将我最大的骄傲与你分享",
+          "zh": "噢，我能给你看看我最引以为傲的东西吗？",
           "note": "proudest 是 proud 的最高级：最骄傲的；她要展示自己最看重的东西。"
         },
         {
@@ -660,7 +660,7 @@ window.MUSICAL_SONGS["who-lives-who-dies-who-tells-your-story"] = {
         {
           "id": "l64",
           "text": "I established the first private orphanage in New York City",
-          "zh": "我把纽约城中最大的孤儿院开创",
+          "zh": "我在纽约市创办了第一所私立孤儿院",
           "note": "establish = 创办、建立；历史事实：1806 年伊莱莎参与创办纽约第一家私立孤儿院。",
           "words": [
             {
@@ -688,7 +688,7 @@ window.MUSICAL_SONGS["who-lives-who-dies-who-tells-your-story"] = {
         {
           "id": "l66",
           "text": "I help to raise hundreds of children",
-          "zh": "我为数以百计的儿童奔忙",
+          "zh": "我帮忙养育了数百名儿童",
           "note": "raise children = 养育孩子；help to do = 帮助做（to 可省略）。",
           "phrases": [
             {
@@ -716,19 +716,19 @@ window.MUSICAL_SONGS["who-lives-who-dies-who-tells-your-story"] = {
         {
           "id": "l69",
           "text": "In their eyes I see you, Alexander",
-          "zh": "而你仿佛在他们的眼中游荡",
+          "zh": "从他们眼中，我看到了你，亚历山大",
           "note": "in one's eyes = 在某人眼里；她透过孩子们的眼睛看见亡夫。"
         },
         {
           "id": "l70",
           "text": "I see you every—",
-          "zh": "每一次注视",
+          "zh": "我每一次——",
           "note": "every time 被截断，下一句补完。"
         },
         {
           "id": "l71",
           "text": "Time",
-          "zh": "每一次凝望",
+          "zh": "都能看见你",
           "note": "补完 every time（每一次），也把「时间」这个词再钉一次。"
         }
       ]
@@ -742,13 +742,13 @@ window.MUSICAL_SONGS["who-lives-who-dies-who-tells-your-story"] = {
         {
           "id": "l72",
           "text": "And when my time is up",
-          "zh": "而当我去日无长",
+          "zh": "而当我的时间到了",
           "note": "与前面同一句开头，形成回环。"
         },
         {
           "id": "l73",
           "text": "Have I done enough?",
-          "zh": "我是否达到期望？",
+          "zh": "我做得够多吗？",
           "note": "重复的自我追问，这一次更接近答案。",
           "words": [
             {
@@ -763,13 +763,13 @@ window.MUSICAL_SONGS["who-lives-who-dies-who-tells-your-story"] = {
         {
           "id": "l74",
           "text": "Will they tell my story?(Will they tell your story?)",
-          "zh": "他们是否会将你的故事传唱？",
+          "zh": "他们会讲述我的故事吗？（他们会讲述你的故事吗？）",
           "note": "my story 与 your story 并置：个人记忆与集体记忆交叠。"
         },
         {
           "id": "l75",
           "text": "Oh, I can’t wait to see you again",
-          "zh": "我已等不及与你当面互诉衷肠",
+          "zh": "我等不及想再见到你",
           "note": "can't wait to do = 迫不及待想做；她盼着与汉密尔顿重逢。",
           "phrases": [
             {
@@ -785,7 +785,7 @@ window.MUSICAL_SONGS["who-lives-who-dies-who-tells-your-story"] = {
         {
           "id": "l76",
           "text": "It’s only a matter of—",
-          "zh": "而这一切都",
+          "zh": "这只是——",
           "note": "a matter of time = 只是时间问题；破折号留下最后一个词。",
           "phrases": [
             {
@@ -801,31 +801,31 @@ window.MUSICAL_SONGS["who-lives-who-dies-who-tells-your-story"] = {
         {
           "id": "l77",
           "text": "Time",
-          "zh": "去日无长",
+          "zh": "时间问题",
           "note": "又一次用 time 收句——「只是时间问题」。"
         },
         {
           "id": "l78",
           "text": "Will they tell your story?(Time…)",
-          "zh": "他们是否会将你的故事传唱？",
+          "zh": "他们会讲述你的故事吗？（时间……）",
           "note": "问句与 time 叠在一起，人声和钟摆声同步。"
         },
         {
           "id": "l79",
           "text": "Who lives, who dies, who tells your story?(Time…)",
-          "zh": "谁能留下 谁会死亡 谁将你的故事传唱？",
+          "zh": "谁活着，谁死去，谁讲述你的故事？（时间……）",
           "note": "主题句最后一次完整出现，全剧的核心问题在这里定格。"
         },
         {
           "id": "l80",
           "text": "Will they tell your story?(Time…)",
-          "zh": "他们是否会将你的故事传唱？",
+          "zh": "他们会讲述你的故事吗？（时间……）",
           "note": "反复追问，声音渐弱。"
         },
         {
           "id": "l81",
           "text": "Who lives, who dies—",
-          "zh": "谁能留下 谁会死亡",
+          "zh": "谁活着，谁死去——",
           "note": "只剩前半句，问题被拖长。"
         },
         {

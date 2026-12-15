@@ -99,7 +99,7 @@ window.MUSICAL_SONGS["the-room-where-it-happens"] = {
         {
           "id": "l12",
           "text": "We ought to give it a try",
-          "zh": "我们得借鉴一试",
+          "zh": "我们倒该试一试",
           "note": "ought to = 应该；give it a try = 试一试。伯尔半真半假地把话题引向自己。"
         },
         {
@@ -119,7 +119,7 @@ window.MUSICAL_SONGS["the-room-where-it-happens"] = {
               "type": "动词短语",
               "zh": "使（法案等）获得通过",
               "d": "through 有「穿过、通过」的意思：get a bill through Congress = 让法案在国会通过。",
-              "ex": "The bill was finally got through Congress.",
+              "ex": "They finally got the bill through Congress.",
               "exZh": "这项法案最终在国会获得通过。"
             }
           ]
@@ -139,7 +139,7 @@ window.MUSICAL_SONGS["the-room-where-it-happens"] = {
         {
           "id": "l17",
           "text": "Talk less, smile more",
-          "zh": "“言多必失，笑而代之”",
+          "zh": "少说话，多微笑",
           "note": "第一幕伯尔给汉密尔顿的建议，现在被汉密尔顿反用——他终于愿意试试伯尔的方法。",
           "phrases": [
             {
@@ -161,7 +161,7 @@ window.MUSICAL_SONGS["the-room-where-it-happens"] = {
         {
           "id": "l19",
           "text": "Do whatever it takes to get my plan on the Congress floor",
-          "zh": "不惜一切代价，我都会让国会批准我的州债计划",
+          "zh": "不惜一切代价，把我的计划推上国会审议席",
           "note": "do whatever it takes = 不惜一切代价；on the floor = 提交到议会讨论。汉密尔顿第一次说出「不择手段」。",
           "phrases": [
             {
@@ -192,7 +192,7 @@ window.MUSICAL_SONGS["the-room-where-it-happens"] = {
         {
           "id": "l21",
           "text": "Well, hate the sin, love the sinner",
-          "zh": "这个嘛，对事不对人",
+          "zh": "恨罪不恨人",
           "note": "谚语「恨罪不恨人」；伯尔用它表示：反对政策，但可以和对手打交道。这是他的实用主义。"
         },
         {
@@ -267,7 +267,7 @@ window.MUSICAL_SONGS["the-room-where-it-happens"] = {
         {
           "id": "l29",
           "text": "Having opened doors that were previously closed, bros",
-          "zh": "将此前紧闭的大门开放",
+          "zh": "兄弟们，他们打开了此前紧闭的大门",
           "note": "having opened 是现在分词的完成式，表示「开门」发生在「出来」之前；bros 是现代俚语，把建国者拉成勾肩搭背的哥俩。",
           "grammar": [
             {
@@ -298,13 +298,13 @@ window.MUSICAL_SONGS["the-room-where-it-happens"] = {
         {
           "id": "l31",
           "text": "A system he can shape however he wants",
-          "zh": "要求一个他能随心所欲塑造的金融体系",
+          "zh": "一个他能随心所欲塑造的体系",
           "note": "shape 作动词「塑造」；however he wants = 随他心意、想怎样就怎样。"
         },
         {
           "id": "l32",
           "text": "The Virginians emerge with the nation's capital",
-          "zh": "弗吉尼亚人则要求拍板国家定都",
+          "zh": "弗吉尼亚人则带走了国家首都的选址",
           "note": "nation's capital = 国家首都。一句话交代交易的另一半：钱归北方，都城归南方。"
         },
         {
@@ -362,7 +362,7 @@ window.MUSICAL_SONGS["the-room-where-it-happens"] = {
         {
           "id": "l40",
           "text": "No one really knows how the game is played",
-          "zh": "再无他人真正知晓游戏规则如何掌握",
+          "zh": "没人真正知道这场游戏是怎么玩的",
           "note": "the game = 政治博弈；how the game is played = 游戏到底怎么玩。伯尔点出：规则本身就是秘密。",
           "phrases": [
             {
@@ -378,7 +378,7 @@ window.MUSICAL_SONGS["the-room-where-it-happens"] = {
         {
           "id": "l41",
           "text": "The art of the trade, how the sausage gets made",
-          "zh": "博弈中的回合，细节中的龌龊",
+          "zh": "交易的艺术，香肠是如何做成的",
           "note": "the art of the trade = 交易的艺术；how the sausage gets made 源自谚语「别问香肠怎么做的」，指那些见不得光的细节。",
           "phrases": [
             {
@@ -402,7 +402,7 @@ window.MUSICAL_SONGS["the-room-where-it-happens"] = {
         {
           "id": "l42",
           "text": "We just assume that it happens",
-          "zh": "我们仅能凭空想象",
+          "zh": "我们只能假定事情就是这样发生的",
           "note": "assume = 假定、想当然。这个词与财政术语 assumption（承接州债）形成双关——政治里太多事都靠「假定」。"
         },
         {
@@ -448,13 +448,13 @@ window.MUSICAL_SONGS["the-room-where-it-happens"] = {
         {
           "id": "l48",
           "text": "Alexander said, \"I've nowhere else to turn\"",
-          "zh": "亚历山大说“我已无路可退”",
+          "zh": "我已无处求助",
           "note": "nowhere else to turn = 无处求助、无路可走；turn to sb = 向某人求助。"
         },
         {
           "id": "l49",
           "text": "And basically begged me to join the fray",
-          "zh": "恨不得跪下来求我加入这场议会",
+          "zh": "求我加入这场争斗",
           "note": "beg sb to do sth = 求某人做某事；join the fray = 加入争斗、下场参战。",
           "phrases": [
             {
@@ -482,7 +482,7 @@ window.MUSICAL_SONGS["the-room-where-it-happens"] = {
         {
           "id": "l52",
           "text": "But let's hear what he has to say",
-          "zh": "“但不妨给他一个机会”",
+          "zh": "但咱们听听他怎么说",
           "note": "hear what sb has to say = 听听某人怎么说；but 一转，杰斐逊把自己写成宽容的调停人。"
         },
         {
@@ -494,7 +494,7 @@ window.MUSICAL_SONGS["the-room-where-it-happens"] = {
         {
           "id": "l54",
           "text": "Well,I  arranged the meeting",
-          "zh": "之之后我安排了这场议会",
+          "zh": "好吧，是我安排了这次会面",
           "note": "照录原歌词（Well 和 I 之间少了一个空格）；arrange = 安排、筹备。杰斐逊在这里把自己写成关键人物。"
         },
         {
@@ -564,7 +564,7 @@ window.MUSICAL_SONGS["the-room-where-it-happens"] = {
         {
           "id": "l64",
           "text": "The pieces that are sacrificed in every game of chess",
-          "zh": "运筹帷幄之中又将如何进行取舍",
+          "zh": "每一局国际象棋里被牺牲的棋子",
           "note": "sacrifice pieces = 弃子（国际象棋）；chess 比喻政治：每一步胜利都要牺牲点什么。",
           "phrases": [
             {
@@ -622,7 +622,7 @@ window.MUSICAL_SONGS["the-room-where-it-happens"] = {
         {
           "id": "l69",
           "text": "That not every issue can be settled by committee",
-          "zh": "委员会的民主投票不是解决所有问题的万能药",
+          "zh": "并非每个问题都能靠委员会解决",
           "note": "settle = 解决（争端）；by committee = 靠委员会。这句是麦迪逊对代议制的清醒认识。"
         },
         {
@@ -652,13 +652,13 @@ window.MUSICAL_SONGS["the-room-where-it-happens"] = {
         {
           "id": "l74",
           "text": "And Madison responds with Virginian insight",
-          "zh": "麦迪逊的回应独具弗吉尼亚风采",
+          "zh": "麦迪逊以弗吉尼亚人的精明回应",
           "note": "insight = 洞察力；Virginian 点出他的政治出身——南方人最懂南方要什么。"
         },
         {
           "id": "l75",
           "text": "Maybe we can solve one problem with another",
-          "zh": "也许我们可以利用两个问题互相解脱",
+          "zh": "也许我们可以用一个问题解决另一个问题",
           "note": "solve one problem with another = 用一个问题解决另一个，指把两个僵局捆在一起谈。这是全曲的谈判核心。"
         },
         {
@@ -676,7 +676,7 @@ window.MUSICAL_SONGS["the-room-where-it-happens"] = {
         {
           "id": "l78",
           "text": "A quid pro quo",
-          "zh": "互利共赢",
+          "zh": "交换条件",
           "note": "拉丁语 quid pro quo = 交换条件、「你帮我、我帮你」。这是政治交易最标准的说法，也常带贬义。",
           "phrases": [
             {
@@ -716,7 +716,7 @@ window.MUSICAL_SONGS["the-room-where-it-happens"] = {
         {
           "id": "l83",
           "text": "And you'll provide him his votes?",
-          "zh": "所以你会赞成他的提案？",
+          "zh": "而你会给他凑足票数？",
           "note": "provide sb sth = 给某人提供某物；votes 指国会里的票数——交易的另一半。"
         },
         {
@@ -770,7 +770,7 @@ window.MUSICAL_SONGS["the-room-where-it-happens"] = {
         {
           "id": "l92",
           "text": "My God! In God we trust",
-          "zh": "上天！我们对天起誓从未动摇信仰",
+          "zh": "天哪！我们信仰上帝",
           "note": "In God we trust 后来被印上美国硬币和钞票，1956 年成为官方国家格言。这里拿信仰给政治交易「背书」，讽刺十足。",
           "phrases": [
             {
@@ -786,13 +786,13 @@ window.MUSICAL_SONGS["the-room-where-it-happens"] = {
         {
           "id": "l93",
           "text": "But we'll never really know what got discussed",
-          "zh": "但无人可将交涉内容同我们共享",
+          "zh": "但我们永远不会真正知道讨论了什么",
           "note": "what got discussed 是「被讨论了什么」，get + 过去分词构成口语被动；never really know 点出历史的空白。"
         },
         {
           "id": "l94",
           "text": "Click-boom then it happened",
-          "zh": "眨眼间裁决结束",
+          "zh": "咔嗒——轰，事情就这样发生了",
           "note": "click-boom 是拟声词：像按下开关、像扳机，交易在一瞬间完成。",
           "words": [
             {
@@ -849,13 +849,13 @@ window.MUSICAL_SONGS["the-room-where-it-happens"] = {
         {
           "id": "l99",
           "text": "Did Washington know about the dinner?",
-          "zh": "华盛顿是否悉知其中真相？",
+          "zh": "华盛顿知道那顿饭的事吗？",
           "note": "把总统拖进交易，是舆论最敏感的一击——密室里到底有没有总统的授意？"
         },
         {
           "id": "l100",
           "text": "Was there presidential pressure to deliver?",
-          "zh": "总统是否有暗中进行施压插手决策去向？",
+          "zh": "总统是否曾施压要求交票？",
           "note": "pressure to deliver = 施压让人兑现承诺；deliver 在政治语境里是「把事办成、交票」。"
         },
         {
@@ -867,13 +867,13 @@ window.MUSICAL_SONGS["the-room-where-it-happens"] = {
         {
           "id": "l102",
           "text": "Or did you know, even then, it doesn't matter where you put the U.S. capital",
-          "zh": "或者说你就算知道定都哪里，对你而言也无关紧要",
+          "zh": "还是说，你当时就明白，美国首都放在哪里并不重要",
           "note": "it doesn't matter = 无所谓；even then = 就算在当时。质问者替汉密尔顿说出他的算计。"
         },
         {
           "id": "l103",
           "text": "Cuz we'll have the banks, we're in the same spot",
-          "zh": "因为我们会建立银行，我们还在原先的老巢",
+          "zh": "因为银行归我们，我们的地位还是一样",
           "note": "banks 指国家银行体系；in the same spot = 位置、处境没变。汉密尔顿的算盘：钱在哪里，权力就在哪里。"
         },
         {
@@ -891,7 +891,7 @@ window.MUSICAL_SONGS["the-room-where-it-happens"] = {
         {
           "id": "l106",
           "text": "When you got skin in the game, you stay in the game",
-          "zh": "若你不入虎穴，则焉得虎子",
+          "zh": "当你押上切身利益，你就会一直留在局中",
           "note": "have skin in the game = 有切身利益押在里面、亲自下场。这是汉密尔顿的行动哲学。",
           "phrases": [
             {
@@ -913,19 +913,19 @@ window.MUSICAL_SONGS["the-room-where-it-happens"] = {
         {
           "id": "l108",
           "text": "You get love for it",
-          "zh": "你可功留美名",
+          "zh": "你会因此得到爱戴",
           "note": "get love for it = 因此被爱戴。行动者得到的回报之一。"
         },
         {
           "id": "l109",
           "text": "You get hate for it",
-          "zh": "你可过留罪名",
+          "zh": "你会因此招致憎恨",
           "note": "同一结构反着来：爱和恨都是行动的副产品。"
         },
         {
           "id": "l110",
           "text": "You get nothing if you",
-          "zh": "但你碌碌无名，因为你",
+          "zh": "你什么也得不到，如果你",
           "note": "句子故意断在这里，下半句交给伯尔自己的口头禅——「等待」。",
           "grammar": [
             {
@@ -941,7 +941,7 @@ window.MUSICAL_SONGS["the-room-where-it-happens"] = {
         {
           "id": "l111",
           "text": "Wait for it, wait for it, wait",
-          "zh": "“耐心恭候，等待时机”",
+          "zh": "等待，等待，等待",
           "note": "伯尔的招牌唱段《Wait for It》原句。汉密尔顿用他自己的话刺他：你等来的只有一无所有。"
         },
         {
@@ -981,7 +981,7 @@ window.MUSICAL_SONGS["the-room-where-it-happens"] = {
         {
           "id": "l116",
           "text": "If you stand for nothing, Burr, what do you fall for?(What do you want Burr, what do you want?)",
-          "zh": "若你迟迟不肯表态，伯尔，你究竟想怎样（你想要什么，伯尔，你想要什么？）",
+          "zh": "如果你什么都不主张，伯尔，你又会为了什么而倾心？",
           "note": "第一幕金句再现：stand for（主张）与 fall for（上当/为之倒下）双关。这一次问题终于砸到伯尔自己头上。",
           "phrases": [
             {
@@ -1120,7 +1120,7 @@ window.MUSICAL_SONGS["the-room-where-it-happens"] = {
         {
           "id": "l133",
           "text": "In that big ol' room",
-          "zh": "那个至关重要的现场",
+          "zh": "在那间大大的老房间里",
           "note": "big ol' 是口语强化：那个大大的、老派的房间；这里指「那个最要紧的地方」。"
         },
         {
@@ -1132,7 +1132,7 @@ window.MUSICAL_SONGS["the-room-where-it-happens"] = {
         {
           "id": "l135",
           "text": "Hold your nose and close your eyes",
-          "zh": "屏息凝神，合眸忍耐",
+          "zh": "捏住鼻子，闭上眼睛",
           "note": "hold one's nose = 捏着鼻子（忍着恶心做某事）；close your eyes = 眼不见为净。两句教人怎么咽下妥协。",
           "phrases": [
             {
@@ -1164,7 +1164,7 @@ window.MUSICAL_SONGS["the-room-where-it-happens"] = {
         {
           "id": "l137",
           "text": "But we don't get a say in what they trade away",
-          "zh": "但代价如何，我们无权对其发言",
+          "zh": "但他们拿什么做交易，我们无权置喙",
           "note": "get a say in = 在……上有发言权；trade away = 把……交易掉。普通人只能承受结果。",
           "phrases": [
             {
@@ -1186,7 +1186,7 @@ window.MUSICAL_SONGS["the-room-where-it-happens"] = {
         {
           "id": "l139",
           "text": "But we dream in the dark, for the most part",
-          "zh": "但我们只能在黑暗中张开期望的双眼",
+          "zh": "但大多数时候，我们只能在黑暗中做梦",
           "note": "for the most part = 多半、大体上；in the dark 既指「在黑暗里」，也指「不知情」。"
         },
         {

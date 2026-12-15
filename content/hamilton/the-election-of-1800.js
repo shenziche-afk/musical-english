@@ -50,7 +50,7 @@ window.MUSICAL_SONGS["the-election-of-1800"] = {
         {
           "id": "l4",
           "text": "Yo!Ev'ry action has an equal,opposite reaction.",
-          "zh": "每个作用力都有相对的反作用力出现",
+          "zh": "每个作用力都有大小相等、方向相反的反作用力",
           "note": "戏仿牛顿第三定律：每个作用力都有大小相等、方向相反的反作用力。这里指政治上的因果报应。Ev'ry 是 every 的演唱拼写。",
           "grammar": [
             {
@@ -66,7 +66,7 @@ window.MUSICAL_SONGS["the-election-of-1800"] = {
         {
           "id": "l5",
           "text": "John Adams shat the bed.I love the guy,but he is in traction.",
-          "zh": "约翰·亚当斯骂名满满。虽然他人不错，但他现在举步维艰。",
+          "zh": "约翰·亚当斯把事情彻底搞砸了。我喜欢这家伙，但他现在卧床不起。",
           "note": "粗俗俚语：shat the bed 字面「拉在床上」，意思是「彻底搞砸了」；in traction 是骨折牵引，比喻亚当斯政治上动弹不得。",
           "phrases": [
             {
@@ -82,7 +82,7 @@ window.MUSICAL_SONGS["the-election-of-1800"] = {
         {
           "id": "l6",
           "text": "Poor Alexander Hamilton?He's missing in action.",
-          "zh": "可怜的亚历山大·汉密尔顿？他已经顾不上政坛了",
+          "zh": "他已在政治舞台上失踪。",
           "note": "missing in action 是军事用语「失踪」；双关汉密尔顿因丧子而淡出政治中心。",
           "phrases": [
             {
@@ -131,7 +131,7 @@ window.MUSICAL_SONGS["the-election-of-1800"] = {
         {
           "id": "l11",
           "text": "He's not very forthcoming on any particular stances.",
-          "zh": "对于所有政事他都远远观望",
+          "zh": "他在任何具体立场上都不太愿意表态",
           "note": "forthcoming 指乐于提供信息、愿意表态；stance 是立场、主张。"
         },
         {
@@ -167,7 +167,7 @@ window.MUSICAL_SONGS["the-election-of-1800"] = {
         {
           "id": "l14",
           "text": "Thomas that's the problem,see,they see Burr as a less extreme you.",
-          "zh": "托马斯，这就是你的问题，大家觉得你太激进而伯尔更温和",
+          "zh": "托马斯，这就是你的问题，他们觉得伯尔是没那么极端的你",
           "note": "see A as B 是「把 A 看作 B」；less extreme 是「没那么极端」，说明伯尔被当成温和版的杰斐逊。"
         },
         {
@@ -179,7 +179,7 @@ window.MUSICAL_SONGS["the-election-of-1800"] = {
         {
           "id": "l16",
           "text": "You need to change course,a key endorsement might redeem you.",
-          "zh": "你需要改变策略，找个有分量的人",
+          "zh": "你需要改变路线，一份关键人物的背书或许能挽救你",
           "note": "change course 是改变路线；endorsement 是背书、公开支持；redeem 是挽回。",
           "words": [
             {
@@ -272,13 +272,13 @@ window.MUSICAL_SONGS["the-election-of-1800"] = {
         {
           "id": "l27",
           "text": "Shake hands with him!(Burr!)",
-          "zh": "与男士们握手寒暄",
+          "zh": "和他握手！",
           "note": "shake hands with someone 是与某人握手；这是竞选场合最基本的社交动作。"
         },
         {
           "id": "l28",
           "text": "Charm her!(Burr!)",
-          "zh": "对女士们献殷勤",
+          "zh": "迷住她！",
           "note": "charm 作动词是「施展魅力讨好人」。her 指女性——1800 年女性还没有投票权，却可以影响家里有投票权的男性。"
         },
         {
@@ -306,7 +306,7 @@ window.MUSICAL_SONGS["the-election-of-1800"] = {
         {
           "id": "l31",
           "text": "Well,he's gonna lose,that's just defeatist.",
-          "zh": "那是，他输定了，不过是个失败者",
+          "zh": "他输定了，这也太失败主义了",
           "note": "gonna = going to；defeatist 是「失败主义者」，这里有人说亚当斯必输，语气又像在骂这种想法。",
           "words": [
             {
@@ -321,7 +321,7 @@ window.MUSICAL_SONGS["the-election-of-1800"] = {
         {
           "id": "l32",
           "text": "And Jefferson-",
-          "zh": "杰弗逊呢",
+          "zh": "还有杰斐逊——",
           "note": "欲言又止，停在这里让下一句笑点更响。"
         },
         {
@@ -333,7 +333,7 @@ window.MUSICAL_SONGS["the-election-of-1800"] = {
         {
           "id": "l34",
           "text": "Yeah,he's o elitist!",
-          "zh": "没错，他高高在上",
+          "zh": "没错，他是个精英主义者！",
           "note": "原文拼作 he's o elitist（省略 so）；elitist 是精英主义者，共和党人常这样攻击杰斐逊。",
           "words": [
             {
@@ -348,7 +348,7 @@ window.MUSICAL_SONGS["the-election-of-1800"] = {
         {
           "id": "l35",
           "text": "I like that Aaron Burr!",
-          "zh": "我喜欢那个亚当伯尔",
+          "zh": "我喜欢那个亚伦·伯尔！",
           "note": "一句选民表态，说明伯尔在纽约确实受欢迎。"
         },
         {
@@ -735,7 +735,7 @@ window.MUSICAL_SONGS["the-election-of-1800"] = {
         {
           "id": "l89",
           "text": "We have fought on like seventy-five diff'rent fronts.",
-          "zh": "我们总是针锋相对",
+          "zh": "我们简直在七十五个不同战线上交锋过",
           "note": "seventy-five 是夸张数字，形容两人在无数议题上交锋；front 是战线。"
         },
         {
@@ -747,7 +747,7 @@ window.MUSICAL_SONGS["the-election-of-1800"] = {
         {
           "id": "l91",
           "text": "But when all is said and all is done,Jefferson has beliefs.Burr has none.",
-          "zh": "但是归根结底，杰弗逊有信仰，而伯尔却没有底线。",
+          "zh": "但归根结底，杰弗逊有信念，伯尔什么也没有。",
           "note": "when all is said and done 是固定短语「归根结底」；全曲最有名的一句：杰斐逊有信念，伯尔没有。",
           "phrases": [
             {
@@ -820,7 +820,7 @@ window.MUSICAL_SONGS["the-election-of-1800"] = {
         {
           "id": "l100",
           "text": "Congrats on a race well-run，I did give you a fight.",
-          "zh": "恭喜你干得漂亮",
+          "zh": "恭喜你竞选顺利，我确实跟你好好较量了一场",
           "note": "congrats 是 congratulations 的口语缩略；race 是竞选；give someone a fight 是「跟某人好好较量一场」。"
         },
         {

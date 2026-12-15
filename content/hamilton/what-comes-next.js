@@ -113,7 +113,7 @@ window.MUSICAL_SONGS["what-comes-next"] = {
         {
           "id": "l7",
           "text": "When you went away",
-          "zh": "就算分了手",
+          "zh": "当你离我而去时",
           "speaker": "KING GEORGE III",
           "note": "when 引导时间状语从句：当你离开的时候。"
         },
@@ -143,7 +143,7 @@ window.MUSICAL_SONGS["what-comes-next"] = {
         {
           "id": "l10",
           "text": "A small query for you:",
-          "zh": "我还有最后一个问题：",
+          "zh": "我有个小问题要问你：",
           "speaker": "KING GEORGE III",
           "note": "query = 疑问、质询，比 question 更正式、更书面；a small query 是假客气。",
           "words": [
@@ -169,7 +169,7 @@ window.MUSICAL_SONGS["what-comes-next"] = {
           "text": "What comes next?",
           "zh": "下面会发生什么？",
           "speaker": "KING GEORGE III",
-          "note": "歌名与核心问题：What comes next? 接下来会怎样？what 引导主语从句。"
+          "note": "歌名与核心问题：What comes next? 接下来会怎样？what 是疑问代词，在特殊疑问句中作主语（不是引导主语从句）。"
         },
         {
           "id": "l12",
@@ -222,7 +222,7 @@ window.MUSICAL_SONGS["what-comes-next"] = {
         {
           "id": "l16",
           "text": "Do you have a clue what happens now?",
-          "zh": "那你知道现在该怎么做吗？",
+          "zh": "那你知道接下来会发生什么吗？",
           "speaker": "KING GEORGE III",
           "note": "have a clue = 有头绪、知道；what happens now 作 clue 的同位从句。",
           "phrases": [
@@ -261,7 +261,7 @@ window.MUSICAL_SONGS["what-comes-next"] = {
         {
           "id": "l19",
           "text": "It’s much harder when it’s all your call",
-          "zh": "一切听你指挥的时候反而更难办",
+          "zh": "一切全由你拍板的时候反而更难办",
           "speaker": "KING GEORGE III",
           "note": "be one's call = 由某人决定（call 名词，决定权）；when 从句里 it's all your call 指「一切全由你拍板」。",
           "phrases": [
@@ -287,7 +287,7 @@ window.MUSICAL_SONGS["what-comes-next"] = {
           "text": "When your people say they hate you, don’t",
           "zh": "记得当人民说他们恨你的时候",
           "speaker": "KING GEORGE III",
-          "note": "don't 后面省略了动词：don't (come crawling back)。口语里用 don't 单独收句，留下威胁感。",
+          "note": "don't 与下一行的 come 连用构成 don't come crawling back；动词并未省略，只是跨行。口语里用 don't 单独收句，留下威胁感。",
           "grammar": [
             {
               "t": "don't 的省略用法",

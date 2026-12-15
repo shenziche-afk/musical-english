@@ -36,7 +36,7 @@ window.MUSICAL_SONGS["the-reynolds-pamphlet"] = {
         {
           "id": "l3",
           "text": "Alexander Hamilton had a torrid affair And he wrote it down right there",
-          "zh": "亚历山大·汉密尔顿亲自写了他天雷勾地火的婚外情",
+          "zh": "亚历山大·汉密尔顿有一段炽热的婚外情，还白纸黑字写了下来",
           "note": "have a torrid affair = 有一段炽热的婚外情；torrid 常形容热烈到失态的感情。write it down right there = 就这么白纸黑字写下来。",
           "words": [
             {
@@ -51,13 +51,13 @@ window.MUSICAL_SONGS["the-reynolds-pamphlet"] = {
         {
           "id": "l4",
           "text": "Highlights!",
-          "zh": "惊天头条！",
+          "zh": "精彩片段！",
           "note": "highlights = 最精彩/最刺激的部分（原指集锦）。把丑闻当成杂志目录来念，讽刺感拉满。"
         },
         {
           "id": "l5",
           "text": "The charge against me is a connection with one James Reynolds!(JR:James Reynolds)For purposes of improper speculation.",
-          "zh": "有人指控我和詹姆斯·雷诺兹有不法的私交",
+          "zh": "有人指控我与一位詹姆斯·雷诺兹有往来（JR：詹姆斯·雷诺兹），目的是进行不当投机。",
           "note": "引号内是小册子原文：the charge against me = 对我的指控；connection = 往来、关系；improper speculation = 不当投机。",
           "words": [
             {
@@ -134,7 +134,7 @@ window.MUSICAL_SONGS["the-reynolds-pamphlet"] = {
         {
           "id": "l12",
           "text": "Mrs.Hamilton with our children being absent on a visit to her father",
-          "zh": "在汉密尔顿夫人带孩子回娘家看家父的时候",
+          "zh": "在汉密尔顿夫人带着孩子们去探望她父亲、不在家的时候",
           "note": "独立主格：Mrs. Hamilton with our children being absent... = 妻子带着孩子们不在家的时候。being absent 表原因。",
           "grammar": [
             {
@@ -284,7 +284,7 @@ window.MUSICAL_SONGS["the-reynolds-pamphlet"] = {
         {
           "id": "l29",
           "text": "I'm not here for you",
-          "zh": "我不是为安慰你来的",
+          "zh": "我不是为你而来的",
           "note": "全曲的转折点：I'm not here for you = 我不是为你来的。一句话打碎他的期待。"
         },
         {
@@ -320,7 +320,7 @@ window.MUSICAL_SONGS["the-reynolds-pamphlet"] = {
         {
           "id": "l32",
           "text": "you will never find anyone as trusting or as kind",
-          "zh": "你再也找不到像她一样可信而善良的人了",
+          "zh": "你再也找不到像她这样轻信又善良的人了",
           "note": "as trusting or as kind：as + 形容词 + as 的比较结构；trusting = 容易信任别人的。她说的每个字都在替妹妹辩护。",
           "grammar": [
             {
@@ -342,7 +342,7 @@ window.MUSICAL_SONGS["the-reynolds-pamphlet"] = {
         {
           "id": "l34",
           "text": "I will choose her happiness over mine every time.",
-          "zh": "我选择让她幸福 即使意味着自己不幸",
+          "zh": "每一次我都会选择她的幸福，而不是我的",
           "note": "choose A over B = 选 A 而不选 B；every time = 每一次。安吉莉卡把对汉密尔顿的感情让位给妹妹。",
           "phrases": [
             {
@@ -358,7 +358,7 @@ window.MUSICAL_SONGS["the-reynolds-pamphlet"] = {
         {
           "id": "l35",
           "text": "Put what we had aside.",
-          "zh": "我们之间的羁绊放置不谈",
+          "zh": "把我们之间曾有过的一切放下",
           "note": "put sth aside = 把某事搁到一边；what we had = 我们之间曾经有过的（感情）。她承认，也放下。",
           "phrases": [
             {
@@ -380,7 +380,7 @@ window.MUSICAL_SONGS["the-reynolds-pamphlet"] = {
         {
           "id": "l37",
           "text": "You could never be satisfied.",
-          "zh": "你永远贪得无厌",
+          "zh": "你永远无法满足",
           "note": "You could never be satisfied：你永远满足不了。这句回收第一幕的《Satisfied》，也是她对他的判词。"
         },
         {
@@ -400,13 +400,13 @@ window.MUSICAL_SONGS["the-reynolds-pamphlet"] = {
         {
           "id": "l39",
           "text": "Well he's never gon'be President now.(EM:he's never gon'be President now.)",
-          "zh": "好了，这下他再也当不成总统了(EM:再也当不成总统了)",
+          "zh": "就让后世的历史学家好奇",
           "note": "合唱回来：他再也当不成总统了。安吉莉卡的判决和政治判决叠成一句。"
         },
         {
           "id": "l40",
           "text": "Well he's never gon'be President now.(EM:he's never gon'be President now.)",
-          "zh": "好了，这下他再也当不成总统了(EM:再也当不成总统了)",
+          "zh": "你伤透她的心时伊莱莎作何反应",
           "note": "重复。"
         },
         {
@@ -424,7 +424,7 @@ window.MUSICAL_SONGS["the-reynolds-pamphlet"] = {
         {
           "id": "l43",
           "text": "Hey!At least I was honest with our money!(JM:Hey!At least I was honest with our money! EW:Well he's never gon'be President now.EM:Well he's never gon'be President now.)",
-          "zh": "嘿！至少我账面清白！(JM:嘿！至少我账面清白！ EW:好了，这下他再也当不成总统了）",
+          "zh": "嘿！至少我在钱上老实！(JM:嘿！至少我在钱上老实！ EW:好了，这下他再也当不成总统了 EM:好了，这下他再也当不成总统了)",
           "note": "汉密尔顿唯一的反击：at least = 至少；be honest with our money = 在钱上诚实。私德有亏，公账清白。（这一句与其他人嘲笑的『he was honest』叠着唱。）",
           "grammar": [
             {
@@ -440,13 +440,13 @@ window.MUSICAL_SONGS["the-reynolds-pamphlet"] = {
         {
           "id": "l44",
           "text": "(JM:Hey!At least I was Honest with our money! EW:Well he's never gon'be President now.EM:Well he's never gon'be President now.)",
-          "zh": "(JM:嘿！至少我账面清白！ EW:好了，这下他再也当不成总统了）",
+          "zh": "(JM:嘿！至少我在钱上老实！ EW:好了，这下他再也当不成总统了 EM:好了，这下他再也当不成总统了)",
           "note": "括号表示同时进行的多个声部：别人用『he was honest』嘲笑他，汉密尔顿用『I was honest』自辩，两条旋律叠在一起，他的声音被淹没。"
         },
         {
           "id": "l45",
           "text": "Hey!At least I was honest with our money!(JM:Hey!At least I was Honest with our money!EW:That's one less thing to worry about.EM:Well he's never gon'be President now.)",
-          "zh": "嘿！至少我账面清白！(JM:嘿！至少我账面清白！ EW:好了，这下他再也当不成总统了）",
+          "zh": "嘿！至少我在钱上老实！(JM:嘿！至少我在钱上老实！ EW:可以少一件烦心事儿了 EM:好了，这下他再也当不成总统了)",
           "note": "第三次自辩，声音越来越大，也越来越孤立。"
         },
         {
@@ -551,7 +551,7 @@ window.MUSICAL_SONGS["the-reynolds-pamphlet"] = {
       "title": "他为何动笔",
       "titleEn": "Why He Wrote It",
       "kind": "craft",
-      "bodyEn": "Why would a man publish his own adultery? The musical gives the answer in two lines: “I may have mortally wounded my prospects / But my papers are orderly.” In the honor culture of the 1790s, a public charge of financial corruption could end a career. Hamilton had left the Treasury in 1795, but he still led the Federalist Party, and he could not let the accusation that he speculated with government money stand unanswered. So he made a cold trade: sacrifice his private reputation to protect his public record. The pamphlet printed the letters and sworn statements so readers could check his accounts. In the narrow legal sense, no prosecution followed. Politically, however, the confession was costly. His enemies had a weapon they could hand to every voter, and Hamilton had handed it to them himself.",
+      "bodyEn": "Why would a man publish his own adultery? The musical gives the answer in two lines from the song “We Know”: “I may have mortally wounded my prospects / But my papers are orderly.” In the honor culture of the 1790s, a public charge of financial corruption could end a career. Hamilton had left the Treasury in 1795, but he still led the Federalist Party, and he could not let the accusation that he speculated with government money stand unanswered. So he made a cold trade: sacrifice his private reputation to protect his public record. The pamphlet printed the letters and sworn statements so readers could check his statements and the record of payments. In the narrow legal sense, no prosecution followed—though that did not by itself prove his innocence. Politically, however, the confession was costly. His enemies had a weapon they could hand to every voter, and Hamilton had handed it to them himself.",
       "glossary": [
         {
           "w": "adultery",
@@ -606,6 +606,14 @@ window.MUSICAL_SONGS["the-reynolds-pamphlet"] = {
         {
           "title": "National Park Service · Alexander Hamilton",
           "url": "https://www.nps.gov/articles/000/alexander-hamilton.htm"
+        },
+        {
+          "title": "The Musical Lyrics · Hamilton: We Know",
+          "url": "https://themusicallyrics.com/h/351-hamilton-the-musical-lyrics/3672-we-know-lyrics.html"
+        },
+        {
+          "title": "American Heritage · The Notorious Affair of Mrs. Reynolds",
+          "url": "https://www.americanheritage.com/notorious-affair-mrs-reynolds"
         }
       ]
     },

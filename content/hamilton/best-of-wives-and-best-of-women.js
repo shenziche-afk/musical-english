@@ -24,7 +24,7 @@ window.MUSICAL_SONGS["best-of-wives-and-best-of-women"] = {
         {
           "id": "l1",
           "text": "Best of wives and best of women",
-          "zh": "完美妻子 完美女人",
+          "zh": "最好的妻子，最好的女人",
           "note": "曲名来自汉密尔顿 1804 年 7 月 4 日写给伊莱莎的诀别信末句：Adieu best of wives and best of Women。剧中把这句话变成夫妻之间的夜话。",
           "phrases": [
             {
@@ -40,7 +40,7 @@ window.MUSICAL_SONGS["best-of-wives-and-best-of-women"] = {
         {
           "id": "l2",
           "text": "Alexander,come back to sleep.",
-          "zh": "亚历山大，回家睡觉吧",
+          "zh": "亚历山大，回来睡吧",
           "note": "伊莱莎的祈使句：回来睡吧。come back to sleep 是「回来继续睡」，语气家常，像劝一个加班的丈夫。",
           "grammar": [
             {
@@ -56,7 +56,7 @@ window.MUSICAL_SONGS["best-of-wives-and-best-of-women"] = {
         {
           "id": "l3",
           "text": "I have an early meeting out of town.",
-          "zh": "我还有明早黎明的会议",
+          "zh": "我在城外有个早会",
           "note": "汉密尔顿的借口：城外有个早会。out of town 是「在城外、出城」；early meeting 与黎明的决斗构成双关。",
           "phrases": [
             {
@@ -72,7 +72,7 @@ window.MUSICAL_SONGS["best-of-wives-and-best-of-women"] = {
         {
           "id": "l4",
           "text": "It's still dark out side.",
-          "zh": "夜空仍然漆黑无光",
+          "zh": "外面天还黑着",
           "note": "「外面天还黑着」。still 是「仍然」；outside 在原文里拼成了 out side。",
           "words": [
             {
@@ -87,7 +87,7 @@ window.MUSICAL_SONGS["best-of-wives-and-best-of-women"] = {
         {
           "id": "l5",
           "text": "I know I just need to write something down.",
-          "zh": "但我只需要动动笔杆子",
+          "zh": "我知道，我只是需要写下点东西",
           "note": "「我知道，我只是需要把一些东西写下来」。write down 是「写下、记下」。",
           "phrases": [
             {
@@ -103,7 +103,7 @@ window.MUSICAL_SONGS["best-of-wives-and-best-of-women"] = {
         {
           "id": "l6",
           "text": "Why do you write like you are running out of time?",
-          "zh": "但你为何整日写作仿佛时不待我",
+          "zh": "你为什么写得像时间不够用一样？",
           "note": "「你为什么写得像时间不够用？」——这句回扣《Non-Stop》里众人对汉密尔顿的追问；run out of time 是「时间用完」。",
           "phrases": [
             {
@@ -133,7 +133,7 @@ window.MUSICAL_SONGS["best-of-wives-and-best-of-women"] = {
         {
           "id": "l8",
           "text": "Come back to bed,That would be enough.",
-          "zh": "上床休息，你已付出够多",
+          "zh": "回床上来吧，那便足够了",
           "note": "「回床上来吧，那便足够了」。that would be enough 是《That Would Be Enough》里两人当年的承诺，如今成了挽留。",
           "phrases": [
             {
@@ -149,7 +149,7 @@ window.MUSICAL_SONGS["best-of-wives-and-best-of-women"] = {
         {
           "id": "l9",
           "text": "I'll be back before you know I'm gone.",
-          "zh": "我会在你走之前到家",
+          "zh": "我会在你还不知道我离开之前就回来",
           "note": "「我会在你知道我离开之前回来」。before you know it 是固定说法「不知不觉间、很快」；这句话后来成了反讽。",
           "phrases": [
             {
@@ -186,7 +186,7 @@ window.MUSICAL_SONGS["best-of-wives-and-best-of-women"] = {
         {
           "id": "l12",
           "text": "Well,I'm going back to sleep.",
-          "zh": "唉，我回去了",
+          "zh": "好吧，我回去睡了",
           "note": "「好吧，那我回去睡了」。Well 是语气词，带一点无奈和放弃再劝的意味。"
         },
         {

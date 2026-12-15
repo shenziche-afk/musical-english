@@ -30,7 +30,7 @@ window.MUSICAL_SONGS["cabinet-battle-1"] = {
         {
           "id": "l2",
           "text": "you coulda been anywhere in the world tonight, but you’re here with us in New York City.",
-          "zh": "欢迎来到今晚人声鼎沸的纽约城",
+          "zh": "今晚你本可以在世界任何地方，却选择来纽约城和我们在一起",
           "note": "coulda = could have 的口语缩略；anywhere in the world 与 here 对比，把观众捧成贵宾。"
         },
         {
@@ -48,7 +48,7 @@ window.MUSICAL_SONGS["cabinet-battle-1"] = {
         {
           "id": "l5",
           "text": "Secretary Hamilton’s plan to assume state debt and establish a national bank.",
-          "zh": "财务卿汉密尔顿先生的国债与银行法案",
+          "zh": "财政卿汉密尔顿关于联邦承担州债并设立国家银行的计划",
           "note": "本句点题：assume state debt（联邦承担各州战债）和 establish a national bank（建立国家银行）是汉密尔顿财政方案的两大支柱。",
           "grammar": [
             {
@@ -76,7 +76,7 @@ window.MUSICAL_SONGS["cabinet-battle-1"] = {
         {
           "id": "l6",
           "text": "Secretary Jefferson, you have the floor, sir",
-          "zh": "国务卿杰弗逊先生，你可以上场了",
+          "zh": "国务卿杰弗逊先生，请你发言",
           "note": "you have the floor = 你有发言权、该你说了；floor 在议会语境里指发言权。",
           "phrases": [
             {
@@ -106,19 +106,19 @@ window.MUSICAL_SONGS["cabinet-battle-1"] = {
         {
           "id": "l8",
           "text": "We fought for these ideals; we shouldn’t settle for less",
-          "zh": "我们为此战斗；这是我们的期望",
+          "zh": "我们为这些理想而战，不该退而求其次",
           "note": "fight for ideals = 为理想而战；settle for less = 退而求其次、将就。"
         },
         {
           "id": "l9",
           "text": "These are wise words, enterprising men quote ‘em",
-          "zh": "这些是明智之言，成大器者皆知",
+          "zh": "这些是至理名言，有进取心的人都引用它们",
           "note": "enterprising = 有进取心的；'em = them（它们），口语缩略，指这些名言。"
         },
         {
           "id": "l10",
           "text": "Don’t act surprised, you guys, cuz I wrote ‘em",
-          "zh": "你问我为什么知道？这几句可是哥写的！",
+          "zh": "别装惊讶，伙计们，因为那是我写的",
           "note": "cuz = because；'em = them。杰斐逊在炫技：宣言的名句正是他执笔写的。",
           "grammar": [
             {
@@ -142,7 +142,7 @@ window.MUSICAL_SONGS["cabinet-battle-1"] = {
         {
           "id": "l13",
           "text": "His plan would have the government assume state’s debts",
-          "zh": "他的法案可得让政府继续发行国债",
+          "zh": "他的计划要让政府承担各州的债务",
           "note": "would have the government assume = 会让政府去承担；have + 宾语 + 动词原形，表示「让某人做某事」。",
           "grammar": [
             {
@@ -160,7 +160,7 @@ window.MUSICAL_SONGS["cabinet-battle-1"] = {
         {
           "id": "l15",
           "text": "The very seat of government where Hamilton sits",
-          "zh": "除了这个财务卿本人还能有谁？",
+          "zh": "好处正落在汉密尔顿坐镇的政府中枢",
           "note": "the very seat of government = 政府所在地；very 在这里起强调作用，暗示汉密尔顿以权谋私。"
         },
         {
@@ -188,13 +188,13 @@ window.MUSICAL_SONGS["cabinet-battle-1"] = {
         {
           "id": "l18",
           "text": "If New York’s in debt—",
-          "zh": "纽约的债凭什么要弗吉尼亚来付？",
+          "zh": "要是纽约欠了债——",
           "note": "if New York's in debt 是条件句的前半句，后半句被杰斐逊自己打断，语气咄咄逼人。"
         },
         {
           "id": "l19",
           "text": "Why should Virginia bear it? Uh! Our debts are paid, I’m afraid",
-          "zh": "啊哦，我想我们已经不欠什么钱了",
+          "zh": "凭什么让弗吉尼亚来承担？呃！恐怕我们的债已经还清了",
           "note": "bear it = 承担它；I'm afraid 在这里是「恐怕、不好意思」，不是害怕。"
         },
         {
@@ -222,19 +222,19 @@ window.MUSICAL_SONGS["cabinet-battle-1"] = {
         {
           "id": "l22",
           "text": "We create. You just wanna move our money around",
-          "zh": "你们尽在瞎折腾我们创造的财富",
+          "zh": "我们创造财富，你们却只想把我们的钱挪来挪去",
           "note": "create 与上一句 plant 呼应；move money around 指金融操作不过是在倒手。"
         },
         {
           "id": "l23",
           "text": "This financial plan is an outrageous demand",
-          "zh": "我从未见过如此厚颜无耻之法案",
+          "zh": "这项财政计划是过分至极的要求",
           "note": "outrageous = 荒谬的、令人震惊的；demand 指强人所难的要求。"
         },
         {
           "id": "l24",
           "text": "And it’s too many damn pages for any man to understand",
-          "zh": "况且它长到任何正常人都没眼看！",
+          "zh": "而且该死的篇幅长得任何人都看不懂",
           "note": "too...for any man to understand = 长到没人能看懂；damn 是加强语气的粗话。"
         },
         {
@@ -246,19 +246,19 @@ window.MUSICAL_SONGS["cabinet-battle-1"] = {
         {
           "id": "l26",
           "text": "And pray to God we never see Hamilton’s candidacy",
-          "zh": "一起祈祷再也别让汉密尔顿在政府里混",
+          "zh": "祈祷我们永远别看到汉密尔顿竞选公职",
           "note": "pray to God (that)... = 求上帝让……；candidacy = 候选资格、竞选。"
         },
         {
           "id": "l27",
           "text": "Look, when Britain taxed our tea, we got frisky",
-          "zh": "瞧瞧我们对要茶税的英国佬干了些什么",
+          "zh": "看看英国向我们征茶税时，我们可是闹腾起来了",
           "note": "When Britain taxed our tea 指 1773 年茶税与波士顿倾茶事件；get frisky = 闹腾起来。"
         },
         {
           "id": "l28",
           "text": "Imagine what gon’ happen when you try to tax our whisky",
-          "zh": "想想看来个威士忌税我们会再做些什么！",
+          "zh": "想想你想对威士忌征税时会怎样吧",
           "note": "gon' = going to；whisky tax 暗指 1791 年的威士忌税，后来真的引发威士忌叛乱。"
         },
         {
@@ -284,31 +284,31 @@ window.MUSICAL_SONGS["cabinet-battle-1"] = {
         {
           "id": "l31",
           "text": "Welcome to the present, we’re running a real nation",
-          "zh": "但欢迎来到现实世界，我们面对的是一个国家",
+          "zh": "欢迎来到当下，我们可是在治理一个真正的国家",
           "note": "welcome to the present = 欢迎回到现实；run a nation = 治理国家。"
         },
         {
           "id": "l32",
           "text": "Would you like to join us, or stay mellow",
-          "zh": "你是要加入我们呢，还是继续这么怂下去",
+          "zh": "你是要加入我们，还是继续置身事外",
           "note": "stay mellow = 继续悠哉、不表态；mellow 原意是「醇厚、放松」。"
         },
         {
           "id": "l33",
           "text": "Doin’ whatever the hell it is you do in Monticello?",
-          "zh": "也不知道你是不是在蒙提切洛闷声发大财？",
+          "zh": "在蒙蒂塞洛干你那不知什么鬼差事？",
           "note": "whatever the hell it is = 管你那是什么破事，hell 加强语气；Monticello 是杰斐逊的弗吉尼亚庄园。"
         },
         {
           "id": "l34",
           "text": "If we assume the debts, the union gets",
-          "zh": "如果推行国债，我们就能有新的信用",
+          "zh": "如果我们承担各州债务，联邦就能获得",
           "note": "assume the debts = 承担债务；the union = 联邦。"
         },
         {
           "id": "l35",
           "text": "A new line of credit, a financial diuretic",
-          "zh": "我们能得到更多支持者推动国家运转",
+          "zh": "一笔新的信用额度，一剂财政利尿剂",
           "note": "a new line of credit = 新的信用额度；diuretic 是利尿剂，比喻让资金流动起来。",
           "words": [
             {
@@ -330,19 +330,19 @@ window.MUSICAL_SONGS["cabinet-battle-1"] = {
         {
           "id": "l36",
           "text": "How do you not get it? If we’re aggressive and competitive",
-          "zh": "你怎么连这都不懂呢？主动出击才能领先",
+          "zh": "你怎么就不明白？如果我们积极进取、勇于竞争",
           "note": "How do you not get it? = 你怎么就不明白？口语反问；aggressive and competitive 形容国家要主动进取。"
         },
         {
           "id": "l37",
           "text": "The union gets a boost. You’d rather give it a sedative?",
-          "zh": "缩头乌龟只能被人迎头痛击",
+          "zh": "联邦就能得到提振。你倒宁愿给它灌镇静剂？",
           "note": "get a boost = 得到推动；sedative = 镇静剂，与上一段的 diuretic（利尿剂）形成对照。"
         },
         {
           "id": "l38",
           "text": "A civics lesson from a slaver. Hey neighbor",
-          "zh": "啊哈，听听这个奴隶主说教自由",
+          "zh": "一个奴隶主来上公民课。嘿，邻居",
           "note": "civics lesson = 公民课；slaver = 奴隶主。汉密尔顿直接点破杰斐逊蓄奴，最狠的一击。",
           "words": [
             {
@@ -364,7 +364,7 @@ window.MUSICAL_SONGS["cabinet-battle-1"] = {
         {
           "id": "l39",
           "text": "Your debts are paid cuz you don’t pay for labor",
-          "zh": "你没欠债只是因为你们都不付工资",
+          "zh": "你们的债还清了，因为你们不用为劳动付钱",
           "note": "pay for labor = 为劳动付钱；这句把「弗吉尼亚不欠债」归因于奴隶制。"
         },
         {
@@ -388,7 +388,7 @@ window.MUSICAL_SONGS["cabinet-battle-1"] = {
         {
           "id": "l43",
           "text": "And another thing, Mr. Age of Enlightenment",
-          "zh": "还有啊，启蒙时代的长者先生",
+          "zh": "还有一点，启蒙时代先生",
           "note": "Age of Enlightenment = 启蒙时代；汉密尔顿讽刺杰斐逊自诩理性与启蒙的代表。"
         },
         {
@@ -400,13 +400,13 @@ window.MUSICAL_SONGS["cabinet-battle-1"] = {
         {
           "id": "l45",
           "text": "You think I’m frightened of you, man?",
-          "zh": "你以为我怕你啊，逗我呢？",
+          "zh": "你以为我怕你吗，伙计？",
           "note": "be frightened of sb = 怕某人；句末的 man 是加强语气的称呼，不是「男人」。"
         },
         {
           "id": "l46",
           "text": "We almost died in a trench",
-          "zh": "哥差点死在战壕里的时候",
+          "zh": "我们差点死在战壕里",
           "note": "trench = 战壕；汉密尔顿在独立战争中确实上过前线，这是他的资本。"
         },
         {
@@ -418,13 +418,13 @@ window.MUSICAL_SONGS["cabinet-battle-1"] = {
         {
           "id": "l48",
           "text": "Thomas Jefferson, always hesitant with the President",
-          "zh": "托马斯杰弗逊，总统面前的软脚虾",
+          "zh": "托马斯·杰斐逊，在总统面前总是迟疑不决",
           "note": "hesitant with sb = 在某人面前犹豫退缩；这是对杰斐逊政治姿态的攻击。"
         },
         {
           "id": "l49",
           "text": "Reticent—there isn’t a plan he doesn’t jettison",
-          "zh": "沉默着沉默着把所有法案都扔光啦",
+          "zh": "沉默寡言——没有哪项计划他不抛掉",
           "note": "reticent = 沉默寡言；jettison = 抛弃、丢弃；there isn't a plan he doesn't jettison 是双重否定，意思是「什么计划他都要扔掉」。",
           "words": [
             {
@@ -446,7 +446,7 @@ window.MUSICAL_SONGS["cabinet-battle-1"] = {
         {
           "id": "l50",
           "text": "Madison, you’re mad as a hatter, son, take your medicine",
-          "zh": "麦迪逊，我看你今天还是快吃药吧",
+          "zh": "麦迪逊，你真是疯得不轻，小子，吃药吧",
           "note": "mad as a hatter = 疯疯癫癫；take your medicine = 吃药，也指「认栽、接受教训」。",
           "phrases": [
             {
@@ -462,25 +462,25 @@ window.MUSICAL_SONGS["cabinet-battle-1"] = {
         {
           "id": "l51",
           "text": "Damn, you’re in worse shape than the national debt is in",
-          "zh": "你们特么欠的债比这个联邦都多啊",
+          "zh": "该死的，你们的状况比国债还糟糕",
           "note": "in worse shape = 状况更糟；shape 在这里指状态，不是形状。"
         },
         {
           "id": "l52",
           "text": "Sittin’ there useless as two shits",
-          "zh": "就像两个废物一样呆若木鸡在那儿",
+          "zh": "坐在那儿像两坨屎一样毫无用处",
           "note": "useless as two shits 是粗俗比喻：完全没用；sittin' there 是口语的进行时。"
         },
         {
           "id": "l53",
           "text": "Hey, turn around, bend over, I’ll show you",
-          "zh": "来来转过身蹲下，我的鞋可合脚了",
+          "zh": "嘿，转过身，弯下腰，我让你看看",
           "note": "turn around, bend over = 转身、弯腰；汉密尔顿把前面的鞋梗变成一个下流玩笑。"
         },
         {
           "id": "l54",
           "text": "Where my shoe fits",
-          "zh": "看我还不用它一脚踹爆你的菊花！",
+          "zh": "我的鞋合在哪儿",
           "note": "where my shoe fits = 我的鞋合在哪儿；回应杰斐逊的 if the shoe fits，把比喻推向下流。"
         }
       ]
@@ -494,7 +494,7 @@ window.MUSICAL_SONGS["cabinet-battle-1"] = {
         {
           "id": "l55",
           "text": "Excuse me? Madison，Jefferson，take a walk! Hamilton, take a walk!",
-          "zh": "冷静点！杰弗逊，麦迪逊，出去走走！汉密尔顿，出去走走！",
+          "zh": "什么？麦迪逊、杰斐逊，你们出去！汉密尔顿，你也出去！",
           "note": "Excuse me? 在这里是「你说什么？」的震怒；take a walk = 出去走走、冷静一下。"
         },
         {
@@ -548,13 +548,13 @@ window.MUSICAL_SONGS["cabinet-battle-1"] = {
         {
           "id": "l63",
           "text": "Such a blunder sometimes it makes me wonder why I even bring the thunder",
-          "zh": "真是个小蠢蛋，我有时候都想",
+          "zh": "犯这种低级错误，有时候我都纳闷，我干嘛还要亲自出马",
           "note": "blunder = 愚蠢的错误；bring the thunder = 带来雷霆，指大动干戈、亲自出马。"
         },
         {
           "id": "l64",
           "text": "Why he even brings the thunder…",
-          "zh": "干嘛要费那么大功夫逗他玩呢",
+          "zh": "他干嘛还要亲自出马……",
           "note": "省略句：Why (does he) even bring the thunder…？说话人自己把上一句接完。"
         },
         {
@@ -582,7 +582,7 @@ window.MUSICAL_SONGS["cabinet-battle-1"] = {
         {
           "id": "l67",
           "text": "Young man, I’m from Virginia, so watch your mouth",
-          "zh": "小子，注意点，爸爸也是弗吉尼亚人",
+          "zh": "年轻人，我就是弗吉尼亚人，说话小心点",
           "note": "watch your mouth = 说话小心点、嘴上积德；华盛顿提醒汉密尔顿别把整个弗吉尼亚都骂进去。"
         },
         {
@@ -618,7 +618,7 @@ window.MUSICAL_SONGS["cabinet-battle-1"] = {
         {
           "id": "l73",
           "text": "Winning was easy, young man. Governing’s harder",
-          "zh": "赢战争容易，小子，运营政府更难",
+          "zh": "赢战争容易，年轻人。治理国家更难",
           "note": "governing = 治理、执政；这句是华盛顿在全剧里的名言之一，点出战争与政治的区别。"
         },
         {
@@ -663,7 +663,7 @@ window.MUSICAL_SONGS["cabinet-battle-1"] = {
         {
           "id": "l79",
           "text": "I imagine they’ll call for your removal",
-          "zh": "那我就只能让你下岗了",
+          "zh": "我想他们会要求你下台",
           "note": "call for sb's removal = 要求某人下台、撤职；removal 来自动词 remove。"
         },
         {
@@ -697,7 +697,7 @@ window.MUSICAL_SONGS["cabinet-battle-1"] = {
       "title": "公共信用报告",
       "titleEn": "The Report on Public Credit",
       "kind": "story",
-      "bodyEn": "In January 1790, Washington’s new treasury secretary delivered a plan that would decide whether the American experiment survived. Alexander Hamilton asked Congress to fund the national debt at full value, paying bondholders what they had been promised rather than the discounted price at which many had sold. He also proposed that the federal government assume the war debts of the individual states and pay them with new federal taxes, including duties on imported goods and an excise on whiskey. Hamilton’s motives were political as well as financial. If wealthy creditors looked to the national government for their money, they would support it. Some southern states had already paid much of their debt and saw the plan as a transfer of wealth. Even so, Congress passed the funding measure in 1790. The fight turned Hamilton into a party leader and Jefferson into his rival.",
+      "bodyEn": "In January 1790, Washington’s new treasury secretary delivered a plan that would decide whether the American experiment survived. Alexander Hamilton asked Congress to fund the national debt at full value, paying bondholders what they had been promised rather than the discounted price at which many had sold. He also proposed that the federal government assume the war debts of the individual states and pay them through later federal taxes, including duties on imported goods and an excise on whiskey enacted in 1791. Hamilton’s motives were political as well as financial. If wealthy creditors looked to the national government for their money, they would support it. Some southern states had already paid much of their debt and saw the plan as a transfer of wealth. Even so, Congress passed the funding measure in 1790. The fight turned Hamilton into a party leader and Jefferson into his rival.",
       "glossary": [
         {
           "w": "fund",

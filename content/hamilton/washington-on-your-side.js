@@ -54,7 +54,7 @@ window.MUSICAL_SONGS["washington-on-your-side"] = {
         {
           "id": "l5",
           "text": "JEFFERSON — Ev’ry action has its equal, opposite reactions",
-          "zh": "行动无不导致后果，相对的反应",
+          "zh": "每个行动都有大小相等、方向相反的反作用",
           "note": "化用牛顿第三定律：每一个作用力都有大小相等、方向相反的反作用力。Ev'ry 是 Every 的省音，reactions 与后面的 factions、fractions 押韵。",
           "grammar": [
             {
@@ -70,7 +70,7 @@ window.MUSICAL_SONGS["washington-on-your-side"] = {
         {
           "id": "l6",
           "text": "Thanks to Hamilton, our cab’net’s fractured into factions",
-          "zh": "拜汉密尔顿所赐让我们的内阁分崩离析",
+          "zh": "拜汉密尔顿所赐，我们的内阁分裂成一个个派系",
           "note": "thanks to = 拜……所赐（这里明显是反讽）；cab'net 是 cabinet 的省音；fractured into factions = 分裂成一个个派系。",
           "words": [
             {
@@ -85,13 +85,13 @@ window.MUSICAL_SONGS["washington-on-your-side"] = {
         {
           "id": "l7",
           "text": "Try not to crack under the stress, we’re breaking down like fractions",
-          "zh": "我们企图反抗外力，但如今无奈走向解体",
+          "zh": "尽量别在压力下崩溃，我们正像分数一样分裂",
           "note": "crack under the stress = 在压力下崩溃；break down like fractions = 像分数一样被拆开。fraction 双关「分数」与「派系」，与上一行 faction 押韵。"
         },
         {
           "id": "l8",
           "text": "We smack each other in the press, and we don’t print retractions",
-          "zh": "我们在媒体上互泼脏水，泼出去的从不收回",
+          "zh": "我们在报纸上互相撕打，却从不刊登撤回声明",
           "note": "smack each other in the press = 在报纸上互相开撕；retraction = 撤回声明、认错。1790 年代联邦党与共和党的报纸天天对骂。",
           "words": [
             {
@@ -106,13 +106,13 @@ window.MUSICAL_SONGS["washington-on-your-side"] = {
         {
           "id": "l9",
           "text": "I get no satisfaction witnessing his fits of passion",
-          "zh": "我真看不下去他那一腔的热情",
+          "zh": "看着他一阵阵情绪发作，我一点也高兴不起来",
           "note": "get no satisfaction = 得不到任何满足；fits of passion = 一阵阵情绪爆发。杰斐逊嫌汉密尔顿戏剧化。"
         },
         {
           "id": "l10",
           "text": "The way he primps and preens and dresses like the pits of fashion",
-          "zh": "他打扮得花枝招展的样子那么时尚有趣",
+          "zh": "他那搔首弄姿的样子，穿得简直像时尚界的垃圾",
           "note": "primp and preen = 梳妆打扮、顾影自怜；pits of fashion = 时尚的地沟，米兰达自造的贬义短语，嘲笑汉密尔顿穿着浮夸。"
         },
         {
@@ -124,13 +124,13 @@ window.MUSICAL_SONGS["washington-on-your-side"] = {
         {
           "id": "l12",
           "text": "As Wall Street robs ‘em blind in search of chips to cash in",
-          "zh": "华尔街背地里偷偷敛财也是借他投机",
+          "zh": "华尔街把他们抢得精光，只为拿筹码去套现",
           "note": "rob sb blind = 把某人抢得精光；chips 是赌场筹码；cash in = 变现、捞钱。华尔街在 1790 年代已是金融中心。"
         },
         {
           "id": "l13",
           "text": "This prick is askin’ for someone to bring him to task",
-          "zh": "这个混蛋简直是在逼人动武",
+          "zh": "这个混蛋简直是在找人来收拾他",
           "note": "prick = 混蛋，粗话；bring sb to task = 追究某人、要求某人负责。杰斐逊已经气到用街头语言。",
           "phrases": [
             {
@@ -146,13 +146,13 @@ window.MUSICAL_SONGS["washington-on-your-side"] = {
         {
           "id": "l14",
           "text": "Somebody gimme some dirt on this vacuous mass so we can at last unmask him",
-          "zh": "谁能给我些秽物洒在荒地上让我撕开他丑恶面目",
+          "zh": "谁能给我点这个空虚家伙的黑料，好让我们终于揭穿他",
           "note": "gimme = give me 的口语省音；dirt = 黑料、丑闻；vacuous = 空洞的；unmask = 揭下面具、揭穿。"
         },
         {
           "id": "l15",
           "text": "I’ll pull the trigger on him, someone load the gun and cock it",
-          "zh": "谁能帮我把左轮上膛让我送他一枪归西",
+          "zh": "我愿意朝他扣扳机，谁来把枪装弹上膛",
           "note": "pull the trigger = 扣扳机；cock the gun = 扳起击锤、上膛。决斗的意象在这里第一次出现，为全剧结局埋下伏笔。"
         },
         {
@@ -264,7 +264,7 @@ window.MUSICAL_SONGS["washington-on-your-side"] = {
         {
           "id": "l27",
           "text": "Wasn’t the trouble with much of our previous government size?",
-          "zh": "我们政府之前的规模竟然这样不堪？",
+          "zh": "我们过去政府的问题，不就出在规模太大吗？",
           "note": "反问句：我们以前政府的问题，不就是规模太大吗？trouble with sth = 某事的麻烦所在。",
           "grammar": [
             {
@@ -286,7 +286,7 @@ window.MUSICAL_SONGS["washington-on-your-side"] = {
         {
           "id": "l29",
           "text": "JEFFERSON — See how he lies",
-          "zh": "全是谎言",
+          "zh": "看他怎么撒谎",
           "note": "lie = 说谎；与上一句 eyes 押韵。"
         },
         {
@@ -298,14 +298,14 @@ window.MUSICAL_SONGS["washington-on-your-side"] = {
         {
           "id": "l31",
           "text": "Centralizing national credit And making American credit competitive",
-          "zh": "提高美国的信用竞争力",
+          "zh": "集中全国信用，并让美国信用更具竞争力",
           "speaker": "MADISON",
           "note": "centralize = 集中；national credit = 国家信用；competitive = 有竞争力的。指汉密尔顿的国债、银行和税收方案。"
         },
         {
           "id": "l32",
           "text": "If we don’t stop it we aid and abet it",
-          "zh": "如果我们不予阻击甚至帮它教唆助力",
+          "zh": "如果我们不阻止它，就是在协助并教唆它",
           "speaker": "MADISON",
           "note": "aid and abet = 协助并教唆，是法律用语；意思是「不阻止他，就是在帮他」。",
           "phrases": [
@@ -351,7 +351,7 @@ window.MUSICAL_SONGS["washington-on-your-side"] = {
         {
           "id": "l36",
           "text": "If there’s a fire you’re trying to douse",
-          "zh": "想要浇灭一场火灾的火焰",
+          "zh": "如果你正想扑灭一场大火",
           "speaker": "JEFFERSON",
           "note": "douse = 浇灭（火）；if there's a fire you're trying to douse 是比喻：如果你想扑灭一场政治大火。",
           "words": [
@@ -367,14 +367,14 @@ window.MUSICAL_SONGS["washington-on-your-side"] = {
         {
           "id": "l37",
           "text": "You can’t put it out from inside the house",
-          "zh": "可不能够从房子的里边",
+          "zh": "你没法从房子里面把它扑灭",
           "speaker": "JEFFERSON",
           "note": "put out a fire = 灭火。杰斐逊的比喻是：你没法从房子内部把火扑灭——所以在体制内待着没用，只能退出。"
         },
         {
           "id": "l38",
           "text": "I’m in the cabinet. I am complicit in",
-          "zh": "我是内阁的一员，我全都看在眼前",
+          "zh": "我在内阁里，我就成了……的同谋",
           "speaker": "JEFFERSON",
           "note": "be complicit in = 是……的同谋、对……难辞其咎。杰斐逊承认自己留在内阁就等于共谋。",
           "words": [
@@ -390,7 +390,7 @@ window.MUSICAL_SONGS["washington-on-your-side"] = {
         {
           "id": "l39",
           "text": "Watching him grabbin’ at power and kiss it",
-          "zh": "看着他如何攫取亲吻不属于他的大权",
+          "zh": "看着他伸手抓权，还亲吻它",
           "speaker": "JEFFERSON",
           "note": "grab at = 伸手攫取；kiss it = 亲吻权力，画面感很强，讽刺汉密尔顿迷恋权力。"
         },
@@ -404,28 +404,28 @@ window.MUSICAL_SONGS["washington-on-your-side"] = {
         {
           "id": "l41",
           "text": "To disciplined dissidents, this is the difference:",
-          "zh": "坚决持不同意见守律的我们，可不会坐以待毙",
+          "zh": "对有纪律的异议者来说，区别就在这里：",
           "speaker": "JEFFERSON",
           "note": "disciplined dissidents = 有纪律的异议者，杰斐逊一派的自我定位；this is the difference = 区别就在这里。"
         },
         {
           "id": "l42",
           "text": "This kid is out!",
-          "zh": "这位置不要也行！",
+          "zh": "这小子退出不干了！",
           "speaker": "JEFFERSON",
           "note": "out = 退出、不干了；This kid is out 是「这小子退出了」的宣告。"
         },
         {
           "id": "l43",
           "text": "Oh! This immigrant isn’t somebody we chose",
-          "zh": "哦！对这个移民我们没有选择的权力",
+          "zh": "这个移民不是我们选的人",
           "speaker": "JEFFERSON",
           "note": "immigrant = 移民。汉密尔顿出生在加勒比海的尼维斯岛，是移民；isn't somebody we chose 带着排外与轻蔑。"
         },
         {
           "id": "l44",
           "text": "Oh! This immigrant’s keeping us all on our toes",
-          "zh": "哦！这个移民让我们坐立不安",
+          "zh": "这个移民让我们时刻不敢松懈",
           "speaker": "JEFFERSON",
           "note": "keep sb on their toes = 让某人时刻保持警惕、不敢松懈。杰斐逊承认汉密尔顿让他们不得安宁。",
           "phrases": [
@@ -470,7 +470,7 @@ window.MUSICAL_SONGS["washington-on-your-side"] = {
         {
           "id": "l49",
           "text": "Let’s follow the money and see where it goes",
-          "zh": "让我们看看这些钱溜去了哪里",
+          "zh": "让我们顺着钱的流向查下去，看它去了哪里",
           "speaker": "JEFFERSON",
           "note": "follow the money = 顺着钱查下去，这句口号因水门事件而广为人知；这里指查财政部资金的去向。",
           "phrases": [
@@ -508,14 +508,14 @@ window.MUSICAL_SONGS["washington-on-your-side"] = {
         {
           "id": "l53",
           "text": "If we follow the money and see where it leads",
-          "zh": "如果我们看看这些钱去了何方",
+          "zh": "如果我们顺着钱查下去，看它通向哪里",
           "speaker": "JEFFERSON",
           "note": "lead = 通向、指向；与上一段的 goes 呼应。"
         },
         {
           "id": "l54",
           "text": "Get in the weeds, look for the seeds of",
-          "zh": "踏进一篇杂草地，就能看到汉密尔顿的罪行",
+          "zh": "钻进细节的草丛，寻找",
           "speaker": "JEFFERSON",
           "note": "get in the weeds = 钻进细节、深入调查；seeds = 种子，暗指罪行的根源。",
           "phrases": [
@@ -532,7 +532,7 @@ window.MUSICAL_SONGS["washington-on-your-side"] = {
         {
           "id": "l55",
           "text": "Hamilton’s misdeeds",
-          "zh": "它的种子正在生根发芽真让人恶心",
+          "zh": "汉密尔顿罪行的种子",
           "speaker": "JEFFERSON",
           "note": "misdeed = 坏事、罪行；与 seeds 押韵，指控汉密尔顿有「罪行」。"
         }
@@ -585,14 +585,14 @@ window.MUSICAL_SONGS["washington-on-your-side"] = {
         {
           "id": "l60",
           "text": "We won’t be invisible. We won’t be denied",
-          "zh": "我们不会袖手旁观，我们不会任他逍遥",
+          "zh": "我们不会被忽视，我们不会被拒绝",
           "speaker": "JEFFERSON",
           "note": "invisible/denied 押韵；意思是「我们不会沉默，也不会被否定」。"
         },
         {
           "id": "l61",
           "text": "Still",
-          "zh": "绝不",
+          "zh": "即便如此",
           "speaker": "JEFFERSON",
           "note": "Still = 仍然、即便如此；一个词收住，倔强又不甘。"
         },

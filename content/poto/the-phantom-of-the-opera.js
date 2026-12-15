@@ -71,13 +71,13 @@ window.MUSICAL_SONGS["the-phantom-of-the-opera"] = {
         {
           "id": "l6",
           "text": "For now I find",
-          "zh": "现在我发现",
+          "zh": "因为此刻我发现",
           "note": "for 在这里是「因为」。find 后面省略了 that，口语里常见的省略，读的时候要在 there 前留一个停顿。"
         },
         {
           "id": "l7",
           "text": "The phantom of the opera is there",
-          "zh": "这歌剧魅影就在那",
+          "zh": "歌剧魅影就在那里",
           "note": "主题句第一次出现。there 是副词，重音落在句尾，听起来不像描述，更像一句宣判。",
           "words": [
             {
@@ -112,7 +112,7 @@ window.MUSICAL_SONGS["the-phantom-of-the-opera"] = {
         {
           "id": "l10",
           "text": "Our strange duet",
-          "zh": "我们奇妙的二重唱",
+          "zh": "我们奇异的二重唱",
           "note": "duet 是二重唱。strange 给这段关系定了性：不是爱情，是共谋。",
           "words": [
             {
@@ -127,7 +127,7 @@ window.MUSICAL_SONGS["the-phantom-of-the-opera"] = {
         {
           "id": "l11",
           "text": "My power over you",
-          "zh": "我掌控你的力量",
+          "zh": "我对你的支配力",
           "note": "power over 是固定搭配，「对……的控制力」，介词用 over 不用 on。他第一次把话说明白。",
           "phrases": [
             {
@@ -143,13 +143,13 @@ window.MUSICAL_SONGS["the-phantom-of-the-opera"] = {
         {
           "id": "l12",
           "text": "Grows stronger yet",
-          "zh": "日益壮大",
+          "zh": "变得愈发强大",
           "note": "yet 跟在比较级后面表示「更加」，所以整句等于「还在变得更强」。"
         },
         {
           "id": "l13",
           "text": "And though you turn from me",
-          "zh": "纵然你离我而去",
+          "zh": "纵然你转身背对我",
           "note": "though 引导让步状语从句，turn from 是「转身背对」。先把退路写出来，下一句的宣告才显得不可推翻。",
           "grammar": [
             {
@@ -165,13 +165,13 @@ window.MUSICAL_SONGS["the-phantom-of-the-opera"] = {
         {
           "id": "l14",
           "text": "To glance behind",
-          "zh": "只要回首",
+          "zh": "回头瞥上一眼",
           "note": "不定式表目的。glance 是「瞥一眼」，比 look 轻，也比 look 危险，因为她只敢看一半。"
         },
         {
           "id": "l15",
           "text": "The phantom of the opera is there",
-          "zh": "那歌剧魅影就在那",
+          "zh": "歌剧魅影就在那里",
           "note": "同一句再现，但落点已经指向下一行的 your mind。语气从陈述变成了占有。"
         },
         {
@@ -191,7 +191,7 @@ window.MUSICAL_SONGS["the-phantom-of-the-opera"] = {
         {
           "id": "l17",
           "text": "Those who have seen your face",
-          "zh": "那些知你真实面目的人",
+          "zh": "那些见过你面容的人",
           "note": "those who 是「那些……的人」，who 引导定语从句。现在完成时强调「见过」这个经历留下的后果。",
           "grammar": [
             {
@@ -207,7 +207,7 @@ window.MUSICAL_SONGS["the-phantom-of-the-opera"] = {
         {
           "id": "l18",
           "text": "Draw back in fear",
-          "zh": "恐惧的退缩了",
+          "zh": "恐惧地退缩",
           "note": "draw back 是「向后退」，in fear 用介词短语表状态，比 fearfully 更有画面。"
         },
         {
@@ -234,7 +234,7 @@ window.MUSICAL_SONGS["the-phantom-of-the-opera"] = {
         {
           "id": "l21",
           "text": "My spirit and your voice in one combined",
-          "zh": "你/我的灵魂和我/你的歌声已融为一体",
+          "zh": "我的灵魂与你的歌声已合为一体",
           "note": "in one combined 是「合成一体」，combined 作后置定语。两个所有格 my 和 your 打了个结。",
           "phrases": [
             {
@@ -250,7 +250,7 @@ window.MUSICAL_SONGS["the-phantom-of-the-opera"] = {
         {
           "id": "l22",
           "text": "The phantom of the opera is there",
-          "zh": "这歌剧魅影就在那",
+          "zh": "歌剧魅影就在那里",
           "note": "主题句第三次出现，乐队加厚，句子从「陈述」变成「宣告」。同一个旋律，重量不一样了。"
         },
         {
@@ -282,7 +282,7 @@ window.MUSICAL_SONGS["the-phantom-of-the-opera"] = {
         {
           "id": "l26",
           "text": "That man and mystery",
-          "zh": "那男人和神祕之事",
+          "zh": "那个男人与谜团",
           "note": "that 引导宾语从句，真正的谓语在下一行。man and mystery 并列，人被拆成了两半。"
         },
         {
@@ -294,7 +294,7 @@ window.MUSICAL_SONGS["the-phantom-of-the-opera"] = {
         {
           "id": "l28",
           "text": "And in this labyrinth",
-          "zh": "而在这",
+          "zh": "而在这迷宫中",
           "note": "labyrinth 是迷宫，比 maze 书面，也更像神话里的建筑。地下湖到这里正式变成神话现场。",
           "words": [
             {
@@ -309,7 +309,7 @@ window.MUSICAL_SONGS["the-phantom-of-the-opera"] = {
         {
           "id": "l29",
           "text": "Where night is blind",
-          "zh": "夜晚漆黑的迷宫里",
+          "zh": "夜色盲目难辨",
           "note": "where 引导定语从句修饰 labyrinth。blind 作表语：夜看不见，所以更危险。"
         },
         {
@@ -321,7 +321,7 @@ window.MUSICAL_SONGS["the-phantom-of-the-opera"] = {
         {
           "id": "l31",
           "text": "There",
-          "zh": "这里",
+          "zh": "那里",
           "note": "单独一个词成一行，重音全压在这里。切断就是这首歌的呼吸方式。"
         },
         {
@@ -357,13 +357,13 @@ window.MUSICAL_SONGS["the-phantom-of-the-opera"] = {
         {
           "id": "l34",
           "text": "He's there",
-          "zh": "他在那",
+          "zh": "他在那里",
           "note": "第三人称突然插进来：她刚在呼唤「他」，这一句就确认「他」在那里。像是旁观者在替她指认。"
         },
         {
           "id": "l35",
           "text": "The phantom of the opera",
-          "zh": "那歌剧魅影",
+          "zh": "歌剧魅影",
           "note": "只有称谓，没有谓语。主题句退化成一个名字，被反复念出来。"
         },
         {

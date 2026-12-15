@@ -39,7 +39,7 @@ window.MUSICAL_SONGS["the-adams-administration"] = {
         {
           "id": "l2",
           "text": "Protean creator of the Coast Guard",
-          "zh": "成为奇思妙想的海岸巡警的创立者",
+          "zh": "多才多艺、善变的海岸警卫队创立者",
           "note": "Protean = 变化多端、多才多艺的，来自希腊神话能变形的普罗透斯（Proteus）；Coast Guard 海岸警卫队的前身是 1790 年汉密尔顿创建的缉私船队。",
           "words": [
             {
@@ -60,7 +60,7 @@ window.MUSICAL_SONGS["the-adams-administration"] = {
         {
           "id": "l4",
           "text": "Ardently abuse his cab’net post",
-          "zh": "透支人情",
+          "zh": "狂热地滥用他的内阁职位",
           "note": "ardently = 热烈地；abuse = 滥用；cab'net = cabinet 的省音。指汉密尔顿利用财政部长职位揽权。",
           "words": [
             {
@@ -81,19 +81,19 @@ window.MUSICAL_SONGS["the-adams-administration"] = {
         {
           "id": "l6",
           "text": "Welcome, folks, to",
-          "zh": "欢迎加入",
+          "zh": "欢迎各位来到",
           "note": "Welcome, folks, to… = 欢迎各位来到……；folks 是口语「各位」，伯尔像节目主持人报幕。"
         },
         {
           "id": "l7",
           "text": "The Adams administration!",
-          "zh": "约翰·亚当斯总统的新体系",
+          "zh": "亚当斯政府！",
           "note": "administration = 政府、任期；The Adams administration 即「亚当斯政府」。标题句。"
         },
         {
           "id": "l8",
           "text": "Jefferson’s the runner-up, which makes him the Vice President",
-          "zh": "杰斐逊成为副总统，并非冠军",
+          "zh": "杰斐逊是第二名，这让他成了副总统",
           "note": "runner-up = 第二名；which 引导非限制性定语从句，指前面整件事；按 1796 年的选举规则，得票第二名当副总统，于是杰斐逊成了亚当斯的副手。",
           "phrases": [
             {
@@ -109,7 +109,7 @@ window.MUSICAL_SONGS["the-adams-administration"] = {
         {
           "id": "l9",
           "text": "Washington can’t help you now, no more mister nice President",
-          "zh": "现在华盛顿也帮不了你，再无完美的总统----",
+          "zh": "华盛顿现在帮不了你了，再没有好好先生式的总统了",
           "note": "can't help you now = 现在帮不了你了；mister nice President 戏仿 Mr. Nice Guy（老好人），意思是华盛顿那种好总统不会再有了。",
           "phrases": [
             {
@@ -175,7 +175,7 @@ window.MUSICAL_SONGS["the-adams-administration"] = {
         {
           "id": "l14",
           "text": "Sit down, John, you fat mother—",
-          "zh": "坐好，约翰，去他的———",
+          "zh": "坐下，约翰，你个死胖子老母——",
           "note": "句中被消音的粗口；这是剧中汉密尔顿的怒骂，不是小册子原文。sit down = 坐下、闭嘴。",
           "phrases": [
             {
@@ -191,7 +191,7 @@ window.MUSICAL_SONGS["the-adams-administration"] = {
         {
           "id": "l15",
           "text": "Hamilton is out of control",
-          "zh": "汉密尔顿当街失控",
+          "zh": "汉密尔顿失控了",
           "note": "out of control = 失控；伯尔以旁观者口吻点评。"
         }
       ]
@@ -205,13 +205,13 @@ window.MUSICAL_SONGS["the-adams-administration"] = {
         {
           "id": "l16",
           "text": "This is great! He’s out of power.",
-          "zh": "很好，现在他回天乏术",
+          "zh": "太好了！他失势了。",
           "note": "be out of power = 失去权力；great 是反讽，带着幸灾乐祸。"
         },
         {
           "id": "l17",
           "text": "He holds no office.",
-          "zh": "无公事可做",
+          "zh": "他不担任任何公职。",
           "note": "hold office = 担任公职。严格说 1798–1800 年汉密尔顿任陆军督察长（Inspector General），并非完全无职，剧里做了简化。",
           "phrases": [
             {
@@ -233,13 +233,13 @@ window.MUSICAL_SONGS["the-adams-administration"] = {
         {
           "id": "l19",
           "text": "the only other significant member of his party",
-          "zh": "他党派里唯一的重要代表",
+          "zh": "联邦党内除他之外唯一的重要人物",
           "note": "significant = 重要的；member of his party = 他党内的成员。亚当斯与汉密尔顿是联邦党的两大领袖。"
         },
         {
           "id": "l20",
           "text": "Hamilton’s a host unto himself.",
-          "zh": "汉密尔顿自主独行",
+          "zh": "汉密尔顿一个人就是一支队伍。",
           "note": "host unto himself = 一个人自成一支队伍；host 本义是「一大群」，这里形容汉密尔顿一个人就是一股势力。",
           "phrases": [
             {
@@ -271,7 +271,7 @@ window.MUSICAL_SONGS["the-adams-administration"] = {
         {
           "id": "l22",
           "text": "Let’s let him know what we know",
-          "zh": "我们也教教他 我们的情报",
+          "zh": "咱们让他知道我们知道些什么",
           "note": "let sb know = 让某人知道；what we know 指雷诺兹丑闻的内幕，这句直接引出下一首《We Know》。"
         }
       ]
@@ -409,7 +409,7 @@ window.MUSICAL_SONGS["the-adams-administration"] = {
       "title": "汉密尔顿与亚当斯之争",
       "titleEn": "Hamilton's War with Adams",
       "kind": "story",
-      "bodyEn": "Hamilton had left the Treasury in 1795, but he still commanded a network of allies inside Adams's cabinet. During the Quasi-War he was appointed inspector general and second-in-command of the army under Washington. Adams resented Hamilton's influence and in May 1800 dismissed two cabinet members who took Hamilton's advice. That summer Hamilton wrote a long public letter attacking Adams's character and judgment. He intended it for a few readers, but it was printed and passed to the Republicans. The letter deepened the split among Federalists during a close election. Adams lost. Adams never forgave him. Years later, in a letter to Benjamin Rush, he mocked Hamilton as \"the bastard brat of a Scotch pedlar.\" The musical compresses this long feud into a few furious lines.",
+      "bodyEn": "Hamilton had left the Treasury in 1795, but he still commanded a network of allies inside Adams's cabinet. During the Quasi-War he was appointed inspector general and second-in-command of the army under Washington. Adams resented Hamilton's influence and forced two cabinet members out in May 1800: Timothy Pickering was dismissed on May 12, and James McHenry resigned at the president's request. That summer Hamilton wrote a long public letter attacking Adams's character and judgment. He intended it for a few readers, but it was printed and passed to the Republicans. The letter deepened the split among Federalists during a close election. Adams lost. At least as late as 1806, Adams still attacked Hamilton in insulting terms; in a letter to Benjamin Rush he mocked him as \"the bastard brat of a Scotch pedlar.\" The musical compresses this long feud into a few furious lines.",
       "glossary": [
         {
           "w": "inspector general",
@@ -438,7 +438,7 @@ window.MUSICAL_SONGS["the-adams-administration"] = {
             "Dismissed two cabinet members who followed Hamilton"
           ],
           "answer": 3,
-          "explain": "文中说亚当斯在 1800 年 5 月解除了两名听汉密尔顿话的内阁成员。"
+          "explain": "文中说亚当斯在 1800 年 5 月迫使两名听汉密尔顿话的内阁成员去职：皮克林被免职，麦克亨利应总统要求辞职。"
         },
         {
           "q": "What effect did Hamilton's public letter have?",
@@ -464,6 +464,14 @@ window.MUSICAL_SONGS["the-adams-administration"] = {
         {
           "title": "Smithsonian Magazine · How John Adams Managed a Peaceful Transition of Presidential Power",
           "url": "https://www.smithsonianmag.com/history/how-john-adams-managed-peaceful-transition-presidential-power-180976451/"
+        },
+        {
+          "title": "Founders Online · Thomas Jefferson to Thomas Mann Randolph, 14 May 1800",
+          "url": "https://founders.archives.gov/documents/Jefferson/01-31-02-0484"
+        },
+        {
+          "title": "Founders Online · John Adams to Benjamin Rush, 25 January 1806",
+          "url": "https://founders.archives.gov/documents/Adams/99-02-02-5119"
         }
       ]
     }

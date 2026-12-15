@@ -24,7 +24,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Grow up to be a hero and a scholar?",
-          "最终能够成为一个伟人与学界巨富？"
+          "最终能够成为一个英雄与一位学者？"
         ],
         [
           "The ten-dollar founding father without a father",
@@ -40,7 +40,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "By being a self-starter",
-          "依靠自学以塑"
+          "靠着自我驱动、主动进取"
         ],
         [
           "By fourteen, they placed him in charge",
@@ -60,11 +60,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Inside, he was longing for something to be a part of",
-          "内心中却在寻找一种信仰来守护"
+          "内心里渴望找到可以归属的东西"
         ],
         [
           "The brother was ready to beg, steal, borrow, or barter",
-          "这小子已经准备去讨去偷去借或乖乖做一个商户"
+          "这小子已经准备去讨、去偷、去借或以物易物"
         ],
         [
           "Then a hurricane came, and devastation reigned",
@@ -124,7 +124,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Half-dead sittin in their own sick, the scent thick",
-          "在病房中忍受污浊空气与病害"
+          "半死不活地坐在自己的呕吐物里，气味浓重"
         ],
         [
           "And Alex got better but his mother went quick",
@@ -132,11 +132,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Moved in with a cousin, the cousin committed suicide",
-          "过继到了表兄家，表兄却又自我了结"
+          "搬去和表兄同住，表兄却自杀了"
         ],
         [
           "Left him with nothin’ but ruined pride, something new inside",
-          "没留任何东西给他，除了傲骨上新添的伤疤"
+          "没留任何东西给他，除了破碎的自尊，内心还多了样新东西"
         ],
         [
           "A voice saying",
@@ -148,7 +148,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "He started retreatin’ and readin’ every treatise on the shelf",
-          "他忍住哭泣，开始贪婪地笃学古今"
+          "他开始退隐书斋，贪婪地研读书架上的每一部论著"
         ],
         [
           "There would have been nothin’ left to do",
@@ -164,7 +164,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Without a cent of restitution",
-          "承受不住一分的债务"
+          "一分钱赔偿都拿不到"
         ],
         [
           "Started workin’, clerkin’ for his late mother’s landlord",
@@ -184,7 +184,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "The bow of a ship headed for a new land",
-          "一艘航船，驶向新大陆的海港"
+          "一艘驶向新大陆的船"
         ],
         [
           "In New York you can be a new man",
@@ -228,11 +228,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "We are waiting in the wings for you(Waiting in the wings for you)",
-          "我们在岸上等你到来 （在岸上等你到来 ）"
+          "我们在幕后等你登场 （在岸上等你到来 ）"
         ],
         [
           "You could never back down",
-          "你永远都停不下自己的脚步"
+          "你从不肯退让认输"
         ],
         [
           "You never learned to take your time!",
@@ -248,7 +248,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Will they know what you overcame?",
-          "他们可知你所经历的这些？"
+          "他们可知你战胜了什么吗？"
         ],
         [
           "Will they know you rewrote the game?",
@@ -264,7 +264,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "See if you can spot him",
-          "看聚光灯是否已落于他身上"
+          "看看你能不能认出他"
         ],
         [
           "(Just you wait)",
@@ -372,11 +372,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I heard your name at Princeton. I was seeking an accelerated course of study",
-          "我在普利斯顿大学听说您的名字 然而在我想要提前毕业的时候"
+          "我在普林斯顿大学听说您的名字，当时我正在争取提前毕业"
         ],
         [
           "when I got sort of out of sorts with a buddy of yours.",
-          "您的哥们儿把我让我很生气"
+          "我跟您的一位哥们儿闹得有点不愉快"
         ],
         [
           "I may have punched him. It’s a blur, sir. He handles the financials?",
@@ -394,7 +394,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I wanted to do what you did. Graduate in two, then join the revolution.",
-          "是这样，我想向您一样在两年之内毕业并且加入革命"
+          "是这样，我想像您一样两年毕业，然后投身革命"
         ],
         [
           "He looked at me like I was stupid, I’m not stupid",
@@ -411,20 +411,20 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "You’re an orphan. Of course! I’m an orphan",
-          "您是孤儿！好巧，我也是孤儿！",
+          "您是孤儿！怪不得！我也是孤儿！",
           "HAMILTON"
         ],
         [
           "God, I wish there was a war!",
-          "天了噜，我真的希望能有一场什么的"
+          "天哪，我真希望现在有一场战争！"
         ],
         [
           "Then we could prove that we’re worth more",
-          "来帮我们证明"
+          "那我们就能证明"
         ],
         [
           "Than anyone bargained for…",
-          "我们并不比任何一个人差"
+          "我们比任何人预想的都更有价值"
         ],
         [
           "Can I buy you a drink?",
@@ -482,7 +482,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Fools who run their mouths off wind up dead",
-          "口出狂言的人结局都不美满",
+          "口出狂言的人最终都会丧命",
           "BURR"
         ],
         [
@@ -501,7 +501,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "…like I said…",
-          "说曹操，曹操到…",
+          "……就像我说的……",
           "BURR"
         ],
         [
@@ -515,7 +515,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Two pints o’ Sam Adams, but I’m workin’ on three, uh!",
-          "如果塞缪尔·亚当斯值两盅那老子就值三盅！「Sam是Samuel的缩写，塞缪尔·亚当斯（Samuel Adams），美国革命家、家，美国国父之一。策划了波士顿倾茶事件」"
+          "两杯塞缪尔·亚当斯啤酒下肚，第三杯正喝着！「Sam是Samuel的缩写，塞缪尔·亚当斯（Samuel Adams），美国革命家、政治家，美国国父之一。策划了波士顿倾茶事件」"
         ],
         [
           "Those redcoats don’t want it with me!",
@@ -553,7 +553,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Up in it, lovin’ it, yes I heard ya mother said “Come again?”",
-          "器大活好，你老妈和我神魂颠倒"
+          "深陷其中，乐在其中，对，我听说你老妈说「再来一次？」"
         ],
         [
           "Ayyyyy",
@@ -585,7 +585,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "To the revolution!",
-          "为革命奋斗！",
+          "为革命干杯！",
           "LAURENS/LAFAYETTE/MULLIGAN"
         ],
         [
@@ -619,12 +619,12 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Burr, the revolution’s imminent. What do you stall for?",
-          "老哥，革命已经近在咫尺 你到底在等什么？",
+          "老哥，革命已经近在咫尺，你为什么还要拖延？",
           "LAURENS"
         ],
         [
           "If you stand for nothing, Burr, what’ll you fall for?",
-          "如果你没有任何自己的立场，伯尔，你拿什么来革命呢？",
+          "如果你没有任何自己的立场，伯尔，你还能为什么而倾心？",
           "HAMILTON"
         ],
         [
@@ -676,11 +676,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I'm 'a get a scholarship to King's College",
-          "国王学院的奖学金我已获得"
+          "我要拿到国王学院的奖学金"
         ],
         [
           "I probroly shouldn't brag, but dag, I amaze and astonish",
-          "我不该自夸，但是我真是天才难得"
+          "我不该自夸，但天哪，我真是令人惊叹"
         ],
         [
           "The problem is I got a lot of brains but no polish",
@@ -696,7 +696,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I'm a diamond in the rough, a shiny piece of coal",
-          "如同沙中的黄金，未雕琢的钻石"
+          "如同未经打磨的钻石，一块发亮的煤"
         ],
         [
           "Tryin' to reach my goal. My power of speech: unimpeachable",
@@ -716,7 +716,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I have learned to manage, I don't have a gun to brandish",
-          "我一肩扛起，没有资本可言说"
+          "我学会了应对，手里没有枪可挥舞"
         ],
         [
           "I walk these streets famished",
@@ -844,11 +844,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "The unrest in France will lead to 'onarchy?",
-          "法国的动乱会引向无政府主义么"
+          "法国的动乱会引向君主制吗？"
         ],
         [
           "'Onarchy? How you say, how you say, 'anarchy?'“",
-          "没政府？该怎么说，无政府？"
+          "君主制？怎么说，怎么说，'无政府'？"
         ],
         [
           "When I fight, I make the other side panicky",
@@ -872,7 +872,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I'm joining the rebellion cuz I know it's my chance",
-          "我加入革命是因为我不想再缝补衣裤"
+          "我加入革命是因为我知道这是我的机会"
         ],
         [
           "To socially advance, instead of sewin' some pants!",
@@ -900,7 +900,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "On a stallion with the first black battalion",
-          "等我带领第一只黑人部队"
+          "等我带领第一支黑人部队"
         ],
         [
           "Have another—",
@@ -956,7 +956,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Poppin' a squat on conventional wisdom, like it or not",
-          "思想碰撞，火花四溅"
+          "不管别人爱不爱听，都要颠覆传统观念"
         ],
         [
           "A bunch of revolutionary manumission abolitionists?",
@@ -964,7 +964,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Give me a position, show me where the ammunition is!",
-          "给我个职位，告诉我在哪装载弹药"
+          "给我个职位，告诉我弹药在哪里"
         ],
         [
           "Oh, am I talkin' too loud?",
@@ -1120,7 +1120,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "In my sleep? Seven feet ahead of me?",
-          "在睡梦之中？或是只有七步之遥？"
+          "在睡梦之中？或在七英尺之外？"
         ],
         [
           "If I see it comin', do I run or do I let it be?",
@@ -1136,7 +1136,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Where I come from some get half as many",
-          "我的故乡，活不到十岁的人也不少"
+          "我的故乡，有人只活到十岁"
         ],
         [
           "Ask anybody why we livin' fast and we laugh, reach for a flask",
@@ -1192,7 +1192,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "But Jesus, between all the bleedin' 'n fightin",
-          "不管怎样，在流血抗争中"
+          "可是天哪，在流血和战斗之间"
         ],
         [
           "I've been readin' 'n writin",
@@ -1458,7 +1458,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "They pull up in their carriages and gawk at the students in the common",
-          "他们停下马车高高就座，哂笑公园里的学生"
+          "他们停下马车，高坐在车上，呆呆地盯着公共广场上的学生"
         ],
         [
           "Just to watch them talk.",
@@ -1542,7 +1542,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Like I said, you’re free to go.",
-          "我说了，你不想来也行"
+          "就像我说的，你想去就去"
         ],
         [
           "But–look around, look around, the revolution’s happening in New York.",
@@ -1590,7 +1590,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Eliza, I’m lookin’ for a mind at work.",
-          "伊莱莎，我寻找的人他志在工作"
+          "伊莱莎，我在寻找一颗正在运转的头脑"
         ],
         [
           "Work, work!",
@@ -1598,7 +1598,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I’m lookin for a mind at work!",
-          "他要勤奋有雄心！"
+          "我在寻找一颗正在运转的头脑！"
         ],
         [
           "Work, work!",
@@ -1606,7 +1606,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I’m lookin for a mind at work!",
-          "他要聪明又上进！"
+          "我在寻找一颗正在运转的头脑！"
         ],
         [
           "Work, work!",
@@ -1630,7 +1630,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Someone in a rush next to someone lookin’ pretty.",
-          "有人脚步焦急有人有人端庄美丽"
+          "有人脚步匆忙，旁边有人打扮得漂漂亮亮"
         ],
         [
           "Excuse me, miss, I know it’s not funny",
@@ -1646,7 +1646,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "You searchin for an urchin who can give you ideals?",
-          "是否期待来个穷小子帮你开阔思路？"
+          "你在找一个能给你理想的穷小子吗？"
         ],
         [
           "Burr, you disgust me.",
@@ -1654,7 +1654,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Ah, so you’ve discussed me.",
-          "啊，那你想必有对我留心"
+          "啊，这么说你们讨论过我"
         ],
         [
           "I’m a trust fund, baby, you can trust me!",
@@ -1670,7 +1670,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "You want a revolution? I want a revelation",
-          "你希望爆发革命？我想将真相阐明"
+          "你想要一场革命？我想要一个启示"
         ],
         [
           "So listen to my declaration:",
@@ -1678,7 +1678,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "“We hold these truths to be self-evident That all men are created equal”",
-          "“我们相信所有男性公民生而平等是真理不证自明”"
+          "“我们认为这些真理是不言而喻的：人人生而平等”"
         ],
         [
           "And when I meet Thomas Jefferson,",
@@ -1734,7 +1734,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "You want a revolution? I want a revelation",
-          "你希望爆发革命？我想将真相阐明"
+          "你想要一场革命？我想要一个启示"
         ],
         [
           "So listen to my declaration:",
@@ -1913,11 +1913,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "(Heed not the rabble)He’d have you all unravel at the",
-          "随便你（不要听那些）"
+          "他会让你们所有人瓦解在（不要听那些乌合之众）"
         ],
         [
           "(Who scream)Sound of screams but the",
-          "怎么喊但是（叫嚣着）"
+          "尖叫声中，但（叫嚣着）"
         ],
         [
           "(Revolution, they)Revolution is comin’",
@@ -1925,15 +1925,15 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "(Have not your)The have-nots are gonna",
-          "并且我们会（根本不在意）"
+          "一无所有的人将会（没有你们的）"
         ],
         [
           "(Interests)Win this",
-          "赢得胜利（你们的）"
+          "赢下这一局（利益）"
         ],
         [
           "(At heart)It’s hard to listen to you with a straight face",
-          "对你逆历史潮流的言论简直不能正眼相待（利益）"
+          "听你讲话简直没法忍住不笑（放在心上）"
         ],
         [
           "(Chaos and bloodshed are not a solution.)Chaos and bloodshed already haunt us, honestly you shouldn’t even talk.",
@@ -1961,7 +1961,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "But strangely, your mange is the same",
-          "好奇怪呀跟你的烂疮一个德行"
+          "但奇怪的是，你身上的疥癣也一模一样"
         ],
         [
           "I pray the king shows you his mercy",
@@ -1977,11 +1977,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "For the revolution!",
-          "革命啊"
+          "为了革命！"
         ],
         [
           "For shame(For the revolution!)",
-          "革命啊（羞耻啊）"
+          "羞耻啊（为了革命！）"
         ],
         [
           "Heed—",
@@ -2001,11 +2001,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Not your interests—",
-          "这不关你事——"
+          "不是你们的利益——"
         ],
         [
           "Don’t modulate the key then not debate with me!",
-          "要不就别跟我辩论"
+          "别光变着调门，却又不跟我辩论！"
         ],
         [
           "Why should a tiny island across the sea regulate the price of tea?",
@@ -2013,11 +2013,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Alexander, please!",
-          "亚历山大，别逼人太甚"
+          "亚历山大，求你了！"
         ],
         [
           "Burr, I’d rather be divisive than indecisive, drop the niceties",
-          "Burr，我宁愿逼人太甚也要表明立场有话就要说明白"
+          "伯尔，我宁愿制造分裂，也不愿犹豫不决，别客套了"
         ],
         [
           "Silence! A message from the King!",
@@ -2044,7 +2044,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "The price of my love’s not a price that you’re willing to pay",
-          "你担负不起我爱的代价"
+          "我这份爱的代价并不是你愿意付的价"
         ],
         [
           "You cry",
@@ -2060,7 +2060,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Remember we made an arrangement when you went away",
-          "当初我们不分开 你却要分开"
+          "记得你离开时我们有过约定"
         ],
         [
           "Now you’re making me mad",
@@ -2100,7 +2100,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Empires fall",
-          "朝代更迭日新月异"
+          "帝国陨落，王朝覆灭"
         ],
         [
           "We have seen each other through it all",
@@ -2108,11 +2108,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "And when push",
-          "不过若是你太过火"
+          "而当事情"
         ],
         [
           "Comes to shove",
-          "从爱抚变成了推搡"
+          "到了紧要关头"
         ],
         [
           "I will send a fully armed battalion",
@@ -2140,11 +2140,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "You say our love is draining and you can’t go on",
-          "现在你说我出卖你的爱背着你离开"
+          "现在你说我们的爱正在耗尽，你快撑不下去了"
         ],
         [
           "You’ll be the one complaining when I am gone...",
-          "可我走了你还不是让我把你哄回来"
+          "等我一走，到时候抱怨的人就会是你……"
         ],
         [
           "And no, don’t change the subject",
@@ -2156,11 +2156,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "My sweet, submissive subject",
-          "我甜蜜温顺的从属"
+          "我甜蜜温顺的臣民"
         ],
         [
           "My loyal, royal subject",
-          "我最忠实的小宝贝儿"
+          "我忠诚又高贵的臣民"
         ],
         [
           "Forever and ever and ever and ever and ever…",
@@ -2196,15 +2196,15 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I’ll go mad",
-          "我可没心情把你好好哄回来哟"
+          "我会发疯的"
         ],
         [
           "So don’t throw away this thing we had",
-          "所以别说要分开 分开就分开"
+          "所以别白白丢掉我们曾经拥有的这段感情"
         ],
         [
           "Cuz when push comes to shove",
-          "因为要是你做得太过火"
+          "因为到了紧要关头"
         ],
         [
           "I will kill your friends and family",
@@ -2259,7 +2259,7 @@ window.MUSICAL_LYRICS = {
       "lines": [
         [
           "British Admiral Howe’s got troops on the water",
-          "英海军将领何奥的部队靠岸"
+          "英军海军上将何奥的部队正在海上"
         ],
         [
           "Thirty-two thousand troops in New York harbor",
@@ -2271,7 +2271,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "When they surround our troops!",
-          "我方寡不敌众"
+          "他们包围了我军"
         ],
         [
           "They surround our troops!",
@@ -2371,7 +2371,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "We are outgunned",
-          "我们装备告急"
+          "我们火力不如对方"
         ],
         [
           "What?",
@@ -2387,11 +2387,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Outnumbered",
-          "人手告急"
+          "我们人数处于劣势"
         ],
         [
           "Outplanned",
-          "失去先机"
+          "在谋略上被对方压过"
         ],
         [
           "Buck, buck, buck, buck, buck!",
@@ -2403,7 +2403,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Ayo, I’m gonna need a right-hand man.",
-          "嘿呦，我需要一位得力“作”将"
+          "嘿呦，我需要一位得力干将"
         ],
         [
           "Buck, buck, buck, buck, buck!",
@@ -2439,7 +2439,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Writin’ letters to relatives",
-          "给大伙写的信"
+          "给亲戚们写信"
         ],
         [
           "Embellishin’ my elegance and eloquence",
@@ -2459,7 +2459,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Any hope of success is fleeting",
-          "一丝胜利的希望正支离破碎"
+          "一丝胜利的希望转瞬即逝"
         ],
         [
           "How can I keep leading when the people I’m",
@@ -2471,7 +2471,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "We put a stop to the bleeding as the British take Brooklyn",
-          "当英军占领布鲁克林后，我们得以休整"
+          "在英军占领布鲁克林之际，我们制止了流血伤亡"
         ],
         [
           "Knight takes rook, but look",
@@ -2479,7 +2479,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "We are outgunned",
-          "我们装备告急"
+          "我们火力不如对方"
         ],
         [
           "What?",
@@ -2499,7 +2499,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Outplanned",
-          "失去先机"
+          "在谋略上被对方压过"
         ],
         [
           "Buck, buck, buck, buck, buck!",
@@ -2511,7 +2511,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Ayo, I’m gonna need a right-hand man",
-          "嘿呦，我需要一位得力“作”将"
+          "嘿呦，我需要一位得力干将"
         ],
         [
           "Incoming!",
@@ -2527,7 +2527,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "We gotta stop 'em and rob 'em of their advantages",
-          "我们得阻止他们，抢得优势"
+          "我们得阻止他们，剥夺他们的优势"
         ],
         [
           "Rah!",
@@ -2535,7 +2535,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Let’s take a stand with the stamina God has granted us",
-          "让我们坚信神助的一边必胜"
+          "让我们凭着上帝赐予我们的耐力挺身抗争"
         ],
         [
           "Hamilton won’t abandon ship",
@@ -2551,7 +2551,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Goes the cannon, watch the blood and the shit spray and…",
-          "开炮，看炮弹钻心剜骨"
+          "开炮，看着鲜血和秽物喷溅"
         ],
         [
           "Boom!",
@@ -2595,15 +2595,15 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "My forces, they’re skittish as the British cut the city up",
-          "英军入侵之际，我方却军心溃散"
+          "英军正在把这座城市分割开来，我的部队却惊惶不安"
         ],
         [
           "This close to giving up, facing mad scrutiny",
-          "濒临溃败"
+          "差一点就要放弃，还要面对严厉的审视"
         ],
         [
           "I scream in the face of this mass mutiny:",
-          "面对这群乌合之众，我大吼道："
+          "面对这场大规模哗变，我大吼道："
         ],
         [
           "Are these the men with which I am to defend America?",
@@ -2663,11 +2663,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I admire how you keep firing on the British",
-          "我对您在后方开火"
+          "我很钦佩您一直向英军开火"
         ],
         [
           "From a distance",
-          "痛击英军的谋略深表钦佩"
+          "远远地"
         ],
         [
           "Huh",
@@ -2799,7 +2799,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I’m working with a third of what our Congress has promised",
-          "国会只给我当初许之诺经费的三分之一"
+          "国会只给我当初所承诺经费的三分之一"
         ],
         [
           "We are a powder keg about to explode",
@@ -2807,7 +2807,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I need someone like you to lighten the load. So?",
-          "我需要像你一样的同志来帮我缓解冲突。怎么样？"
+          "我需要像你这样的人来替我减轻负担。怎么样？"
         ],
         [
           "I am not throwin’ away my shot!",
@@ -2819,7 +2819,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Ayo, I’m just like my country, I’m young scrappy and hungry!",
-          "嘿看，我就和这个国家一样——白纸一张，斗志昂扬！"
+          "嘿，我就像我的国家一样——年轻、敢拼、充满渴望！"
         ],
         [
           "I am not throwing away my shot!",
@@ -2831,7 +2831,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "We are outgunned, outmanned!",
-          "我们装备告急，寡不敌众！"
+          "我们火力不如对方，寡不敌众！"
         ],
         [
           "You need all the help you can get",
@@ -2847,7 +2847,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Outnumbered, outplanned!",
-          "我们人手告急，失去先机！"
+          "我们我们人数处于劣势，在谋略上被对方压过！"
         ],
         [
           "We’ll need some spies on the inside",
@@ -2855,11 +2855,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Some King’s men who might let some things slide",
-          "有些英国人也愿意通风报信"
+          "有些保皇派可能会对某些事睁一只眼闭一只眼"
         ],
         [
           "I’ll write to Congress and tell 'em we need supplies,",
-          "我要上书国会，请求财务支持"
+          "我要写信给国会，告诉他们我们需要补给"
         ],
         [
           "you rally the guys, master the element of surprise",
@@ -2867,11 +2867,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I’ll rise above my station, organize your information,",
-          "我登高观局，收集情报"
+          "我要超越自己的出身，整理你的情报"
         ],
         [
           "'til we rise to the occasion of our new nation. Sir!",
-          "直到我们迎来转机。长官！"
+          "直到我们为我们的新国家挺身而出。长官！"
         ],
         [
           "Here comes the General!",
@@ -2907,7 +2907,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "And his right hand man!",
-          "和他的得力“作”将！"
+          "和他的得力干将！"
         ],
         [
           "Boom!",
@@ -3504,15 +3504,15 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "And the hope that you provide",
-          "和你们光明的未来！"
+          "以及你们带来的希望！"
         ],
         [
           "You provide",
-          "光明的未来！"
+          "你们带来的希望！"
         ],
         [
           "You provide",
-          "光明的未来！"
+          "你们带来的希望！"
         ],
         [
           "May you always",
@@ -3568,7 +3568,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I remember that night I just might",
-          "回忆里的那个夜晚，让我可能"
+          "我记得那晚，我也许会"
         ],
         [
           "Regret that night for the rest of my days",
@@ -3588,11 +3588,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Like a dream that you can't quite place",
-          "像不知如何是好的梦"
+          "像一场你记不太清的梦"
         ],
         [
           "But Alexander I'll never forget the first",
-          "但是，亚历山大，从我第一次看到你时"
+          "但是，亚历山大，我永远不会忘记第一次"
         ],
         [
           "Time I saw your face",
@@ -3604,7 +3604,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Intelligent eyes in a hunger-pang frame",
-          "你那睿智的双眼 精瘦的体格"
+          "你那睿智的双眼，饿得干瘦的身架"
         ],
         [
           "And when you said Hi",
@@ -3656,7 +3656,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Where's your family from",
-          "你从哪里来？"
+          "你家是哪里人？"
         ],
         [
           "Unimportant",
@@ -3676,7 +3676,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "So this is what it feels like to match wits",
-          "所以这就是人们说的"
+          "所以这就是斗智的感觉"
         ],
         [
           "With someone at your level",
@@ -3736,7 +3736,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "He's penniless he's flying by the seat of his pants",
-          "他没有钱，白手起家"
+          "他身无分文，只能走一步看一步"
         ],
         [
           "Handsome boy does he know it",
@@ -3780,7 +3780,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Three fundamental truths at the exact same time",
-          "我就意识到了三个清晰无比的事实"
+          "我就意识到了三个根本事实"
         ],
         [
           "Where are you taking me",
@@ -3800,7 +3800,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I'm a girl in a world in which",
-          "我是一个世家女孩"
+          "我是一个女孩，在这个世界里"
         ],
         [
           "My only job is to marry rich",
@@ -3900,11 +3900,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "You will never find anyone as trusting or as kind",
-          "你再也找不到一个像她一样诚实而善良的人了"
+          "你再也找不到一个像她一样信任别人、一样善良的人了"
         ],
         [
           "If I tell her that I love him she'd be silently resigned",
-          "如果我告诉她我爱他，她会沉默地离开"
+          "如果我告诉她我爱他，她会默默地认命"
         ],
         [
           "He'd be mine",
@@ -3920,7 +3920,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "But when I fantasize at night",
-          "但，当我每次幻想起那个夜晚"
+          "但每当我夜里幻想"
         ],
         [
           "It's Alexander's eyes",
@@ -3932,7 +3932,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Have been if I hadn't sized him",
-          "如果我没有那么快做出抉择"
+          "如果我没有那么快把他看透"
         ],
         [
           "up so quickly",
@@ -4012,15 +4012,15 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "And the hope that you provide",
-          "敬你所许诺的希望"
+          "敬你们带来的希望"
         ],
         [
           "You provide",
-          "光明的未来！"
+          "你们带来的希望！"
         ],
         [
           "You provide",
-          "光明的未来！"
+          "你们带来的希望！"
         ],
         [
           "May you always",
@@ -4135,7 +4135,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "To the newly not poor of us!",
-          "婚后，贫穷的我们将重生！"
+          "敬我们当中新近脱贫的人！"
         ],
         [
           "Woo!",
@@ -4187,11 +4187,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Ignore them. Congrats to you, Lieutenant Colonel",
-          "别踩这帮人。祝贺你，晋升中校啦！"
+          "别理这帮人。祝贺你，中校！"
         ],
         [
           "I wish I had your command instead of manning George’s journal",
-          "我希望能入你麾下，而不是给华盛顿当助手"
+          "我希望能拥有你那样的指挥权，而不是给华盛顿处理文书"
         ],
         [
           "No, you don’t",
@@ -4247,7 +4247,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Man…",
-          "啥呀"
+          "唉……"
         ],
         [
           "It’s alright, Burr. I wish you’d brought this girl with you tonight, Burr",
@@ -4271,7 +4271,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "She’s married to a British officer",
-          "嫁的是个英军官兵"
+          "她嫁的是一名英军军官"
         ],
         [
           "Oh ****…",
@@ -4318,11 +4318,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "He's on the British side in Georgia",
-          "她丈夫是英驻乔治亚的首领"
+          "她丈夫在乔治亚站在英国一边"
         ],
         [
           "He's trying to keep the colonies in line",
-          "试图统领残存的殖民地"
+          "试图让殖民地俯首听命"
         ],
         [
           "But he can keep all of Georgia",
@@ -4346,11 +4346,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "It takes and it takes and it takes",
-          "爱一个人需要付出勇气、耐心和努力"
+          "它不断索取，索取，索取"
         ],
         [
           "And we keep loving anyway",
-          "路途再险，从不言弃"
+          "尽管如此，我们仍继续去爱"
         ],
         [
           "We laugh and we cry",
@@ -4358,7 +4358,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "And we break",
-          "也有分分合合"
+          "也会崩溃心碎"
         ],
         [
           "And we make our mistakes",
@@ -4370,7 +4370,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "When so many have tried",
-          "就像那么多人都跟我一样苦苦追寻"
+          "尽管那么多人都尝试过"
         ],
         [
           "Then I'm willing to wait for it",
@@ -4382,7 +4382,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "My grandfather was a fire and brimstone preacher",
-          "家祖讲传基督的福音"
+          "我祖父是个满口地狱硫磺之火的布道者"
         ],
         [
           "But there are things that",
@@ -4570,7 +4570,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Time",
-          "做汉密尔顿是什么滋味？"
+          "时间"
         ],
         [
           "What is it like in his shoes?",
@@ -4582,11 +4582,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "He exhibits no restraint",
-          "他直言直语，毫无保留"
+          "他毫无克制"
         ],
         [
           "He takes and he takes and he takes",
-          "他抓紧每分每秒"
+          "他不断索取，索取，索取"
         ],
         [
           "And he keeps winning anyway",
@@ -4606,7 +4606,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "He seems to thrive when so few survive, then Goddamnit—",
-          "众人败下阵来，唯独他乘胜追击——天煞也！"
+          "当很少人能活下来时，他似乎反而活得风生水起，然后——妈的——"
         ],
         [
           "I'm willing to wait for it",
@@ -4618,7 +4618,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Life doesn't discriminate",
-          "人生而平等"
+          "生活同样不区别对待"
         ],
         [
           "Between the sinners and the saints",
@@ -4650,7 +4650,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Then I'm willin' to",
-          "那我必定"
+          "那我愿意"
         ],
         [
           "Wait for it...(Wait for it...)",
@@ -4717,7 +4717,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "The cavalry’s not coming",
-          "骑士团久久不到"
+          "骑兵不会来了"
         ],
         [
           "Sir!",
@@ -4729,7 +4729,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Provoke outrage, outright",
-          "引起公愤，现在"
+          "引起公愤，彻底地"
         ],
         [
           "That’s right",
@@ -4773,7 +4773,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Stay alive ‘til this horror show is past",
-          "活下来，直到恐慌过去"
+          "活下来，直到这场恐怖的血战结束"
         ],
         [
           "We’re gonna fly a lot of flags half-mast",
@@ -4789,7 +4789,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I ask for French aid, I pray that France has sent a ship",
-          "我去法国求援，希望他们送来舰队"
+          "我去法国求援，希望他们送来一艘船"
         ],
         [
           "I stay at work with Hamilton",
@@ -4797,11 +4797,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "We write essays against slavery",
-          "我们写下废奴的宣言"
+          "我们写下反对奴隶制的文章"
         ],
         [
           "And every day’s a test of our camaraderie",
-          "而我们的友谊日益升华"
+          "而每一天都在考验我们的情谊"
         ],
         [
           "And bravery",
@@ -4809,7 +4809,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "We cut supply lines, we steal contraband",
-          "我们拦下敌方物资，偷走禁断品"
+          "我们切断补给线，劫走违禁品"
         ],
         [
           "We pick and choose our battles and places to take a stand",
@@ -4861,7 +4861,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "He shits the bed at the Battle of Monmouth",
-          "因为蒙茅斯战役就让他吓尿了裤子"
+          "他在蒙茅斯战役中彻底搞砸了"
         ],
         [
           "Ev’ryone attack!",
@@ -4889,7 +4889,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I’m sorry, is this not your speed?!",
-          "抱歉，这就是你的速度？！"
+          "抱歉，这不是你的速度吗？！"
         ],
         [
           "Hamilton!",
@@ -4921,7 +4921,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Without a pot to piss in",
-          "生活都没法自理"
+          "一无所有，穷得叮当响"
         ],
         [
           "He started sayin’ this to anybody who would listen:",
@@ -4929,11 +4929,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Washington cannot be left alone to his devices",
-          "华盛顿才生活不能自理呢"
+          "华盛顿不能没人管束、任他自行其是"
         ],
         [
           "Indecisive, from crisis to crisis",
-          "他懦弱到无法面对危机"
+          "优柔寡断，危机一个接一个"
         ],
         [
           "The best thing he can do for the revolution",
@@ -4961,7 +4961,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Strong words from Lee, someone oughta hold him to it",
-          "可他口出狂言，总有人得管管"
+          "李说得倒是硬气，总得有人让他兑现这话"
         ],
         [
           "I can’t disobey direct orders",
@@ -5020,7 +5020,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Your lieutenant when there’s reckoning to be reckoned",
-          "你报仇雪耻时的中尉"
+          "你算账时的副手"
         ],
         [
           "Number three!",
@@ -5040,7 +5040,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "This is commonplace, ‘specially ‘tween recruits",
-          "这很常见，特别是对年轻人"
+          "这很常见，尤其是在新兵之间"
         ],
         [
           "Most disputes die, and no one shoots",
@@ -5064,7 +5064,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "You have him turn around so he can have deniability",
-          "开枪时让他转过去好给警察交代"
+          "让他转过身去，这样事后可以推说不知情"
         ],
         [
           "Five!",
@@ -5076,7 +5076,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Pick a place to die where it’s high and dry",
-          "找个凉爽的高地死去"
+          "找个又高又干燥的地方死去"
         ],
         [
           "Number six!",
@@ -5112,7 +5112,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Send in your seconds, see if they can set the record straight…",
-          "派出你的副手，看看他们能不能够挽救局面。。。"
+          "派出你的副手，看看他们能不能澄清事实。。。"
         ],
         [
           "Alexander",
@@ -5124,7 +5124,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Can we agree that duels are dumb and immature?",
-          "决斗是不是多么的愚蠢幼稚？"
+          "我们能不能都同意，决斗既愚蠢又幼稚？"
         ],
         [
           "Sure",
@@ -5140,11 +5140,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Hang on, how many men died because Lee was inexperienced and ruinous?",
-          "等等，有多少人因为李的无知无用而死了？"
+          "等等，有多少人因为李缺乏经验、酿成灾难而死了？"
         ],
         [
           "Okay, so we’re doin’ this",
-          "好吧，那就只这样了"
+          "好吧，看来非这么干不可了"
         ],
         [
           "Number nine!",
@@ -5176,7 +5176,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Ten paces!",
-          "步"
+          "十步！"
         ],
         [
           "Fire!",
@@ -5223,7 +5223,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "What is the meaning of this?",
-          "这样做的意义是什么？"
+          "这到底是怎么回事？"
         ],
         [
           "Mr Burr, get a medic for the General",
@@ -5283,7 +5283,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Lee called you out. We called his bluff",
-          "李向你挑战，我们就回应"
+          "李向你挑战，我们戳穿了他的虚张声势"
         ],
         [
           "You solve nothing, you aggravate our allies to the south",
@@ -5311,7 +5311,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I am not a maiden in need of defending, I am grown",
-          "我不需要你的辩护，我成熟了"
+          "我不是需要保护的小姑娘，我长大了"
         ],
         [
           "Charles Lee, Thomas Conway",
@@ -5323,7 +5323,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "My name’s been through a lot, I can take it",
-          "我的名声经过考验，我能接受"
+          "我的名声经历过不少风浪，我承受得住"
         ],
         [
           "Well, I don’t have your name I don’t have your titles",
@@ -5434,7 +5434,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "You knew you’d fight until the war was won.",
-          "我知道你会战斗到战争结束"
+          "你知道你会一直战斗到战争胜利"
         ],
         [
           "War’s not done!",
@@ -5510,7 +5510,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "the words you keep erasing",
-          "那些一直在你脑中擦去"
+          "那些你不断擦掉的字句"
         ],
         [
           "and creating in your mind.",
@@ -5546,7 +5546,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "if I could grant you a peace of mind,",
-          "如果我能给你一个主意"
+          "如果我能给你一份内心的安宁"
         ],
         [
           "if you could let me inside your heart.",
@@ -5566,7 +5566,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "where you decided to stay.",
-          "在你决定留下的地方"
+          "（在这一章里）你决定留下"
         ],
         [
           "And I could be enough,",
@@ -5601,7 +5601,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Leave the battlefield waving Betsy Ross' flag higher?",
-          "让罗丝女士缝制的星条旗在战场上飘扬"
+          "举着贝特西·罗斯的旗帜更高地离开战场？"
         ],
         [
           "Yo. Turns out we have a secret weapon!",
@@ -5637,7 +5637,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "And I'm never gonna stop until I make 'em",
-          "我不把他们赶尽杀绝"
+          "我绝不会停手，直到把他们打得倒地、烧成灰"
         ],
         [
           "Drop and burn 'em up and scatter their remains, I'm",
@@ -5649,7 +5649,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Watch me engagin' em! Escapin' em!",
-          "看我潜入又逃脱"
+          "看我与他们交战，又甩开他们！"
         ],
         [
           "Enragin' em! I'm-",
@@ -5689,7 +5689,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "We can end this war at Yorktown, cut them off at sea, but",
-          "我们可以在约克镇结束战争，在海上消灭他们"
+          "我们可以在约克镇结束战争，在海上切断他们的退路"
         ],
         [
           "For this to succeed, there is someone else we need:",
@@ -5705,7 +5705,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Sir, he knows what to do in a trench",
-          "他知道如何布置战壕"
+          "他知道在战壕里该怎么做"
         ],
         [
           "Ingenuitive and fluent in French, I mean-",
@@ -5729,7 +5729,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "No one has more resilience",
-          "没人比他更随机应变"
+          "没人比他更有韧性"
         ],
         [
           "Or matches my practical tactical brilliance-",
@@ -5745,11 +5745,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I need my right hand man back!",
-          "我需要我的左膀右臂"
+          "我需要我的左膀右臂回来"
         ],
         [
           "Ah! Uh, get ya right hand man back",
-          "是的，你需要"
+          "啊！呃，把你的得力助手找回来"
         ],
         [
           "You know you gotta get ya right hand man back",
@@ -5761,7 +5761,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "To get your right hand man back!",
-          "让他当你的左膀右臂！"
+          "把你的左膀右臂找回来！"
         ],
         [
           "Alexander Hamilton",
@@ -5804,11 +5804,11 @@ window.MUSICAL_LYRICS = {
       "lines": [
         [
           "I was younger than you are now",
-          "我当年第一次带兵时"
+          "比你现在还年轻"
         ],
         [
           "When I was given my first command",
-          "比你现在还年轻"
+          "我当年第一次领兵时"
         ],
         [
           "I led my men straight into a massacre",
@@ -5820,11 +5820,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I made every mistake",
-          "我承担所有的过错"
+          "我犯下了所有的错误"
         ],
         [
           "I felt the shame rise in me",
-          "羞耻之心无法言喻"
+          "我感到羞耻一点点涌上心头"
         ],
         [
           "And even now I lie awake",
@@ -5895,7 +5895,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "In command where you belong",
-          "听您指挥"
+          "坐上了你该坐的指挥位"
         ],
         [
           "How you say, no sweat",
@@ -5931,7 +5931,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Go lead your men",
-          "你该领导你的人民"
+          "你该去带领你的部下"
         ],
         [
           "I'll see you on the other side",
@@ -5947,7 +5947,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I am not throwin’ away my shot!",
-          "绝不弃之如草履！"
+          "绝不弃之如敝履！"
         ],
         [
           "Hey yo, I’m just like my country, I’m young",
@@ -5975,7 +5975,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I imagine death so much it feels more like a memory",
-          "我多次想象死亡的情形，模糊不堪似回忆"
+          "我太常想象死亡，以至于它更像一段回忆"
         ],
         [
           "This is where it gets me: on my feet",
@@ -5999,7 +5999,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Not only that, my Eliza’s expecting",
-          "不单单是她，还有那腹中的孩儿"
+          "不止如此，我的伊莱莎还怀着孩子"
         ],
         [
           "We gotta go, gotta get the job done",
@@ -6007,7 +6007,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Gotta start a new nation, gotta meet my son!",
-          "完了还要回家看儿子！"
+          "得建立新国家，还得回家见儿子！"
         ],
         [
           "Take the bullets out your gun!",
@@ -6039,7 +6039,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "We will fight up close, seize the moment and stay in it",
-          "深入敌营，抓住时机，伺机而动"
+          "近身作战，抓住时机，咬住不放"
         ],
         [
           "It’s either that or meet the business end of a bayonet",
@@ -6294,7 +6294,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "When you went away",
-          "就算分了手"
+          "当你离我而去时"
         ],
         [
           "You were mine to subdue",
@@ -6306,7 +6306,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "A small query for you:",
-          "我还有最后一个问题："
+          "我有个小问题要问你："
         ],
         [
           "What comes next?",
@@ -6330,7 +6330,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Do you have a clue what happens now?",
-          "那你知道现在该怎么做吗？"
+          "那你知道接下来会发生什么吗？"
         ],
         [
           "Oceans rise",
@@ -6342,7 +6342,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "It’s much harder when it’s all your call",
-          "一切听你指挥的时候反而更难办"
+          "一切全由你拍板的时候反而更难办"
         ],
         [
           "All alone, across the sea",
@@ -6433,7 +6433,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "And you'll blow us all away…",
-          "而彼时你将会超越我们，将我们都甩于身后"
+          "而彼时你将会让我们所有人惊叹"
         ],
         [
           "Someday, someday",
@@ -6441,7 +6441,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Yeah, you'll blow us all away",
-          "是的，你会将我们甩于身后"
+          "是的，你会让我们所有人惊叹"
         ],
         [
           "Someday, someday",
@@ -6493,7 +6493,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I'll do whatever it takes",
-          "[HAMILTON]无论付出什么代价，我一直会在"
+          "[HAMILTON]无论付出什么代价，我都会去做"
         ],
         [
           "I'll make a million mistakes",
@@ -6521,7 +6521,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "And you'll blow us all away...",
-          "而彼时你将会超越我们，将我们都甩于身后"
+          "而彼时你将会让我们所有人惊叹"
         ],
         [
           "Someday, someday",
@@ -6529,7 +6529,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Yeah, you'll blow us all away",
-          "是的，你会将我们甩于身后"
+          "是的，你会让我们所有人惊叹"
         ],
         [
           "Someday, someday",
@@ -6568,7 +6568,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "How to account for his rise to the top?",
-          "如何描述他一步步登上顶峰的旅途？"
+          "如何解释他一路攀升到顶峰？"
         ],
         [
           "Maaaaan, the man is",
@@ -6604,7 +6604,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I intend to prove beyond a shadow of a doubt",
-          "我有意摆脱那些令人迷惑的疑点的影响来证明"
+          "我打算证明得毫无疑问（排除一切合理怀疑）"
         ],
         [
           "With my assistant counsel———",
@@ -6700,7 +6700,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I practiced the law, I practic’ly perfected it",
-          "我从事法律工作，准确地说是我让法律臻于完美"
+          "我从事法律工作，我几乎把法律完善到了完美"
         ],
         [
           "I’ve seen injustice in the world and I’ve corrected it",
@@ -6792,7 +6792,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Going out of style?",
-          "在与时间赛跑？"
+          "快要过时了一样？"
         ],
         [
           "Write day and night like it’s",
@@ -6800,7 +6800,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Going out of style?",
-          "在与时间较量？"
+          "快要过时了一样？"
         ],
         [
           "Ev’ry day you fight like it’s",
@@ -6808,7 +6808,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Going out of style",
-          "在与时间对抗？"
+          "快要过时了"
         ],
         [
           "Do what you do",
@@ -7020,7 +7020,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I’m taking my time",
-          "我需要时间"
+          "我不慌不忙、慢慢来"
         ],
         [
           "Watching",
@@ -7080,7 +7080,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Look at where you started",
-          "想想当初你艰难境遇"
+          "想想你当初的起点"
         ],
         [
           "The fact that you’re alive is a miracle",
@@ -7228,7 +7228,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I know it’s a lot to ask",
-          "我明白你一定有许多疑问"
+          "我知道这要求有点高（这要求不容易）"
         ],
         [
           "Treasury or State?",
@@ -7375,7 +7375,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "How does the bastard orphan",
-          "一个独生子，孤儿"
+          "一个私生子，孤儿"
         ],
         [
           "Immigrant decorated war vet",
@@ -7383,7 +7383,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Unite the colonies through more debt?",
-          "如何运用债务建立了个国家？"
+          "如何靠更多债务把各州联合起来？"
         ],
         [
           "Fight the other founding fathers til he has to forfeit?",
@@ -7495,7 +7495,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Now the work at home begins…",
-          "在家工作的日子开始了"
+          "回国后的工作开始了"
         ],
         [
           "Aaa-ooo!",
@@ -7523,7 +7523,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I traveled the wide, wide world and came back to this…",
-          "我走遍了大千世界，满载而归"
+          "我走遍广阔世界，回来却要面对这些……"
         ],
         [
           "Aaa-ooo!",
@@ -7551,7 +7551,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "And that I’m already Senate-approved...",
-          "参议院已经一致通过了"
+          "而且我已获参议院批准……"
         ],
         [
           "I just got home and now I’m headed up to New York",
@@ -7579,11 +7579,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Whatever’s awaiting",
-          "任何在纽约城"
+          "无论什么在等着"
         ],
         [
           "Me in N.Y.C.",
-          "等待我的事物"
+          "在纽约城等着我"
         ],
         [
           "But who’s waitin’ for me when I step in the place?",
@@ -7603,7 +7603,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "“What’s goin’ on?”",
-          "“这是发生什么了？”"
+          "“发生什么事了？”"
         ],
         [
           "Aaa-ooo!",
@@ -7615,7 +7615,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Can you get us out of the mess we’re in?",
-          "你是否能助我们一臂之力？"
+          "你能把我们从这个烂摊子里救出来吗？"
         ],
         [
           "Aaa-ooo!",
@@ -7623,11 +7623,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Hamilton’s new financial plan is nothing less",
-          "汉密尔顿的新财政策略"
+          "汉密尔顿的新财政方案简直不亚于"
         ],
         [
           "Than government control",
-          "跟让政府掌握主权差不了多少"
+          "政府控制"
         ],
         [
           "I’ve been fighting for the South alone",
@@ -7655,7 +7655,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Wha? Wha? What’d I miss?",
-          "什？什？错过了什么？"
+          "什？什？我错过了什么？"
         ],
         [
           "What’d I miss?",
@@ -7687,11 +7687,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I’m already on my way",
-          "我已经走在了这条迷途上"
+          "我已经在路上了"
         ],
         [
           "Let’s get to the bottom of this…",
-          "咱们来看看它到底通向哪里"
+          "咱们把这件事查个水落石出……"
         ],
         [
           "What did I miss?",
@@ -7719,7 +7719,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Sir, you’ve been off in Paris for so long!",
-          "先生，您真是在巴黎待的时间太长了！"
+          "先生，您都在巴黎待了这么久了！"
         ],
         [
           "So what did I miss?",
@@ -7738,7 +7738,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "you coulda been anywhere in the world tonight, but you’re here with us in New York City.",
-          "欢迎来到今晚人声鼎沸的纽约城"
+          "今晚你本可以在世界任何地方，却选择来纽约城和我们在一起"
         ],
         [
           "Are you ready for a cabinet meeting???",
@@ -7750,11 +7750,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Secretary Hamilton’s plan to assume state debt and establish a national bank.",
-          "财务卿汉密尔顿先生的国债与银行法案"
+          "财政卿汉密尔顿关于联邦承担州债并设立国家银行的计划"
         ],
         [
           "Secretary Jefferson, you have the floor, sir",
-          "国务卿杰弗逊先生，你可以上场了"
+          "国务卿杰弗逊先生，请你发言"
         ],
         [
           "‘Life, liberty and the pursuit of happiness.’",
@@ -7762,15 +7762,15 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "We fought for these ideals; we shouldn’t settle for less",
-          "我们为此战斗；这是我们的期望"
+          "我们为这些理想而战，不该退而求其次"
         ],
         [
           "These are wise words, enterprising men quote ‘em",
-          "这些是明智之言，成大器者皆知"
+          "这些是至理名言，有进取心的人都引用它们"
         ],
         [
           "Don’t act surprised, you guys, cuz I wrote ‘em",
-          "你问我为什么知道？这几句可是哥写的！"
+          "别装惊讶，伙计们，因为那是我写的"
         ],
         [
           "Oww",
@@ -7782,7 +7782,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "His plan would have the government assume state’s debts",
-          "他的法案可得让政府继续发行国债"
+          "他的计划要让政府承担各州的债务"
         ],
         [
           "Now, place your bets as to who that benefits:",
@@ -7790,7 +7790,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "The very seat of government where Hamilton sits",
-          "除了这个财务卿本人还能有谁？"
+          "好处正落在汉密尔顿坐镇的政府中枢"
         ],
         [
           "Not true!",
@@ -7802,11 +7802,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "If New York’s in debt—",
-          "纽约的债凭什么要弗吉尼亚来付？"
+          "要是纽约欠了债——"
         ],
         [
           "Why should Virginia bear it? Uh! Our debts are paid, I’m afraid",
-          "啊哦，我想我们已经不欠什么钱了"
+          "凭什么让弗吉尼亚来承担？呃！恐怕我们的债已经还清了"
         ],
         [
           "Don’t tax the South cuz we got it made in the shade",
@@ -7818,15 +7818,15 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "We create. You just wanna move our money around",
-          "你们尽在瞎折腾我们创造的财富"
+          "我们创造财富，你们却只想把我们的钱挪来挪去"
         ],
         [
           "This financial plan is an outrageous demand",
-          "我从未见过如此厚颜无耻之法案"
+          "这项财政计划是过分至极的要求"
         ],
         [
           "And it’s too many damn pages for any man to understand",
-          "况且它长到任何正常人都没眼看！"
+          "而且该死的篇幅长得任何人都看不懂"
         ],
         [
           "Stand with me in the land of the free",
@@ -7834,15 +7834,15 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "And pray to God we never see Hamilton’s candidacy",
-          "一起祈祷再也别让汉密尔顿在政府里混"
+          "祈祷我们永远别看到汉密尔顿竞选公职"
         ],
         [
           "Look, when Britain taxed our tea, we got frisky",
-          "瞧瞧我们对要茶税的英国佬干了些什么"
+          "看看英国向我们征茶税时，我们可是闹腾起来了"
         ],
         [
           "Imagine what gon’ happen when you try to tax our whisky",
-          "想想看来个威士忌税我们会再做些什么！"
+          "想想你想对威士忌征税时会怎样吧"
         ],
         [
           "Thank you, Secretary Jefferson. Secretary Hamilton, your response",
@@ -7854,39 +7854,39 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Welcome to the present, we’re running a real nation",
-          "但欢迎来到现实世界，我们面对的是一个国家"
+          "欢迎来到当下，我们可是在治理一个真正的国家"
         ],
         [
           "Would you like to join us, or stay mellow",
-          "你是要加入我们呢，还是继续这么怂下去"
+          "你是要加入我们，还是继续置身事外"
         ],
         [
           "Doin’ whatever the hell it is you do in Monticello?",
-          "也不知道你是不是在蒙提切洛闷声发大财？"
+          "在蒙蒂塞洛干你那不知什么鬼差事？"
         ],
         [
           "If we assume the debts, the union gets",
-          "如果推行国债，我们就能有新的信用"
+          "如果我们承担各州债务，联邦就能获得"
         ],
         [
           "A new line of credit, a financial diuretic",
-          "我们能得到更多支持者推动国家运转"
+          "一笔新的信用额度，一剂财政利尿剂"
         ],
         [
           "How do you not get it? If we’re aggressive and competitive",
-          "你怎么连这都不懂呢？主动出击才能领先"
+          "你怎么就不明白？如果我们积极进取、勇于竞争"
         ],
         [
           "The union gets a boost. You’d rather give it a sedative?",
-          "缩头乌龟只能被人迎头痛击"
+          "联邦就能得到提振。你倒宁愿给它灌镇静剂？"
         ],
         [
           "A civics lesson from a slaver. Hey neighbor",
-          "啊哈，听听这个奴隶主说教自由"
+          "一个奴隶主来上公民课。嘿，邻居"
         ],
         [
           "Your debts are paid cuz you don’t pay for labor",
-          "你没欠债只是因为你们都不付工资"
+          "你们的债还清了，因为你们不用为劳动付钱"
         ],
         [
           "“We plant seeds in the South. We create.”",
@@ -7902,7 +7902,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "And another thing, Mr. Age of Enlightenment",
-          "还有啊，启蒙时代的长者先生"
+          "还有一点，启蒙时代先生"
         ],
         [
           "Don’t lecture me about the war, you didn’t fight in it",
@@ -7910,11 +7910,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "You think I’m frightened of you, man?",
-          "你以为我怕你啊，逗我呢？"
+          "你以为我怕你吗，伙计？"
         ],
         [
           "We almost died in a trench",
-          "哥差点死在战壕里的时候"
+          "我们差点死在战壕里"
         ],
         [
           "While you were off getting high with the French",
@@ -7922,35 +7922,35 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Thomas Jefferson, always hesitant with the President",
-          "托马斯杰弗逊，总统面前的软脚虾"
+          "托马斯·杰斐逊，在总统面前总是迟疑不决"
         ],
         [
           "Reticent—there isn’t a plan he doesn’t jettison",
-          "沉默着沉默着把所有法案都扔光啦"
+          "沉默寡言——没有哪项计划他不抛掉"
         ],
         [
           "Madison, you’re mad as a hatter, son, take your medicine",
-          "麦迪逊，我看你今天还是快吃药吧"
+          "麦迪逊，你真是疯得不轻，小子，吃药吧"
         ],
         [
           "Damn, you’re in worse shape than the national debt is in",
-          "你们特么欠的债比这个联邦都多啊"
+          "该死的，你们的状况比国债还糟糕"
         ],
         [
           "Sittin’ there useless as two shits",
-          "就像两个废物一样呆若木鸡在那儿"
+          "坐在那儿像两坨屎一样毫无用处"
         ],
         [
           "Hey, turn around, bend over, I’ll show you",
-          "来来转过身蹲下，我的鞋可合脚了"
+          "嘿，转过身，弯下腰，我让你看看"
         ],
         [
           "Where my shoe fits",
-          "看我还不用它一脚踹爆你的菊花！"
+          "我的鞋合在哪儿"
         ],
         [
           "Excuse me? Madison，Jefferson，take a walk! Hamilton, take a walk!",
-          "冷静点！杰弗逊，麦迪逊，出去走走！汉密尔顿，出去走走！"
+          "什么？麦迪逊、杰斐逊，你们出去！汉密尔顿，你也出去！"
         ],
         [
           "We’ll reconvene after a brief recess. Hamilton!",
@@ -7982,11 +7982,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Such a blunder sometimes it makes me wonder why I even bring the thunder",
-          "真是个小蠢蛋，我有时候都想"
+          "犯这种低级错误，有时候我都纳闷，我干嘛还要亲自出马"
         ],
         [
           "Why he even brings the thunder…",
-          "干嘛要费那么大功夫逗他玩呢"
+          "他干嘛还要亲自出马……"
         ],
         [
           "You wanna pull yourself together?",
@@ -7998,7 +7998,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Young man, I’m from Virginia, so watch your mouth",
-          "小子，注意点，爸爸也是弗吉尼亚人"
+          "年轻人，我就是弗吉尼亚人，说话小心点"
         ],
         [
           "So we let Congress get held hostage by the South?",
@@ -8022,7 +8022,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Winning was easy, young man. Governing’s harder",
-          "赢战争容易，小子，运营政府更难"
+          "赢战争容易，年轻人。治理国家更难"
         ],
         [
           "They’re being intransigent",
@@ -8046,7 +8046,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I imagine they’ll call for your removal",
-          "那我就只能让你下岗了"
+          "我想他们会要求你下台"
         ],
         [
           "Sir—",
@@ -8117,7 +8117,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "My dearest, Angelica",
-          "我的挚爱，Angelica"
+          "我最亲爱的，安洁莉卡"
         ],
         [
           "“Tomorrow and tomorrow and tomorrow",
@@ -8133,31 +8133,31 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Another Scottish tragedy without my having to name the play",
-          "不用我明说的又一场苏格兰伤悲"
+          "又一场苏格兰悲剧，我甚至不必点出剧名"
         ],
         [
           "They think me Macbeth, and ambition is my folly",
-          "他们说我是麦克白 被胸中志向所累"
+          "他们视我为麦克白，而野心就是我的愚蠢"
         ],
         [
           "I’m a polymath, a pain in the ass, a massive pain",
-          "我学识渊博却遭人厌恶 自己也感到痛彻心扉"
+          "我是博学之才，是个讨人嫌的家伙，天大的讨厌鬼"
         ],
         [
           "Madison is Banquo, Jefferson’s Macduff",
-          "Madison是班戈，Jefferson是麦克特夫"
+          "麦迪逊是班柯，杰斐逊是麦克达夫"
         ],
         [
           "And Birnam Wood is Congress on its way to Dunsinane",
-          "前往邓锡南的路上，伯南森林化为国会"
+          "而伯南森林就是正开往邓锡南的国会"
         ],
         [
           "And there you are, an ocean away",
-          "而你却在 天南海北"
+          "而你却在 大洋彼岸"
         ],
         [
           "Do you have to live an ocean away?",
-          "为何你偏要在天南海北"
+          "你非得住在隔海相望的大洋彼岸吗？"
         ],
         [
           "Thoughts of you subside",
@@ -8169,7 +8169,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I cannot put the notion away…",
-          "一字一句仍在心头"
+          "我无法把这个念头抛开……"
         ],
         [
           "Take a break",
@@ -8217,11 +8217,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Daddy, daddy, look—",
-          "老爸 老爸 你听我说——"
+          "爸爸，爸爸，你看——"
         ],
         [
           "My name is Philip",
-          "我的大名叫Philip"
+          "我叫菲利普"
         ],
         [
           "I am a poet",
@@ -8229,11 +8229,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I wrote this poem just",
-          "我写下这首诗是为了"
+          "我写下这首诗只是为了"
         ],
         [
           "To show it",
-          "作为佐证"
+          "把它展示出来"
         ],
         [
           "And I just turned nine",
@@ -8253,11 +8253,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I practice French",
-          "我和我的妈妈"
+          "我练习法语"
         ],
         [
           "And play piano with my mother",
-          "练习法语和钢琴"
+          "还和妈妈一起弹钢琴"
         ],
         [
           "Uh-huh!",
@@ -8273,7 +8273,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "My daddy’s trying to start America’s bank",
-          "我爸爸要建立国家银行"
+          "我爸爸正试图创办美国银行"
         ],
         [
           "Un deux trois quatre cinq!",
@@ -8297,7 +8297,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Let’s go upstate",
-          "我们一路向北"
+          "我们去纽约州北部"
         ],
         [
           "Eliza, I’ve got so much on my plate",
@@ -8305,11 +8305,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "We can all go stay with my father",
-          "我们一起去拜会我的父亲"
+          "我们都去和我父亲住一阵"
         ],
         [
           "There’s a lake I know…",
-          "去我熟悉的那片湖水"
+          "我知道有一个湖……"
         ],
         [
           "I know",
@@ -8317,15 +8317,15 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "In a nearby park",
-          "赏尽园中花"
+          "就在附近的一座公园里"
         ],
         [
           "I’d love to go",
-          "我也想闲游"
+          "我很想去"
         ],
         [
           "You and I can go when the night gets dark…",
-          "跟我一起走，看夜幕落下"
+          "天黑下来时，你和我可以一起去……"
         ],
         [
           "I will try to get away",
@@ -8341,11 +8341,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Sit down with him and compromise",
-          "坐下商谈，妥协绥靖"
+          "坐下来和他达成妥协"
         ],
         [
           "Don’t stop ‘til you agree",
-          "直到意见不再相悖"
+          "不达成一致别罢休"
         ],
         [
           "Your fav’rite older sister",
@@ -8357,23 +8357,23 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "There’s someone in your corner all the way across the sea",
-          "海峡那边有个人与你心相随"
+          "大洋彼岸有个人始终站在你这边"
         ],
         [
           "In a letter I received from you two weeks ago",
-          "两周以前你那封来信的开头"
+          "在两周前我收到你的一封信里"
         ],
         [
           "I noticed a comma in the middle of a phrase",
-          "我发现一个逗号，在句子中出现"
+          "我注意到一个短语中间有个逗号"
         ],
         [
           "It changed the meaning. Did you intend this?",
-          "这句话的意思就此改变 你可是故意而为？"
+          "它改变了意思。你是故意的吗？"
         ],
         [
           "One stroke and you’ve consumed my waking days",
-          "一个笔画，就使我彻夜难眠"
+          "一笔之差，就占据了我醒着的全部时日"
         ],
         [
           "It says:",
@@ -8385,7 +8385,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "With a comma after “dearest.” You’ve written",
-          "在“最亲爱的”后面加个逗号，意思就变成了"
+          "在“dearest”后面加了个逗号。你写的是"
         ],
         [
           "“My dearest, Angelica.”",
@@ -8397,27 +8397,27 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I’m coming home this summer",
-          "在我妹妹的邀请下"
+          "我今年夏天要回家"
         ],
         [
           "At my sister’s invitation",
-          "这个夏天我将回到北美"
+          "应我妹妹的邀请"
         ],
         [
           "I’ll be there with your fam’ly",
-          "如果你计划一同向北"
+          "我会和你家人一起在那儿"
         ],
         [
           "If you make your way upstate",
-          "我将会伴你们同行"
+          "如果你也北上来"
         ],
         [
           "I know you’re very busy",
-          "我知道你日夜劳累"
+          "我知道你很忙"
         ],
         [
           "I know your work’s important",
-          "我知道你工作为重"
+          "我知道你的工作很重要"
         ],
         [
           "But I’m crossing the ocean and I just can’t wait",
@@ -8425,11 +8425,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "You won’t be an ocean away",
-          "你即将来到我身边"
+          "你就不再隔着大洋"
         ],
         [
           "You will only be a moment away…",
-          "不再远在天涯海角"
+          "只隔着片刻的距离……"
         ],
         [
           "Alexander, come downstairs. Angelica’s arriving today!",
@@ -8513,7 +8513,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "There’s a lake I know",
-          "去我熟悉的那片湖水"
+          "我知道有个湖"
         ],
         [
           "I know I’ll miss your face—",
@@ -8521,7 +8521,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "In a nearby park",
-          "赏尽园中花"
+          "就在附近的公园里"
         ],
         [
           "Screw your courage to the sticking place—",
@@ -8557,7 +8557,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Where we can stay",
-          "在那你我相随"
+          "在那里我们可以住下"
         ],
         [
           "We can all go stay with our father",
@@ -8573,11 +8573,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "You will make your mark",
-          "历史将会把你铭记"
+          "你将会留下自己的印记"
         ],
         [
           "At how lucky we are to be alive right now—",
-          "生在此时如此美妙"
+          "我们生于当下多么幸运——"
         ],
         [
           "Close your eyes and dream—",
@@ -8585,7 +8585,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "We can go—",
-          "你我同游"
+          "我们可以去——"
         ],
         [
           "When the night gets dark",
@@ -8644,11 +8644,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "You never seen a bastard orphan",
-          "我这个野种孤儿"
+          "你从没见过一个私生孤儿"
         ],
         [
           "More in need of a break",
-          "此时真的需要休息片刻"
+          "比谁都更需要喘口气"
         ],
         [
           "Longing for Angelica",
@@ -8680,11 +8680,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "My husband's doin' me wrong",
-          "我丈夫迫害我"
+          "我丈夫亏待我"
         ],
         [
           "Beatin' me, cheatin' me, mistreatin' me...",
-          "家暴、劈腿、虐待我"
+          "打我、骗我、虐待我"
         ],
         [
           "Suddenly he's up and gone",
@@ -8692,7 +8692,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I don't have the means to go on",
-          "我无人可依"
+          "我没有继续活下去的办法"
         ],
         [
           "So I offered her a loan, I offered to walk her home, she said",
@@ -8724,7 +8724,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Let her legs spread and said:",
-          "宽衣解带，说："
+          "她张开双腿，说："
         ],
         [
           "Stay?",
@@ -8752,7 +8752,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I don't know how to",
-          "我不知此时"
+          "我不知道该怎么做"
         ],
         [
           "Say no to this",
@@ -8780,7 +8780,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I don't know how to",
-          "我不知此时"
+          "我不知道该怎么做"
         ],
         [
           "Say no to this",
@@ -8836,15 +8836,15 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I said that last time. It became a pastime",
-          "可是这最后一次，我说了一次又一次"
+          "我上次也这么说。它成了消遣"
         ],
         [
           "A month into this endeavor I received a letter",
-          "就这样挣扎了一个月，我收到了一封信"
+          "这场勾当进行了一个月后，我收到一封信"
         ],
         [
           "From a Mr. James Reynolds, even better, it said:",
-          "落款是詹姆斯·雷诺兹，更糟糕的是，信上说："
+          "落款是詹姆斯·雷诺兹，更妙的是，信上说："
         ],
         [
           "Dear Sir, I hope this letter finds you in good health",
@@ -8852,11 +8852,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "And in a prosperous enough position to put wealth",
-          "您家境富足腰缠万贯"
+          "而且你处境优渥，足以把财富"
         ],
         [
           "In the pockets of people like me: down on their luck",
-          "请施舍我这不幸之人"
+          "塞进像我这样落魄之人的口袋"
         ],
         [
           "You see, that was my wife who you decided to",
@@ -8864,15 +8864,15 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Fuuuu—",
-          "那啥"
+          "操——"
         ],
         [
           "Uh-oh! You made the wrong sucker a cuckold",
-          "噢！想给我戴绿帽子，我可不会轻易忍耐"
+          "噢！你让一个不该惹的家伙当了王八"
         ],
         [
           "So time to pay the piper for the pants you unbuckled",
-          "自己系不紧裤腰带，只有乖乖掏钱认栽"
+          "所以该为解开的裤子付出代价了"
         ],
         [
           "And hey, you can keep seein' my whore wife",
@@ -8928,7 +8928,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I didn't know any better",
-          "我真的不知情"
+          "我当时没想那么多"
         ],
         [
           "I am ruined...",
@@ -8944,11 +8944,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Just give him what he wants and you can have me",
-          "我无依无靠，您给他钱，我就是您的"
+          "只要给他想要的，我就是你的"
         ],
         [
           "I don't want you",
-          "你别过来"
+          "我不要你"
         ],
         [
           "Whatever you want,",
@@ -8956,7 +8956,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I don't want you",
-          "你别过来"
+          "我不要你"
         ],
         [
           "If you pay",
@@ -8964,7 +8964,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I don't...",
-          "你别"
+          "我不……"
         ],
         [
           "You can stay",
@@ -8980,7 +8980,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I don't know how to (Tonight)",
-          "主啊，告诉我如何（今晚）"
+          "我不知道该怎么做（今晚）"
         ],
         [
           "Say no to this",
@@ -9028,7 +9028,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "When her body's on mine I do not say...",
-          "当她投怀入抱时我怎能说"
+          "当她的身体贴上我，我没有说出……"
         ],
         [
           "No!",
@@ -9100,7 +9100,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Nobody needs to know",
-          "你知我知，天知地知"
+          "没人需要知道"
         ]
       ]
     },
@@ -9155,7 +9155,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "We ought to give it a try",
-          "我们得借鉴一试"
+          "我们倒该试一试"
         ],
         [
           "Ha",
@@ -9175,7 +9175,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Talk less, smile more",
-          "“言多必失，笑而代之”"
+          "少说话，多微笑"
         ],
         [
           "Haha!",
@@ -9183,7 +9183,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Do whatever it takes to get my plan on the Congress floor",
-          "不惜一切代价，我都会让国会批准我的州债计划"
+          "不惜一切代价，把我的计划推上国会审议席"
         ],
         [
           "Now, Madison and Jefferson are merciless",
@@ -9191,7 +9191,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Well, hate the sin, love the sinner",
-          "这个嘛，对事不对人"
+          "恨罪不恨人"
         ],
         [
           "Hamilton!",
@@ -9223,7 +9223,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Having opened doors that were previously closed, bros",
-          "将此前紧闭的大门开放"
+          "兄弟们，他们打开了此前紧闭的大门"
         ],
         [
           "The immigrant emerges with unprecedented financial power",
@@ -9231,11 +9231,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "A system he can shape however he wants",
-          "要求一个他能随心所欲塑造的金融体系"
+          "一个他能随心所欲塑造的体系"
         ],
         [
           "The Virginians emerge with the nation's capital",
-          "弗吉尼亚人则要求拍板国家定都"
+          "弗吉尼亚人则带走了国家首都的选址"
         ],
         [
           "And here's the pièce de résistance",
@@ -9267,15 +9267,15 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "No one really knows how the game is played",
-          "再无他人真正知晓游戏规则如何掌握"
+          "没人真正知道这场游戏是怎么玩的"
         ],
         [
           "The art of the trade, how the sausage gets made",
-          "博弈中的回合，细节中的龌龊"
+          "交易的艺术，香肠是如何做成的"
         ],
         [
           "We just assume that it happens",
-          "我们仅能凭空想象"
+          "我们只能假定事情就是这样发生的"
         ],
         [
           "But no one else is in the room where it happens",
@@ -9299,11 +9299,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Alexander said, \"I've nowhere else to turn\"",
-          "亚历山大说“我已无路可退”"
+          "我已无处求助"
         ],
         [
           "And basically begged me to join the fray",
-          "恨不得跪下来求我加入这场议会"
+          "求我加入这场争斗"
         ],
         [
           "Thomas claims—",
@@ -9315,7 +9315,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "But let's hear what he has to say\"",
-          "“但不妨给他一个机会”"
+          "但咱们听听他怎么说"
         ],
         [
           "Thomas claims—",
@@ -9323,7 +9323,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Well,I  arranged the meeting",
-          "之之后我安排了这场议会"
+          "好吧，是我安排了这次会面"
         ],
         [
           "I arranged the menu, the venue, the seating",
@@ -9363,7 +9363,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "The pieces that are sacrificed in every game of chess",
-          "运筹帷幄之中又将如何进行取舍"
+          "每一局国际象棋里被牺牲的棋子"
         ],
         [
           "We just assume that it happens",
@@ -9383,7 +9383,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "That not every issue can be settled by committee",
-          "委员会的民主投票不是解决所有问题的万能药"
+          "并非每个问题都能靠委员会解决"
         ],
         [
           "Meanwhile—",
@@ -9403,11 +9403,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "And Madison responds with Virginian insight",
-          "麦迪逊的回应独具弗吉尼亚风采"
+          "麦迪逊以弗吉尼亚人的精明回应"
         ],
         [
           "Maybe we can solve one problem with another",
-          "也许我们可以利用两个问题互相解脱"
+          "也许我们可以用一个问题解决另一个问题"
         ],
         [
           "And win a victory for the southerners, in other words",
@@ -9419,7 +9419,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "A quid pro quo",
-          "互利共赢"
+          "交换条件"
         ],
         [
           "I suppose",
@@ -9439,7 +9439,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "And you'll provide him his votes?",
-          "所以你会赞成他的提案？"
+          "而你会给他凑足票数？"
         ],
         [
           "Well, we'll see how it goes",
@@ -9475,15 +9475,15 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "My God! In God we trust",
-          "上天！我们对天起誓从未动摇信仰"
+          "天哪！我们信仰上帝"
         ],
         [
           "But we'll never really know what got discussed",
-          "但无人可将交涉内容同我们共享"
+          "但我们永远不会真正知道讨论了什么"
         ],
         [
           "Click-boom then it happened",
-          "眨眼间裁决结束"
+          "咔嗒——轰，事情就这样发生了"
         ],
         [
           "And no one else was in the room where it happened",
@@ -9503,11 +9503,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Did Washington know about the dinner?",
-          "华盛顿是否悉知其中真相？"
+          "华盛顿知道那顿饭的事吗？"
         ],
         [
           "Was there presidential pressure to deliver?",
-          "总统是否有暗中进行施压插手决策去向？"
+          "总统是否曾施压要求交票？"
         ],
         [
           "Alexander Hamilton!",
@@ -9515,11 +9515,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Or did you know, even then, it doesn't matter where you put the U.S. capital",
-          "或者说你就算知道定都哪里，对你而言也无关紧要"
+          "还是说，你当时就明白，美国首都放在哪里并不重要"
         ],
         [
           "Cuz we'll have the banks, we're in the same spot",
-          "因为我们会建立银行，我们还在原先的老巢"
+          "因为银行归我们，我们的地位还是一样"
         ],
         [
           "You got more than you gave",
@@ -9531,7 +9531,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "When you got skin in the game, you stay in the game",
-          "若你不入虎穴，则焉得虎子"
+          "当你押上切身利益，你就会一直留在局中"
         ],
         [
           "But you don't get a win unless you play in the game",
@@ -9539,19 +9539,19 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "You get love for it",
-          "你可功留美名"
+          "你会因此得到爱戴"
         ],
         [
           "You get hate for it",
-          "你可过留罪名"
+          "你会因此招致憎恨"
         ],
         [
           "You get nothing if you",
-          "但你碌碌无名，因为你"
+          "你什么也得不到，如果你"
         ],
         [
           "Wait for it, wait for it, wait",
-          "“耐心恭候，等待时机”"
+          "等待，等待，等待"
         ],
         [
           "God help and forgive me",
@@ -9571,7 +9571,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "If you stand for nothing, Burr, what do you fall for?(What do you want Burr, what do you want?)",
-          "若你迟迟不肯表态，伯尔，你究竟想怎样（你想要什么，伯尔，你想要什么？）"
+          "如果你什么都不主张，伯尔，你又会为了什么而倾心？"
         ],
         [
           "I— wanna be in the room where it happens",
@@ -9639,7 +9639,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "In that big ol' room",
-          "那个至关重要的现场"
+          "在那间大大的老房间里"
         ],
         [
           "The art of the compromise",
@@ -9647,7 +9647,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Hold your nose and close your eyes",
-          "屏息凝神，合眸忍耐"
+          "捏住鼻子，闭上眼睛"
         ],
         [
           "We want our leaders to save the day",
@@ -9655,7 +9655,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "But we don't get a say in what they trade away",
-          "但代价如何，我们无权对其发言"
+          "但他们拿什么做交易，我们无权置喙"
         ],
         [
           "We dream of a brand new start",
@@ -9663,7 +9663,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "But we dream in the dark, for the most part",
-          "但我们只能在黑暗中张开期望的双眼"
+          "但大多数时候，我们只能在黑暗中做梦"
         ],
         [
           "Dark as a tomb where it happens",
@@ -9722,7 +9722,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "“War hero Philip Schuyler loses senate seat to young upstart Aaron Burr”",
-          "护国英雄菲利普·斯凯勒在参选中输给了参议院的新贵伯尔"
+          "护国英雄菲利普·斯凯勒把参议院席位输给了年轻的暴发户阿伦·伯尔"
         ],
         [
           "Grandpa just lost his seat in the senate",
@@ -9738,7 +9738,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I’m sure he already knows",
-          "不，我确定他已了然于胸"
+          "我确定他早就知道了"
         ],
         [
           "Further down",
@@ -9750,7 +9750,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Let’s meet the newest senator from New York",
-          "我们去见见纽约新来的议员"
+          "让我们见见纽约最新当选的参议员"
         ],
         [
           "New York",
@@ -9794,7 +9794,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "You’ll always be adored by the things you create",
-          "总是被你的创造物环绕簇拥"
+          "你创造的东西会永远崇拜你"
         ],
         [
           "But upstate—",
@@ -9806,11 +9806,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "—people think you’re crooked",
-          "——人们认为你卑鄙下流"
+          "人们认为你手脚不干净"
         ],
         [
           "Schuyler’s seat was up for grabs so I took it",
-          "斯凯勒的位席唾手可得所以我顺手取过"
+          "斯凯勒的席位成了公开争夺的目标，我就拿下了"
         ],
         [
           "I’ve always considered you a friend",
@@ -9818,7 +9818,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I don’t see why that has to end",
-          "不懂为什么走到尽头"
+          "我不明白这交情为什么非得结束"
         ],
         [
           "You changed parties to run against my father-in-law",
@@ -9834,7 +9834,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Beware, it goeth before the fall",
-          "当心了，傲慢是七罪宗之首"
+          "当心了，骄傲在跌倒之前"
         ]
       ]
     },
@@ -9881,7 +9881,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Uh, who provided those funds?",
-          "哦，是谁施予了我们援手呢？"
+          "哦，是谁提供了那些资金？"
         ],
         [
           "[MADISON]France.",
@@ -9901,15 +9901,15 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "If they fought against oppressors",
-          "如果他们与镇压者发生战斗，"
+          "如果他们正与压迫者作战，"
         ],
         [
           "And revolution is messy",
-          "革命也进行的一团糟的话。"
+          "而革命本就是一团糟。"
         ],
         [
           "But now is the time to stand!",
-          "但现在是时候站起来了!"
+          "但现在正是挺身而出的时刻！"
         ],
         [
           "Stand with our brothers",
@@ -9933,7 +9933,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Smells like new money, dresses like fake royalty",
-          "充斥着暴发户的铜臭，打扮得像个假皇室"
+          "一身暴发户的铜臭，打扮得像个假皇室"
         ],
         [
           "Desperate to rise above his station,",
@@ -9953,7 +9953,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "[HAMILTON]You must be out of your goddamn mind",
-          "[HAMILTON]你该死的一定是脑子进水了吧！"
+          "[HAMILTON]你他妈一定是疯了！"
         ],
         [
           "If you think",
@@ -9961,7 +9961,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "The President is going to bring the nation to the brink of meddling in the middle of a military mess,",
-          "总统先生会把我们国家带到深陷军事斗争漩涡中心的边缘"
+          "如果你以为总统会把国家带到插手一场军事乱局的边缘"
         ],
         [
           "A game of chess,",
@@ -9985,7 +9985,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "\"Uh, do whatever you want I'm super dead!\"\"",
-          "哦，难道你们还不知道我已经死透了吗！\""
+          "呃，你们爱怎样怎样，我已经死得不能再死了！"
         ],
         [
           "[WASHINGTON]Enough enough, Hamilton is right.",
@@ -10017,7 +10017,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Frankly it's a little disquieting you would let your ideals blind you to reality!",
-          "老实说，你让理想蒙蔽现实的行为实在令人有点不安！"
+          "老实说，你竟让理想蒙蔽了自己对现实的判断，有点令人不安！"
         ],
         [
           "Hamilton?",
@@ -10045,7 +10045,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "You accumulate debt, you accumulate power.",
-          "你欠着他们越来越多的债，积聚着靠他们得来的力量"
+          "你累积债务，也累积权力。"
         ],
         [
           "Yet in their hour of need, you forget.",
@@ -10057,7 +10057,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "And before he was your friend, he was mine.",
-          "以及他不仅你的朋友，更是我的"
+          "而且他先是我朋友，才成了你朋友。"
         ],
         [
           "If we try to fight in every revolution in the world,",
@@ -10077,11 +10077,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "[JEFFERSON]I bet you were quite a lawyer.",
-          "[JEFFERSON]我想你一定是个彻头彻尾的律师"
+          "[JEFFERSON]我想你当年一定是个相当出色的律师"
         ],
         [
           "[HAMILTON]My defendants got acquitted",
-          "[HAMILTON]但大功告成，我的被告人已经宣告无罪了"
+          "[HAMILTON]我的被告们都被判无罪"
         ],
         [
           "[JEFFERSON]Yeah, well someone ought to remind you",
@@ -10128,27 +10128,27 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "(JEFFERSON) Ev’ry action has its equal, opposite reactions",
-          "（杰斐逊）行动无不导致后果，相对的反应"
+          "（杰斐逊）每个行动都有大小相等、方向相反的反作用"
         ],
         [
           "Thanks to Hamilton, our cab’net’s fractured into factions",
-          "拜汉密尔顿所赐让我们的内阁分崩离析"
+          "拜汉密尔顿所赐，我们的内阁分裂成一个个派系"
         ],
         [
           "Try not to crack under the stress, we’re breaking down like fractions",
-          "我们企图反抗外力，但如今无奈走向解体"
+          "尽量别在压力下崩溃，我们正像分数一样分裂"
         ],
         [
           "We smack each other in the press, and we don’t print retractions",
-          "我们在媒体上互泼脏水，泼出去的从不收回"
+          "我们在报纸上互相撕打，却从不刊登撤回声明"
         ],
         [
           "I get no satisfaction witnessing his fits of passion",
-          "我真看不下去他那一腔的热情"
+          "看着他一阵阵情绪发作，我一点也高兴不起来"
         ],
         [
           "The way he primps and preens and dresses like the pits of fashion",
-          "他打扮得花枝招展的样子那么时尚有趣"
+          "他那搔首弄姿的样子，穿得简直像时尚界的垃圾"
         ],
         [
           "Our poorest citizens, our farmers, live ration to ration",
@@ -10156,19 +10156,19 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "As Wall Street robs ‘em blind in search of chips to cash in",
-          "华尔街背地里偷偷敛财也是借他投机"
+          "华尔街把他们抢得精光，只为拿筹码去套现"
         ],
         [
           "This prick is askin’ for someone to bring him to task",
-          "这个混蛋简直是在逼人动武"
+          "这个混蛋简直是在找人来收拾他"
         ],
         [
           "Somebody gimme some dirt on this vacuous mass so we can at last unmask him",
-          "谁能给我些秽物洒在荒地上让我撕开他丑恶面目"
+          "谁能给我点这个空虚家伙的黑料，好让我们终于揭穿他"
         ],
         [
           "I’ll pull the trigger on him, someone load the gun and cock it",
-          "谁能帮我把左轮上膛让我送他一枪归西"
+          "我愿意朝他扣扳机，谁来把枪装弹上膛"
         ],
         [
           "While we were all watching, he got Washington in his pocket",
@@ -10216,7 +10216,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Wasn’t the trouble with much of our previous government size?",
-          "我们政府之前的规模竟然这样不堪？"
+          "我们过去政府的问题，不就出在规模太大吗？"
         ],
         [
           "(BURR)Look in his eyes!",
@@ -10224,7 +10224,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "(JEFFERSON)See how he lies",
-          "（杰斐逊）全是谎言"
+          "（杰斐逊）看他怎么撒谎"
         ],
         [
           "(MADISON)Follow the scent of his enterprise",
@@ -10232,11 +10232,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Centralizing national credit And making American credit competitive",
-          "提高美国的信用竞争力"
+          "集中全国信用，并让美国信用更具竞争力"
         ],
         [
           "If we don’t stop it we aid and abet it",
-          "如果我们不予阻击甚至帮它教唆助力"
+          "如果我们不阻止它，就是在协助并教唆它"
         ],
         [
           "I have to resign",
@@ -10252,19 +10252,19 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "If there’s a fire you’re trying to douse",
-          "想要浇灭一场火灾的火焰"
+          "如果你正想扑灭一场大火"
         ],
         [
           "You can’t put it out from inside the house",
-          "可不能够从房子的里边"
+          "你没法从房子里面把它扑灭"
         ],
         [
           "I’m in the cabinet. I am complicit in",
-          "我是内阁的一员，我全都看在眼前"
+          "我在内阁里，我就成了……的同谋"
         ],
         [
           "Watching him grabbin’ at power and kiss it",
-          "看着他如何攫取亲吻不属于他的大权"
+          "看着他伸手抓权，还亲吻它"
         ],
         [
           "If Washington isn’t gon’ listen",
@@ -10272,19 +10272,19 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "To disciplined dissidents, this is the difference:",
-          "坚决持不同意见守律的我们，可不会坐以待毙"
+          "对有纪律的异议者来说，区别就在这里："
         ],
         [
           "This kid is out!",
-          "这位置不要也行！"
+          "这小子退出不干了！"
         ],
         [
           "Oh! This immigrant isn’t somebody we chose",
-          "哦！对这个移民我们没有选择的权力"
+          "这个移民不是我们选的人"
         ],
         [
           "Oh! This immigrant’s keeping us all on our toes",
-          "哦！这个移民让我们坐立不安"
+          "这个移民让我们时刻不敢松懈"
         ],
         [
           "Oh! Let’s show these Federalists who they’re up against! Oh!",
@@ -10304,7 +10304,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Let’s follow the money and see where it goes",
-          "让我们看看这些钱溜去了哪里"
+          "让我们顺着钱的流向查下去，看它去了哪里"
         ],
         [
           "Oh!",
@@ -10320,15 +10320,15 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "If we follow the money and see where it leads",
-          "如果我们看看这些钱去了何方"
+          "如果我们顺着钱查下去，看它通向哪里"
         ],
         [
           "Get in the weeds, look for the seeds of",
-          "踏进一篇杂草地，就能看到汉密尔顿的罪行"
+          "钻进细节的草丛，寻找"
         ],
         [
           "Hamilton’s misdeeds",
-          "它的种子正在生根发芽真让人恶心"
+          "汉密尔顿罪行的种子"
         ],
         [
           "It must be nice. It must be nice",
@@ -10348,11 +10348,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "We won’t be invisible. We won’t be denied",
-          "我们不会袖手旁观，我们不会任他逍遥"
+          "我们不会被忽视，我们不会被拒绝"
         ],
         [
           "Still",
-          "绝不"
+          "即便如此"
         ],
         [
           "It must be nice, it must be nice to have",
@@ -10391,7 +10391,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "But whatever it is, Jefferson started it",
-          "但不过是关于什么的，那一定是杰斐逊的错！"
+          "但不管是什么事，都是杰斐逊先挑起的"
         ],
         [
           "[WASHINGTON]Thomas Jefferson resigned this morning",
@@ -10403,7 +10403,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "[WASHINGTON]I need a favor",
-          "[WASHINGTON]我需要帮手"
+          "[WASHINGTON]我需要你帮个忙"
         ],
         [
           "[HAMILTON]Whatever you say, sir, Jefferson will pay for his behavior",
@@ -10411,11 +10411,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "[WASHINGTON]Shh. Talk less",
-          "[WASHINGTON]嘘，安静点"
+          "[WASHINGTON]嘘，少说话"
         ],
         [
           "[HAMILTON]I'll use the press",
-          "[HAMILTON]我会找家报社，"
+          "[HAMILTON]我会利用报界"
         ],
         [
           "I'll write under a pseudonym, you'll see what I can do to him-",
@@ -10463,7 +10463,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "And then we'll teach them how to say goodbye",
-          "然后我们将准备教他们道别"
+          "然后我们会教他们如何道别"
         ],
         [
           "To say goodbye",
@@ -10483,7 +10483,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "[HAMILTON]Sir, with Britain and France on the verge of war, is this the best time-",
-          "[HAMILTON]先生，英国和法国间战争一触即发，现在是最好的时机----"
+          "[HAMILTON]先生，英国和法国间战争一触即发，现在是最合适的时机吗——"
         ],
         [
           "[WASHINGTON]I want to warn against partisan fighting",
@@ -10495,23 +10495,23 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "[WASHINGTON]Pick up a pen, start writing",
-          "[WASHINGTON]拿只笔，开始记吧"
+          "[WASHINGTON]拿起笔，开始写吧"
         ],
         [
           "I wanna talk about what I have learned",
-          "我要分享我所得"
+          "我想谈谈我学到的东西"
         ],
         [
           "The hard-won wisdom I have earned",
-          "那些历经艰难的\"胜利智慧\""
+          "我用半生换来的、来之不易的智慧"
         ],
         [
           "[HAMILTON]As far as the people are concerned",
-          "[HAMILTON]但对目前的人民来说"
+          "[HAMILTON]就人民而言"
         ],
         [
           "You have to serve, you could continue to serve-",
-          "您必须任职，您必须继续任职"
+          "您必须服务国家，您本可以继续任职——"
         ],
         [
           "[WASHINGTON]No! One last time",
@@ -10563,7 +10563,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "It outlives me when I'm gone",
-          "即使在我逝去后，也能不朽"
+          "我离去后，它会比我活得更久"
         ],
         [
           "Like the scripture says:、",
@@ -10607,7 +10607,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "[HAMILTON][WASHINGTON]The hope that my country will view them with indulgence. And that after forty-five years of my life dedicated to its service with an upright zeal, the faults of incompetent abilities will be consigned to oblivion, as I myself must soon be to the mansions of rest. I anticipate with pleasing expectation that retreat in which I promise myself to realize the sweet enjoyment of partaking, in the midst of my fellow-citizens, the benign influence of good laws under a free government, the ever-favorite object of my heart, and the happy reward, as I trust of our mutual cares, labors, and dangers.",
-          "[HAMILTON][WASHINGTON]而且我也将怀着一种希望，愿我的国家永远宽恕这些错误；我秉持正直的热忱，献身为国家服务，已经四十五年，希望我因为能力薄弱而犯的过失，会随着我不久以后长眠地下而湮没无闻。我以欢欣的期待心情，指望在我切盼实现的退休之后，我将与我的同胞们愉快地分享自由政府治下完善的法律的温暖,这是我一直衷心向往的目标，并且我相信，这也是我们相互关怀，共同努力和赴汤蹈火的优厚报酬"
+          "[HAMILTON][WASHINGTON]而且我也将怀着一种希望，愿我的国家永远宽恕这些错误；我秉持正直的热忱，献身为国家服务，已经四十五年，希望我因为能力薄弱而犯的过失，会随着我不久以后长眠地下而湮没无闻。我以欢欣的期待心情，指望在我切盼实现的退休之后，我将与我的同胞们愉快地分享自由政府治下完善的法律的温暖，这是我一直衷心向往的目标，并且我相信，这也是我们相互关怀，共同努力和赴汤蹈火的优厚报酬"
         ],
         [
           "[WASHINGTON]One last time",
@@ -10726,7 +10726,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "What was it, eighty-five?",
-          "多少年，85年？"
+          "是哪一年来着，八五年？"
         ],
         [
           "That poor man, they’re gonna eat him alive!",
@@ -10734,15 +10734,15 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Oceans rise",
-          "潮起潮落"
+          "海洋升起"
         ],
         [
           "Empires fall",
-          "王朝更迭"
+          "帝国覆灭"
         ],
         [
           "Next to Washington, they all look small",
-          "继华盛顿之后，无人能与其比肩"
+          "跟华盛顿一比，他们都显得渺小"
         ],
         [
           "All alone",
@@ -10750,7 +10750,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Watch them run",
-          "看着他们执政"
+          "看他们四处奔逃"
         ],
         [
           "They will tear each other into pieces",
@@ -10789,7 +10789,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Protean creator of the Coast Guard",
-          "成为奇思妙想的海岸巡警的创立者"
+          "多才多艺、善变的海岸警卫队创立者"
         ],
         [
           "Founder of the New York Post",
@@ -10797,7 +10797,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Ardently abuse his cab’net post",
-          "透支人情"
+          "狂热地滥用他的内阁职位"
         ],
         [
           "Destroy his reputation?",
@@ -10805,19 +10805,19 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Welcome, folks, to",
-          "欢迎加入"
+          "欢迎各位来到"
         ],
         [
           "The Adams administration!",
-          "约翰·亚当斯总统的新体系"
+          "亚当斯政府！"
         ],
         [
           "Jefferson’s the runner-up, which makes him the Vice President",
-          "杰斐逊成为副总统，并非冠军"
+          "杰斐逊是第二名，这让他成了副总统"
         ],
         [
           "Washington can’t help you now, no more mister nice President",
-          "现在华盛顿也帮不了你，再无完美的总统----"
+          "华盛顿现在帮不了你了，再没有好好先生式的总统了"
         ],
         [
           "Adams fires Hamilton",
@@ -10837,19 +10837,19 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Sit down, John, you fat mother—",
-          "坐好，约翰，去他的———"
+          "坐下，约翰，你个死胖子老母——"
         ],
         [
           "Hamilton is out of control",
-          "汉密尔顿当街失控"
+          "汉密尔顿失控了"
         ],
         [
           "This is great! He’s out of power.",
-          "很好，现在他回天乏术"
+          "太好了！他失势了。"
         ],
         [
           "He holds no office.",
-          "无公事可做"
+          "他不担任任何公职。"
         ],
         [
           "And he just destroyed President John Adams,",
@@ -10857,11 +10857,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "the only other significant member of his party",
-          "他党派里唯一的重要代表"
+          "联邦党内除他之外唯一的重要人物"
         ],
         [
           "Hamilton’s a host unto himself.",
-          "汉密尔顿自主独行"
+          "汉密尔顿一个人就是一支队伍。"
         ],
         [
           "As long as he can hold a pen, he’s a threat.",
@@ -10869,7 +10869,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Let’s let him know what we know",
-          "我们也教教他 我们的情报"
+          "咱们让他知道我们知道些什么"
         ]
       ]
     },
@@ -10904,7 +10904,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "To a Mr. James Reynolds way back in",
-          "付给一个詹姆斯.雷诺兹先生"
+          "付给一位詹姆斯·雷诺兹先生，时间要追溯到"
         ],
         [
           "Seventeen ninety-one",
@@ -10916,19 +10916,19 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "You are uniquely situated by virtue of your position—",
-          "你利用职位之便－－"
+          "你因职位而处于独特的位置——"
         ],
         [
           "Though ‘virtue’ is not a word I’d apply to this situation—",
-          "尽管我不想在这种情况下使用职位（道德）一词－－"
+          "不过“美德”这个词可不适用于这种情况——"
         ],
         [
           "To seek financial gain, to stray from your sacred mission—",
-          "来赚取收益，糟践你的神圣使命－－"
+          "谋取私利，偏离你神圣的使命——"
         ],
         [
           "And the evidence suggests you’ve engaged in speculation—",
-          "证据显示你已经被怀疑－－"
+          "证据显示你从事了投机买卖——"
         ],
         [
           "An immigrant embezzling our government funds—",
@@ -10944,7 +10944,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Ya best g'wan run back where ya come from!",
-          "你最好还是希望跑回老家去吧哈哈"
+          "你最好还是滚回你来的地方去！"
         ],
         [
           "Ha! You don’t even know what you’re asking me to confess",
@@ -10956,7 +10956,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "You have nothing. I don’t have to tell you anything at all",
-          "你们什么都不知道，我根本没必要搭理你们哥仨"
+          "你们什么都没有。我根本不必告诉你们任何事"
         ],
         [
           "Unless",
@@ -10976,7 +10976,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "No one else was in the room where it happened",
-          "事发地点无他人"
+          "当时房间里没有别人"
         ],
         [
           "Is that a yes?",
@@ -10984,7 +10984,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Um, yes",
-          "额，好吧"
+          "呃，是的"
         ],
         [
           "“Dear Sir, I hope this letter finds you in good health",
@@ -10992,19 +10992,19 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "And in a prosperous enough position to put wealth",
-          "同时也足够富有"
+          "而且处境足够优渥，能把财富"
         ],
         [
           "In the pockets of people like me: down on their luck",
-          "来把钱放到我这样的人的口袋里面：正不走运"
+          "塞进像我这样时运不济的人的口袋里"
         ],
         [
           "You see, it was my wife who you decided to—”",
-          "你看，毕竟那是我的老婆你决定来－－"
+          "要知道，你决定勾搭的是我妻子——"
         ],
         [
           "Whaaaat—",
-          "槽－－"
+          "什么——"
         ],
         [
           "She courted me",
@@ -11012,7 +11012,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Escorted me to bed and when she had me in a corner",
-          "把我护送到床上，在她有我把柄的时候"
+          "把我带上床，趁我被逼到墙角"
         ],
         [
           "That’s when Reynolds extorted me",
@@ -11020,7 +11020,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "For a sordid fee",
-          "为了一笔卑鄙的费用"
+          "为了一笔肮脏的钱"
         ],
         [
           "I paid him quarterly",
@@ -11028,19 +11028,19 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I may have mortally wounded my prospects",
-          "可能我在道德上伤害了我的前途"
+          "我可能已经致命地毁掉了自己的前途"
         ],
         [
           "But my papers are orderly!",
-          "但我开的支票是合法的"
+          "但我的文件井井有条！"
         ],
         [
           "As you can see I kept a record of every check in my checkered",
-          "如你所见，我每张支票都记录在案"
+          "如你所见，我把每一张支票都记在案，记在那部斑驳的"
         ],
         [
           "History. Check it again against your list n’ see consistency",
-          "你们再看看，和你们的清单一不一致？"
+          "历史里。再拿它和你们的清单核对一下，看是否一致"
         ],
         [
           "I never spent a cent that wasn’t mine",
@@ -11056,7 +11056,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "But I have not committed treason and sullied my good name",
-          "但我从来没有背叛过谁还玷污我的英名"
+          "但我没有叛国，也没有玷污我的好名声"
         ],
         [
           "As you can see I have done nothing to provoke legal action",
@@ -11096,7 +11096,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Alexander, rumors only grow. And we both",
-          "亚历山大，谣言只会渐渐生长"
+          "亚历山大，谣言只会越传越大。而我们俩"
         ],
         [
           "Know what we know",
@@ -11147,7 +11147,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Wrote everything down far as I could see",
-          "把目所能及的生灵涂炭，写成篇章"
+          "目之所及的一切都写下来"
         ],
         [
           "I wrote my way out",
@@ -11183,11 +11183,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I wrote my way to revolution",
-          "我的文笔谱写了革命的辉煌"
+          "我一路写到革命"
         ],
         [
           "I was louder than the crack in the bell",
-          "我呼喊的能量 比自由之钟更强"
+          "我比那口钟上的裂缝更响亮"
         ],
         [
           "I wrote Eliza love letters until she fell",
@@ -11195,7 +11195,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I wrote about The Constitution and defended it well",
-          "宪法威严得以捍卫，也因我写下的浩瀚篇章"
+          "我撰文论述宪法，并出色地捍卫了它"
         ],
         [
           "And in the face of ignorance and resistance",
@@ -11211,11 +11211,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I picked up a pen, I wrote my own deliverance",
-          "我拿起笔, 写出自我救赎的方向"
+          "写下我自己的救赎"
         ],
         [
           "In the eye of a hurricane",
-          "台风眼里"
+          "飓风眼里"
         ],
         [
           "There is quiet",
@@ -11239,7 +11239,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "We were sick and she was holding me",
-          "我们满身疾病，她抱着我"
+          "我们都病了，她抱着我"
         ],
         [
           "I couldn’t seem to die",
@@ -11255,7 +11255,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Write everything down, far as I can see…",
-          "把能想到的一切，写成篇章"
+          "把目之所及的一切都记下来"
         ],
         [
           "History has its eyes on you",
@@ -11275,7 +11275,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Way I can protect my legacy",
-          "我的功绩 方可万世流芳"
+          "保护我身后遗产的唯一方式"
         ],
         [
           "wait for it wait for it",
@@ -11283,7 +11283,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "The Reynolds Pamphlet",
-          "雷诺兹手册"
+          "雷诺兹小册子"
         ]
       ]
     },
@@ -11302,15 +11302,15 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Alexander Hamilton had a torrid affair And he wrote it down right there",
-          "亚历山大·汉密尔顿亲自写了他天雷勾地火的婚外情"
+          "亚历山大·汉密尔顿有一段炽热的婚外情，还白纸黑字写了下来"
         ],
         [
           "Highlights!",
-          "惊天头条！"
+          "精彩片段！"
         ],
         [
           "The charge against me is a connection with one James Reynolds!(JR:James Reynolds)For purposes of improper speculation.",
-          "有人指控我和詹姆斯·雷诺兹有不法的私交"
+          "有人指控我与一位詹姆斯·雷诺兹有往来（JR：詹姆斯·雷诺兹），目的是进行不当投机。"
         ],
         [
           "My real crime is an amorous connection with his wife(AB: My real crime is an amorous connection with his wife)for a considerable time with his knowing cosent",
@@ -11338,7 +11338,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Mrs.Hamilton with our children being absent on a visit to her father",
-          "在汉密尔顿夫人带孩子回娘家看家父的时候"
+          "在汉密尔顿夫人带着孩子们去探望她父亲、不在家的时候"
         ],
         [
           "NO",
@@ -11406,7 +11406,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I'm not here for you",
-          "我不是为安慰你来的"
+          "我不是为你而来的"
         ],
         [
           "Ooooooh!",
@@ -11418,7 +11418,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "you will never find anyone as trusting or as kind",
-          "你再也找不到像她一样可信而善良的人了"
+          "你再也找不到像她这样轻信又善良的人了"
         ],
         [
           "I love my sister more than anything in this life,",
@@ -11426,11 +11426,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I will choose her happiness over mine every time.",
-          "我选择让她幸福 即使意味着自己不幸"
+          "每一次我都会选择她的幸福，而不是我的"
         ],
         [
           "Put what we had aside.",
-          "我们之间的羁绊放置不谈"
+          "把我们之间曾有过的一切放下"
         ],
         [
           "I'm standing at her side.",
@@ -11438,7 +11438,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "You could never be satisfied.",
-          "你永远贪得无厌"
+          "你永远无法满足"
         ],
         [
           "God!I hope you are satisfied.",
@@ -11446,11 +11446,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Well he's never gon'be President now.(EM:he's never gon'be President now.)",
-          "好了，这下他再也当不成总统了(EM:再也当不成总统了)"
+          "就让后世的历史学家好奇"
         ],
         [
           "Well he's never gon'be President now.(EM:he's never gon'be President now.)",
-          "好了，这下他再也当不成总统了(EM:再也当不成总统了)"
+          "你伤透她的心时伊莱莎作何反应"
         ],
         [
           "Well he's never gon'be President now.(EM:he's never gon'be President now.)",
@@ -11462,15 +11462,15 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Hey!At least I was honest with our money!(JM:Hey!At least I was honest with our money! EW:Well he's never gon'be President now.EM:Well he's never gon'be President now.)",
-          "嘿！至少我账面清白！(JM:嘿！至少我账面清白！ EW:好了，这下他再也当不成总统了）"
+          "嘿！至少我在钱上老实！(JM:嘿！至少我在钱上老实！ EW:好了，这下他再也当不成总统了 EM:好了，这下他再也当不成总统了)"
         ],
         [
           "(JM:Hey!At least I was Honest with our money! EW:Well he's never gon'be President now.EM:Well he's never gon'be President now.)",
-          "(JM:嘿！至少我账面清白！ EW:好了，这下他再也当不成总统了）"
+          "(JM:嘿！至少我在钱上老实！ EW:好了，这下他再也当不成总统了 EM:好了，这下他再也当不成总统了)"
         ],
         [
           "Hey!At least I was honest with our money!(JM:Hey!At least I was Honest with our money!EW:That's one less thing to worry about.EM:Well he's never gon'be President now.)",
-          "嘿！至少我账面清白！(JM:嘿！至少我账面清白！ EW:好了，这下他再也当不成总统了）"
+          "嘿！至少我在钱上老实！(JM:嘿！至少我在钱上老实！ EW:可以少一件烦心事儿了 EM:好了，这下他再也当不成总统了)"
         ],
         [
           "That's one less thing to worry about!",
@@ -11517,15 +11517,15 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I thought you were mine",
-          "现在我以为你仍然属于我"
+          "我以为你属于我"
         ],
         [
           "Do you know what Angelica said",
-          "你知道我收到你的第一封信之后"
+          "你知道安洁莉卡说了什么吗"
         ],
         [
           "when we saw your first letter arrive",
-          "安洁莉卡对我说了什么吗"
+          "当初我们看到你的第一封信寄到时"
         ],
         [
           "She said",
@@ -11549,11 +11549,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "You built me palaces out of paragraphs",
-          "你在字里行间建起空中楼阁"
+          "你用一段段文字为我建起宫殿"
         ],
         [
           "you built cathedrals",
-          "画出镜花水月"
+          "你建起大教堂"
         ],
         [
           "I'm re-reading the letters you wrote me",
@@ -11561,7 +11561,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I'm searching and scanning for answers",
-          "渴望得到答案"
+          "我在字里行间搜寻、扫视答案"
         ],
         [
           "In every line",
@@ -11601,7 +11601,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "In clearing your name",
-          "你洗清了你的名誉"
+          "为了洗清你的名声"
         ],
         [
           "you have ruined our lives",
@@ -11609,11 +11609,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Do you know what Angelica said",
-          "你知道安洁莉卡知道你的所作所为之后"
+          "你知道安洁莉卡说了什么吗"
         ],
         [
           "When she read what you'd done",
-          "她说了什么吗"
+          "当她读到你做的事"
         ],
         [
           "She said",
@@ -11621,7 +11621,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "“You have married an Icarus",
-          "你的丈夫就像神话中的伊卡洛斯"
+          "你嫁给了一个伊卡洛斯"
         ],
         [
           "He has flown too close to the sun”",
@@ -11637,11 +11637,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "and you are paranoid in every paragraph",
-          "每段文字中你都在"
+          "而且在每一段里你都偏执多疑"
         ],
         [
           "how they perceive you",
-          "偏执于他人如何评价你"
+          "在于别人怎么看你"
         ],
         [
           "You, you, you",
@@ -11657,11 +11657,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "how Eliza reacted when you broke her heart",
-          "好奇在你伤透了她的心后，伊莱沙做了什么吧"
+          "就让后世的历史学家好奇，你伤透她的心时伊莱莎作何反应吧"
         ],
         [
           "You have torn it all apart",
-          "你把那颗心撕得四分五裂"
+          "你把这一切撕得粉碎"
         ],
         [
           "I am watching it",
@@ -11677,11 +11677,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "The world has no right to my heart",
-          "其他所有人在我心中全无地位"
+          "这个世界无权占有我的心"
         ],
         [
           "The world has no place in our bed",
-          "这个世界在我们的床上不占一隅"
+          "这个世界在我们的床上没有位置"
         ],
         [
           "They don't get to know what I said",
@@ -11697,11 +11697,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "You forfeit all rights to my heart",
-          "你背弃了你在我心中的地位"
+          "你丧失了对我这颗心的一切权利"
         ],
         [
           "You forfeit the place in our bed",
-          "你舍弃了我们床上的一隅"
+          "你失去了我们床上的位置"
         ],
         [
           "You sleep in your office instead",
@@ -11736,23 +11736,23 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "The scholars say I got the same virtuosity and brains as my pops!",
-          "教授们夸我头脑聪颖赶得上我爸！"
+          "教授们说我的才华和头脑都跟我爸一样"
         ],
         [
           "The ladies say my brain’s not where the resemblance stops!",
-          "姑娘们还说我连魅力也继承于他！"
+          "姑娘们还说我与他的相似之处不止在头脑！"
         ],
         [
           "I’m only nineteen but my mind is older",
-          "年方十九但我心智纯熟"
+          "年方十九但我心智成熟"
         ],
         [
           "Gotta be my own man, like my father, but bolder",
-          "要为自己建立功绩，就像我父亲，比他更无所畏惧"
+          "我得做独立的自己，像我父亲，但比他更大胆"
         ],
         [
           "I shoulder his legacy with pride",
-          "肩负他的名誉我无比自豪"
+          "我自豪地扛起他的遗产"
         ],
         [
           "I used to hear him say",
@@ -11768,11 +11768,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Blow us all away",
-          "让他们全都喜出望外"
+          "让我们所有人都惊叹不已"
         ],
         [
           "Ladies, I’m lookin for a Mr. George Eacker",
-          "女士们，我在找乔治·易克先生"
+          "女士们，我在找乔治·伊克先生"
         ],
         [
           "Made a speech last week, our Fourth of July speaker",
@@ -11788,7 +11788,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I saw him just up Broadway a couple of blocks",
-          "我看到他刚往前走了几个路口去了百老汇"
+          "我刚才在百老汇过去几个街区的地方看到他"
         ],
         [
           "He was goin’ to see a play",
@@ -11808,7 +11808,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "How ‘bout when I get back, we all strip down to our socks?",
-          "何不等我回来，我们一起脱个干净？"
+          "何不等我回来，我们全都脱到只剩袜子？"
         ],
         [
           "Ok!",
@@ -11840,7 +11840,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Talked about my father though!",
-          "在你议论我父亲之前！"
+          "可你偏要议论我父亲！"
         ],
         [
           "I didn’t say anything that wasn’t true",
@@ -11860,11 +11860,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Yeah, I don’t fool around",
-          "可不，我又不傻"
+          "可不，我可不开玩笑"
         ],
         [
           "I’m not your little schoolboy friends",
-          "不像你们这些还在上学的小朋友"
+          "我可不是你那些小学同学"
         ],
         [
           "See you on the dueling ground",
@@ -11908,7 +11908,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "He refused to apologize, we had to let the peace talks cease",
-          "他拒绝道歉，我们只能放弃和平的方法"
+          "他拒绝道歉，我们只能让和谈终止"
         ],
         [
           "Where is this happening?",
@@ -11928,7 +11928,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Stand there like a man until Eacker is in front of you",
-          "像男子汉那样等易克出现"
+          "像男子汉那样站着，直到伊克站到你面前"
         ],
         [
           "When the time comes, fire your weapon in the air",
@@ -11948,7 +11948,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "To take someone’s life, that is something you can’t shake",
-          "取人性命，是你甩不掉的恶名"
+          "夺人性命，这种事你一辈子甩不掉"
         ],
         [
           "Philip, your mother can’t take another heartbreak",
@@ -11972,7 +11972,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Come back home when you’re done",
-          "问题搞定就回家"
+          "办完事就回家"
         ],
         [
           "Take my guns. Be smart. Make me proud, son",
@@ -11984,7 +11984,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I am a poet",
-          "我妙笔生花"
+          "我是个诗人"
         ],
         [
           "I’m a little nervous, but I can’t show it",
@@ -12000,7 +12000,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Mister Eacker! How was the rest of your show?",
-          "易克先生！你后来剧看的怎样？"
+          "伊克先生！你戏后来看得怎么样？"
         ],
         [
           "I’d rather skip the pleasantries",
@@ -12028,7 +12028,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Look ‘em in the eye, aim no higher",
-          "直视眼睛，别太高"
+          "直视他们的眼睛，枪口别抬高"
         ],
         [
           "Summon all the courage you require",
@@ -12036,7 +12036,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Then slowly and clearly aim your gun towards the sky—",
-          "然后慢慢的、明确的举枪瞄准向天上——"
+          "然后缓慢而清楚地举枪瞄准天空——"
         ],
         [
           "One two three four",
@@ -12083,11 +12083,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Yes. But you have to understand",
-          "是的。但是您要一定要理解"
+          "是的。但您一定要明白"
         ],
         [
           "The bullet entered just above his hip and",
-          "子弹打穿他的肋间"
+          "子弹射入的位置就在他髋部上方，"
         ],
         [
           "Lodged in his right arm",
@@ -12099,11 +12099,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I’m doing ev’rything I can, but the wound was",
-          "我在尽我所能，但是他到的时候"
+          "我在竭尽全力，但伤口"
         ],
         [
           "Already infected when he arrived—",
-          "伤口已经受了感染——"
+          "他到的时候就已经感染了——"
         ],
         [
           "Philip",
@@ -12127,7 +12127,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Shh. I know you did",
-          "嘘。我知道你每一步"
+          "嘘。我知道你照做了"
         ],
         [
           "Ev’rything just right",
@@ -12155,7 +12155,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I was aiming for the sky",
-          "我把枪向上"
+          "我瞄准的是天空"
         ],
         [
           "I know",
@@ -12171,7 +12171,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "No",
-          "举高"
+          "不"
         ],
         [
           "Eliza",
@@ -12183,7 +12183,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Who did this, Alexander, did you know?",
-          "是谁干的，亚历山大，你知道这件事吗？"
+          "是谁干的，亚历山大，你事先知道吗？"
         ],
         [
           "Mom, I’m so sorry for forgetting what you taught me",
@@ -12211,7 +12211,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Ha. I would always change the line",
-          "哈。我总是会变调"
+          "哈。我总是会改旋律"
         ],
         [
           "Shh. I know, I know",
@@ -12219,7 +12219,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I would always change the line",
-          "我总是变调"
+          "我总是会改旋律"
         ],
         [
           "I know, I know",
@@ -12258,7 +12258,7 @@ window.MUSICAL_LYRICS = {
       "lines": [
         [
           "IT’S QUIET UPTOWN",
-          "城郊静悄悄"
+          "上城静悄悄"
         ],
         [
           "There are moments that the words don’t reach.",
@@ -12266,7 +12266,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "There is suffering too terrible to name.",
-          "也有难以名状的打击"
+          "也有太可怕而无法言说的痛苦"
         ],
         [
           "You hold your child as tight as you can",
@@ -12274,7 +12274,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "and push away the unimaginable.",
-          "强忍伤痛"
+          "把难以想象的事推开"
         ],
         [
           "The moments when you’re in so deep,",
@@ -12282,11 +12282,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "it feels easier to just swim down.",
-          "不如干脆放手"
+          "感觉不如干脆沉下去"
         ],
         [
           "The Hamiltons move uptown",
-          "汉密尔顿一家搬走了"
+          "汉密尔顿一家搬去上城"
         ],
         [
           "and learn to live with the unimaginable.",
@@ -12302,11 +12302,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "and it’s quiet uptown.",
-          "城郊静悄悄"
+          "上城静悄悄"
         ],
         [
           "I never liked the quiet before.",
-          "我从不喜欢安静的感觉"
+          "我以前从不喜欢安静"
         ],
         [
           "I take the children to church on Sunday,",
@@ -12314,7 +12314,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "a sign of the cross at the door,",
-          "看到门前的十字架"
+          "在门口画个十字"
         ],
         [
           "and I pray.",
@@ -12326,15 +12326,15 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "If you see him in the street, walking by",
-          "你要是看到他走在街上"
+          "你要是看到他在街上，独自走着，"
         ],
         [
           "himself, talking to himself, have pity.",
-          "自言自语，请心怀怜悯"
+          "一个人自言自语，请怜悯他。"
         ],
         [
           "Philip, you would like it uptown.",
-          "菲利普，你会喜欢这儿的"
+          "菲利普，你会喜欢上城的"
         ],
         [
           "It’s quiet uptown.",
@@ -12346,11 +12346,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "His hair has gone grey. He passes every day.",
-          "他一夜白头，日日在街上徘徊"
+          "他的头发已经白了。他每天都从这儿经过。"
         ],
         [
           "They say he walks the length of the city.",
-          "有人说他横穿了这座城"
+          "有人说他走遍整座城"
         ],
         [
           "You knock me out, I fall apart.",
@@ -12370,7 +12370,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I know I don’t deserve you, Eliza.",
-          "伊莱萨，我知道我配不上你"
+          "伊莱莎，我知道我配不上你"
         ],
         [
           "But hear me out. That would be enough.",
@@ -12394,7 +12394,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I don’t pretend to know",
-          "说实话，我不会不懂装懂"
+          "我不会假装自己懂"
         ],
         [
           "the challenges we’re facing.",
@@ -12406,7 +12406,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "and you need time.",
-          "你需要时间的治愈"
+          "而你需要时间"
         ],
         [
           "But I’m not afraid,",
@@ -12414,7 +12414,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I know who I married.",
-          "我了解我的妻子"
+          "我了解我娶的人"
         ],
         [
           "Just let me stay here by your side,",
@@ -12434,15 +12434,15 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Eliza, do you like it uptown? It’s quiet uptown.",
-          "伊莱萨，你喜欢这儿吗？这儿静悄悄的"
+          "伊莱莎，你喜欢上城吗？上城静悄悄的"
         ],
         [
           "He is trying to do the unimaginable.",
-          "他正努力走出阴霾"
+          "他正努力做那件难以想象的事"
         ],
         [
           "See them walking in the park, long after dark,",
-          "看他们在公园漫步 漫漫长夜里"
+          "看他们在公园里散步，天黑很久以后"
         ],
         [
           "taking in the sights of the city.",
@@ -12450,11 +12450,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Look around, look around, Eliza.",
-          "伊莱萨，瞧瞧四周吧"
+          "看看四周，看看四周，伊莱莎"
         ],
         [
           "They are trying to do the unimaginable.",
-          "试着承受不可言喻的悲伤"
+          "他们正努力做那件难以想象的事"
         ],
         [
           "There are moments that the words don’t reach.",
@@ -12466,11 +12466,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "We push away what we can never understand,",
-          "我们放下难解的痛"
+          "我们推开永远无法理解的东西"
         ],
         [
           "we push away the unimaginable.",
-          "我们抛下无由的苦"
+          "我们推开难以想象的事"
         ],
         [
           "They are standing in the garden,",
@@ -12478,7 +12478,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Alexander by Eliza’s side.",
-          "伊莱萨身边是汉密尔顿"
+          "伊莱莎身边是汉密尔顿"
         ],
         [
           "She takes his hand.",
@@ -12486,7 +12486,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "It’s quiet uptown.",
-          "城郊静悄悄"
+          "上城静悄悄"
         ],
         [
           "Forgiveness. Can you imagine?",
@@ -12502,11 +12502,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "talking by her side, have pity.",
-          "对她说着话，请心存怜悯"
+          "在她身边说着话，请怜悯他们"
         ],
         [
           "They are going through the unimaginable",
-          "他们正努力承受难以言喻的悲伤"
+          "他们正经历那件难以想象的事"
         ]
       ]
     },
@@ -12529,15 +12529,15 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Yo!Ev'ry action has an equal,opposite reaction.",
-          "每个作用力都有相对的反作用力出现"
+          "每个作用力都有大小相等、方向相反的反作用力"
         ],
         [
           "John Adams shat the bed.I love the guy,but he is in traction.",
-          "约翰·亚当斯骂名满满。虽然他人不错，但他现在举步维艰。"
+          "约翰·亚当斯把事情彻底搞砸了。我喜欢这家伙，但他现在卧床不起。"
         ],
         [
           "Poor Alexander Hamilton?He's missing in action.",
-          "可怜的亚历山大·汉密尔顿？他已经顾不上政坛了"
+          "他已在政治舞台上失踪。"
         ],
         [
           "So now I'm facing-",
@@ -12557,7 +12557,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "He's not very forthcoming on any particular stances.",
-          "对于所有政事他都远远观望"
+          "他在任何具体立场上都不太愿意表态"
         ],
         [
           "Ask him a question:it glances off,he obfuscates,he dances.",
@@ -12569,7 +12569,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Thomas that's the problem,see,they see Burr as a less extreme you.",
-          "托马斯，这就是你的问题，大家觉得你太激进而伯尔更温和"
+          "托马斯，这就是你的问题，他们觉得伯尔是没那么极端的你"
         ],
         [
           "Ha!",
@@ -12577,7 +12577,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "You need to change course,a key endorsement might redeem you.",
-          "你需要改变策略，找个有分量的人"
+          "你需要改变路线，一份关键人物的背书或许能挽救你"
         ],
         [
           "Who did you have in mind?",
@@ -12621,11 +12621,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Shake hands with him!(Burr!)",
-          "与男士们握手寒暄"
+          "和他握手！"
         ],
         [
           "Charm her!(Burr!)",
-          "对女士们献殷勤"
+          "迷住她！"
         ],
         [
           "It's eighteen hundred,ladies,tell your hasbands:vote for Burr!(Burr!)",
@@ -12637,11 +12637,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Well,he's gonna lose,that's just defeatist.",
-          "那是，他输定了，不过是个失败者"
+          "他输定了，这也太失败主义了"
         ],
         [
           "And Jefferson-",
-          "杰弗逊呢"
+          "还有杰斐逊——"
         ],
         [
           "In love with France!",
@@ -12649,11 +12649,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Yeah,he's o elitist!",
-          "没错，他高高在上"
+          "没错，他是个精英主义者！"
         ],
         [
           "I like that Aaron Burr!",
-          "我喜欢那个亚当伯尔"
+          "我喜欢那个亚伦·伯尔！"
         ],
         [
           "I can't believe we're here with him!",
@@ -12869,7 +12869,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "We have fought on like seventy-five diff'rent fronts.",
-          "我们总是针锋相对"
+          "我们简直在七十五个不同战线上交锋过"
         ],
         [
           "Oh!",
@@ -12877,7 +12877,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "But when all is said and all is done,Jefferson has beliefs.Burr has none.",
-          "但是归根结底，杰弗逊有信仰，而伯尔却没有底线。"
+          "但归根结底，杰弗逊有信念，伯尔什么也没有。"
         ],
         [
           "OOOOOOOOOOOOOOOOOOOOOH!",
@@ -12913,7 +12913,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Congrats on a race well-run，I did give you a fight.",
-          "恭喜你干得漂亮"
+          "恭喜你竞选顺利，我确实跟你好好较量了一场"
         ],
         [
           "Uh-huh",
@@ -12968,7 +12968,7 @@ window.MUSICAL_LYRICS = {
       "lines": [
         [
           "How does Hamilton",
-          "为什么汉密尔顿"
+          "汉密尔顿怎么会"
         ],
         [
           "An arrogant",
@@ -12992,7 +12992,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "A man he’s despised since the beginning",
-          "他从开始就对其哂之以鼻"
+          "他从一开始就鄙视的人"
         ],
         [
           "Just to keep me from winning?",
@@ -13000,7 +13000,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I wanna be in the room where it happens—",
-          "我想进入命运之屋——"
+          "我想置身那个做决定的房间——"
         ],
         [
           "The room where it happens",
@@ -13008,7 +13008,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "The room where it happens",
-          "那个创造历史的房间"
+          "那个做决定的房间"
         ],
         [
           "You’ve kept me from—",
@@ -13016,7 +13016,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "The room where it happens",
-          "命运之屋的门外"
+          "那个房间的门外"
         ],
         [
           "For the last time",
@@ -13032,15 +13032,15 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "But I toe the line",
-          "但该干就干"
+          "但我守规矩"
         ],
         [
           "As I reckon with the effects",
-          "当我自省人生轨迹"
+          "当我面对"
         ],
         [
           "Of your life on mine",
-          "到处是你在阻碍"
+          "你的人生对我人生造成的影响"
         ],
         [
           "I look back on where I failed",
@@ -13060,7 +13060,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "A “dangerous disgrace,”",
-          "是个“危险小人”"
+          "一个“危险的耻辱”"
         ],
         [
           "If you’ve got something to say",
@@ -13080,7 +13080,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "A dot Burr",
-          "A·波"
+          "A·伯尔"
         ],
         [
           "Mr. Vice President:",
@@ -13092,7 +13092,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "No one knows what you believe",
-          "有谁知道你心居何处"
+          "没人知道你到底信什么"
         ],
         [
           "I will not equivocate on my opinion",
@@ -13100,19 +13100,19 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I have always worn it on my sleeve",
-          "我总是直言不讳"
+          "我一直把立场摆在明面上"
         ],
         [
           "Even if I said what you think I said",
-          "即便你说的确有其事"
+          "即便我真的说了你以为我说过的话"
         ],
         [
           "You would need to cite a more specific grievance",
-          "你需要指明详细出处"
+          "你也得举出更具体的委屈"
         ],
         [
           "Here’s an itemized list of thirty years of disagreements",
-          "这里有份清单列了我们三十年份的不和睦"
+          "这是一份三十年来的分歧清单"
         ],
         [
           "Sweet Jesus",
@@ -13156,7 +13156,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Answer for the accusations I lay at your feet or",
-          "回答我送上门的指控不然"
+          "回答我摆在你面前的指控，否则"
         ],
         [
           "Prepare to bleed, good man",
@@ -13168,7 +13168,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I stand by what I said, every bit of it",
-          "我所言字字出自真心"
+          "我坚持我说过的每一个字"
         ],
         [
           "You stand only for yourself",
@@ -13188,11 +13188,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Weehawken. Dawn",
-          "天亮前，维霍肯见"
+          "维霍肯。黎明。"
         ],
         [
           "Guns. Drawn",
-          "别忘了，带上武器"
+          "枪。已拔出。"
         ],
         [
           "You’re on",
@@ -13208,7 +13208,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "A dot Burr",
-          "A·波"
+          "A·伯尔"
         ]
       ]
     },
@@ -13219,27 +13219,27 @@ window.MUSICAL_LYRICS = {
       "lines": [
         [
           "Best of wives and best of women",
-          "完美妻子 完美女人"
+          "最好的妻子，最好的女人"
         ],
         [
           "Alexander,come back to sleep.",
-          "亚历山大，回家睡觉吧"
+          "亚历山大，回来睡吧"
         ],
         [
           "I have an early meeting out of town.",
-          "我还有明早黎明的会议"
+          "我在城外有个早会"
         ],
         [
           "It's still dark out side.",
-          "夜空仍然漆黑无光"
+          "外面天还黑着"
         ],
         [
           "I know I just need to write something down.",
-          "但我只需要动动笔杆子"
+          "我知道，我只是需要写下点东西"
         ],
         [
           "Why do you write like you are running out of time?",
-          "但你为何整日写作仿佛时不待我"
+          "你为什么写得像时间不够用一样？"
         ],
         [
           "SHHHHHHI!",
@@ -13247,11 +13247,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Come back to bed,That would be enough.",
-          "上床休息，你已付出够多"
+          "回床上来吧，那便足够了"
         ],
         [
           "I'll be back before you know I'm gone.",
-          "我会在你走之前到家"
+          "我会在你还不知道我离开之前就回来"
         ],
         [
           "Come back to sleep.",
@@ -13263,7 +13263,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Well,I'm going back to sleep.",
-          "唉，我回去了"
+          "好吧，我回去睡了"
         ],
         [
           "Hey!Best of wives and best of women!",
@@ -13302,7 +13302,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Number two!",
-          "二把手！"
+          "第二！"
         ],
         [
           "Hamilton arrived with his crew:",
@@ -13338,11 +13338,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Hamilton drew first position",
-          "汉密尔顿先停稳"
+          "汉密尔顿站到了先手位置"
         ],
         [
           "Looking, to the world, like a man on a mission",
-          "放眼四周，好似重任在身"
+          "在世人看来，他像个身负使命的人"
         ],
         [
           "This is a soldier with a marksman’s ability",
@@ -13366,15 +13366,15 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Near the same spot (Near the same spot)",
-          "你儿子赴死（我儿子赴死）"
+          "就在同一个地点附近（就在同一个地点附近）"
         ],
         [
           "Your son died, is that (My son died, is that)",
-          "的不远处，是因为"
+          "你儿子死在那里，是不是（我儿子死在那里，是不是）"
         ],
         [
           "Why—",
-          "这个吗——"
+          "因为这个吗——"
         ],
         [
           "Six!",
@@ -13382,11 +13382,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "He examined his gun with such rigor?",
-          "他检查武器像在拼命？"
+          "他检查枪械竟如此一丝不苟？"
         ],
         [
           "I watched as he methodically fiddled with the trigger",
-          "我眼看他技巧娴熟地调试扳机"
+          "我眼看他有条不紊地拨弄扳机"
         ],
         [
           "Seven!",
@@ -13410,7 +13410,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Send in your seconds, see if they can set the record straight",
-          "派出副手，看他们能否把问题谈妥"
+          "派出你们的副手，看他们能否把事情说清楚"
         ],
         [
           "They won’t teach you this in your classes",
@@ -13430,7 +13430,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I had only one thought before the slaughter:",
-          "血战当前我只有一个想法："
+          "屠杀之前我只有一个念头："
         ],
         [
           "This man will not make an orphan of my daughter",
@@ -13442,7 +13442,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Look him in the eye, aim no higher",
-          "对准眼睛，别过头"
+          "直视他的眼睛，枪口别抬高"
         ],
         [
           "Summon all the courage you require",
@@ -13458,7 +13458,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Number ten paces! Fire!—",
-          "第十 站定！射！——"
+          "第十步！开枪！——"
         ],
         [
           "I imagine death so much it feels more like a memory",
@@ -13466,7 +13466,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Is this where it gets me, on my feet, sev’ral feet ahead of me?",
-          "莫非就是这里，在我脚前，咫尺之距？"
+          "就是这里要击中我吗？我站着，它就在几步开外？"
         ],
         [
           "I see it coming, do I run or fire my gun or let it be?",
@@ -13494,7 +13494,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Legacy. What is a legacy?",
-          "遗赠？什么是遗赠？"
+          "遗产。什么是遗产？"
         ],
         [
           "It’s planting seeds in a garden you never get to see",
@@ -13506,7 +13506,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "America, you great unfinished symphony, you sent for me",
-          "美利坚，你是未完成的宏伟乐章，你给我机会"
+          "美利坚，你这未完成的伟大交响曲，你召我前来"
         ],
         [
           "You let me make a difference",
@@ -13518,7 +13518,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Can leave their fingerprints and rise up",
-          "白手起家留下印记"
+          "也能留下自己的印记并崛起"
         ],
         [
           "I’m running out of time. I’m running, and my time’s up",
@@ -13526,7 +13526,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Wise up. Eyes up",
-          "快想想。目光往上"
+          "清醒点。抬头看"
         ],
         [
           "I catch a glimpse of the other side",
@@ -13534,7 +13534,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Laurens leads a soldiers’ chorus on the other side",
-          "劳伦斯率领一支纵队在对面"
+          "劳伦斯在另一边领着一支士兵合唱队"
         ],
         [
           "My son is on the other side",
@@ -13574,7 +13574,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "He aims his pistol at the sky—",
-          "他举起手枪向天空——"
+          "他举枪瞄准天空——"
         ],
         [
           "Wait!",
@@ -13590,7 +13590,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "They row him back across the Hudson",
-          "他们摇桨载他渡回哈德逊湾"
+          "他们摇桨载他渡回哈德逊河"
         ],
         [
           "I get a drink",
@@ -13634,15 +13634,15 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "It takes and it takes and it takes",
-          "它来势迅猛，瞬息已至，无法逃离"
+          "它不断夺走，不断夺走，不断夺走"
         ],
         [
           "History obliterates",
-          "历史容易被遗忘"
+          "历史会抹去一切"
         ],
         [
           "In every picture it paints",
-          "画笔纷飞一幕幕"
+          "在它画下的每一幅画里"
         ],
         [
           "It paints me and all my mistakes",
@@ -13650,7 +13650,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "When Alexander aimed",
-          "当亚历山大把枪"
+          "当亚历山大瞄准"
         ],
         [
           "At the sky",
@@ -13662,11 +13662,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "But I’m the one who paid for it",
-          "却由我来为此偿还余债"
+          "但付出代价的是我"
         ],
         [
           "I survived, but I paid for it",
-          "我幸存下来，但要付出代价做交换"
+          "我活了下来，但付出了代价"
         ],
         [
           "Now I’m the villain in your history",
@@ -13701,7 +13701,7 @@ window.MUSICAL_LYRICS = {
       "lines": [
         [
           "Let me tell you what I wish I’d known",
-          "请容许我溯我应想"
+          "让我告诉你我真希望自己当年就知道的事"
         ],
         [
           "When I was young and dreamed of glory",
@@ -13709,11 +13709,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "You have no control:",
-          "世事无常无法控制"
+          "你无法掌控："
         ],
         [
           "Who lives",
-          "谁能留下"
+          "谁活着"
         ],
         [
           "Who dies",
@@ -13737,7 +13737,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "And I tried",
-          "我欲翻转 却坚如磐石"
+          "而且我真的试过"
         ],
         [
           "Who lives",
@@ -13761,11 +13761,11 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I hate to admit it, but he doesn’t get enough credit",
-          "纵我不愿也该承认"
+          "我讨厌承认，但他确实没有得到足够的认可"
         ],
         [
           "For all the credit he gave us",
-          "他未得到自己应得的赞赏"
+          "尽管他把功劳都给了我们"
         ],
         [
           "Who lives",
@@ -13785,15 +13785,15 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "Every other founding father gets to grow old",
-          "但凡国父都能儿孙满堂"
+          "其他开国元勋都能活到老"
         ],
         [
           "But when you’re gone, who remembers your name?",
-          "可你走后又有几人不将你遗忘？"
+          "可你走后，谁还记得你的名字？"
         ],
         [
           "Who keeps your flame?",
-          "又有几人将你热血回想？"
+          "谁让你的火焰不灭？"
         ],
         [
           "Who tells your story?",
@@ -13813,7 +13813,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I put myself back in the narrative",
-          "我重新又拾起旁白的篇章"
+          "我把自己重新写回故事里"
         ],
         [
           "Eliza",
@@ -13821,7 +13821,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I stop wasting time on tears",
-          "我不再沉溺于泪水和绝望"
+          "我不再把时间浪费在眼泪上"
         ],
         [
           "I live another fifty years",
@@ -13829,7 +13829,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "It’s not enough",
-          "但那还不够长"
+          "但那还不够"
         ],
         [
           "Eliza",
@@ -13837,7 +13837,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I interview every soldier who fought by your side",
-          "我将与你并肩的每一个战友采访"
+          "我采访每一个曾在你身边作战的士兵"
         ],
         [
           "She tells our story",
@@ -13845,23 +13845,23 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I try to make sense of your thousands of pages of writings",
-          "我试图去理解你笔下的文字茫茫"
+          "我试图理清你留下的数千页文字"
         ],
         [
           "You really do write like you’re running out of—",
-          "你写下它们时仿佛真的"
+          "你写得真像你正用尽——"
         ],
         [
           "Time",
-          "余日不长"
+          "时间"
         ],
         [
           "I rely on—",
-          "我将安吉莉卡"
+          "我依靠——"
         ],
         [
           "Angelica",
-          "依靠在身旁"
+          "安吉莉卡"
         ],
         [
           "While she’s alive—",
@@ -13881,23 +13881,23 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "When I needed her most, she was right on—",
-          "当我最需要她的时候"
+          "当我最需要她的时候，她总是准时——"
         ],
         [
           "Time",
-          "她的时间总是足够长"
+          "出现"
         ],
         [
           "And I’m still not through",
-          "但我还远远未达期望"
+          "而我还没做完"
         ],
         [
           "I ask myself, “What would you do if you had more—”",
-          "我问自己 若是来日方长"
+          "我问自己：“如果你有更多——"
         ],
         [
           "Time",
-          "你又会如何将故事传唱？"
+          "时间"
         ],
         [
           "The Lord, in his kindness",
@@ -13909,7 +13909,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "He gives me more—",
-          "给予了我"
+          "他给了我更多——"
         ],
         [
           "Time",
@@ -13925,27 +13925,27 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I speak out against slavery",
-          "我将反奴隶制的想法宣扬"
+          "我公开反对奴隶制"
         ],
         [
           "You could have done so much more if you only had—",
-          "而你能做更多"
+          "你本可以做得更多，如果你有更多——"
         ],
         [
           "Time",
-          "若是来日方长"
+          "时间"
         ],
         [
           "And when my time is up, have I done enough?",
-          "而我离开时是否可以满足期望"
+          "而当我的时间到了，我做得够多吗？"
         ],
         [
           "Will they tell our story? (Will they tell your story?)",
-          "他们是否会将你的故事传唱？"
+          "他们会讲述我们的故事吗？（他们会讲述你的故事吗？）"
         ],
         [
           "Oh. Can I show you what I’m proudest of?",
-          "噢 容许我将我最大的骄傲与你分享"
+          "噢，我能给你看看我最引以为傲的东西吗？"
         ],
         [
           "The orphanage",
@@ -13953,7 +13953,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I established the first private orphanage in New York City",
-          "我把纽约城中最大的孤儿院开创"
+          "我在纽约市创办了第一所私立孤儿院"
         ],
         [
           "The orphanage",
@@ -13961,7 +13961,7 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "I help to raise hundreds of children",
-          "我为数以百计的儿童奔忙"
+          "我帮忙养育了数百名儿童"
         ],
         [
           "I get to see them growing up",
@@ -13973,55 +13973,55 @@ window.MUSICAL_LYRICS = {
         ],
         [
           "In their eyes I see you, Alexander",
-          "而你仿佛在他们的眼中游荡"
+          "从他们眼中，我看到了你，亚历山大"
         ],
         [
           "I see you every—",
-          "每一次注视"
+          "我每一次——"
         ],
         [
           "Time",
-          "每一次凝望"
+          "都能看见你"
         ],
         [
           "And when my time is up",
-          "而当我去日无长"
+          "而当我的时间到了"
         ],
         [
           "Have I done enough?",
-          "我是否达到期望？"
+          "我做得够多吗？"
         ],
         [
           "Will they tell my story?(Will they tell your story?)",
-          "他们是否会将你的故事传唱？"
+          "他们会讲述我的故事吗？（他们会讲述你的故事吗？）"
         ],
         [
           "Oh, I can’t wait to see you again",
-          "我已等不及与你当面互诉衷肠"
+          "我等不及想再见到你"
         ],
         [
           "It’s only a matter of—",
-          "而这一切都"
+          "这只是——"
         ],
         [
           "Time",
-          "去日无长"
+          "时间问题"
         ],
         [
           "Will they tell your story?(Time…)",
-          "他们是否会将你的故事传唱？"
+          "他们会讲述你的故事吗？（时间……）"
         ],
         [
           "Who lives, who dies, who tells your story?(Time…)",
-          "谁能留下 谁会死亡 谁将你的故事传唱？"
+          "谁活着，谁死去，谁讲述你的故事？（时间……）"
         ],
         [
           "Will they tell your story?(Time…)",
-          "他们是否会将你的故事传唱？"
+          "他们会讲述你的故事吗？（时间……）"
         ],
         [
           "Who lives, who dies—",
-          "谁能留下 谁会死亡"
+          "谁活着，谁死去——"
         ],
         [
           "Who tells your story?",

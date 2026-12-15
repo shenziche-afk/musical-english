@@ -78,7 +78,7 @@ window.MUSICAL_SONGS["farmer-refuted"] = {
           "id": "l5",
           "text": "They have not your interests at heart",
           "zh": "他们根本不关心你们的利益",
-          "note": "have sth at heart = 把某事放在心上、真正关心；这句是倒装 + 古语，正常语序可理解为 They do not have your interests at heart。",
+          "note": "have sth at heart = 把某事放在心上、真正关心；这句是古体否定（have not = do not have），不是倒装；现代说法是 They do not have your interests at heart。",
           "phrases": [
             {
               "p": "have sth at heart",
@@ -204,7 +204,7 @@ window.MUSICAL_SONGS["farmer-refuted"] = {
         {
           "id": "l15",
           "text": "(Heed not the rabble)He’d have you all unravel at the",
-          "zh": "随便你（不要听那些）",
+          "zh": "他会让你们所有人瓦解在（不要听那些乌合之众）",
           "note": "括号里是西伯里的原句，括号外是汉密尔顿抢话；he’d = he would；unravel = 瓦解、散架。汉密尔顿反过来说：正是这种「别听暴民」的忠告会让所有人散掉。",
           "words": [
             {
@@ -219,7 +219,7 @@ window.MUSICAL_SONGS["farmer-refuted"] = {
         {
           "id": "l16",
           "text": "(Who scream)Sound of screams but the",
-          "zh": "怎么喊但是（叫嚣着）",
+          "zh": "尖叫声中，但（叫嚣着）",
           "note": "sound of screams 接住西伯里的 scream；the 后面接下一行的 revolution。断句跨行，制造「话被抢、气接不上」的效果。"
         },
         {
@@ -231,7 +231,7 @@ window.MUSICAL_SONGS["farmer-refuted"] = {
         {
           "id": "l18",
           "text": "(Have not your)The have-nots are gonna",
-          "zh": "并且我们会（根本不在意）",
+          "zh": "一无所有的人将会（没有你们的）",
           "note": "the have-nots = 一无所有的人、穷人（与 the haves 相对）；gonna = going to。汉密尔顿故意把西伯里的 have not your interests 听成 have-nots，玩文字游戏。",
           "words": [
             {
@@ -246,13 +246,13 @@ window.MUSICAL_SONGS["farmer-refuted"] = {
         {
           "id": "l19",
           "text": "(Interests)Win this",
-          "zh": "赢得胜利（你们的）",
+          "zh": "赢下这一局（利益）",
           "note": "win this = 赢下这一局，this 指革命/这场争论。汉密尔顿在说：一无所有的人会赢。"
         },
         {
           "id": "l20",
           "text": "(At heart)It’s hard to listen to you with a straight face",
-          "zh": "对你逆历史潮流的言论简直不能正眼相待（利益）",
+          "zh": "听你讲话简直没法忍住不笑（放在心上）",
           "note": "with a straight face = 板着脸、忍着不笑；hard to listen to you with a straight face = 听你讲话很难不笑出来。",
           "phrases": [
             {
@@ -340,7 +340,7 @@ window.MUSICAL_SONGS["farmer-refuted"] = {
         {
           "id": "l27",
           "text": "But strangely, your mange is the same",
-          "zh": "好奇怪呀跟你的烂疮一个德行",
+          "zh": "但奇怪的是，你身上的疥癣也一模一样",
           "note": "mange = 兽疥癣，狗常见的皮肤病；same 与上一句 game 押韵。汉密尔顿顺着「狗」继续骂：你身上也有同样的「癣」。",
           "words": [
             {
@@ -373,14 +373,14 @@ window.MUSICAL_SONGS["farmer-refuted"] = {
         {
           "id": "l31",
           "text": "For the revolution!",
-          "zh": "革命啊",
+          "zh": "为了革命！",
           "note": "汉密尔顿抢过 for shame 的 for，高喊「为了革命！」，把对方的道德谴责变成自己的口号。"
         },
         {
           "id": "l32",
           "text": "For shame(For the revolution!)",
-          "zh": "革命啊（羞耻啊）",
-          "note": "两条声轨直接叠在一起：括号外喊革命，括号里还在说 for shame。谁也没说服谁，只剩吵架。"
+          "zh": "羞耻啊（为了革命！）",
+          "note": "两条声轨直接叠在一起：括号外还在说 for shame，括号里喊革命。谁也没说服谁，只剩吵架。"
         },
         {
           "id": "l33",
@@ -427,13 +427,13 @@ window.MUSICAL_SONGS["farmer-refuted"] = {
         {
           "id": "l37",
           "text": "Not your interests—",
-          "zh": "这不关你事——",
+          "zh": "不是你们的利益——",
           "note": "西伯里想说 not your interests at heart，又被汉密尔顿截断，只剩半句。"
         },
         {
           "id": "l38",
           "text": "Don’t modulate the key then not debate with me!",
-          "zh": "要不就别跟我辩论",
+          "zh": "别光变着调门，却又不跟我辩论！",
           "note": "modulate the key = 变调（音乐术语），也比喻讲话突然换个调门；debate with me = 跟我正面辩论。汉密尔顿讽刺：别光会变调煽情，却不敢碰实质问题。",
           "words": [
             {
@@ -463,13 +463,13 @@ window.MUSICAL_SONGS["farmer-refuted"] = {
         {
           "id": "l40",
           "text": "Alexander, please!",
-          "zh": "亚历山大，别逼人太甚",
+          "zh": "亚历山大，求你了！",
           "note": "伯尔又来劝：亚历山大，求你了。please 在这里是恳求，不是「请」。"
         },
         {
           "id": "l41",
           "text": "Burr, I’d rather be divisive than indecisive, drop the niceties",
-          "zh": "Burr，我宁愿逼人太甚也要表明立场有话就要说明白",
+          "zh": "伯尔，我宁愿制造分裂，也不愿犹豫不决，别客套了",
           "note": "would rather A than B = 宁愿 A 也不 B；divisive = 制造分裂的、惹争议的；indecisive = 犹豫不决的；drop the niceties = 别客套了。这句是全剧主题：宁可被骂分裂，也不要含糊其辞。",
           "grammar": [
             {

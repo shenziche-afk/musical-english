@@ -104,13 +104,13 @@ window.MUSICAL_SONGS["stay-alive-reprise"] = {
         {
           "id": "l8",
           "text": "Yes. But you have to understand",
-          "zh": "是的。但是您要一定要理解",
+          "zh": "是的。但您一定要明白",
           "note": "医生先给希望又铺垫坏消息。「Yes. But you have to understand」是全曲的转折句：活着，但情况很糟。"
         },
         {
           "id": "l9",
           "text": "The bullet entered just above his hip and",
-          "zh": "子弹打穿他的肋间",
+          "zh": "子弹射入的位置就在他髋部上方，",
           "note": "医学报告第一句：子弹从髋部上方射入。hip 是髋部、胯部；just above 表示位置在……正上方。中文译文写「肋间」，与英文 hip 不一致。"
         },
         {
@@ -137,7 +137,7 @@ window.MUSICAL_SONGS["stay-alive-reprise"] = {
         {
           "id": "l12",
           "text": "I’m doing ev’rything I can, but the wound was",
-          "zh": "我在尽我所能，但是他到的时候",
+          "zh": "我在竭尽全力，但伤口",
           "note": "医生说他正在尽力，但话没说完。do everything one can 是「尽力而为」的固定表达；ev'rything 是演唱式的省略拼写。",
           "grammar": [
             {
@@ -153,7 +153,7 @@ window.MUSICAL_SONGS["stay-alive-reprise"] = {
         {
           "id": "l13",
           "text": "Already infected when he arrived—",
-          "zh": "伤口已经受了感染——",
+          "zh": "他到的时候就已经感染了——",
           "note": "破折号表示话被吞掉：伤口送来时已经感染。在抗生素出现之前，感染几乎是致命判决。"
         }
       ]
@@ -217,7 +217,7 @@ window.MUSICAL_SONGS["stay-alive-reprise"] = {
         {
           "id": "l19",
           "text": "Shh. I know you did",
-          "zh": "嘘。我知道你每一步",
+          "zh": "嘘。我知道你照做了",
           "note": "「嘘。我知道你做到了」。英语常用 did 代替前文的动词，避免重复照说一遍。"
         },
         {
@@ -279,7 +279,7 @@ window.MUSICAL_SONGS["stay-alive-reprise"] = {
         {
           "id": "l26",
           "text": "I was aiming for the sky",
-          "zh": "我把枪向上",
+          "zh": "我瞄准的是天空",
           "note": "「我瞄准的是天空」。菲利普重复这句话，像是在为自己的死找一个体面的解释。"
         },
         {
@@ -313,7 +313,7 @@ window.MUSICAL_SONGS["stay-alive-reprise"] = {
         {
           "id": "l30",
           "text": "No",
-          "zh": "举高",
+          "zh": "不",
           "note": "「No」。菲利普最后的否认与抗拒。此处的译文「举高」与上下文不合，听录音时应按「不」来理解。",
           "grammar": [
             {
@@ -359,7 +359,7 @@ window.MUSICAL_SONGS["stay-alive-reprise"] = {
         {
           "id": "l33",
           "text": "Who did this, Alexander, did you know?",
-          "zh": "是谁干的，亚历山大，你知道这件事吗？",
+          "zh": "是谁干的，亚历山大，你事先知道吗？",
           "note": "「是谁干的，亚历山大，你事先知道吗？」她追问仇人的名字，也追问丈夫是否早知这场决斗。"
         },
         {
@@ -429,7 +429,7 @@ window.MUSICAL_SONGS["stay-alive-reprise"] = {
         {
           "id": "l40",
           "text": "Ha. I would always change the line",
-          "zh": "哈。我总是会变调",
+          "zh": "哈。我总是会改旋律",
           "note": "菲利普笑着承认：「我总是改调子」。line 指旋律线、乐句；would always 同样表示过去的习惯。"
         },
         {
@@ -441,7 +441,7 @@ window.MUSICAL_SONGS["stay-alive-reprise"] = {
         {
           "id": "l42",
           "text": "I would always change the line",
-          "zh": "我总是变调",
+          "zh": "我总是会改旋律",
           "note": "菲利普重复「我总是改调子」，与母亲一唱一和，像小时候弹琴时的应答。"
         },
         {

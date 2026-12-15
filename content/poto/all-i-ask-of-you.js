@@ -22,7 +22,7 @@ window.MUSICAL_SONGS["all-i-ask-of-you"] = {
         {
           "id": "l1",
           "text": "No more talk of darkness,",
-          "zh": "忘了这些",
+          "zh": "别再提黑暗了，",
           "note": "拉乌尔开口：别再提黑暗了。语言点：no more + 名词＝不再有，比 don't talk about 更干脆。",
           "phrases": [
             {
@@ -38,7 +38,7 @@ window.MUSICAL_SONGS["all-i-ask-of-you"] = {
         {
           "id": "l2",
           "text": "Forget these wide-eyed fears,",
-          "zh": "令人瞠目结舌的恐惧",
+          "zh": "忘了这些惊恐的畏惧，",
           "note": "他把她的恐惧具体化：那些瞪大眼睛的害怕。语言点：wide-eyed 是「瞪大眼睛的」，常形容惊恐或天真的样子。",
           "words": [
             {
@@ -96,7 +96,7 @@ window.MUSICAL_SONGS["all-i-ask-of-you"] = {
         {
           "id": "l7",
           "text": "I'm here, with you, beside you,",
-          "zh": "我在此，伴随在你身旁",
+          "zh": "我在这儿，和你在一起，在你身旁，",
           "note": "三个方位词叠加：在这儿、和你一起、在你身边。语言点：with you 与 beside you 并用，重复才有分量。"
         },
         {
@@ -116,7 +116,7 @@ window.MUSICAL_SONGS["all-i-ask-of-you"] = {
         {
           "id": "l9",
           "text": "Say you love me every waking moment,",
-          "zh": "说你在每个苏醒的时刻都爱着我",
+          "zh": "说你在每个醒着的时刻都爱着我，",
           "note": "克里斯汀接过旋律，提出第一个要求。语言点：every waking moment＝每个醒着的时刻，比 always 更具体。",
           "phrases": [
             {
@@ -132,7 +132,7 @@ window.MUSICAL_SONGS["all-i-ask-of-you"] = {
         {
           "id": "l10",
           "text": "Turn my head with talk of summertime,",
-          "zh": "用夏日时光的谈论将我的头转过去",
+          "zh": "用夏日时光的情话让我神魂颠倒，",
           "note": "第二个要求带点娇气：用夏天的话题把我哄晕。语言点：turn my head＝使某人晕头转向、动了心。",
           "phrases": [
             {
@@ -148,13 +148,13 @@ window.MUSICAL_SONGS["all-i-ask-of-you"] = {
         {
           "id": "l11",
           "text": "Say you need me with you now and always,",
-          "zh": "说你生生世世需要我陪伴着你",
+          "zh": "说你现在和永远都需要我陪着你，",
           "note": "第三个要求：现在和永远都需要我。语言点：now and always 是固定搭配，时间从当下一直推到永远。"
         },
         {
           "id": "l12",
           "text": "promise me that all you say is true",
-          "zh": "对我承诺你所说的皆出自真心",
+          "zh": "答应我，你所说的一切都是真的",
           "note": "她要一句保证：你说的全是真的。语言点：promise me that... 后接宾语从句，口语里 that 常常省略。"
         },
         {
@@ -216,13 +216,13 @@ window.MUSICAL_SONGS["all-i-ask-of-you"] = {
         {
           "id": "l18",
           "text": "your fears are far behind you .",
-          "zh": "你的恐惧离你遥不可及",
+          "zh": "你的恐惧已被远远抛在身后",
           "note": "安慰：恐惧已经被甩在身后。语言点：far behind you 把时间空间化，恐惧被放在「后方」。"
         },
         {
           "id": "l19",
           "text": "All I want is freedom,",
-          "zh": "我只祈求自由",
+          "zh": "我想要的只是自由",
           "note": "她把话拉回自己：我要的只是自由。语言点：all I want is... 用 all 提前，强调「唯一」。",
           "grammar": [
             {
@@ -244,7 +244,7 @@ window.MUSICAL_SONGS["all-i-ask-of-you"] = {
         {
           "id": "l21",
           "text": "and you, always besides me,",
-          "zh": "而你...永远伴我身旁",
+          "zh": "而你……永远伴我身旁，",
           "note": "然后是你，永远在我身边。语言点：注意 beside 与 besides 只差一个 s——beside 是「在……旁边」，besides 是「除……之外」。"
         },
         {
@@ -264,7 +264,7 @@ window.MUSICAL_SONGS["all-i-ask-of-you"] = {
         {
           "id": "l23",
           "text": "Then say you'll share with me one",
-          "zh": "那就说你愿与我共享...",
+          "zh": "那就说你愿与我共享……",
           "note": "拉乌尔提出交换：与我共享一份爱、一生。语言点：share something with someone＝与某人共享；重复的数词造出仪式感。",
           "phrases": [
             {
@@ -280,7 +280,7 @@ window.MUSICAL_SONGS["all-i-ask-of-you"] = {
         {
           "id": "l24",
           "text": "love, one lifetime .",
-          "zh": "坚定爱情，一生一世",
+          "zh": "一份爱，一生一世",
           "note": "同上一句的后半：一生一世。语言点：lifetime 是「一生」，比 life 更强调长度。"
         },
         {
@@ -314,19 +314,19 @@ window.MUSICAL_SONGS["all-i-ask-of-you"] = {
         {
           "id": "l28",
           "text": "Christine,that's all I ask of you .",
-          "zh": "克莉丝汀",
+          "zh": "克里斯汀，这就是我全部的要求",
           "note": "第一次直呼其名：克里斯汀，这就是我全部的要求。语言点：名字插在句首，把歌唱变回了对话。"
         },
         {
           "id": "l29",
           "text": "Say you'll share with me one",
-          "zh": "说你愿与我共享坚定爱情",
+          "zh": "说你愿与我共享一份",
           "note": "她把同一句还给他：与你共享一份爱。语言点：同一条旋律换人唱，和声开始重叠。"
         },
         {
           "id": "l30",
           "text": "love, one lifetime .",
-          "zh": "一生一世",
+          "zh": "爱，一生一世",
           "note": "一生一世，第二次出现，这次是承诺而不是请求。语言点：同一短语重复，语气从试探变成应允。"
         },
         {
@@ -374,7 +374,7 @@ window.MUSICAL_SONGS["all-i-ask-of-you"] = {
         {
           "id": "l35",
           "text": "You know I do .",
-          "zh": "你知道我爱你的...",
+          "zh": "你知道我爱你",
           "note": "回答只有四个词：你知道我爱你。语言点：You know I do 用 do 代替 love you，避免重复。"
         },
         {

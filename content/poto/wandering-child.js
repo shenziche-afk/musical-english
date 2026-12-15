@@ -145,7 +145,7 @@ window.MUSICAL_SONGS["wandering-child"] = {
         {
           "id": "l11",
           "text": "far from my far-reaching gaze",
-          "zh": "远离我远眺的目光",
+          "zh": "远离我无所不及的目光",
           "speaker": "P&C",
           "note": "far-reaching 字面是「伸得很远」，常修饰影响与目光；两个 far 连用形成头韵，他强调自己无所不见。",
           "words": [
@@ -175,7 +175,7 @@ window.MUSICAL_SONGS["wandering-child"] = {
         {
           "id": "l13",
           "text": "C: Wildly my mind beats against you",
-          "zh": "我的理智狂乱地抗拒你",
+          "zh": "我的思绪狂乱地撞击着你",
           "speaker": "CHRISTINE",
           "note": "beat against 是反复的「拍打、撞击」，比 hit 更有持续性；mind 与后面的 soul 对立——理智在反抗，灵魂已经投降。",
           "phrases": [
@@ -192,7 +192,7 @@ window.MUSICAL_SONGS["wandering-child"] = {
         {
           "id": "l14",
           "text": "You resist yet your (the) soul obeys",
-          "zh": "你（我）拒绝我（你），但你（我）的灵魂服从",
+          "zh": "你（我）抗拒着，但你的（我的）灵魂却服从",
           "speaker": "P&C",
           "note": "括号里的 (the) 是录音版两套歌词并存的痕迹：魅影唱 your soul obeys，克里斯汀唱 my soul obeys，同一句里主客关系正好相反。"
         },
@@ -206,7 +206,7 @@ window.MUSICAL_SONGS["wandering-child"] = {
         {
           "id": "l16",
           "text": "Angel of Music! You (I) denied me (you)",
-          "zh": "音乐天使！你（我）拒绝了我（你）",
+          "zh": "音乐天使！你（我）拒不承认我（你）",
           "speaker": "P&C",
           "note": "deny 在这里是「拒不承认」，比 refuse 更冷；括号里的 I/you 互换，说明两个人在抢同一句歌词的所有权。",
           "words": [
@@ -236,14 +236,14 @@ window.MUSICAL_SONGS["wandering-child"] = {
         {
           "id": "l19",
           "text": "(R: Luring her back from the grave)",
-          "zh": "从坟墓中引诱她归去",
+          "zh": "把她从坟墓边引诱回来",
           "speaker": "CHRISTINE",
           "note": "lure 是「引诱」，比 tempt 更有「设饵」的画面；grave 双关父亲的坟与死亡，拉乌尔认定这是从死里往回拉人。"
         },
         {
           "id": "l20",
           "text": "Angel of Music! Do not shun me! (My protector)",
-          "zh": "音乐天使！不要背弃我！（我的保护者）",
+          "zh": "音乐天使！不要躲着我！（我的保护者）",
           "speaker": "P&C",
           "note": "shun 是「刻意回避、躲开」，比 avoid 多一层道德重量；括号里 My protector 是克里斯汀的呼救，她还把这当作保护。",
           "words": [
@@ -316,7 +316,7 @@ window.MUSICAL_SONGS["wandering-child"] = {
         {
           "id": "l28",
           "text": "R: Christine, Christine, whatever you may believe, this man, this thing is not your father!",
-          "zh": "Christine，Christine，无论你怎么想，这个男人、这个怪物不是你的父亲！",
+          "zh": "克里斯汀，克里斯汀，无论你怎么想，这个男人、这个东西都不是你的父亲！",
           "speaker": "CHRISTINE",
           "note": "whatever you may believe 是让步状语从句，may 表示「无论你可能怎么想」；this man, this thing 的并列把魅影降格成一件东西。",
           "grammar": [
@@ -340,7 +340,7 @@ window.MUSICAL_SONGS["wandering-child"] = {
         {
           "id": "l30",
           "text": "R: Let her go for God’s sake, let her go! Christine!",
-          "zh": "看在上帝的份上，放她走！Christine！",
+          "zh": "看在上帝的份上，放她走！克里斯汀！",
           "speaker": "CHRISTINE",
           "note": "for God's sake 是祈求语，「看在上帝的份上」；两个 let her go 短促相连，节奏就是两个人拉扯的手。"
         },
@@ -354,14 +354,14 @@ window.MUSICAL_SONGS["wandering-child"] = {
         {
           "id": "l32",
           "text": "P: Bravo monsieur!",
-          "zh": "先生，这可真是一场好戏！",
+          "zh": "好极了，先生！",
           "speaker": "CHRISTINE",
           "note": "Bravo monsieur! 魅影用剧场里的喝彩词开场，把生死对峙当成一场演出；monsieur 是他对拉乌尔固定的称呼，礼貌得刻薄。"
         },
         {
           "id": "l33",
           "text": "Such spirited words!",
-          "zh": "如此鼓舞人心的豪言壮语！",
+          "zh": "多么激昂的话语！",
           "speaker": "CHRISTINE",
           "note": "spirited 是「有血性的、激昂的」，表面夸奖，实际在笑他白费力气；Such...! 的感叹句把讽刺拉长。"
         },
@@ -392,7 +392,7 @@ window.MUSICAL_SONGS["wandering-child"] = {
         {
           "id": "l36",
           "text": "R: More deception? More violence? (C: Raoul, no!)",
-          "zh": "更多骗局？更多暴力？（Raoul，不要！）",
+          "zh": "更多欺骗？更多暴力？（拉乌尔，不要！）",
           "speaker": "CHRISTINE",
           "note": "两个名词短语并列成问句，像在清点罪状；括号里克里斯汀在喊 Raoul, no，说明她已经看出这是陷阱。"
         },
@@ -406,7 +406,7 @@ window.MUSICAL_SONGS["wandering-child"] = {
         {
           "id": "l38",
           "text": "R: You can’t win her love by making her your prisoner (C: Raoul, please!)",
-          "zh": "把她当做你的阶下囚并不能为你赢得她的爱（Raoul，求求你！）",
+          "zh": "把她当作你的阶下囚并不能为你赢得她的爱（拉乌尔，求求你！）",
           "speaker": "CHRISTINE",
           "note": "by + 动名词表手段，prisoner 一词把「爱」和「囚禁」钉在对立面；这句是全剧对魅影最准确的一句诊断。",
           "phrases": [
@@ -430,7 +430,7 @@ window.MUSICAL_SONGS["wandering-child"] = {
         {
           "id": "l40",
           "text": "Come on, come on, monsieur, don’t stop, don’t stop! (Raoul, come back!)",
-          "zh": "来吧，来吧，先生，不要停下来！（Raoul，回来！）",
+          "zh": "来吧，来吧，先生，不要停下来！（拉乌尔，回来！）",
           "speaker": "CHRISTINE",
           "note": "Come on, come on 是口语催促，重复让节奏变得癫狂；括号里克里斯汀喊 Raoul, come back，两个 come 撞在一起，方向正好相反。"
         },
@@ -499,14 +499,14 @@ window.MUSICAL_SONGS["wandering-child"] = {
         {
           "id": "l45",
           "text": "Here the master takes his meat!",
-          "zh": "在这里主人享用他的酒肉",
+          "zh": "在这里主人享用他的肉食！",
           "speaker": "CHRISTINE",
           "note": "takes his meat 的 meat 是「肉食、口粮」，不是「肉」的泛称；主人享用酒肉，接下来要被享用的却是人。"
         },
         {
           "id": "l46",
           "text": "Here the sacrificial lamb utters one despairing bleat!",
-          "zh": "在这里献祭的羔羊发出最后一声无望的悲鸣",
+          "zh": "在这里，献祭的羔羊发出一声绝望的咩叫！",
           "speaker": "CHRISTINE",
           "note": "sacrificial lamb 是「献祭的羔羊」，bleat 是羊叫；一个拟声词就把少女写成待宰的牲口，合唱的庄重全部变成残忍。"
         },
@@ -520,7 +520,7 @@ window.MUSICAL_SONGS["wandering-child"] = {
         {
           "id": "l48",
           "text": "For the thrill on your tongue of stolen sweets, you will have to pay the bill tangled in the winding sheets!",
-          "zh": "你唇齿间的偷来的蜜糖必要在缠绵床幔间偿还",
+          "zh": "为了舌尖上偷尝禁果的刺激，你将要在裹尸布中偿还这笔账！",
           "speaker": "CHRISTINE",
           "note": "pay the bill 是「付账」，winding sheets 是「裹尸布」；偷来的甜要用人命结账，这是全剧最阴的一句词。",
           "phrases": [
@@ -537,21 +537,21 @@ window.MUSICAL_SONGS["wandering-child"] = {
         {
           "id": "l49",
           "text": "Serve the meal and serve the maid!",
-          "zh": "端上饕餮盛宴，献上少女",
+          "zh": "端上饭菜，也献上少女！",
           "speaker": "CHRISTINE",
           "note": "serve 一词双关，既上菜也「奉上」少女；两个 serve 排比，把宴席和人口买卖写成同一件事。"
         },
         {
           "id": "l50",
           "text": "Serve the master so that, when tables, plans and maids are laid",
-          "zh": "呈上桌椅、计划、和少女",
+          "zh": "服侍主人吧，这样等餐桌、计划和少女都布置好，",
           "speaker": "CHRISTINE",
           "note": "lay 在这里是「摆好、布置」，tables, plans and maids 三项并列，像流水线一样被安排；when 从句把动作推到「就绪之后」。"
         },
         {
           "id": "l51",
           "text": "Don Juan triumphs once again!",
-          "zh": "当一切就绪，唐璜再一次凯旋而归！",
+          "zh": "唐璜便再一次凯旋！",
           "speaker": "CHRISTINE",
           "note": "triumph 作动词是「凯旋」，标题 Don Juan Triumphant 在这里落地；once again 暗示这套戏码已经演过很多次。"
         }
@@ -573,7 +573,7 @@ window.MUSICAL_SONGS["wandering-child"] = {
         {
           "id": "l53",
           "text": "Passarino, faithful friend,",
-          "zh": "Passarino，我忠心的朋友",
+          "zh": "帕萨利诺，我忠心的朋友",
           "speaker": "CHRISTINE",
           "note": "faithful friend 是呼语加同位语，听着亲密，其实是主人对仆人的吩咐；唐璜的客气从来都是命令。"
         },
@@ -601,7 +601,7 @@ window.MUSICAL_SONGS["wandering-child"] = {
         {
           "id": "l57",
           "text": "I, the master, you, the man.",
-          "zh": "我被当作主人，你成了仆人",
+          "zh": "我成了主人，你成了那个男人",
           "speaker": "CHRISTINE",
           "note": "I, the master, you, the man 用逗号把四个名词切开，像在分配角色；master 与 man 押头韵，身份被说成一件可以换的衣服。"
         },
@@ -629,21 +629,21 @@ window.MUSICAL_SONGS["wandering-child"] = {
         {
           "id": "l61",
           "text": "She believes she dines with me,",
-          "zh": "她认为她在主人借来的地方",
+          "zh": "她以为自己在与我共进晚餐，",
           "speaker": "CHRISTINE",
           "note": "dine with 是「共进晚餐」的正式说法，越客气越显出骗局；而「她相信」三个字，就把她的处境说尽了。"
         },
         {
           "id": "l62",
           "text": "in her master's borrowed place!",
-          "zh": "与我共进晚餐",
+          "zh": "在她主人借来的地方！",
           "speaker": "CHRISTINE",
           "note": "borrowed place 是「借来的位置」，一句里两次出现 borrow，暗示这里所有身份都是借的，包括唐璜本人。"
         },
         {
           "id": "l63",
           "text": "Furtively, we'll scoff and quaff,",
-          "zh": "暗地里我们将嘲弄少女，痛饮佳酿",
+          "zh": "暗地里我们将又吃又喝，",
           "speaker": "CHRISTINE",
           "note": "furtively 是「偷偷地」，scoff 与 quaff 押头韵，一个「吃」一个「饮」；副词的阴冷和动词的豪迈形成反差。",
           "words": [
@@ -694,7 +694,7 @@ window.MUSICAL_SONGS["wandering-child"] = {
         {
           "id": "l69",
           "text": "slam the door like crack of doom!",
-          "zh": "关上万劫不复的房门",
+          "zh": "砰地关上门，如末日惊雷一般！",
           "speaker": "CHRISTINE",
           "note": "like 引出比喻，crack of doom 是「末日惊雷」的旧说法；关门声被写成审判日的号角，夸张得刚好。",
           "phrases": [
@@ -725,7 +725,7 @@ window.MUSICAL_SONGS["wandering-child"] = {
         {
           "id": "l72",
           "text": "Where, oh, where? Of course my room!\"",
-          "zh": "到底躲在在哪里呢？当然是我的房间！”",
+          "zh": "躲到哪里去呢？当然是——我的房间！”",
           "speaker": "CHRISTINE",
           "note": "Where, oh, where? 自问自答，Of course my room! 用 of course 制造轻佻的幽默；越轻佻，后面的暴力越突然。"
         },
@@ -739,7 +739,7 @@ window.MUSICAL_SONGS["wandering-child"] = {
         {
           "id": "l74",
           "text": "Poor thing hasn't got a chance!",
-          "zh": "可怜的小东西，走到了穷途末路！",
+          "zh": "可怜的小东西，毫无机会了！",
           "speaker": "CHRISTINE",
           "note": "这句是全曲最直白的伏笔：阿米塔（也就是克里斯汀）确实没有机会；poor thing 的怜惜里没有一点要救她的意思。",
           "phrases": [
@@ -758,33 +758,33 @@ window.MUSICAL_SONGS["wandering-child"] = {
           "text": "DON JUAN",
           "zh": "唐璜：",
           "speaker": "CHRISTINE",
-          "note": "唐璜清点道具：hat, cloak and sword 三件套，剑是贵族身份的标志；他戴上这些，就戴上了「主人」的位置。"
+          "note": "说话人标记：唐璜。接着他清点道具。"
         },
         {
           "id": "l76",
           "text": "Here's my hat, my cloak and sword.",
-          "zh": "这是我的帽子、斗篷、和佩剑",
+          "zh": "这是我的帽子、斗篷和佩剑。",
           "speaker": "CHRISTINE",
-          "note": "Conquest is assured 是被动语态，conquest 是「征服」，assured 是「有把握的」；说得越笃定，越像在自我催眠。"
+          "note": "Here's my hat, my cloak and sword：帽子、斗篷和剑三件套，剑是贵族身份的标志；他戴上这些，就戴上了「主人」的位置。"
         },
         {
           "id": "l77",
           "text": "Conquest is assured,",
           "zh": "只要我不忘形大笑",
           "speaker": "CHRISTINE",
-          "note": "forget oneself 是「失态、忘形」，这句是唐璜给自己的提醒；在录音里它和上一句其实是一个条件句被拆成两行。"
+          "note": "Conquest is assured 是被动语态，conquest 是「征服」，assured 是「有把握的」；forget oneself 是「失态、忘形」，整句的主句在上一行，条件从句在下一行。"
         },
         {
           "id": "l78",
           "text": "if I do not forget myself and laugh",
           "zh": "胜利的征服便触手可及",
           "speaker": "CHRISTINE",
-          "note": "if 从句在录音里被拆到下一行，与上一行的主句其实是一句话；「忘形大笑」会毁掉征服，这个细节后来真的要了魅影的命。"
+          "note": "if I do not forget myself and laugh 是从句，与上一行的主句连成一句；「忘形大笑」会毁掉征服，这个细节后来真的要了魅影的命。"
         },
         {
           "id": "l79",
           "text": "AMINTA (Christine)",
-          "zh": "阿米塔（克莉丝汀）：",
+          "zh": "阿米塔（克里斯汀）：",
           "speaker": "CHRISTINE",
           "note": "说话人换成阿米塔，由克里斯汀扮演，戏中戏的女主角正式登场；她的两句独唱是全场最天真的部分。"
         },
@@ -826,7 +826,7 @@ window.MUSICAL_SONGS["wandering-child"] = {
         {
           "id": "l85",
           "text": "Passarino, go away!",
-          "zh": "Passarino，离开吧！",
+          "zh": "帕萨利诺，走开！",
           "speaker": "CHRISTINE",
           "note": "短促的祈使句把仆人赶走，舞台上只剩下「唐璜」和「阿米塔」；清场是为了让陷阱合拢。"
         },
@@ -857,7 +857,7 @@ window.MUSICAL_SONGS["wandering-child"] = {
         {
           "id": "l87",
           "text": "\"Past the Point of No Return\"",
-          "zh": "“一跃过了不归点/覆水难收”",
+          "zh": "“越过不归点”",
           "speaker": "CHRISTINE",
           "note": "唱段标题《不归点》，音乐从宫廷合唱转成华尔兹；从这句起，戏中戏和现实再也分不开。"
         },
@@ -888,14 +888,14 @@ window.MUSICAL_SONGS["wandering-child"] = {
         {
           "id": "l90",
           "text": "in pursuit of that wish,",
-          "zh": "这个诉求直至今日都蛰伏着",
+          "zh": "追寻着那个愿望，",
           "speaker": "CHRISTINE",
           "note": "重复 in pursuit of，把上一句的欲望具体化为一个「愿望」；that wish 的指示代词让愿望显得早已存在。"
         },
         {
           "id": "l91",
           "text": "which till now has been silent, silent...",
-          "zh": "沉默寡言…",
+          "zh": "它至今一直沉默着，沉默着……",
           "speaker": "CHRISTINE",
           "note": "which 引导定语从句修饰 wish，silent 重复两次像耳语；停顿本身就是这句歌词的意思。"
         },

@@ -132,7 +132,7 @@ window.MUSICAL_SONGS["angel-of-music"] = {
         {
           "id": "l10",
           "text": "Somewhere inside...hiding.",
-          "zh": "躲在室内某处",
+          "zh": "在内心某处……躲着",
           "note": "Somewhere inside...hiding：只剩地点加现在分词，主谓全省略，省略号处像换了半口气。这是克里斯汀第一次露出不安。"
         },
         {
@@ -316,7 +316,7 @@ window.MUSICAL_SONGS["angel-of-music"] = {
         {
           "id": "l26",
           "text": "Christine:All around me",
-          "zh": "我身旁",
+          "zh": "在我周围",
           "note": "Christine:All around me：主语和动词全省，只剩一个介词短语，像被四面包住。语法越碎，心理越失控。"
         },
         {

@@ -29,7 +29,7 @@ window.MUSICAL_SONGS["non-stop"] = {
           "id": "l2",
           "text": "A-After the war I went back to New York",
           "zh": "战争结束我回到了纽约",
-          "note": "同一句重复一遍，是伯尔标志性的迟疑式强调，也是说唱里的 ad-lib（即兴重复）。"
+          "note": "这一句由汉密尔顿结巴地模仿重复，是汉密尔顿在接话/打岔，并非伯尔的迟疑。"
         },
         {
           "id": "l3",
@@ -77,7 +77,7 @@ window.MUSICAL_SONGS["non-stop"] = {
         {
           "id": "l7",
           "text": "How to account for his rise to the top?",
-          "zh": "如何描述他一步步登上顶峰的旅途？",
+          "zh": "如何解释他一路攀升到顶峰？",
           "note": "account for 意为「解释、说明」；rise to the top 登上顶峰。这句设问直接点出全曲主题：他凭什么升得这么快？"
         },
         {
@@ -150,7 +150,7 @@ window.MUSICAL_SONGS["non-stop"] = {
         {
           "id": "l16",
           "text": "I intend to prove beyond a shadow of a doubt",
-          "zh": "我有意摆脱那些令人迷惑的疑点的影响来证明",
+          "zh": "我打算证明得毫无疑问（排除一切合理怀疑）",
           "note": "beyond a shadow of a doubt 是法庭英语固定搭配，「毫无疑问、排除一切合理怀疑」。intend to 表示「打算」。",
           "grammar": [
             {
@@ -337,7 +337,7 @@ window.MUSICAL_SONGS["non-stop"] = {
           "id": "l36",
           "text": "This colony’s economy’s increasingly stalling and",
           "zh": "这殖民地的经济增长停滞不前",
-          "note": "stall 是「停滞、熄火」；这句连用两个所有格（colony's economy's）是口语里的压缩说法。"
+          "note": "stall 是「停滞、熄火」；这里的 colony's 是所有格，economy's 是 economy is 的缩写（口语压缩说法）。"
         },
         {
           "id": "l37",
@@ -360,7 +360,7 @@ window.MUSICAL_SONGS["non-stop"] = {
         {
           "id": "l40",
           "text": "I practiced the law, I practic’ly perfected it",
-          "zh": "我从事法律工作，准确地说是我让法律臻于完美",
+          "zh": "我从事法律工作，我几乎把法律完善到了完美",
           "note": "practically 是「几乎、实际上」；perfect 这里作动词「使完美」。practiced / practic'ly / perfected 三个同根词连用，是文字游戏。",
           "words": [
             {
@@ -600,7 +600,7 @@ window.MUSICAL_SONGS["non-stop"] = {
         {
           "id": "l63",
           "text": "Going out of style?",
-          "zh": "在与时间赛跑？",
+          "zh": "快要过时了一样？",
           "note": "go out of style 是「过时、不流行」；他写得像怕写作这件事会过时一样。"
         },
         {
@@ -612,7 +612,7 @@ window.MUSICAL_SONGS["non-stop"] = {
         {
           "id": "l65",
           "text": "Going out of style?",
-          "zh": "在与时间较量？",
+          "zh": "快要过时了一样？",
           "note": "重复变奏的问句，合唱把疑问越推越高。"
         },
         {
@@ -624,7 +624,7 @@ window.MUSICAL_SONGS["non-stop"] = {
         {
           "id": "l67",
           "text": "Going out of style",
-          "zh": "在与时间对抗？",
+          "zh": "快要过时了",
           "note": "收束这一轮变奏，语气突然落下。"
         },
         {
@@ -643,7 +643,7 @@ window.MUSICAL_SONGS["non-stop"] = {
           "id": "l70",
           "text": "Aaron Burr, sir",
           "zh": "亚伦·伯尔，阁下",
-          "note": "汉密尔顿用「先生」回应；sir 呼应全剧第一首歌《Aaron Burr, Sir》里两人初见的自我介绍。"
+          "note": "汉密尔顿用「先生」回应；sir 呼应全剧第 2 首《Aaron Burr, Sir》里两人初见的自我介绍。"
         },
         {
           "id": "l71",
@@ -758,13 +758,13 @@ window.MUSICAL_SONGS["non-stop"] = {
           "id": "l82",
           "text": "The new U.S. Constitution?",
           "zh": "刚制定的美国联邦宪法？",
-          "note": "伯尔猜是「美国宪法」，语气里带着难以置信——宪法还能请律师？"
+          "note": "汉密尔顿回答：他的当事人就是新宪法——把宪法拟人化成需要辩护的当事人。"
         },
         {
           "id": "l83",
           "text": "No",
           "zh": "不行",
-          "note": "一个 No 字：不是宪法本身，下面才揭晓。句法上制造悬念。"
+          "note": "一个 No 字：伯尔一口拒绝；汉密尔顿随后说「听我说完」。"
         },
         {
           "id": "l84",
@@ -1033,7 +1033,7 @@ window.MUSICAL_SONGS["non-stop"] = {
         {
           "id": "l120",
           "text": "I’m taking my time",
-          "zh": "我需要时间",
+          "zh": "我不慌不忙、慢慢来",
           "note": "take one's time 慢慢来、不着急；伯尔把自己的谨慎说成从容。"
         },
         {
@@ -1159,7 +1159,7 @@ window.MUSICAL_SONGS["non-stop"] = {
         {
           "id": "l135",
           "text": "Look at where you started",
-          "zh": "想想当初你艰难境遇",
+          "zh": "想想你当初的起点",
           "note": "Look at where you started 想想你的起点；这句在《That Would Be Enough》里也出现过。"
         },
         {
@@ -1304,7 +1304,7 @@ window.MUSICAL_SONGS["non-stop"] = {
       "id": "s6",
       "title": "Treasury or State?",
       "zh": "财政部还是国务院？",
-      "note": "副歌与三个女人的声音交叠，华盛顿邀他入阁，他一口选定财政部，第一幕在「I am not throwin' away my shot!」中结束。",
+      "note": "副歌与三个女人的声音交叠，华盛顿请汉密尔顿出任左膀右臂；汉密尔顿先两次插问「Treasury or State?」，再问清完整任命，华盛顿答「Treasury」，汉密尔顿应声「Let's go」，第一幕在「I am not throwin' away my shot!」中结束。",
       "lines": [
         {
           "id": "l152",
@@ -1379,8 +1379,8 @@ window.MUSICAL_SONGS["non-stop"] = {
           "note": "like tomorrow won't arrive 像明天不会到来一样；这一轮把「时间不够」推到极限，写成像没有明天。",
           "grammar": [
             {
-              "t": "as if / like + 虚拟语气",
-              "d": "like tomorrow won't arrive 用现在时表将来，带「仿佛」的假设意味；口语里 like 常替代 as if。",
+              "t": "as if / like + 从句",
+              "d": "like tomorrow won't arrive 用一般将来时（won't arrive）表示假设，口语里 like 常替代 as if；此处不是虚拟语气。",
               "card": {
                 "front": "like tomorrow won't arrive",
                 "back": "仿佛明天不会到来：He works like tomorrow won't arrive."
@@ -1437,7 +1437,7 @@ window.MUSICAL_SONGS["non-stop"] = {
           "id": "l170",
           "text": "I’m asking you to be my right hand man",
           "zh": "我现在请你来成为我的左膀右臂",
-          "note": "right-hand man 是「得力助手、左膀右臂」；呼应第 5 首《Right Hand Man》，华盛顿的用人之道在此闭环。",
+          "note": "right-hand man 是「得力助手、左膀右臂」；呼应第 8 首《Right Hand Man》，华盛顿的用人之道在此闭环。",
           "phrases": [
             {
               "p": "right-hand man",
@@ -1453,19 +1453,19 @@ window.MUSICAL_SONGS["non-stop"] = {
           "id": "l171",
           "text": "Treasury or State?",
           "zh": "财政部还是国务院？",
-          "note": "Treasury or State? 财政部还是国务院？剧中把华盛顿的邀请写成一道选择题。"
+          "note": "Treasury or State? 财政部还是国务院？汉密尔顿第一次插问，把华盛顿的邀请挑明成一道选择题。"
         },
         {
           "id": "l172",
           "text": "I know it’s a lot to ask",
-          "zh": "我明白你一定有许多疑问",
+          "zh": "我知道这要求有点高（这要求不容易）",
           "note": "I know it's a lot to ask 我知道这要求很高；礼貌地承认对方要付出代价。"
         },
         {
           "id": "l173",
           "text": "Treasury or State?",
           "zh": "财政部还是国务院？",
-          "note": "第二次问「财政部还是国务院」，华盛顿在等他开口回答。"
+          "note": "汉密尔顿第二次插问「财政部还是国务院」，语气急切，等华盛顿给出明确安排。"
         },
         {
           "id": "l174",
@@ -1477,19 +1477,19 @@ window.MUSICAL_SONGS["non-stop"] = {
           "id": "l175",
           "text": "Sir, do you want me to run the Treasury or State department?",
           "zh": "阁下，您是想让我管理财政部还是国务院？",
-          "note": "run 在这里是「掌管、管理」，不是「跑」；run the Treasury 管理财政部。"
+          "note": "汉密尔顿把任命问题问完整：您是要我掌管财政部还是国务院？run 在这里是「掌管、管理」，不是「跑」；run the Treasury 管理财政部。"
         },
         {
           "id": "l176",
           "text": "Treasury",
           "zh": "财政部",
-          "note": "Treasury 一个词回答。历史上华盛顿就是让他当财政部长。"
+          "note": "华盛顿用一个词回答「财政部」，把选择定了下来；历史上他确实是汉密尔顿的财政部长任命者。"
         },
         {
           "id": "l177",
           "text": "Let’s go",
           "zh": "好嘞",
-          "note": "Let's go 好嘞、走起；干脆利落，像接下战书。"
+          "note": "汉密尔顿得到答复后接一句「Let's go（好嘞、走起）」，干脆利落，像接下任命。"
         },
         {
           "id": "l178",
@@ -1606,7 +1606,7 @@ window.MUSICAL_SONGS["non-stop"] = {
           "id": "l195",
           "text": "I am not throwin’ away my shot!",
           "zh": "我不会错过这一发良机！",
-          "note": "回到第一首《My Shot》的主题句：I am not throwin' away my shot（我不会浪费我的机会）。throwin' 是 throwing 的口语拼写。",
+          "note": "回到第 3 首《My Shot》的主题句：I am not throwin' away my shot（我不会浪费我的机会）。throwin' 是 throwing 的口语拼写。",
           "phrases": [
             {
               "p": "throw away one's shot",
@@ -1664,7 +1664,7 @@ window.MUSICAL_SONGS["non-stop"] = {
           "id": "l203",
           "text": "I am not throwin’ away my shot!",
           "zh": "我不会放走这一发良机！",
-          "note": "全曲结束在第一首的主题句上：I am not throwin' away my shot! 首尾闭环，第一幕落幕。"
+          "note": "全曲结束在第 3 首的主题句上：I am not throwin' away my shot! 首尾闭环，第一幕落幕。"
         }
       ]
     }
@@ -1675,7 +1675,7 @@ window.MUSICAL_SONGS["non-stop"] = {
       "title": "拯救宪法的文集",
       "titleEn": "The Papers That Saved the Constitution",
       "kind": "story",
-      "bodyEn": "New York in 1787 was hostile ground for the new Constitution. Governor George Clinton's allies controlled the state, and ratification looked unlikely. Hamilton, a delegate whose own plan had just gone nowhere, decided to argue his case in newspapers. He recruited John Jay and James Madison, and the three men wrote under one name, Publius. The musical gives us a memorable tally. Jay wrote five, Madison twenty-nine and Hamilton fifty-one. That tidy division hides disagreements over the authorship of some essays. Most appeared in New York papers between October 1787 and May 1788; the last eight first appeared in the collected volumes. The eighty-five essays became the most influential explanation of the Constitution ever written. Hamilton barely paused to enjoy it. He was already looking for the next fight.",
+      "bodyEn": "New York in 1787 was hostile ground for the new Constitution. Governor George Clinton's allies controlled the state, and ratification looked unlikely. Hamilton, a delegate whose own plan had just gone nowhere, decided to argue his case in newspapers. He recruited John Jay and James Madison, and the three men wrote under one name, Publius. The musical gives us a memorable tally. Jay wrote five, Madison twenty-nine and Hamilton fifty-one. That tidy division hides disagreements over the authorship of some essays. Seventy-seven appeared in New York papers between October 1787 and May 1788; the last eight first appeared in the second collected volume in May 1788. The eighty-five essays became the most influential explanation of the Constitution ever written. Hamilton barely paused to enjoy it. He was already looking for the next fight.",
       "glossary": [
         {
           "w": "ratification",
@@ -1734,7 +1734,7 @@ window.MUSICAL_SONGS["non-stop"] = {
       "title": "费城的六小时",
       "titleEn": "Six Hours in Philadelphia",
       "kind": "story",
-      "bodyEn": "On June 18, 1787, the delegates in Philadelphia sat through one of the longest speeches of the Constitutional Convention. The speaker was Alexander Hamilton, a young delegate from New York who had said little for weeks. For about six hours he presented an eleven-point plan of government. It placed great power in a supreme executive and proposed lifetime terms for the president and for senators. The convention listened politely and moved on. Hamilton's plan was never seriously considered. Yet the episode explains how he thought: he would rather propose a bold design and lose the vote than trim his ideas to please the room. Months later, when the finished Constitution went to the states, Hamilton accepted the compromise and defended it in print. The man who had talked for six hours now wrote for a country.",
+      "bodyEn": "On June 18, 1787, the delegates in Philadelphia sat through one of the longest speeches of the Constitutional Convention. The speaker was Alexander Hamilton, a young delegate from New York. For about six hours he presented an eleven-point plan of government. It placed great power in a supreme executive and proposed lifetime terms for the president and for senators. The convention listened politely and moved on. Hamilton's plan was never seriously considered. Yet the episode explains how he thought: he would rather propose a bold design and lose the vote than trim his ideas to please the room. Months later, when the finished Constitution went to the states, Hamilton accepted the compromise and defended it in print. The man who had talked for six hours now wrote for a country.",
       "glossary": [
         {
           "w": "delegate",
@@ -1849,10 +1849,10 @@ window.MUSICAL_SONGS["non-stop"] = {
     },
     {
       "id": "treasury-or-state",
-      "title": "财政还是国务",
+      "title": "财政部还是国务院",
       "titleEn": "Treasury or State?",
       "kind": "story",
-      "bodyEn": "In 1789 the new federal government had a president but almost no machinery. The first Congress created departments of War, Treasury, and Foreign Affairs, and Washington filled them. For the Treasury he chose Alexander Hamilton, his former wartime aide. For State he chose Thomas Jefferson, who was returning from his post in France. The two men were brilliant, proud, and utterly opposed. Hamilton wanted a strong central government that could manage the national debt and encourage commerce. Jefferson distrusted banks and cities and believed that independent farmers should shape the republic. In the musical, Washington offers Hamilton a choice: Treasury or State? Hamilton answers Treasury at once. Historically there was no such menu; Washington simply nominated him to the Treasury on September 11, 1789. The choice is still true to the man. His department became the engine of his power, and his feud with Jefferson produced the first party system.",
+      "bodyEn": "In 1789 the new federal government had a president but almost no machinery. The first Congress created departments of War, Treasury, and Foreign Affairs, and Washington filled them. For the Treasury he chose Alexander Hamilton, his former wartime aide. For State he chose Thomas Jefferson, who was returning from his post in France. The two men were brilliant, proud, and utterly opposed. Hamilton wanted a strong central government that could manage the national debt and encourage commerce. Jefferson distrusted banks and cities and believed that independent farmers should shape the republic. In the musical, Hamilton twice interjects “Treasury or State?” and then asks Washington whether he should run the Treasury or the State department. Washington answers, “Treasury,” and Hamilton replies, “Let’s go.” Historically there was no such menu; Washington simply nominated him to the Treasury on September 11, 1789. The choice is still true to the man. His department became the engine of his power, and his feud with Jefferson produced the first party system.",
       "glossary": [
         {
           "w": "machinery",
@@ -1881,18 +1881,18 @@ window.MUSICAL_SONGS["non-stop"] = {
             "Foreign Affairs"
           ],
           "answer": 2,
-          "explain": "文中明确：华盛顿选汉密尔顿主掌财政部，历史上他在 1789 年 9 月 11 日获提名。"
+          "explain": "文中明确：华盛顿提名汉密尔顿主掌财政部，历史上他在 1789 年 9 月 11 日获提名。"
         },
         {
-          "q": "What does the passage say about the musical's Treasury-or-State choice?",
+          "q": "What does the passage say about the Treasury-or-State choice in the musical?",
           "options": [
-            "It happened exactly as the musical shows.",
-            "Washington nominated Hamilton to the Treasury without offering a menu.",
-            "Hamilton chose the State Department.",
-            "Jefferson refused to serve in the cabinet."
+            "Washington offers Hamilton a choice, and Hamilton answers “Treasury.”",
+            "Hamilton asks Washington whether he should run the Treasury or State department, and Washington answers “Treasury.”",
+            "Hamilton chooses the State Department.",
+            "Jefferson refuses to serve in the cabinet."
           ],
           "answer": 1,
-          "explain": "文中说历史上没有这道选择题，华盛顿直接提名汉密尔顿为财政部长，但这一选择仍符合人物性格。"
+          "explain": "文中写明音乐剧里是汉密尔顿发问、华盛顿回答「Treasury」；历史上并没有这道选择题，华盛顿直接提名汉密尔顿为财政部长。"
         }
       ],
       "sources": [

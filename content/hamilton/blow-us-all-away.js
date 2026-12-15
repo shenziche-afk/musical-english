@@ -45,7 +45,7 @@ window.MUSICAL_SONGS["blow-us-all-away"] = {
         {
           "id": "l3",
           "text": "The scholars say I got the same virtuosity and brains as my pops!",
-          "zh": "教授们夸我头脑聪颖赶得上我爸！",
+          "zh": "教授们说我的才华和头脑都跟我爸一样",
           "note": "the scholars = 学者、教授们；virtuosity = 精湛的才华；brains = 头脑；pops = 爸爸（口语）。the same...as 比较父子的天赋。",
           "words": [
             {
@@ -60,19 +60,19 @@ window.MUSICAL_SONGS["blow-us-all-away"] = {
         {
           "id": "l4",
           "text": "The ladies say my brain’s not where the resemblance stops!",
-          "zh": "姑娘们还说我连魅力也继承于他！",
+          "zh": "姑娘们还说我与他的相似之处不止在头脑！",
           "note": "resemblance = 相似之处；not where the resemblance stops = 相似并不止于头脑。言下之意：长相也像爸爸。少年式的俏皮。"
         },
         {
           "id": "l5",
           "text": "I’m only nineteen but my mind is older",
-          "zh": "年方十九但我心智纯熟",
+          "zh": "年方十九但我心智成熟",
           "note": "直接引用父亲名句（《My Shot》：Only nineteen but my mind is older）。十九岁也是菲利普决斗时的真实年龄。"
         },
         {
           "id": "l6",
           "text": "Gotta be my own man, like my father, but bolder",
-          "zh": "要为自己建立功绩，就像我父亲，比他更无所畏惧",
+          "zh": "我得做独立的自己，像我父亲，但比他更大胆",
           "note": "be one's own man = 做独立自主的人；bolder = 更大胆（bold 的比较级）。他要在父亲之上再往前一步。",
           "phrases": [
             {
@@ -88,7 +88,7 @@ window.MUSICAL_SONGS["blow-us-all-away"] = {
         {
           "id": "l7",
           "text": "I shoulder his legacy with pride",
-          "zh": "肩负他的名誉我无比自豪",
+          "zh": "我自豪地扛起他的遗产",
           "note": "shoulder 作动词是『扛起』；legacy = 父亲留下的名声与事业；with pride = 带着骄傲。"
         },
         {
@@ -112,7 +112,7 @@ window.MUSICAL_SONGS["blow-us-all-away"] = {
         {
           "id": "l11",
           "text": "Blow us all away",
-          "zh": "让他们全都喜出望外",
+          "zh": "让我们所有人都惊叹不已",
           "note": "blow sb away = 让某人大吃一惊、彻底震撼；字面也有『吹走』的意思。这是父亲对他的期待，也是全曲标题。",
           "phrases": [
             {
@@ -136,7 +136,7 @@ window.MUSICAL_SONGS["blow-us-all-away"] = {
         {
           "id": "l12",
           "text": "Ladies, I’m lookin for a Mr. George Eacker",
-          "zh": "女士们，我在找乔治·易克先生",
+          "zh": "女士们，我在找乔治·伊克先生",
           "note": "look for = 寻找；Mr. George Eacker 乔治·伊克，纽约的年轻律师，共和派。"
         },
         {
@@ -169,7 +169,7 @@ window.MUSICAL_SONGS["blow-us-all-away"] = {
         {
           "id": "l16",
           "text": "I saw him just up Broadway a couple of blocks",
-          "zh": "我看到他刚往前走了几个路口去了百老汇",
+          "zh": "我刚才在百老汇过去几个街区的地方看到他",
           "note": "up Broadway = 沿百老汇大街往前；a couple of blocks = 两三个街区。纽约的真实地名让场面更具体。"
         },
         {
@@ -208,7 +208,7 @@ window.MUSICAL_SONGS["blow-us-all-away"] = {
         {
           "id": "l21",
           "text": "How ‘bout when I get back, we all strip down to our socks?",
-          "zh": "何不等我回来，我们一起脱个干净？",
+          "zh": "何不等我回来，我们全都脱到只剩袜子？",
           "note": "How 'bout = How about；get back = 回来；strip down to = 脱到只剩……；to our socks = 只剩袜子。轻佻的玩笑，和后面的死亡形成强烈对照。",
           "phrases": [
             {
@@ -284,7 +284,7 @@ window.MUSICAL_SONGS["blow-us-all-away"] = {
         {
           "id": "l29",
           "text": "Talked about my father though!",
-          "zh": "在你议论我父亲之前！",
+          "zh": "可你偏要议论我父亲！",
           "note": "接上句：before you talked about my father though——可是你偏偏讲了我父亲。though 放在句尾表示『不过、可是』。"
         },
         {
@@ -333,13 +333,13 @@ window.MUSICAL_SONGS["blow-us-all-away"] = {
         {
           "id": "l34",
           "text": "Yeah, I don’t fool around",
-          "zh": "可不，我又不傻",
+          "zh": "可不，我可不开玩笑",
           "note": "fool around = 胡闹、开玩笑；I don't fool around = 我可不开玩笑。"
         },
         {
           "id": "l35",
           "text": "I’m not your little schoolboy friends",
-          "zh": "不像你们这些还在上学的小朋友",
+          "zh": "我可不是你那些小学同学",
           "note": "schoolboy = 男学生；little 带轻视。他用『你那些小朋友』来贬低对方。"
         },
         {
@@ -433,7 +433,7 @@ window.MUSICAL_SONGS["blow-us-all-away"] = {
         {
           "id": "l46",
           "text": "He refused to apologize, we had to let the peace talks cease",
-          "zh": "他拒绝道歉，我们只能放弃和平的方法",
+          "zh": "他拒绝道歉，我们只能让和谈终止",
           "note": "refuse to apologize = 拒绝道歉；have to = 不得不；cease = 停止。和谈已经破裂。",
           "words": [
             {
@@ -472,7 +472,7 @@ window.MUSICAL_SONGS["blow-us-all-away"] = {
         {
           "id": "l51",
           "text": "Stand there like a man until Eacker is in front of you",
-          "zh": "像男子汉那样等易克出现",
+          "zh": "像男子汉那样站着，直到伊克站到你面前",
           "note": "stand there like a man = 像个男人一样站着；in front of you = 在你面前。先站定，别慌。"
         },
         {
@@ -532,7 +532,7 @@ window.MUSICAL_SONGS["blow-us-all-away"] = {
         {
           "id": "l56",
           "text": "To take someone’s life, that is something you can’t shake",
-          "zh": "取人性命，是你甩不掉的恶名",
+          "zh": "夺人性命，这种事你一辈子甩不掉",
           "note": "take sb's life = 夺走某人的生命；can't shake = 甩不掉。汉密尔顿在说：杀人的心理负担会跟你一辈子。"
         },
         {
@@ -568,7 +568,7 @@ window.MUSICAL_SONGS["blow-us-all-away"] = {
         {
           "id": "l62",
           "text": "Come back home when you’re done",
-          "zh": "问题搞定就回家",
+          "zh": "办完事就回家",
           "note": "when you're done = 事情办完以后；come back home = 回家。父亲以为他会回来。"
         },
         {
@@ -594,7 +594,7 @@ window.MUSICAL_SONGS["blow-us-all-away"] = {
         {
           "id": "l65",
           "text": "I am a poet",
-          "zh": "我妙笔生花",
+          "zh": "我是个诗人",
           "note": "I am a poet = 我是个诗人。菲利普确实写诗；这也是他对自己身份的第一次独立声明。",
           "words": [
             {
@@ -627,7 +627,7 @@ window.MUSICAL_SONGS["blow-us-all-away"] = {
         {
           "id": "l69",
           "text": "Mister Eacker! How was the rest of your show?",
-          "zh": "易克先生！你后来剧看的怎样？",
+          "zh": "伊克先生！你戏后来看得怎么样？",
           "note": "用问候开场，讽刺十足：你的戏后来好看吗？表面客气，内里全是怒气。"
         },
         {
@@ -696,7 +696,7 @@ window.MUSICAL_SONGS["blow-us-all-away"] = {
         {
           "id": "l76",
           "text": "Look ‘em in the eye, aim no higher",
-          "zh": "直视眼睛，别太高",
+          "zh": "直视他们的眼睛，枪口别抬高",
           "note": "look sb in the eye = 直视某人；aim = 瞄准；no higher = 不要抬得更高。"
         },
         {
@@ -708,7 +708,7 @@ window.MUSICAL_SONGS["blow-us-all-away"] = {
         {
           "id": "l78",
           "text": "Then slowly and clearly aim your gun towards the sky—",
-          "zh": "然后慢慢的、明确的举枪瞄准向天上——",
+          "zh": "然后缓慢而清楚地举枪瞄准天空——",
           "note": "slowly and clearly = 缓慢而明确地；towards the sky = 朝天。这正是父亲教的『朝天开枪』。"
         },
         {

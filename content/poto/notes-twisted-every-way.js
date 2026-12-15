@@ -31,7 +31,7 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
           "text": "Simply ludicrous!",
           "zh": "真是荒唐至极！",
           "speaker": "FIRMIN",
-          "note": "费明立刻附和，simply 在这里是加强语气（「简直」）；两个经理像二重唱一样抢着抱怨，把恐慌演成喜剧。"
+          "note": "费尔曼立刻附和，simply 在这里是加强语气（「简直」）；两个经理像二重唱一样抢着抱怨，把恐慌演成喜剧。"
         },
         {
           "id": "l3",
@@ -105,7 +105,7 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
         {
           "id": "l10",
           "text": "Re my orchestrations:",
-          "zh": "以下有关于我的管弦乐队：",
+          "zh": "关于我的配器：",
           "speaker": "ANDRE",
           "note": "re 是 regarding 的商务缩写，读作 /riː/；写信人用公文腔谈「我的配器」，等于宣布剧院的一切编制都归他管。",
           "words": [
@@ -128,7 +128,7 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
         {
           "id": "l12",
           "text": "Get a player with tone",
-          "zh": "去找一位着调的演奏家",
+          "zh": "找一位音色好的乐手",
           "speaker": "ANDRE",
           "note": "with tone 指「有音色、有音准感」；祈使句 get... 是老板口吻，与开头的 Dear 形成刺眼的反差。"
         },
@@ -166,14 +166,14 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
         {
           "id": "l16",
           "text": "So please preferably one who plays in tune!\"",
-          "zh": "所以，拜托了，请找一位有音准的乐师来！”",
+          "zh": "所以拜托，最好找一位音准好的乐手！”",
           "speaker": "ANDRE",
           "note": "preferably 修饰「最好找这样的人」，语气客气、内容苛刻；in tune 是「音准对」，与上一句的 deafer 对照，仍是挖苦。"
         },
         {
           "id": "l17",
           "text": "\"Dear Firmin,​",
-          "zh": "“亲爱的费明",
+          "zh": "“亲爱的费尔曼",
           "speaker": "FIRMIN",
           "note": "第二封信换了收信人，说明 Phantom 给两位经理各写了一封；他清楚剧院的分工，也清楚怎么让两个人互相猜疑。"
         },
@@ -197,7 +197,7 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
         {
           "id": "l19",
           "text": "Some chorus members must be sacked",
-          "zh": "某些和声部成员必须被开除",
+          "zh": "合唱团的一些成员必须被解雇",
           "speaker": "FIRMIN",
           "note": "sack 作动词是英式口语「解雇」；must be sacked 用被动，把开除说成一项客观必要的行政措施，责任被抹掉了。",
           "words": [
@@ -213,21 +213,21 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
         {
           "id": "l20",
           "text": "If you could, find out which",
-          "zh": "如果你可以的话，找出来那些",
+          "zh": "如果可以的话，查清楚哪些人",
           "speaker": "FIRMIN",
           "note": "find out which 后面省略了 chorus members can sing，句子故意断在这里；这个停顿是笑点，也是下一句的钩子。"
         },
         {
           "id": "l21",
           "text": "Has a sense of pitch",
-          "zh": "有乐感的人",
+          "zh": "有音准感",
           "speaker": "FIRMIN",
           "note": "a sense of pitch 指「音准感」；这一句是上一句的补语，跨行才成句，读的时候要连着上一行听。"
         },
         {
           "id": "l22",
           "text": "Wisely, though",
-          "zh": "我明智地做了一些决定",
+          "zh": "不过，明智的是，",
           "speaker": "FIRMIN",
           "note": "wisely 是自我表扬，though 放句末表转折「不过」；写信人一边挖苦合唱队，一边夸自己安排得当，恶意裹着得意。"
         },
@@ -259,28 +259,28 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
         {
           "id": "l24",
           "text": "Outrage!",
-          "zh": "一场闹剧！",
+          "zh": "太不像话了！",
           "speaker": "CARLOTTA",
-          "note": "一个词就是卡洛特的登场方式；outrage 意为「暴行、令人愤慨的事」，比 anger 更指向某件具体的事。"
+          "note": "一个词就是卡洛塔的登场方式；outrage 意为「暴行、令人愤慨的事」，比 anger 更指向某件具体的事。"
         },
         {
           "id": "l25",
           "text": "What is it now?",
           "zh": "又怎么了？",
           "speaker": "FIRMIN",
-          "note": "now 在疑问句里带不耐烦，等于「又怎么了」；费明的疲惫和卡洛特的高音一低一高，是本曲最稳定的笑料。"
+          "note": "now 在疑问句里带不耐烦，等于「又怎么了」；费尔曼的疲惫和卡洛塔的高音一低一高，是本曲最稳定的笑料。"
         },
         {
           "id": "l26",
           "text": "This whole affair is an outrage!",
-          "zh": "整件事情都是一场闹剧！",
+          "zh": "这整件事简直令人愤慨！",
           "speaker": "CARLOTTA",
           "note": "whole affair 指「整件事」，比 this is 更笼统，也更容易上纲上线；她把个人不满说成公共丑闻。"
         },
         {
           "id": "l27",
           "text": "Signora, please",
-          "zh": "小姐，拜托…",
+          "zh": "夫人，拜托……",
           "speaker": "FIRMIN",
           "note": "Signora 是意大利语「女士、夫人」，剧院里对首席女高音的尊称；please 在这里不是请求，是「拜托，别这样」。"
         },
@@ -301,23 +301,23 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
         {
           "id": "l30",
           "text": "Signora, listen ...",
-          "zh": "小姐，请听我说…",
+          "zh": "夫人，请听我说……",
           "speaker": "ANDRE",
           "note": "listen 用祈使句打断对方，省略号表示她根本不停；经理的话永远说不完整，这是本曲的节奏特征。"
         },
         {
           "id": "l31",
           "text": "It's an insult!",
-          "zh": "天大的耻辱！",
+          "zh": "这是一种侮辱！",
           "speaker": "PIANGI",
-          "note": "insult 意为「侮辱」；皮安吉用和卡洛特几乎一样的句式和音量发难，两人的同步本身就是喜剧。"
+          "note": "insult 意为「侮辱」；皮安吉用和卡洛塔几乎一样的句式和音量发难，两人的同步本身就是喜剧。"
         },
         {
           "id": "l32",
           "text": "Not you as well!",
           "zh": "怎么你也这样？",
           "speaker": "FIRMIN",
-          "note": "not... as well 是「连你也……」的省略句；费明的崩溃点不在信，而在于连男高音也来闹。"
+          "note": "not... as well 是「连你也……」的省略句；费尔曼的崩溃点不在信，而在于连男高音也来闹。"
         },
         {
           "id": "l33",
@@ -336,21 +336,21 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
         {
           "id": "l35",
           "text": "Signor! Signora!",
-          "zh": "先生！小姐！",
+          "zh": "先生！夫人！",
           "speaker": "ANDRE",
           "note": "Signor 读 /ˈsiːnjɔːr/，意大利语「先生」，与 Signora 成对；安德烈同时叫住两人，想把场面拉回秩序。"
         },
         {
           "id": "l36",
           "text": "The things I have to do for my art!",
-          "zh": "我为艺术献身了太多！",
+          "zh": "为了我的艺术，我得做多少事啊！",
           "speaker": "CARLOTTA",
-          "note": "the things I have to do 是「我为了……不得不做的那些事」的感叹句式；卡洛特把自己的任性包装成艺术牺牲。"
+          "note": "the things I have to do 是「我为了……不得不做的那些事」的感叹句式；卡洛塔把自己的任性包装成艺术牺牲。"
         },
         {
           "id": "l37",
           "text": "If you can call this gibberish \"art\"",
-          "zh": "你竟然称这样媚俗之剧为艺术",
+          "zh": "如果你能把这种鬼话称作“艺术”",
           "speaker": "PIANGI",
           "note": "gibberish 指「胡言乱语、听不懂的废话」；if you can call it... 是反讽条件句，「如果你这也算艺术的话」。",
           "words": [
@@ -368,7 +368,7 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
           "text": "Ah! Here's our little flower!",
           "zh": "啊！我们的新晋小花来了！",
           "speaker": "CARLOTTA",
-          "note": "little flower 是亲昵又居高临下的称呼；卡洛特一见克莉丝汀就换上调门，恶意藏在甜味里。"
+          "note": "little flower 是亲昵又居高临下的称呼；卡洛塔一见克里斯汀就换上调门，恶意藏在甜味里。"
         },
         {
           "id": "l39",
@@ -397,9 +397,9 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
         {
           "id": "l41",
           "text": "Christine Daaé? She doesn't have the voice!",
-          "zh": "克莉丝汀·戴耶？她的嗓音配不上！",
+          "zh": "克里斯汀·戴耶？她的嗓音配不上！",
           "speaker": "CARLOTTA",
-          "note": "have the voice 指「具备唱这个角色的嗓子条件」；问号后的停顿是卡洛特故意制造的轻蔑，比直接骂更伤人。",
+          "note": "have the voice 指「具备唱这个角色的嗓子条件」；问号后的停顿是卡洛塔故意制造的轻蔑，比直接骂更伤人。",
           "phrases": [
             {
               "p": "have the voice",
@@ -414,23 +414,23 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
         {
           "id": "l42",
           "text": "Signora, please!",
-          "zh": "小姐，拜托！",
+          "zh": "夫人，拜托！",
           "speaker": "FIRMIN",
-          "note": "和 27 行同一句，但这次加了感叹号；费明的忍耐在升级，礼貌用语正在失效。"
+          "note": "和 27 行同一句，但这次加了感叹号；费尔曼的忍耐在升级，礼貌用语正在失效。"
         },
         {
           "id": "l43",
           "text": "Then I take it you're agreeing",
           "zh": "那你就是同意了？",
           "speaker": "RAOUL",
-          "note": "I take it (that)... 是「那么我理解为……」的委婉推断；拉乌尔只关心一件事：克莉丝汀到底唱不唱。"
+          "note": "I take it (that)... 是「那么我理解为……」的委婉推断；拉乌尔只关心一件事：克里斯汀到底唱不唱。"
         },
         {
           "id": "l44",
           "text": "She's behind this...",
           "zh": "她就是幕后黑手…",
           "speaker": "CARLOTTA",
-          "note": "behind this 指「是幕后主使」；卡洛特把 Phantom 的信算到克莉丝汀头上，全剧最大的误会就此点燃。"
+          "note": "behind this 指「是幕后主使」；卡洛塔把 Phantom 的信算到克里斯汀头上，全剧最大的误会就此点燃。"
         },
         {
           "id": "l45",
@@ -449,37 +449,37 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
         {
           "id": "l47",
           "text": "Christine Daaé!",
-          "zh": "克莉丝汀·戴耶！",
+          "zh": "克里斯汀·戴耶！",
           "speaker": "CARLOTTA",
-          "note": "直呼全名是一种指控方式；卡洛特用名字把矛头钉死，也让观众记住这个误会是从哪里开始的。"
+          "note": "直呼全名是一种指控方式；卡洛塔用名字把矛头钉死，也让观众记住这个误会是从哪里开始的。"
         },
         {
           "id": "l48",
           "text": "How dare you?",
           "zh": "你怎么敢这样讲话？",
           "speaker": "CHRISTINE",
-          "note": "how dare you + 动词原形 是「你竟敢」的固定句式；克莉丝汀第一次反击，但还停留在疑问句里。"
+          "note": "how dare you + 动词原形 是「你竟敢」的固定句式；克里斯汀第一次反击，但还停留在疑问句里。"
         },
         {
           "id": "l49",
           "text": "I'm not a fool!",
           "zh": "你当我是蠢货吗？",
           "speaker": "CARLOTTA",
-          "note": "fool 意为「傻瓜」；卡洛特用否定句自辩，其实是在说「我看得穿你」，攻守瞬间对调。"
+          "note": "fool 意为「傻瓜」；卡洛塔用否定句自辩，其实是在说「我看得穿你」，攻守瞬间对调。"
         },
         {
           "id": "l50",
           "text": "You evil woman!",
           "zh": "你这个蛇蝎心肠的女人！",
           "speaker": "CHRISTINE",
-          "note": "evil 作定语是「恶毒的」，比 bad 重得多；克莉丝汀从辩解转为人身攻击，情绪第一次失控。"
+          "note": "evil 作定语是「恶毒的」，比 bad 重得多；克里斯汀从辩解转为人身攻击，情绪第一次失控。"
         },
         {
           "id": "l51",
           "text": "How dare you?",
           "zh": "你怎么胆敢这样说？",
           "speaker": "CHRISTINE",
-          "note": "同一句第二次出现，这次是克莉丝汀抢在对方之前说；语气从受伤变成愤怒，重复在这里是升级而非复读。"
+          "note": "同一句第二次出现，这次是克里斯汀抢在对方之前说；语气从受伤变成愤怒，重复在这里是升级而非复读。"
         },
         {
           "id": "l52",
@@ -493,7 +493,7 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
           "text": "This isn't my fault!",
           "zh": "这又不是我的过错！",
           "speaker": "CHRISTINE",
-          "note": "fault 指「过错、责任」；克莉丝汀的辩解开始显得无力，因为房间里没有人在听她解释。"
+          "note": "fault 指「过错、责任」；克里斯汀的辩解开始显得无力，因为房间里没有人在听她解释。"
         },
         {
           "id": "l54",
@@ -505,9 +505,9 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
         {
           "id": "l55",
           "text": "Miss Daaé, surely...",
-          "zh": "戴耶小姐，当然…",
+          "zh": "戴耶小姐，不至于吧……",
           "speaker": "FIRMIN",
-          "note": "surely 用于委婉反驳，等于「不至于吧」；费明想打圆场，话却咽了回去，只剩下半句。"
+          "note": "surely 用于委婉反驳，等于「不至于吧」；费尔曼想打圆场，话却咽了回去，只剩下半句。"
         },
         {
           "id": "l56",
@@ -533,9 +533,9 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
         {
           "id": "l59",
           "text": "She's backing out!",
-          "zh": "她在考虑退出！",
+          "zh": "她要打退堂鼓了！",
           "speaker": "CARLOTTA",
-          "note": "back out (of sth) 是「退出、打退堂鼓」；卡洛特抢先替克莉丝汀宣布决定，抢话就是抢叙事权。",
+          "note": "back out (of sth) 是「退出、打退堂鼓」；卡洛塔抢先替克里斯汀宣布决定，抢话就是抢叙事权。",
           "phrases": [
             {
               "p": "back out",
@@ -557,7 +557,7 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
         {
           "id": "l61",
           "text": "I cannot sing it, duty or not",
-          "zh": "我不会唱这部歌剧的，无论有没有职责",
+          "zh": "我唱不了它，不管是不是职责",
           "speaker": "CHRISTINE",
           "note": "duty or not 是「不管有没有职责」的让步结构；cannot 比 won't 更彻底，等于说「我做不到」，而不是「我不愿意」。",
           "grammar": [
@@ -574,7 +574,7 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
         {
           "id": "l62",
           "text": "Christine, Christine...",
-          "zh": "克莉丝汀，克莉丝汀…",
+          "zh": "克里斯汀，克里斯汀……",
           "speaker": "RAOUL",
           "note": "重复名字是安抚的语用手段；拉乌尔挤进人群，声音第一次盖过争吵，音乐的织体也随之变化。"
         },
@@ -624,7 +624,7 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
         {
           "id": "l68",
           "text": "Carlotta must be taught to act",
-          "zh": "卡洛特必须学会演戏",
+          "zh": "卡洛塔必须学会演戏",
           "speaker": "GIRY/PHANTOM",
           "note": "must be taught 是被动，「必须被教会」；让一位首席女高音去「学演戏」，是最直接的羞辱。"
         },
@@ -678,14 +678,14 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
         {
           "id": "l73",
           "text": "That their place is in an office, not the arts",
-          "zh": "他们的职责应在办公室里完成，少来艺术殿堂里拆台",
+          "zh": "他们的位置在办公室，而不是艺术领域",
           "speaker": "PHANTOM",
           "note": "know one's place 是「守本分」，这里化成 their place is in an office；office 与 the arts 对举，把他们赶出艺术领域。"
         },
         {
           "id": "l74",
           "text": "As for Miss Christine Daaé",
-          "zh": "至于克莉丝汀·戴耶小姐…",
+          "zh": "至于克里斯汀·戴耶小姐……",
           "speaker": "PHANTOM",
           "note": "as for 用于转换话题，「至于……」；语气突然放轻，反而让全场更紧张。"
         },
@@ -699,7 +699,7 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
         {
           "id": "l76",
           "text": "It's true her voice is good",
-          "zh": "她的歌喉无与伦比不假",
+          "zh": "诚然，她的嗓子不错",
           "speaker": "PHANTOM",
           "note": "it's true (that)... 是让步句式的开头，「诚然」；先承认再贬低，是操控者的标准节奏。"
         },
@@ -725,7 +725,7 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
           "text": "She has much still to learn",
           "zh": "她还有很多需要学习",
           "speaker": "PHANTOM",
-          "note": "much 作代词指「很多东西」；这句把克莉丝汀重新定义为学生，为下一句的「回来」铺路。"
+          "note": "much 作代词指「很多东西」；这句把克里斯汀重新定义为学生，为下一句的「回来」铺路。"
         },
         {
           "id": "l79",
@@ -744,7 +744,7 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
         {
           "id": "l81",
           "text": "Your obedient friend",
-          "zh": "你忠诚的朋友",
+          "zh": "您顺从的朋友",
           "speaker": "PHANTOM",
           "note": "obedient 意为「顺从的」，your obedient friend 是旧式信末敬语；签名越谦卑，权力关系越清楚。"
         },
@@ -805,7 +805,7 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
           "text": "Go on",
           "zh": "继续说下去",
           "speaker": "FIRMIN",
-          "note": "go on 是「继续说」，口语里也带催促；费明的短句说明他已经上钩。"
+          "note": "go on 是「继续说」，口语里也带催促；费尔曼的短句说明他已经上钩。"
         },
         {
           "id": "l88",
@@ -834,7 +834,7 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
         {
           "id": "l90",
           "text": "For, if Miss Daaé sings, he is certain to attend",
-          "zh": "如果戴耶小姐歌唱，他一定会来观看表演",
+          "zh": "因为，只要戴耶小姐演唱，他一定会到场",
           "speaker": "RAOUL",
           "note": "be certain to do 是「一定会」；for 在句首作连词表「因为」，是书面语用法，把赌注说得像定理。"
         },
@@ -862,7 +862,7 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
         {
           "id": "l94",
           "text": "The curtain falls, his reign will end!",
-          "zh": "幕布落下，他的暴政便不复存在！",
+          "zh": "幕布落下，他的统治就会终结！",
           "speaker": "ANDRE/FIRMIN/RAOUL",
           "note": "reign 指「统治、统治期」；the curtain falls 是双关：戏落幕，他的统治也结束。",
           "words": [
@@ -920,7 +920,7 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
         {
           "id": "l101",
           "text": "There is no way of turning the tide!",
-          "zh": "大局已定！",
+          "zh": "没有办法扭转局势了！",
           "speaker": "GIRY",
           "note": "there is no way of doing 是「没有办法做」；吉里直接否定上一句的谚语，两句针锋相对。",
           "phrases": [
@@ -939,7 +939,7 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
           "text": "You stick to ballet!",
           "zh": "你只需管好芭蕾！",
           "speaker": "FIRMIN",
-          "note": "stick to sth 是「只管自己的事、别越界」；费明用她的职位堵她的嘴，轻视写得毫不掩饰。"
+          "note": "stick to sth 是「只管自己的事、别越界」；费尔曼用她的职位堵她的嘴，轻视写得毫不掩饰。"
         },
         {
           "id": "l103",
@@ -958,7 +958,7 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
         {
           "id": "l105",
           "text": "Instead of warning us",
-          "zh": "不要单单警告我们",
+          "zh": "而不是光警告我们",
           "speaker": "RAOUL",
           "note": "instead of doing 是「而不是做某事」；拉乌尔把她的警告重新定义成「不够有用」。"
         },
@@ -1031,16 +1031,16 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
         {
           "id": "l114",
           "text": "We say he'll fall and fall he will! (PIANGI: This is the truth! Christine Daaé!}",
-          "zh": "我们要让他垮台，他就一定会失败（皮安吉：这就是真相！克莉丝汀·戴耶！）",
+          "zh": "我们要让他垮台，他就一定会失败（皮安吉：这就是真相！克里斯汀·戴耶！）",
           "speaker": "ANDRE/FIRMIN",
           "note": "say 在这里是「断言、宣布」；fall he will 是倒装强调，「他一定会倒」，与上一句的 will 押着节奏。"
         },
         {
           "id": "l115",
           "text": "She's the one behind this! Christine! (RAOUL: This is his undoing!)",
-          "zh": "她就是幕后黑手！克莉丝汀！（拉乌尔：这将是他落败之时！）",
+          "zh": "她就是幕后黑手！克里斯汀！（拉乌尔：这将是他落败之时！）",
           "speaker": "CARLOTTA",
-          "note": "卡洛特的指控再次出现，与 46 行呼应；这次她把名字喊成口号，个人恩怨彻底盖过事实。"
+          "note": "卡洛塔的指控再次出现，与 46 行呼应；这次她把名字喊成口号，个人恩怨彻底盖过事实。"
         },
         {
           "id": "l116",
@@ -1052,14 +1052,14 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
         {
           "id": "l117",
           "text": "Angel of Music (ANDRE/FIRMIN: If you succeed, you free us all)",
-          "zh": "音乐天使（安德烈/费明：如果你成功，你将为我们所有人解围）",
+          "zh": "音乐天使（安德烈/费尔曼：如果你成功，就能让我们所有人解脱）",
           "speaker": "RAOUL",
           "note": "拉乌尔用「音乐天使」这个称呼反击，把 Phantom 的神圣名号变成猎物的代号；同一旋律，两种用途。"
         },
         {
           "id": "l118",
           "text": "Fear my fury! (ANDRE/FIRMIN: This so-called \"angel\" has to fall!)",
-          "zh": "在我的震怒面前颤抖（安德烈/费明：这个所谓的“天使“必须陨落！）",
+          "zh": "惧怕我的怒火吧（安德烈/费尔曼：这个所谓的“天使”必须倒下！）",
           "speaker": "RAOUL",
           "note": "fury 意为「暴怒」；祈使句 fear... 是宣战式台词，模仿歌剧里的复仇咏叹，也把拉乌尔推向了 Phantom 的语域。"
         },
@@ -1075,12 +1075,12 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
           "text": "What glory can she hope to gain? (PIANGI: She is crazy! She is raving)",
           "zh": "她到底想要何种荣耀？（皮安吉：她完全疯了！她在胡言乱语！）",
           "speaker": "CARLOTTA",
-          "note": "hope to gain 是「希望得到」；卡洛特用反问把克莉丝汀的动机说成虚荣，回避了「她根本不想唱」这个事实。"
+          "note": "hope to gain 是「希望得到」；卡洛塔用反问把克里斯汀的动机说成虚荣，回避了「她根本不想唱」这个事实。"
         },
         {
           "id": "l121",
           "text": "Here is where you fall! (ANDRE: Christine sings, we'll get our man/GIRY: Fear his fury)",
-          "zh": "这将是你的末日！（安德烈：如果克莉丝汀开口唱歌，我们就能抓住这个罪犯/吉里：你们必要恐惧他的怒火）",
+          "zh": "这里就是你倒下的地方！（安德烈：只要克里斯汀唱歌，我们就能抓住他/吉里：惧怕他的怒火）",
           "speaker": "RAOUL",
           "note": "here is where... 是「这里就是……的地方」；这句把舞台位置和命运绑在一起，像一句诅咒。"
         },
@@ -1089,26 +1089,26 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
           "text": "It's clear to all the girl's insane! (GIRY: Monsieur, I beg you)",
           "zh": "很明显这女孩已经疯了！（吉里：先生，我恳求您）",
           "speaker": "CARLOTTA",
-          "note": "it's clear to all (that)... 是「人人都清楚」；insane 是卡洛特给对手贴的最后标签，也是她对失控的自我安慰。"
+          "note": "it's clear to all (that)... 是「人人都清楚」；insane 是卡洛塔给对手贴的最后标签，也是她对失控的自我安慰。"
         },
         {
           "id": "l123",
           "text": "Say your prayers (FIRMIN: If Christine helps us in this plan)",
-          "zh": "快说出你的最后的祷告吧（费明：如果克莉丝汀帮助我们完成这个计划...）",
+          "zh": "快说出你的最后的祷告吧（费尔曼：如果克里斯汀帮助我们完成这个计划...）",
           "speaker": "RAOUL",
           "note": "say one's prayers 是「做祷告」，在威胁语境里等于「准备受死」；拉乌尔的措辞已经不像军官，像刽子手。"
         },
         {
           "id": "l124",
           "text": "Black Angel of Death (ANDRE: If Christine won't, then no one can/GIRY: Do not do this)",
-          "zh": "暗黑的死亡天使（安德烈：如果克里斯汀不帮助我们，没有人可以/吉里：不要这样做）",
+          "zh": "黑色死亡天使（安德烈：如果克里斯汀不肯，那就没人能做到/吉里：不要这样做）",
           "speaker": "RAOUL",
           "note": "「黑色死亡天使」把「音乐天使」彻底反转；black 在这里是死亡的颜色，白面具的意象被换成了黑。"
         },
         {
           "id": "l125",
           "text": "Gran Dio! Che imbroglio (ANDRE/FIRMIN: This will seal his fate!)",
-          "zh": "卡洛塔/皮安吉：天呐！真是天大的骗局！（安德烈/费明：这将决定他的宿命！）",
+          "zh": "卡洛塔/皮安吉：伟大的神啊！这是什么样的乱局！（安德烈/费尔曼：这将决定他的命运！）",
           "speaker": "CARLOTTA/PIANGI",
           "note": "意大利语，意为「伟大的神啊！这是什么样的乱局」；imbroglio 后来被英语借用来指错综复杂的纠纷。"
         }
@@ -1123,7 +1123,7 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
         {
           "id": "l126",
           "text": "Please don't! If you don't stop, I'll go mad!",
-          "zh": "请停下来！如果你不停下来我会疯掉的！",
+          "zh": "请不要！如果你再不停止，我会发疯的！",
           "speaker": "CHRISTINE",
           "note": "第一条件句：if + 现在时，主句用 will；go mad 是「发疯」，她用最直白的词喊停。"
         },
@@ -1175,7 +1175,7 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
         {
           "id": "l132",
           "text": "We'll be parted forever",
-          "zh": "我们永远也不会再相见",
+          "zh": "我们将永远分离",
           "speaker": "CHRISTINE",
           "note": "be parted 是「被分开」的正式说法；forever 让恐惧没有出口，也预告了第二幕的分离。"
         },
@@ -1227,9 +1227,9 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
         {
           "id": "l138",
           "text": "She's mad...",
-          "zh": "她疯了...",
+          "zh": "她疯了……",
           "speaker": "CARLOTTA",
-          "note": "卡洛特在旁白的缝隙里插一句，把克莉丝汀的恐惧误读成发疯；省略号让她的判断显得轻率。"
+          "note": "卡洛塔在旁白的缝隙里插一句，把克里斯汀的恐惧误读成发疯；省略号让她的判断显得轻率。"
         },
         {
           "id": "l139",
@@ -1248,7 +1248,7 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
         {
           "id": "l141",
           "text": "Twisted every way, what answer can I give?",
-          "zh": "一切都支离破碎，我又能如何回应？",
+          "zh": "四面受困，我又能如何回答？",
           "speaker": "CHRISTINE",
           "note": "twisted every way 是「被扭向每一个方向」，喻指无路可走的处境；这句是本曲的标题句，也是全剧的道德枢纽。"
         },
@@ -1279,7 +1279,7 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
         {
           "id": "l144",
           "text": "Do I become his prey?",
-          "zh": "我是否成了他的猎物？",
+          "zh": "我会成为他的猎物吗？",
           "speaker": "CHRISTINE",
           "note": "prey 指「猎物」；连续三个 Do / Am / Can 的问句把独白变成审讯，提问的人正是她自己。",
           "words": [
@@ -1323,7 +1323,7 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
         {
           "id": "l149",
           "text": "And yet, I wish I could",
-          "zh": "但是我多么希望我可以如此",
+          "zh": "然而，我多希望能拒绝",
           "speaker": "CHRISTINE",
           "note": "I wish I could 是虚拟语气，后面省略 refuse；「我多希望能拒绝」——她已经知道自己做不到。",
           "grammar": [
@@ -1347,21 +1347,21 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
         {
           "id": "l151",
           "text": "What horrors wait for me",
-          "zh": "何样的可怖遭遇在等待着我？",
+          "zh": "有什么样的恐怖在等着我？",
           "speaker": "CHRISTINE",
           "note": "what + 名词 引导疑问兼感叹；horror 用复数，指一连串具体的恐怖，而不是一种情绪。"
         },
         {
           "id": "l152",
           "text": "In this, the Phantom's opera?",
-          "zh": "在这里，这魅影的歌剧中？",
+          "zh": "在这部魅影的歌剧里？",
           "speaker": "CHRISTINE",
           "note": "同位语 the Phantom's opera 解释 this；这是台词里第一次直呼「Phantom」，标签正式落地。"
         },
         {
           "id": "l153",
           "text": "Christine, Christine, don't think that I don't care",
-          "zh": "克莉丝汀，克莉丝汀，不要认为我对你毫不在乎",
+          "zh": "克里斯汀，克里斯汀，不要认为我对你毫不在乎",
           "speaker": "RAOUL",
           "note": "don't think that I don't care 是双重否定，「别以为我不在乎」；重复名字仍是安抚，但已经很无力。"
         },
@@ -1397,14 +1397,14 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
         {
           "id": "l157",
           "text": "\"Rehersal\"",
-          "zh": "”排练“",
+          "zh": "“排练”",
           "speaker": "RAOUL",
           "note": "原文把这个场景标题拼作 Rehersal，是剧本字幕里的拼写错误；音乐突然从争吵切到排练场。"
         },
         {
           "id": "l158",
           "text": "Don Juan—Signor Piangi—here is the phrase:",
-          "zh": "唐璜——皮安吉先生——这句话是这样子的：",
+          "zh": "唐璜——皮安吉先生——乐句是这样的：",
           "speaker": "REYER",
           "note": "phrase 在音乐语境里指「乐句」；雷耶是剧院里的排练指导，负责一句一句教唱。"
         },
@@ -1435,7 +1435,7 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
         {
           "id": "l161",
           "text": "Those who tangle with Don Juan",
-          "zh": "“那些与唐璜纠缠的人…”（唱的不对~）",
+          "zh": "“那些与唐璜纠缠的人……”",
           "speaker": "PIANGI",
           "note": "皮安吉第一次学唱，节奏还对不上；同一句唱词在本段反复出现，每次错得不一样，重复才有喜剧性。"
         },
@@ -1456,7 +1456,7 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
         {
           "id": "l164",
           "text": "Those who tangle with Don Juan",
-          "zh": "“那些与唐璜纠缠的人…”（还是没唱对qwq）",
+          "zh": "“那些与唐璜纠缠的人……”",
           "speaker": "PIANGI",
           "note": "皮安吉再唱一次，仍把重音放错；同一句唱词靠语气变化制造笑点，也为后面的失控做铺垫。"
         },
@@ -1465,19 +1465,19 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
           "text": "His way is better.",
           "zh": "他的唱法好多了",
           "speaker": "CARLOTTA",
-          "note": "his 指雷耶的示范；卡洛特用比较级一句话就把丈夫卖了，夫妻关系在这一刻露出底色。"
+          "note": "his 指雷耶的示范；卡洛塔用比较级一句话就把丈夫卖了，夫妻关系在这一刻露出底色。"
         },
         {
           "id": "l166",
           "text": "At least he make it sound like music!",
-          "zh": "至少他唱起来像艺术！",
+          "zh": "至少他唱起来像音乐！",
           "speaker": "CARLOTTA",
-          "note": "口语里第三人称单数常漏 -s，剧本用 make 保留卡洛特的非母语口音；这句是她的真心话，不是玩笑。"
+          "note": "口语里第三人称单数常漏 -s，剧本用 make 保留卡洛塔的非母语口音；这句是她的真心话，不是玩笑。"
         },
         {
           "id": "l167",
           "text": "Signora—would you speak that way in the presence of the composer?",
-          "zh": "小姐，如果作曲家在这里，你还会这样讲话吗？",
+          "zh": "夫人——当着作曲家的面，你还会那样说话吗？",
           "speaker": "GIRY",
           "note": "would you...? 是委婉责备；in the presence of 是「在……面前」的正式短语，吉里在用礼貌提醒危险。"
         },
@@ -1498,7 +1498,7 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
         {
           "id": "l170",
           "text": "Are you certain of that, Signora?",
-          "zh": "你能保证他不在这里吗，小姐？",
+          "zh": "你敢肯定吗，夫人？",
           "speaker": "GIRY",
           "note": "be certain of sth 是「对……有把握」；吉里的反问让空气变冷，她显然知道得比说出来的多。"
         },
@@ -1519,16 +1519,16 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
         {
           "id": "l173",
           "text": "Those who tangle with Don Juan",
-          "zh": "“那些与唐璜纠缠的人…”（又双叒叕错了ovo）",
+          "zh": "“那些与唐璜纠缠的人……”",
           "speaker": "PIANGI",
           "note": "第三次唱同一句，仍然不对；重复到第四次时，笑点已经变成不祥的预兆。"
         },
         {
           "id": "l174",
           "text": "Ah, piu non posso! (PIANGI: Is right?/GIRY: Have patience, Signora)",
-          "zh": "我受不了了！（皮安吉：这样对吗？/吉里：耐心点，小姐）",
+          "zh": "我受不了了！（皮安吉：这样对吗？/吉里：耐心点，夫人）",
           "speaker": "CARLOTTA",
-          "note": "意大利语 più non posso，意为「我再也受不了了」；卡洛特一生气就切回母语，教养在母语里失效。"
+          "note": "意大利语 più non posso，意为「我再也受不了了」；卡洛塔一生气就切回母语，教养在母语里失效。"
         },
         {
           "id": "l175",
@@ -1549,7 +1549,7 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
           "text": "Those who tangle with Don Juan! (PIANGI: I do no understand, I no understand/REYER: Senor Piangi, may I suggest...)",
           "zh": "卡洛塔：“那些与唐璜纠缠的人…”（皮安吉：我不明白，我不明白/雷耶：皮安吉先生，我能否建议您…）",
           "speaker": "CARLOTTA",
-          "note": "这一句由卡洛特尖声唱出，已经不是练唱而是吵架；同一句唱词被几个人唱成几种意思，重唱的雏形出现了。"
+          "note": "这一句由卡洛塔尖声唱出，已经不是练唱而是吵架；同一句唱词被几个人唱成几种意思，重唱的雏形出现了。"
         },
         {
           "id": "l178",
@@ -1563,12 +1563,12 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
           "text": "Poor young maiden!",
           "zh": "可怜的少女！",
           "speaker": "ALL EXCEPT CHRISTINE",
-          "note": "剧中剧《唐璜》的唱词，众人齐唱；「可怜的少女」表面上指剧中人，实际上指克莉丝汀。"
+          "note": "剧中剧《唐璜》的唱词，众人齐唱；「可怜的少女」表面上指剧中人，实际上指克里斯汀。"
         },
         {
           "id": "l180",
           "text": "For the thrill on your tongue of stolen sweets, you will have to pay the bill tangled in the winding sheets!",
-          "zh": "你唇齿间的偷来的蜜糖必要在缠绵床幔间偿还！",
+          "zh": "为了舌尖上偷尝禁果的刺激，你将要在裹尸布中偿还这笔账！",
           "speaker": "ALL EXCEPT CHRISTINE",
           "note": "winding sheet 是「裹尸布」，pay the bill 是「付账」；整句把偷尝禁果写成要用死亡偿还的债，阴森又华丽。",
           "words": [
@@ -1584,7 +1584,7 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
         {
           "id": "l181",
           "text": "(Violin solo)",
-          "zh": "（臭名昭著小提琴独奏）",
+          "zh": "（小提琴独奏）",
           "speaker": "ALL EXCEPT CHRISTINE",
           "note": "舞台指示：小提琴独奏；小提琴是 Phantom 的主题乐器，独奏一响，歌剧与现实之间的墙就塌了。"
         },
@@ -1624,7 +1624,7 @@ window.MUSICAL_SONGS["notes-twisted-every-way"] = {
           "text": "And speaks my name",
           "zh": "念着我的名字",
           "speaker": "CHRISTINE",
-          "note": "全曲结束在「念我的名字」上；灯暗，观众明白克莉丝汀已经被那个声音重新叫走，第二幕的悲剧从这里开始。"
+          "note": "全曲结束在「念我的名字」上；灯暗，观众明白克里斯汀已经被那个声音重新叫走，第二幕的悲剧从这里开始。"
         }
       ]
     }

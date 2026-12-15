@@ -87,13 +87,13 @@ window.MUSICAL_SONGS["aaron-burr-sir"] = {
         {
           "id": "l9",
           "text": "I heard your name at Princeton. I was seeking an accelerated course of study",
-          "zh": "我在普利斯顿大学听说您的名字 然而在我想要提前毕业的时候",
+          "zh": "我在普林斯顿大学听说您的名字，当时我正在争取提前毕业",
           "note": "hear your name = 听说过你；was seeking = 当时正在争取；accelerated course = 加速课程。"
         },
         {
           "id": "l10",
           "text": "when I got sort of out of sorts with a buddy of yours.",
-          "zh": "您的哥们儿把我让我很生气",
+          "zh": "我跟您的一位哥们儿闹得有点不愉快",
           "note": "get out of sorts with sb = 跟某人闹翻（out of sorts 本指身体不舒服）；sort of = 有点。",
           "phrases": [
             {
@@ -145,7 +145,7 @@ window.MUSICAL_SONGS["aaron-burr-sir"] = {
         {
           "id": "l14",
           "text": "I wanted to do what you did. Graduate in two, then join the revolution.",
-          "zh": "是这样，我想向您一样在两年之内毕业并且加入革命",
+          "zh": "是这样，我想像您一样两年毕业，然后投身革命",
           "note": "do what you did = 做你做过的事；graduate in two = 两年毕业；join the revolution = 投身革命。"
         },
         {
@@ -189,14 +189,14 @@ window.MUSICAL_SONGS["aaron-burr-sir"] = {
         {
           "id": "l18",
           "text": "You’re an orphan. Of course! I’m an orphan",
-          "zh": "您是孤儿！好巧，我也是孤儿！",
+          "zh": "您是孤儿！怪不得！我也是孤儿！",
           "speaker": "HAMILTON",
           "note": "of course 在这里是「怪不得、原来如此」；orphan 一下子把两个人连在一起。"
         },
         {
           "id": "l19",
           "text": "God, I wish there was a war!",
-          "zh": "天了噜，我真的希望能有一场什么的",
+          "zh": "天哪，我真希望现在有一场战争！",
           "note": "wish + 过去式（there was）是对现在的虚拟愿望：真希望现在有场战争。",
           "grammar": [
             {
@@ -212,13 +212,13 @@ window.MUSICAL_SONGS["aaron-burr-sir"] = {
         {
           "id": "l20",
           "text": "Then we could prove that we’re worth more",
-          "zh": "来帮我们证明",
+          "zh": "那我们就能证明",
           "note": "could 是虚拟语气的结果；be worth more = 更有价值。"
         },
         {
           "id": "l21",
           "text": "Than anyone bargained for…",
-          "zh": "我们并不比任何一个人差",
+          "zh": "我们比任何人预想的都更有价值",
           "note": "than anyone bargained for = 比任何人预想的都多。bargain for = 预料到。",
           "phrases": [
             {
@@ -318,7 +318,7 @@ window.MUSICAL_SONGS["aaron-burr-sir"] = {
         {
           "id": "l33",
           "text": "Fools who run their mouths off wind up dead",
-          "zh": "口出狂言的人结局都不美满",
+          "zh": "口出狂言的人最终都会丧命",
           "speaker": "BURR",
           "note": "run one’s mouth off = 口无遮拦；wind up + 形容词 = 最终落得……。",
           "phrases": [
@@ -371,7 +371,7 @@ window.MUSICAL_SONGS["aaron-burr-sir"] = {
         {
           "id": "l37",
           "text": "…like I said…",
-          "zh": "说曹操，曹操到…",
+          "zh": "……就像我说的……",
           "speaker": "BURR",
           "note": "伯尔的吐槽：说曹操，曹操到。"
         },
@@ -391,7 +391,7 @@ window.MUSICAL_SONGS["aaron-burr-sir"] = {
         {
           "id": "l40",
           "text": "Two pints o’ Sam Adams, but I’m workin’ on three, uh!",
-          "zh": "如果塞缪尔·亚当斯值两盅那老子就值三盅！「Sam是Samuel的缩写，塞缪尔·亚当斯（Samuel Adams），美国革命家、家，美国国父之一。策划了波士顿倾茶事件」",
+          "zh": "两杯塞缪尔·亚当斯啤酒下肚，第三杯正喝着！「Sam是Samuel的缩写，塞缪尔·亚当斯（Samuel Adams），美国革命家、政治家，美国国父之一。策划了波士顿倾茶事件」",
           "note": "pint 品脱；o’ = of；work on three = 正喝到第三杯。Sam Adams 双关：啤酒品牌 + 革命家塞缪尔·亚当斯。"
         },
         {
@@ -456,7 +456,7 @@ window.MUSICAL_SONGS["aaron-burr-sir"] = {
         {
           "id": "l49",
           "text": "Up in it, lovin’ it, yes I heard ya mother said “Come again?”",
-          "zh": "器大活好，你老妈和我神魂颠倒",
+          "zh": "深陷其中，乐在其中，对，我听说你老妈说「再来一次？」",
           "note": "up in it = 深陷其中、乐在其中；come again 是双关（再说一遍 / 再来一次），粗俗梗。"
         },
         {
@@ -502,7 +502,7 @@ window.MUSICAL_SONGS["aaron-burr-sir"] = {
         {
           "id": "l56",
           "text": "To the revolution!",
-          "zh": "为革命奋斗！",
+          "zh": "为革命干杯！",
           "speaker": "LAURENS/LAFAYETTE/MULLIGAN",
           "note": "祝酒辞：为革命干杯。"
         },
@@ -567,7 +567,7 @@ window.MUSICAL_SONGS["aaron-burr-sir"] = {
         {
           "id": "l63",
           "text": "Burr, the revolution’s imminent. What do you stall for?",
-          "zh": "老哥，革命已经近在咫尺 你到底在等什么？",
+          "zh": "老哥，革命已经近在咫尺，你为什么还要拖延？",
           "speaker": "LAURENS",
           "note": "imminent = 迫在眉睫；stall = 拖延；what for = 为什么。",
           "words": [
@@ -590,7 +590,7 @@ window.MUSICAL_SONGS["aaron-burr-sir"] = {
         {
           "id": "l64",
           "text": "If you stand for nothing, Burr, what’ll you fall for?",
-          "zh": "如果你没有任何自己的立场，伯尔，你拿什么来革命呢？",
+          "zh": "如果你没有任何自己的立场，伯尔，你还能为什么而倾心？",
           "speaker": "HAMILTON",
           "note": "全剧名句：stand for = 主张、支持；fall for = 上当、爱上——这里双关「你还能为什么倒下」。",
           "grammar": [

@@ -24,7 +24,7 @@ window.MUSICAL_SONGS["history-has-its-eyes-on-you"] = {
         {
           "id": "l1",
           "text": "I was younger than you are now",
-          "zh": "我当年第一次带兵时",
+          "zh": "比你现在还年轻",
           "speaker": "WASHINGTON",
           "note": "华盛顿开口：我第一次带兵时，比你现在还年轻。比较级 younger than 加上 you are now 的现在时，把「过去」和「此刻」放在一起对照。",
           "grammar": [
@@ -41,7 +41,7 @@ window.MUSICAL_SONGS["history-has-its-eyes-on-you"] = {
         {
           "id": "l2",
           "text": "When I was given my first command",
-          "zh": "比你现在还年轻",
+          "zh": "我当年第一次领兵时",
           "speaker": "WASHINGTON",
           "note": "when 引导时间状语从句；was given 是被动语态——指挥权是别人给的。这是他的第一支军队，也是第一次真正的责任。",
           "words": [
@@ -106,13 +106,13 @@ window.MUSICAL_SONGS["history-has-its-eyes-on-you"] = {
         {
           "id": "l5",
           "text": "I made every mistake",
-          "zh": "我承担所有的过错",
-          "note": "make a mistake 犯错；every mistake 把责任全部揽下——这是指挥官的语言。五个短句排在一起，像在招供。"
+          "zh": "我犯下了所有的错误",
+          "note": "make a mistake 犯错；every mistake 指「每一个错误」；I made every mistake = 我犯了每一个错误——这是指挥官坦承失误的语言。五个短句排在一起，像在招供。"
         },
         {
           "id": "l6",
           "text": "I felt the shame rise in me",
-          "zh": "羞耻之心无法言喻",
+          "zh": "我感到羞耻一点点涌上心头",
           "note": "feel + 宾语 + 动词原形，表示感觉到某个动作正在发生：felt the shame rise in me 感到羞愧一点点涌上来。",
           "grammar": [
             {

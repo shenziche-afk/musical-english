@@ -107,7 +107,7 @@ window.MUSICAL_SONGS["ten-duel-commandments"] = {
         {
           "id": "l10",
           "text": "Your lieutenant when there’s reckoning to be reckoned",
-          "zh": "你报仇雪耻时的中尉",
+          "zh": "你算账时的副手",
           "note": "reckoning = 清算、算账；there's reckoning to be reckoned 用同源词重复，制造绕口的节奏。",
           "words": [
             {
@@ -156,7 +156,7 @@ window.MUSICAL_SONGS["ten-duel-commandments"] = {
         {
           "id": "l15",
           "text": "This is commonplace, ‘specially ‘tween recruits",
-          "zh": "这很常见，特别是对年轻人",
+          "zh": "这很常见，尤其是在新兵之间",
           "note": "commonplace = 寻常事；'specially = especially 的吞音；'tween = between；recruits = 新兵。"
         },
         {
@@ -221,7 +221,7 @@ window.MUSICAL_SONGS["ten-duel-commandments"] = {
         {
           "id": "l21",
           "text": "You have him turn around so he can have deniability",
-          "zh": "开枪时让他转过去好给警察交代",
+          "zh": "让他转过身去，这样事后可以推说不知情",
           "note": "deniability = 可推卸责任、可否认知情；让医生转过身，事后就能说自己什么都没看见。",
           "words": [
             {
@@ -266,7 +266,7 @@ window.MUSICAL_SONGS["ten-duel-commandments"] = {
         {
           "id": "l24",
           "text": "Pick a place to die where it’s high and dry",
-          "zh": "找个凉爽的高地死去",
+          "zh": "找个又高又干燥的地方死去",
           "note": "high and dry 字面「又高又干」，也常引申为「孤立无援、被抛下」。",
           "phrases": [
             {
@@ -359,7 +359,7 @@ window.MUSICAL_SONGS["ten-duel-commandments"] = {
         {
           "id": "l33",
           "text": "Send in your seconds, see if they can set the record straight…",
-          "zh": "派出你的副手，看看他们能不能够挽救局面。。。",
+          "zh": "派出你的副手，看看他们能不能澄清事实。。。",
           "note": "set the record straight = 澄清事实、把话说清楚。",
           "phrases": [
             {
@@ -395,7 +395,7 @@ window.MUSICAL_SONGS["ten-duel-commandments"] = {
         {
           "id": "l36",
           "text": "Can we agree that duels are dumb and immature?",
-          "zh": "决斗是不是多么的愚蠢幼稚？",
+          "zh": "我们能不能都同意，决斗既愚蠢又幼稚？",
           "note": "dumb 在这里是「愚蠢」，不是「哑」；immature = 幼稚、不成熟。伯尔想讲道理。",
           "words": [
             {
@@ -447,7 +447,7 @@ window.MUSICAL_SONGS["ten-duel-commandments"] = {
         {
           "id": "l40",
           "text": "Hang on, how many men died because Lee was inexperienced and ruinous?",
-          "zh": "等等，有多少人因为李的无知无用而死了？",
+          "zh": "等等，有多少人因为李缺乏经验、酿成灾难而死了？",
           "note": "hang on = 等等；inexperienced = 没经验；ruinous = 造成毁灭的。汉密尔顿用它反驳：李害死过人，不能只谈礼貌。",
           "words": [
             {
@@ -469,7 +469,7 @@ window.MUSICAL_SONGS["ten-duel-commandments"] = {
         {
           "id": "l41",
           "text": "Okay, so we’re doin’ this",
-          "zh": "好吧，那就只这样了",
+          "zh": "好吧，看来非这么干不可了",
           "note": "so we're doin' this = 那就这么干吧；伯尔放弃劝阻。"
         }
       ]
@@ -545,8 +545,8 @@ window.MUSICAL_SONGS["ten-duel-commandments"] = {
         {
           "id": "l49",
           "text": "Ten paces!",
-          "zh": "步",
-          "note": "ten paces = 十步，是决斗双方约定的距离单位；这里也指「数十步」。",
+          "zh": "十步！",
+          "note": "ten paces = 十步，是决斗双方约定的距离单位；",
           "phrases": [
             {
               "p": "paces",

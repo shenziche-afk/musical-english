@@ -90,13 +90,13 @@ window.MUSICAL_SONGS["say-no-to-this"] = {
         {
           "id": "l7",
           "text": "You never seen a bastard orphan",
-          "zh": "我这个野种孤儿",
+          "zh": "你从没见过一个私生孤儿",
           "note": "口语里省略 have：You've never seen 说成 You never seen。bastard orphan = 私生子兼孤儿，正是汉密尔顿最深的出身之痛。"
         },
         {
           "id": "l8",
           "text": "More in need of a break",
-          "zh": "此时真的需要休息片刻",
+          "zh": "比谁都更需要喘口气",
           "note": "in need of = 需要……；more 承接上一句，意思是「比谁都需要喘口气」。",
           "phrases": [
             {
@@ -164,13 +164,13 @@ window.MUSICAL_SONGS["say-no-to-this"] = {
         {
           "id": "l16",
           "text": "My husband's doin' me wrong",
-          "zh": "我丈夫迫害我",
+          "zh": "我丈夫亏待我",
           "note": "do sb wrong = 亏待、对不起某人；doin' 是 doing 的街头拼写，让语气更口语化。"
         },
         {
           "id": "l17",
           "text": "Beatin' me, cheatin' me, mistreatin' me...",
-          "zh": "家暴、劈腿、虐待我",
+          "zh": "打我、骗我、虐待我",
           "note": "三个 -ing 动作排比，节奏像一叠控诉。注意 cheat on sb 才是「对某人不忠」，cheat sb 是「欺骗某人」。"
         },
         {
@@ -182,7 +182,7 @@ window.MUSICAL_SONGS["say-no-to-this"] = {
         {
           "id": "l19",
           "text": "I don't have the means to go on",
-          "zh": "我无人可依",
+          "zh": "我没有继续活下去的办法",
           "note": "means = 财力、办法（单复数同形）；go on = 继续下去、活下去。她把自己说成走投无路。",
           "words": [
             {
@@ -258,7 +258,7 @@ window.MUSICAL_SONGS["say-no-to-this"] = {
         {
           "id": "l27",
           "text": "Let her legs spread and said:",
-          "zh": "宽衣解带，说：",
+          "zh": "她张开双腿，说：",
           "note": "直白的身体描写。音乐剧用最短的句子把防线推倒，接下来只剩一个词。"
         },
         {
@@ -328,7 +328,7 @@ window.MUSICAL_SONGS["say-no-to-this"] = {
         {
           "id": "l34",
           "text": "I don't know how to",
-          "zh": "我不知此时",
+          "zh": "我不知道该怎么做",
           "note": "省略句，完整是 I don't know how to say no to this；省掉的部分正是他做不到的事。"
         },
         {
@@ -379,7 +379,7 @@ window.MUSICAL_SONGS["say-no-to-this"] = {
         {
           "id": "l41",
           "text": "I don't know how to",
-          "zh": "我不知此时",
+          "zh": "我不知道该怎么做",
           "note": "重复的坦白：他不是不知道对错，是不知道怎么做。"
         },
         {
@@ -481,19 +481,19 @@ window.MUSICAL_SONGS["say-no-to-this"] = {
         {
           "id": "l55",
           "text": "I said that last time. It became a pastime",
-          "zh": "可是这最后一次，我说了一次又一次",
+          "zh": "我上次也这么说。它成了消遣",
           "note": "双关：last time（最后一次）与 pastime（消遣、打发时间的爱好）押韵对撞，「最后一次」变成了日常消遣。"
         },
         {
           "id": "l56",
           "text": "A month into this endeavor I received a letter",
-          "zh": "就这样挣扎了一个月，我收到了一封信",
+          "zh": "这场勾当进行了一个月后，我收到一封信",
           "note": "a month into sth = 做某事一个月之后；endeavor 是反讽的「事业」，把偷情说成一项工程。"
         },
         {
           "id": "l57",
           "text": "From a Mr. James Reynolds, even better, it said:",
-          "zh": "落款是詹姆斯·雷诺兹，更糟糕的是，信上说：",
+          "zh": "落款是詹姆斯·雷诺兹，更妙的是，信上说：",
           "note": "even better 是反讽：更「妙」的是。观众一听就知道麻烦来了。"
         },
         {
@@ -525,13 +525,13 @@ window.MUSICAL_SONGS["say-no-to-this"] = {
         {
           "id": "l59",
           "text": "And in a prosperous enough position to put wealth",
-          "zh": "您家境富足腰缠万贯",
+          "zh": "而且你处境优渥，足以把财富",
           "note": "prosperous = 富裕的、兴旺的；in a position to do sth = 有条件做某事。下一行才把话说完整。"
         },
         {
           "id": "l60",
           "text": "In the pockets of people like me: down on their luck",
-          "zh": "请施舍我这不幸之人",
+          "zh": "塞进像我这样落魄之人的口袋",
           "note": "down on one's luck = 时运不济、落魄。勒索信把自己写成一无所有的可怜人。",
           "phrases": [
             {
@@ -553,13 +553,13 @@ window.MUSICAL_SONGS["say-no-to-this"] = {
         {
           "id": "l62",
           "text": "Fuuuu—",
-          "zh": "那啥",
+          "zh": "操——",
           "note": "被消音的脏话。字母拉长是喜剧处理，让一个敲诈犯显得粗鄙又可笑。"
         },
         {
           "id": "l63",
           "text": "Uh-oh! You made the wrong sucker a cuckold",
-          "zh": "噢！想给我戴绿帽子，我可不会轻易忍耐",
+          "zh": "噢！你让一个不该惹的家伙当了王八",
           "note": "cuckold = 被戴绿帽的人（名词，也可作动词）；wrong sucker = 你惹错的软柿子。sucker 是「好骗的傻瓜」。",
           "words": [
             {
@@ -574,7 +574,7 @@ window.MUSICAL_SONGS["say-no-to-this"] = {
         {
           "id": "l64",
           "text": "So time to pay the piper for the pants you unbuckled",
-          "zh": "自己系不紧裤腰带，只有乖乖掏钱认栽",
+          "zh": "所以该为解开的裤子付出代价了",
           "note": "pay the piper = 为享乐付出代价（字面是「谁请乐师谁付钱」）；unbuckle one's pants 是露骨的双关。",
           "phrases": [
             {
@@ -677,7 +677,7 @@ window.MUSICAL_SONGS["say-no-to-this"] = {
         {
           "id": "l78",
           "text": "I didn't know any better",
-          "zh": "我真的不知情",
+          "zh": "我当时没想那么多",
           "note": "know better = 明白事理、懂得分辨；not know any better = 不懂事、不知情。这句到底是真是假，剧里故意不给答案。"
         },
         {
@@ -701,13 +701,13 @@ window.MUSICAL_SONGS["say-no-to-this"] = {
         {
           "id": "l82",
           "text": "Just give him what he wants and you can have me",
-          "zh": "我无依无靠，您给他钱，我就是您的",
+          "zh": "只要给他想要的，我就是你的",
           "note": "露骨的交易：付钱给丈夫，就能得到她。这是全剧对「同意」最沉重的一笔。"
         },
         {
           "id": "l83",
           "text": "I don't want you",
-          "zh": "你别过来",
+          "zh": "我不要你",
           "note": "嘴上拒绝，语气虚弱；台词短得像挣扎。"
         },
         {
@@ -719,7 +719,7 @@ window.MUSICAL_SONGS["say-no-to-this"] = {
         {
           "id": "l85",
           "text": "I don't want you",
-          "zh": "你别过来",
+          "zh": "我不要你",
           "note": "第二次说「不要」，却越说越没有分量。"
         },
         {
@@ -731,7 +731,7 @@ window.MUSICAL_SONGS["say-no-to-this"] = {
         {
           "id": "l87",
           "text": "I don't...",
-          "zh": "你别",
+          "zh": "我不……",
           "note": "话没说完，意志先断了。"
         },
         {
@@ -763,7 +763,7 @@ window.MUSICAL_SONGS["say-no-to-this"] = {
         {
           "id": "l91",
           "text": "I don't know how to (Tonight)",
-          "zh": "主啊，告诉我如何（今晚）",
+          "zh": "我不知道该怎么做（今晚）",
           "note": "括号里的 Tonight 属于另一个声部，像有人贴着他耳朵说话，把祷告拉回当下。"
         },
         {
@@ -835,7 +835,7 @@ window.MUSICAL_SONGS["say-no-to-this"] = {
         {
           "id": "l103",
           "text": "When her body's on mine I do not say...",
-          "zh": "当她投怀入抱时我怎能说",
+          "zh": "当她的身体贴上我，我没有说出……",
           "note": "when 引导时间状语从句；do not say 后面又留省略号，说不出口的永远是那个词。"
         },
         {
@@ -953,7 +953,7 @@ window.MUSICAL_SONGS["say-no-to-this"] = {
         {
           "id": "l121",
           "text": "Nobody needs to know",
-          "zh": "你知我知，天知地知",
+          "zh": "没人需要知道",
           "note": "全剧的伏笔：这句自我安慰最后被印成小册子、传遍全国。nobody needs to know = 没必要让任何人知道。",
           "phrases": [
             {
@@ -1164,8 +1164,8 @@ window.MUSICAL_SONGS["say-no-to-this"] = {
       "title": "一场忏悔，而非历史课",
       "titleEn": "A Confession, Not a History Lesson",
       "kind": "craft",
-      "body": "米兰达把这首歌写成一份告解，而不是一堂历史课。汉密尔顿用第一人称开口，对观众说话，像坐在告解室里：「主啊，教我如何说不。」音乐放慢成一首带灵魂乐味道的叙事歌，合唱反复念着歌名，一半是诱惑，一半是祈祷。等到勒索信出现，音乐先引用 18 世纪书信那种平淡客套的语言——「见信安好」——再一头扎进脏话和威胁。米兰达还借用了汉密尔顿 1797 年小册子的结构：财政部长宁愿把整个故事讲出来，也不肯遮掩。于是我们听到一个停不下来解释自己的人，听遍他的借口和誓言，再看着它们一一失效。",
-      "bodyEn": "Miranda builds this song like a confession, not a history lesson. Hamilton speaks in the first person and addresses the audience as if we were sitting in a church: 'Lord, show me how to say no to this.' The score slows into a soul-inflected ballad, and a chorus keeps repeating the title, half temptation and half prayer. When the blackmail letter arrives, the music quotes the flat, formal language of eighteenth-century correspondence—'I hope this letter finds you in good health'—before dropping into threats. Miranda also borrows the shape of Hamilton's own 1797 pamphlet, in which the former Treasury secretary told the whole story rather than hide it. The result is a song about a man who cannot stop explaining himself. We hear every excuse and every vow, and we watch each one fail.",
+      "body": "米兰达把这首歌写成一份告解，而不是一堂历史课。汉密尔顿用第一人称开口，对观众说话，像坐在告解室里：「主啊，教我如何说不。」音乐放慢成一首带灵魂乐味道的叙事歌，合唱反复念着歌名，一半是诱惑，一半是祈祷。等到勒索信出现，歌词先借仿 18 世纪书信那种平淡客套的套语——「见信安好」——再一头扎进脏话和威胁（这句引文是米兰达的歌词，并非史料原信逐字引文）。米兰达还借用了汉密尔顿 1797 年小册子的结构（这是对歌曲结构的解读）：财政部长宁愿把整个故事讲出来，也不肯遮掩。于是我们听到一个停不下来解释自己的人，听遍他的借口和誓言，再看着它们一一失效。",
+      "bodyEn": "Miranda builds this song like a confession, not a history lesson. Hamilton speaks in the first person and addresses the audience as if we were sitting in a church: 'Lord, show me how to say no to this.' The score slows into a soul-inflected ballad, and a chorus keeps repeating the title, half temptation and half prayer. When the blackmail letter arrives, the lyrics mimic the flat, formal language of eighteenth-century correspondence—'I hope this letter finds you in good health'—before dropping into threats; the quoted line is Miranda's lyric, not a verbatim quotation from the historical letter. Miranda also borrows the shape of Hamilton's own 1797 pamphlet, in which the former Treasury secretary told the whole story rather than hide it—a reading of the song's structure rather than a documented borrowing. The result is a song about a man who cannot stop explaining himself. We hear every excuse and every vow, and we watch each one fail.",
       "glossary": [
         {
           "w": "confession",
@@ -1205,7 +1205,7 @@ window.MUSICAL_SONGS["say-no-to-this"] = {
             "Newspaper headlines."
           ],
           "answer": 1,
-          "explain": "文中说歌曲引用 18 世纪书信那种平淡客套的开头，然后转入威胁。"
+          "explain": "文中说歌词借仿 18 世纪书信那种平淡客套的开头，然后转入威胁。"
         }
       ],
       "sources": [

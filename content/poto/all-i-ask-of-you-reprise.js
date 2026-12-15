@@ -37,7 +37,7 @@ window.MUSICAL_SONGS["all-i-ask-of-you-reprise"] = {
         {
           "id": "l2",
           "text": "they'll wonder where I am",
-          "zh": "他们该纳闷我在哪儿了",
+          "zh": "他们会纳闷我在哪儿了",
           "note": "她解释原因：他们会奇怪我去了哪儿。语言点：wonder where I am＝纳闷我在哪儿，where 从句作 wonder 的宾语。"
         },
         {
@@ -80,7 +80,7 @@ window.MUSICAL_SONGS["all-i-ask-of-you-reprise"] = {
         {
           "id": "l6",
           "text": "Be with them at the door",
-          "zh": "守在门边待命",
+          "zh": "你和马儿一起在门口等我",
           "note": "让马和人都在门口守着。语言点：be with them at the door 省略了主语 you，口语里祈使句常这样开头。"
         },
         {
@@ -116,7 +116,7 @@ window.MUSICAL_SONGS["all-i-ask-of-you-reprise"] = {
         {
           "id": "l9",
           "text": "Phantom: I gave you my music",
-          "zh": "魅影：我传授音乐于你",
+          "zh": "魅影：我把我的音乐给了你",
           "note": "魅影的声音第一次进来：我给了你我的音乐。语言点：gave 用过去时，把恩惠说成一笔已经付出的账。",
           "words": [
             {
@@ -153,7 +153,7 @@ window.MUSICAL_SONGS["all-i-ask-of-you-reprise"] = {
         {
           "id": "l12",
           "text": "Denied me and betrayed me",
-          "zh": "拒绝我  背叛我",
+          "zh": "否认我，背叛我",
           "note": "两个动词并列：否认我、背叛我。语言点：deny 与 betray 都用过去式，指控在语法上已经定型。",
           "words": [
             {
@@ -184,7 +184,7 @@ window.MUSICAL_SONGS["all-i-ask-of-you-reprise"] = {
         {
           "id": "l14",
           "text": "When he heard you sing",
-          "zh": "当他沉醉于你的天籁",
+          "zh": "当他听见你歌唱",
           "note": "原因：因为他听见你唱歌。语言点：hear somebody do something 用动词原形，强调听见整个过程。"
         }
       ]
@@ -204,19 +204,19 @@ window.MUSICAL_SONGS["all-i-ask-of-you-reprise"] = {
         {
           "id": "l16",
           "text": "(Say you'll share with me one love, one lifetime)",
-          "zh": "（说你将与我分享一生 白首不离）",
+          "zh": "（说你愿与我共享一份爱，一生一世）",
           "note": "远处飘来二重唱的碎片：说你愿与我共享一生。语言点：括号里的词是另一个场景的声音，通常由包厢或侧台传出。"
         },
         {
           "id": "l17",
           "text": "(Say the word and I will follow you)",
-          "zh": "（誓言既出 我必相随）",
+          "zh": "（只要你一句话，我就会跟随你）",
           "note": "第二块碎片：一句话，我就跟你走。语言点：同一句歌词换了说话人，意思整个反转。"
         },
         {
           "id": "l18",
           "text": "(Share each day with me, each night, each morning)",
-          "zh": "（日日与我共度 相伴朝朝暮暮）",
+          "zh": "（与我分享每一天、每一夜、每一个清晨）",
           "note": "第三块碎片：与我共享每一天。语言点：三个时间词并列，把「未来」具体成一本日历。"
         }
       ]
@@ -230,7 +230,7 @@ window.MUSICAL_SONGS["all-i-ask-of-you-reprise"] = {
         {
           "id": "l19",
           "text": "You will curse the day you did not do",
-          "zh": "你将承受我的诅咒",
+          "zh": "你会诅咒那一天——",
           "note": "诅咒落地：你会诅咒那一天。语言点：curse the day (that) you did not do...＝诅咒你没做……的那一天，the day 后接定语从句。",
           "grammar": [
             {
@@ -246,7 +246,7 @@ window.MUSICAL_SONGS["all-i-ask-of-you-reprise"] = {
         {
           "id": "l20",
           "text": "All that the Phantom asked of you!",
-          "zh": "因你有负于魅影所求",
+          "zh": "你没有做到魅影要求你的一切！",
           "note": "补完句子：你没做到魅影要求的一切。语言点：all that the Phantom asked of you，all 作先行词，关系代词用 that。",
           "phrases": [
             {
@@ -280,7 +280,7 @@ window.MUSICAL_SONGS["all-i-ask-of-you-reprise"] = {
       "title": "那个计划",
       "titleEn": "The Plan",
       "kind": "story",
-      "bodyEn": "Christine cannot stay on the roof. Somebody will notice an empty place in the company, and Madame Giry notices everything. So she does what frightened people do when they are also practical: she makes a plan. Raoul is to order the horses and wait at the door, and she will come down when the performance allows. A few short phrases are enough to sketch out their immediate future. Listen to how ordinary the words are — horses, door, beside me. There is no music of rescue here, only logistics. That is what makes the next entrance so cruel. The two of them are not singing a love duet any more; they are reading out a schedule, and a schedule is exactly the kind of thing that can be overheard.",
+      "bodyEn": "Christine cannot stay on the roof. Somebody will notice an empty place in the company. So she does what frightened people do when they are also practical: she makes a plan. Raoul is to order the horses and wait at the door, and she will come down when the performance allows. A few short phrases are enough to sketch out their immediate future. Listen to how ordinary the words are — horses, door, beside me. The lyrics stop speaking of love and turn to logistics, yet the music is still the melody of “All I Ask of You,” the love duet reprised: the contrast between plain arrangements and familiar romantic music makes the Phantom’s next entrance—and his “I gave you my music…”—more cutting. This passage comes at the start of “All I Ask of You (Reprise),” and the Phantom emerges right after. The two of them are not singing new words of love any more; they are reading out a schedule, and a schedule is exactly the kind of thing that can be overheard.",
       "glossary": [
         {
           "w": "logistics",
@@ -331,6 +331,14 @@ window.MUSICAL_SONGS["all-i-ask-of-you-reprise"] = {
         {
           "title": "The Phantom of the Opera — official site",
           "url": "https://www.phantomoftheopera.com/"
+        },
+        {
+          "title": "KaraFun · All I Ask of You (Reprise) (lyrics)",
+          "url": "https://www.karafun.com/karaoke/the-phantom-of-the-opera-musical/all-i-ask-of-you-reprise/"
+        },
+        {
+          "title": "KaraFun · All I Ask of You (lyrics)",
+          "url": "https://www.karafun.com/karaoke/the-phantom-of-the-opera-musical/all-i-ask-of-you/"
         }
       ]
     },

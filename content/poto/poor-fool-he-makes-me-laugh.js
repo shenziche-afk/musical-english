@@ -59,7 +59,7 @@ window.MUSICAL_SONGS["poor-fool-he-makes-me-laugh"] = {
         {
           "id": "l4",
           "text": "If he knew the truth, he'd never ever go",
-          "zh": "如果他得知了真相，定不会善罢甘休",
+          "zh": "如果他知道了真相，就绝不会走",
           "note": "如果他知道真相，就绝不会走。语言点：If he knew..., he'd never go 是与现在事实相反的虚拟条件句，条件句用过去式，主句用 would 加原形。",
           "grammar": [
             {
@@ -83,7 +83,7 @@ window.MUSICAL_SONGS["poor-fool-he-makes-me-laugh"] = {
         {
           "id": "l5",
           "text": "Did I not instruct that Box Five was to be kept empty?",
-          "zh": "难道我没有交代过五号包厢要为我预留吗？",
+          "zh": "难道我没有吩咐过五号包厢要保持空着吗？",
           "note": "包厢里传来质问：难道我没交代过五号包厢要空着？语言点：instruct that... 后面常接虚拟语气，是上级对下属的正式命令口吻。",
           "words": [
             {
@@ -133,7 +133,7 @@ window.MUSICAL_SONGS["poor-fool-he-makes-me-laugh"] = {
               "d": "把被强调的成分放在 is 后面，其余部分用 who/that 从句承接；这里用来把指责原样弹回给对方。",
               "card": {
                 "front": "It was Madame Giry who heard him first.",
-                "back": "最先听见他说话的人是吉莉夫人。（强调主语）"
+                "back": "最先听见他说话的人是吉里夫人。（强调主语）"
               }
             }
           ]
@@ -218,15 +218,15 @@ window.MUSICAL_SONGS["poor-fool-he-makes-me-laugh"] = {
         {
           "id": "l17",
           "text": "When the role of the Countess will be sung by Miss.Christine Daae",
-          "zh": "那时伯爵夫人一角将会由克莉丝汀·戴叶小姐出演",
-          "note": "换角：伯爵夫人一角改由克里斯汀·戴叶演唱。语言点：will be sung by 是将来时被动态，把一场事故包装成早就安排好的调整。",
+          "zh": "那时伯爵夫人一角将会由克里斯汀·戴耶小姐出演",
+          "note": "换角：伯爵夫人一角改由克里斯汀·戴耶演唱。语言点：will be sung by 是将来时被动态，把一场事故包装成早就安排好的调整。",
           "phrases": [
             {
               "p": "be sung by",
               "type": "被动结构",
               "zh": "由……演唱",
               "ex": "The role will be sung by Miss Christine Daaé.",
-              "exZh": "这个角色将由克里斯汀·戴叶小姐演唱。",
+              "exZh": "这个角色将由克里斯汀·戴耶小姐演唱。",
               "d": "将来时被动态 will be + 过去分词，公告语气，把焦点放在「角色」而不是「人」上。"
             }
           ]
@@ -261,7 +261,7 @@ window.MUSICAL_SONGS["poor-fool-he-makes-me-laugh"] = {
         {
           "id": "l21",
           "text": "Maestro",
-          "zh": "指挥",
+          "zh": "大师！",
           "note": "一声「大师」，是在叫指挥。语言点：Maestro 是对指挥与音乐大师的尊称，重音在第二音节。"
         },
         {
@@ -281,7 +281,7 @@ window.MUSICAL_SONGS["poor-fool-he-makes-me-laugh"] = {
         {
           "id": "l23",
           "text": "Go, go, Christine come with me",
-          "zh": "克莉丝汀，跟我来",
+          "zh": "走吧，走吧，克里斯汀，跟我来",
           "note": "克里斯汀被人拉着走：走，走，跟我来。语言点：go 重复两次制造慌乱，come with me 比 follow me 更急、更像保护。",
           "phrases": [
             {
@@ -309,7 +309,7 @@ window.MUSICAL_SONGS["poor-fool-he-makes-me-laugh"] = {
         {
           "id": "l26",
           "text": "Please remain in your seats",
-          "zh": "请稍安勿躁",
+          "zh": "请留在座位上",
           "note": "请大家留在座位上。语言点：remain in your seats 是广播式的祈使句，remain 比 stay 正式。",
           "words": [
             {

@@ -69,7 +69,7 @@ window.MUSICAL_SONGS["guns-and-ships"] = {
         {
           "id": "l4",
           "text": "Leave the battlefield waving Betsy Ross' flag higher?",
-          "zh": "让罗丝女士缝制的星条旗在战场上飘扬",
+          "zh": "举着贝特西·罗斯的旗帜更高地离开战场？",
           "note": "Betsy Ross 是传说中缝制第一面美国国旗的人；waving... higher 是现在分词短语，描述「让旗子举得更高地离开战场」。"
         },
         {
@@ -197,7 +197,7 @@ window.MUSICAL_SONGS["guns-and-ships"] = {
         {
           "id": "l13",
           "text": "And I'm never gonna stop until I make 'em",
-          "zh": "我不把他们赶尽杀绝",
+          "zh": "我绝不会停手，直到把他们打得倒地、烧成灰",
           "note": "gonna = going to；'em = them。"
         },
         {
@@ -224,7 +224,7 @@ window.MUSICAL_SONGS["guns-and-ships"] = {
         {
           "id": "l16",
           "text": "Watch me engagin' em! Escapin' em!",
-          "zh": "看我潜入又逃脱",
+          "zh": "看我与他们交战，又甩开他们！",
           "note": "engage = 交战；escape = 逃脱；两个动词故意押韵。"
         },
         {
@@ -336,7 +336,7 @@ window.MUSICAL_SONGS["guns-and-ships"] = {
         {
           "id": "l26",
           "text": "We can end this war at Yorktown, cut them off at sea, but",
-          "zh": "我们可以在约克镇结束战争，在海上消灭他们",
+          "zh": "我们可以在约克镇结束战争，在海上切断他们的退路",
           "note": "cut sb off = 切断某人的退路或补给；at sea = 在海上。",
           "phrases": [
             {
@@ -378,7 +378,7 @@ window.MUSICAL_SONGS["guns-and-ships"] = {
         {
           "id": "l30",
           "text": "Sir, he knows what to do in a trench",
-          "zh": "他知道如何布置战壕",
+          "zh": "他知道在战壕里该怎么做",
           "note": "trench = 战壕；in a trench 指在战地、前线。",
           "words": [
             {
@@ -433,7 +433,7 @@ window.MUSICAL_SONGS["guns-and-ships"] = {
         {
           "id": "l36",
           "text": "No one has more resilience",
-          "zh": "没人比他更随机应变",
+          "zh": "没人比他更有韧性",
           "note": "resilience = 韧性、受挫后恢复的能力。",
           "words": [
             {
@@ -475,7 +475,7 @@ window.MUSICAL_SONGS["guns-and-ships"] = {
         {
           "id": "l40",
           "text": "I need my right hand man back!",
-          "zh": "我需要我的左膀右臂",
+          "zh": "我需要我的左膀右臂回来",
           "note": "right hand man = 得力助手、左膀右臂。",
           "phrases": [
             {
@@ -491,7 +491,7 @@ window.MUSICAL_SONGS["guns-and-ships"] = {
         {
           "id": "l41",
           "text": "Ah! Uh, get ya right hand man back",
-          "zh": "是的，你需要",
+          "zh": "啊！呃，把你的得力助手找回来",
           "note": "get ya = get your 的口语；这是伴唱在学华盛顿说话。"
         },
         {
@@ -519,7 +519,7 @@ window.MUSICAL_SONGS["guns-and-ships"] = {
         {
           "id": "l44",
           "text": "To get your right hand man back!",
-          "zh": "让他当你的左膀右臂！",
+          "zh": "把你的左膀右臂找回来！",
           "note": "重复，把「写封信」变成副歌。"
         }
       ]

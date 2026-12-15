@@ -96,7 +96,7 @@ window.MUSICAL_SONGS["the-world-was-wide-enough"] = {
         {
           "id": "l7",
           "text": "Number two!",
-          "zh": "二把手！",
+          "zh": "第二！",
           "note": "第二条：汉密尔顿带了谁来。"
         },
         {
@@ -195,7 +195,7 @@ window.MUSICAL_SONGS["the-world-was-wide-enough"] = {
         {
           "id": "l16",
           "text": "Hamilton drew first position",
-          "zh": "汉密尔顿先停稳",
+          "zh": "汉密尔顿站到了先手位置",
           "note": "drew 是 draw 的过去式，这里指「走到、占据」；first position 是决斗场上先站定的位置。",
           "words": [
             {
@@ -217,7 +217,7 @@ window.MUSICAL_SONGS["the-world-was-wide-enough"] = {
         {
           "id": "l17",
           "text": "Looking, to the world, like a man on a mission",
-          "zh": "放眼四周，好似重任在身",
+          "zh": "在世人看来，他像个身负使命的人",
           "note": "looking like... 现在分词作状语；on a mission = 身负使命，形容汉密尔顿神情专注。",
           "phrases": [
             {
@@ -289,19 +289,19 @@ window.MUSICAL_SONGS["the-world-was-wide-enough"] = {
         {
           "id": "l23",
           "text": "Near the same spot (Near the same spot)",
-          "zh": "你儿子赴死（我儿子赴死）",
+          "zh": "就在同一个地点附近（就在同一个地点附近）",
           "note": "near the same spot = 几乎同一个地点；括号里的重复是另一条声音叠进来，指三年前菲利普·汉密尔顿死在同一个决斗场。"
         },
         {
           "id": "l24",
           "text": "Your son died, is that (My son died, is that)",
-          "zh": "的不远处，是因为",
+          "zh": "你儿子死在那里，是不是（我儿子死在那里，是不是）",
           "note": "is that (why)...? 是口语里的追问「是因为……吗」；两句重叠：伯尔问出口，汉密尔顿在心里回答。"
         },
         {
           "id": "l25",
           "text": "Why—",
-          "zh": "这个吗——",
+          "zh": "因为这个吗——",
           "note": "why 后面的句子被吞掉，双关：既问「为什么」，也问「是不是因为这个」。"
         },
         {
@@ -313,7 +313,7 @@ window.MUSICAL_SONGS["the-world-was-wide-enough"] = {
         {
           "id": "l27",
           "text": "He examined his gun with such rigor?",
-          "zh": "他检查武器像在拼命？",
+          "zh": "他检查枪械竟如此一丝不苟？",
           "note": "rigor = 严谨、一丝不苟；问号表示伯尔的疑惑：他为什么检查得这么仔细？",
           "words": [
             {
@@ -328,7 +328,7 @@ window.MUSICAL_SONGS["the-world-was-wide-enough"] = {
         {
           "id": "l28",
           "text": "I watched as he methodically fiddled with the trigger",
-          "zh": "我眼看他技巧娴熟地调试扳机",
+          "zh": "我眼看他有条不紊地拨弄扳机",
           "note": "methodically = 有条不紊地；fiddle with = 摆弄、拨弄。伯尔把对手的每个动作都解读成杀意。",
           "words": [
             {
@@ -400,7 +400,7 @@ window.MUSICAL_SONGS["the-world-was-wide-enough"] = {
         {
           "id": "l34",
           "text": "Send in your seconds, see if they can set the record straight",
-          "zh": "派出副手，看他们能否把问题谈妥",
+          "zh": "派出你们的副手，看他们能否把事情说清楚",
           "note": "seconds = 决斗副手（second 的复数）；set the record straight = 澄清事实、把话讲清楚。",
           "phrases": [
             {
@@ -467,7 +467,7 @@ window.MUSICAL_SONGS["the-world-was-wide-enough"] = {
         {
           "id": "l39",
           "text": "I had only one thought before the slaughter:",
-          "zh": "血战当前我只有一个想法：",
+          "zh": "屠杀之前我只有一个念头：",
           "note": "slaughter = 屠杀、杀戮；伯尔把决斗称为「屠宰」，语气已经不再是程序说明。",
           "words": [
             {
@@ -504,7 +504,7 @@ window.MUSICAL_SONGS["the-world-was-wide-enough"] = {
         {
           "id": "l42",
           "text": "Look him in the eye, aim no higher",
-          "zh": "对准眼睛，别过头",
+          "zh": "直视他的眼睛，枪口别抬高",
           "note": "look sb in the eye = 直视某人；aim no higher = 别瞄得更高（对着眼睛就行）。像决斗手册里的命令。"
         },
         {
@@ -537,7 +537,7 @@ window.MUSICAL_SONGS["the-world-was-wide-enough"] = {
         {
           "id": "l46",
           "text": "Number ten paces! Fire!—",
-          "zh": "第十 站定！射！——",
+          "zh": "第十步！开枪！——",
           "note": "ten paces = 十步（决斗距离）；fire = 开枪。破折号之后，世界安静下来。",
           "words": [
             {
@@ -576,7 +576,7 @@ window.MUSICAL_SONGS["the-world-was-wide-enough"] = {
         {
           "id": "l48",
           "text": "Is this where it gets me, on my feet, sev’ral feet ahead of me?",
-          "zh": "莫非就是这里，在我脚前，咫尺之距？",
+          "zh": "就是这里要击中我吗？我站着，它就在几步开外？",
           "note": "get sb = 击中、要了某人的命；on my feet 是「还站着」；sev’ral feet ahead = 就在几步之外。死亡被写成空间距离。"
         },
         {
@@ -628,7 +628,7 @@ window.MUSICAL_SONGS["the-world-was-wide-enough"] = {
         {
           "id": "l55",
           "text": "Legacy. What is a legacy?",
-          "zh": "遗赠？什么是遗赠？",
+          "zh": "遗产。什么是遗产？",
           "note": "重复 legacy 并自问，把一次私人死亡提升为对「身后名」的追问。"
         },
         {
@@ -656,7 +656,7 @@ window.MUSICAL_SONGS["the-world-was-wide-enough"] = {
         {
           "id": "l58",
           "text": "America, you great unfinished symphony, you sent for me",
-          "zh": "美利坚，你是未完成的宏伟乐章，你给我机会",
+          "zh": "美利坚，你这未完成的伟大交响曲，你召我前来",
           "note": "unfinished symphony = 未完成的交响曲，把国家比作还在写的乐曲；America 是呼语（直接称呼）。",
           "words": [
             {
@@ -683,7 +683,7 @@ window.MUSICAL_SONGS["the-world-was-wide-enough"] = {
         {
           "id": "l61",
           "text": "Can leave their fingerprints and rise up",
-          "zh": "白手起家留下印记",
+          "zh": "也能留下自己的印记并崛起",
           "note": "leave one's fingerprints = 留下印记、留下痕迹；rise up = 崛起，呼应《My Shot》的「rise up」。"
         },
         {
@@ -705,7 +705,7 @@ window.MUSICAL_SONGS["the-world-was-wide-enough"] = {
         {
           "id": "l63",
           "text": "Wise up. Eyes up",
-          "zh": "快想想。目光往上",
+          "zh": "清醒点。抬头看",
           "note": "wise up = 清醒点、想明白；eyes up = 抬头看。两个 up 短句像临终前的自我提醒。"
         },
         {
@@ -727,7 +727,7 @@ window.MUSICAL_SONGS["the-world-was-wide-enough"] = {
         {
           "id": "l65",
           "text": "Laurens leads a soldiers’ chorus on the other side",
-          "zh": "劳伦斯率领一支纵队在对面",
+          "zh": "劳伦斯在另一边领着一支士兵合唱队",
           "note": "劳伦斯（John Laurens）1782 年战死；在「另一边」，他带着士兵合唱团——《The Story of Tonight》的回收。"
         },
         {
@@ -825,7 +825,7 @@ window.MUSICAL_SONGS["the-world-was-wide-enough"] = {
         {
           "id": "l75",
           "text": "He aims his pistol at the sky—",
-          "zh": "他举起手枪向天空——",
+          "zh": "他举枪瞄准天空——",
           "note": "伯尔描述汉密尔顿把枪口朝天；历史上汉密尔顿确实表示要「把第一枪打空」。"
         },
         {
@@ -867,7 +867,7 @@ window.MUSICAL_SONGS["the-world-was-wide-enough"] = {
         {
           "id": "l79",
           "text": "They row him back across the Hudson",
-          "zh": "他们摇桨载他渡回哈德逊湾",
+          "zh": "他们摇桨载他渡回哈德逊河",
           "note": "把中枪的汉密尔顿划船送回曼哈顿；与开头「我们黎明渡河」形成闭环。"
         },
         {
@@ -959,13 +959,13 @@ window.MUSICAL_SONGS["the-world-was-wide-enough"] = {
         {
           "id": "l90",
           "text": "It takes and it takes and it takes",
-          "zh": "它来势迅猛，瞬息已至，无法逃离",
+          "zh": "它不断夺走，不断夺走，不断夺走",
           "note": "反复的 takes：死亡不断索取；三连重复是音乐剧常见的强调手法。"
         },
         {
           "id": "l91",
           "text": "History obliterates",
-          "zh": "历史容易被遗忘",
+          "zh": "历史会抹去一切",
           "note": "obliterate = 抹去、湮灭；历史会抹掉细节，只留下一个轮廓。",
           "words": [
             {
@@ -980,7 +980,7 @@ window.MUSICAL_SONGS["the-world-was-wide-enough"] = {
         {
           "id": "l92",
           "text": "In every picture it paints",
-          "zh": "画笔纷飞一幕幕",
+          "zh": "在它画下的每一幅画里",
           "note": "it paints 的主语是 history；「历史画下的每一幅画」。"
         },
         {
@@ -992,7 +992,7 @@ window.MUSICAL_SONGS["the-world-was-wide-enough"] = {
         {
           "id": "l94",
           "text": "When Alexander aimed",
-          "zh": "当亚历山大把枪",
+          "zh": "当亚历山大瞄准",
           "note": "aim = 瞄准；句子在这里断行，把「瞄准」悬在半空。"
         },
         {
@@ -1020,13 +1020,13 @@ window.MUSICAL_SONGS["the-world-was-wide-enough"] = {
         {
           "id": "l97",
           "text": "But I’m the one who paid for it",
-          "zh": "却由我来为此偿还余债",
+          "zh": "但付出代价的是我",
           "note": "pay for it = 为此付出代价；the one who... 强调「真正付账的是我」。"
         },
         {
           "id": "l98",
           "text": "I survived, but I paid for it",
-          "zh": "我幸存下来，但要付出代价做交换",
+          "zh": "我活了下来，但付出了代价",
           "note": "survive = 活下来；伯尔说活着也是一种偿还。"
         },
         {

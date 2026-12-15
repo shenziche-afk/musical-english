@@ -72,7 +72,7 @@ window.MUSICAL_SONGS["one-last-time"] = {
         {
           "id": "l6",
           "text": "But whatever it is, Jefferson started it",
-          "zh": "但不过是关于什么的，那一定是杰斐逊的错！",
+          "zh": "但不管是什么事，都是杰斐逊先挑起的",
           "note": "whatever it is = 不管是什么；Jefferson started it 是孩子气的甩锅：「是他先开始的」。"
         },
         {
@@ -90,7 +90,7 @@ window.MUSICAL_SONGS["one-last-time"] = {
         {
           "id": "l9",
           "text": "WASHINGTON — I need a favor",
-          "zh": "我需要帮手",
+          "zh": "我需要你帮个忙",
           "note": "favor = 帮忙、人情；I need a favor 是「我需要你帮个忙」。"
         },
         {
@@ -102,13 +102,13 @@ window.MUSICAL_SONGS["one-last-time"] = {
         {
           "id": "l11",
           "text": "WASHINGTON — Shh. Talk less",
-          "zh": "嘘，安静点",
+          "zh": "嘘，少说话",
           "note": "Shh 是嘘声；Talk less 呼应第一幕伯尔的名言 talk less, smile more，也提醒汉密尔顿管住嘴。"
         },
         {
           "id": "l12",
           "text": "HAMILTON — I'll use the press",
-          "zh": "我会找家报社，",
+          "zh": "我会利用报界",
           "note": "the press = 新闻界、报纸；汉密尔顿想用舆论战反击。"
         }
       ]
@@ -227,7 +227,7 @@ window.MUSICAL_SONGS["one-last-time"] = {
         {
           "id": "l24",
           "text": "And then we'll teach them how to say goodbye",
-          "zh": "然后我们将准备教他们道别",
+          "zh": "然后我们会教他们如何道别",
           "note": "teach sb how to do sth = 教某人如何做某事；them 指美国人民。"
         },
         {
@@ -265,7 +265,7 @@ window.MUSICAL_SONGS["one-last-time"] = {
         {
           "id": "l29",
           "text": "HAMILTON — Sir, with Britain and France on the verge of war, is this the best time-",
-          "zh": "先生，英国和法国间战争一触即发，现在是最好的时机----",
+          "zh": "先生，英国和法国间战争一触即发，现在是最合适的时机吗——",
           "note": "with + 宾语 + 介词短语 = 随着……；on the verge of war = 战争一触即发；is this the best time? 是反问。",
           "grammar": [
             {
@@ -303,19 +303,19 @@ window.MUSICAL_SONGS["one-last-time"] = {
         {
           "id": "l32",
           "text": "WASHINGTON — Pick up a pen, start writing",
-          "zh": "拿只笔，开始记吧",
+          "zh": "拿起笔，开始写吧",
           "note": "pick up a pen = 拿起笔；两个祈使句连着下，华盛顿不容置疑。"
         },
         {
           "id": "l33",
           "text": "I wanna talk about what I have learned",
-          "zh": "我要分享我所得",
+          "zh": "我想谈谈我学到的东西",
           "note": "what I have learned = 我所学到的东西，是名词性从句作宾语。"
         },
         {
           "id": "l34",
           "text": "The hard-won wisdom I have earned",
-          "zh": "那些历经艰难的\"胜利智慧\"",
+          "zh": "我用半生换来的、来之不易的智慧",
           "note": "hard-won = 来之不易的；wisdom = 智慧；earned 与 learned 呼应，强调经验换来的教训。",
           "words": [
             {
@@ -338,13 +338,13 @@ window.MUSICAL_SONGS["one-last-time"] = {
         {
           "id": "l35",
           "text": "HAMILTON — As far as the people are concerned",
-          "zh": "但对目前的人民来说",
+          "zh": "就人民而言",
           "note": "as far as sb is concerned = 对某人来说、就某人而言；汉密尔顿换了个角度劝。"
         },
         {
           "id": "l36",
           "text": "You have to serve, you could continue to serve-",
-          "zh": "您必须任职，您必须继续任职",
+          "zh": "您必须服务国家，您本可以继续任职——",
           "note": "have to = 必须；could continue to = 可以继续。汉密尔顿在劝总统连任。"
         },
         {
@@ -432,7 +432,7 @@ window.MUSICAL_SONGS["one-last-time"] = {
         {
           "id": "l49",
           "text": "It outlives me when I'm gone",
-          "zh": "即使在我逝去后，也能不朽",
+          "zh": "我离去后，它会比我活得更久",
           "note": "outlive = 比……活得久；it 指国家与制度。华盛顿说国家会活得比他久。",
           "words": [
             {
@@ -543,7 +543,7 @@ window.MUSICAL_SONGS["one-last-time"] = {
         {
           "id": "l60",
           "text": "HAMILTON & WASHINGTON — The hope that my country will view them with indulgence. And that after forty-five years of my life dedicated to its service with an upright zeal, the faults of incompetent abilities will be consigned to oblivion, as I myself must soon be to the mansions of rest. I anticipate with pleasing expectation that retreat in which I promise myself to realize the sweet enjoyment of partaking, in the midst of my fellow-citizens, the benign influence of good laws under a free government, the ever-favorite object of my heart, and the happy reward, as I trust of our mutual cares, labors, and dangers.",
-          "zh": "而且我也将怀着一种希望，愿我的国家永远宽恕这些错误；我秉持正直的热忱，献身为国家服务，已经四十五年，希望我因为能力薄弱而犯的过失，会随着我不久以后长眠地下而湮没无闻。我以欢欣的期待心情，指望在我切盼实现的退休之后，我将与我的同胞们愉快地分享自由政府治下完善的法律的温暖,这是我一直衷心向往的目标，并且我相信，这也是我们相互关怀，共同努力和赴汤蹈火的优厚报酬",
+          "zh": "而且我也将怀着一种希望，愿我的国家永远宽恕这些错误；我秉持正直的热忱，献身为国家服务，已经四十五年，希望我因为能力薄弱而犯的过失，会随着我不久以后长眠地下而湮没无闻。我以欢欣的期待心情，指望在我切盼实现的退休之后，我将与我的同胞们愉快地分享自由政府治下完善的法律的温暖，这是我一直衷心向往的目标，并且我相信，这也是我们相互关怀，共同努力和赴汤蹈火的优厚报酬",
           "note": "继续原文：view them with indulgence = 宽容看待这些错误；forty-five years of my life dedicated to its service = 献身国家四十五年；mansions of rest = 安息之所，是死亡的委婉说法。"
         }
       ]
@@ -777,7 +777,7 @@ window.MUSICAL_SONGS["one-last-time"] = {
       "title": "散文改成二重唱",
       "titleEn": "Turning Prose into a Duet",
       "kind": "craft",
-      "bodyEn": "Miranda turns a long 1796 newspaper letter into a two-man scene. First he invents a private conversation: Hamilton arrives expecting a fight over Jefferson and learns that Washington wants a farewell address. Then the song widens into a duet, with Washington explaining why he must go and Hamilton insisting the country still needs him. The most unusual choice comes at the end, when the show sets aside rhyme and lets the characters read Washington's actual words. Those quoted lines, drawn from the real Farewell Address, are followed by a callback to \"History Has Its Eyes on You\". In the original production Christopher Jackson sang the role; the finale grows from a conversation into a public farewell.",
+      "bodyEn": "Miranda turns Washington’s Farewell Address, published in a Philadelphia newspaper on September 19, 1796, into a two-man scene. First he invents a private conversation: Hamilton arrives expecting a fight over Jefferson and learns that Washington wants a farewell address. Then the song widens into a duet, with Washington explaining why he must go and Hamilton insisting the country still needs him. The most unusual choice comes at the end, when the show sets aside rhyme and lets the characters read Washington's actual words. Those quoted lines, drawn from the real Farewell Address, are followed by a callback to \"History Has Its Eyes on You\". In the original production Christopher Jackson sang the role; the finale grows from a conversation into a public farewell.",
       "glossary": [
         {
           "w": "letter",

@@ -37,7 +37,7 @@ window.MUSICAL_SONGS["overture"] = {
         {
           "id": "l2",
           "text": "From our saviours",
-          "zh": "是由我们的救星",
+          "zh": "由我们的救星带来",
           "note": "From our saviours：由我们的救星（带来）。合唱用短句堆气势。",
           "phrases": [
             {
@@ -53,7 +53,7 @@ window.MUSICAL_SONGS["overture"] = {
         {
           "id": "l3",
           "text": "From our saviours",
-          "zh": "是由我们的救星",
+          "zh": "由我们的救星带来",
           "note": "同一句重复，合唱声部接力，音量一层层加上去。"
         },
         {
@@ -74,15 +74,15 @@ window.MUSICAL_SONGS["overture"] = {
         {
           "id": "l5",
           "text": "The trumpets of Carthage resound",
-          "zh": "迦太基号角再次响起",
-          "note": "The trumpets of Carthage resound：迦太基的号角再次响起。resound 是「回响、响彻」。",
+          "zh": "迦太基的号角响彻四方",
+          "note": "The trumpets of Carthage resound：迦太基的号角响彻四方。resound 是「回响、响彻」。",
           "words": [
             {
               "w": "resound",
               "ipa": "/rɪˈzaʊnd/",
               "pos": "v.",
               "zh": "回响；响彻",
-              "d": "re-（回）+ sound。号角声「再次响起」。"
+              "d": "re-（回）+ sound。号角声回响、响彻四方。"
             }
           ]
         },
@@ -104,7 +104,7 @@ window.MUSICAL_SONGS["overture"] = {
         {
           "id": "l7",
           "text": "Hark to our step on the ground",
-          "zh": "听这整齐的踏步声",
+          "zh": "听我们踏在地上的脚步声",
           "note": "Hark to our step：听我们的脚步。hark 是古雅的「听」，歌剧台词常用。",
           "words": [
             {
@@ -119,7 +119,7 @@ window.MUSICAL_SONGS["overture"] = {
         {
           "id": "l8",
           "text": "Hear the drums",
-          "zh": "战鼓声响起",
+          "zh": "听那鼓声",
           "note": "Hear the drums：鼓声。短句，配合乐队定音鼓。",
           "grammar": [
             {
@@ -136,7 +136,7 @@ window.MUSICAL_SONGS["overture"] = {
           "id": "l9",
           "text": "Hannibal comes",
           "zh": "汉尼拔来了",
-          "note": "Hannibal comes：汉尼拔来了。三个词收束，主角登场。",
+          "note": "Hannibal comes：汉尼拔来了。两个词收束，主角登场。",
           "grammar": [
             {
               "t": "第三人称单数 + s",

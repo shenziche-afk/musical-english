@@ -41,7 +41,7 @@ window.MUSICAL_SONGS["alexander-hamilton"] = {
             },
             {
               "t": "主语被拉长",
-              "d": "a bastard…and a Scotsman 之后又插入 dropped…（分词短语）和 by providence…（介词短语），谓语被推到第 4 行。这是英语长句最常见的「悬挂」结构。"
+              "d": "a bastard…and a Scotsman 之后又插入 dropped…（分词短语）和 by providence…（介词短语），谓语被推到第 5 行。这是英语长句最常见的「悬挂」结构。"
             }
           ],
           "words": [
@@ -94,7 +94,7 @@ window.MUSICAL_SONGS["alexander-hamilton"] = {
             },
             {
               "t": "介词短语嵌套",
-              "d": "in the middle of / a forgotten spot / in the Caribbean，三个介词短语一层套一层。翻译时从后往前拆最顺。"
+              "d": "in the middle of 和 in the Caribbean 两个介词短语嵌套，a forgotten spot 是名词短语。翻译时从后往前拆最顺。"
             },
             {
               "t": "a forgotten spot",
@@ -107,7 +107,7 @@ window.MUSICAL_SONGS["alexander-hamilton"] = {
               "ipa": "/ˌkærɪˈbiːən/",
               "pos": "n./adj.",
               "zh": "加勒比海（的）",
-              "d": "重音在 -rib-，拼写里有两个 r、一个 b。"
+              "d": "重音在 -be-（/biː/），拼写里有一个 r、两个 b。"
             }
           ],
           "phrases": [
@@ -189,7 +189,7 @@ window.MUSICAL_SONGS["alexander-hamilton"] = {
               "exZh": "他们多年生活在污秽贫困中。"
             }
           ],
-          "sound": "impoverished 五个音节，squalor 两个，一长一短，像喘不上气。",
+          "sound": "impoverished 四个音节，squalor 两个，一长一短，像喘不上气。",
           "bg": [
             "caribbean"
           ]
@@ -203,7 +203,7 @@ window.MUSICAL_SONGS["alexander-hamilton"] = {
         {
           "id": "l5",
           "text": "Grow up to be a hero and a scholar?",
-          "zh": "最终能够成为一个伟人与学界巨富？",
+          "zh": "最终能够成为一个英雄与一位学者？",
           "note": "谓语终于出现：grow up to be。到这里，跨了四行的问句才闭合。",
           "grammar": [
             {
@@ -371,7 +371,7 @@ window.MUSICAL_SONGS["alexander-hamilton"] = {
         {
           "id": "l9",
           "text": "By being a self-starter",
-          "zh": "依靠自学以塑",
+          "zh": "靠着自我驱动、主动进取",
           "note": "self-starter 是合成词：self-（自我）+ starter（启动者）。英语里 self- 开头的词很多，构词规律很整齐。",
           "grammar": [
             {
@@ -521,13 +521,13 @@ window.MUSICAL_SONGS["alexander-hamilton"] = {
         {
           "id": "l14",
           "text": "Inside, he was longing for something to be a part of",
-          "zh": "内心中却在寻找一种信仰来守护",
+          "zh": "内心里渴望找到可以归属的东西",
           "note": "long for = 渴望；something to be a part of = 一个可以归属的东西。"
         },
         {
           "id": "l15",
           "text": "The brother was ready to beg, steal, borrow, or barter",
-          "zh": "这小子已经准备去讨去偷去借或乖乖做一个商户",
+          "zh": "这小子已经准备去讨、去偷、去借或以物易物",
           "note": "the brother 是称呼「这小子」；beg / steal / borrow / barter 四个动词并列，节奏感很强。barter 是以物易物。"
         },
         {
@@ -758,7 +758,7 @@ window.MUSICAL_SONGS["alexander-hamilton"] = {
         {
           "id": "l30",
           "text": "Half-dead sittin in their own sick, the scent thick",
-          "zh": "在病房中忍受污浊空气与病害",
+          "zh": "半死不活地坐在自己的呕吐物里，气味浓重",
           "note": "sick 这里作名词，指呕吐物/病；the scent thick 是独立主格：气味浓重。"
         },
         {
@@ -770,13 +770,13 @@ window.MUSICAL_SONGS["alexander-hamilton"] = {
         {
           "id": "l32",
           "text": "Moved in with a cousin, the cousin committed suicide",
-          "zh": "过继到了表兄家，表兄却又自我了结",
+          "zh": "搬去和表兄同住，表兄却自杀了",
           "note": "省略主语 He：He moved in with a cousin；commit suicide = 自杀。"
         },
         {
           "id": "l33",
           "text": "Left him with nothin’ but ruined pride, something new inside",
-          "zh": "没留任何东西给他，除了傲骨上新添的伤疤",
+          "zh": "没留任何东西给他，除了破碎的自尊，内心还多了样新东西",
           "note": "leave sb with sth = 给某人留下……；nothing but = 只有。ruined pride 破碎的自尊。"
         },
         {
@@ -830,7 +830,7 @@ window.MUSICAL_SONGS["alexander-hamilton"] = {
         {
           "id": "l36",
           "text": "He started retreatin’ and readin’ every treatise on the shelf",
-          "zh": "他忍住哭泣，开始贪婪地笃学古今",
+          "zh": "他开始退隐书斋，贪婪地研读书架上的每一部论著",
           "note": "retreatin’ / readin’ 是 retreating / reading 掉了 -g 的口语写法。retreat 本是「撤退」，这里指退回到书堆里。",
           "words": [
             {
@@ -886,7 +886,7 @@ window.MUSICAL_SONGS["alexander-hamilton"] = {
         {
           "id": "l40",
           "text": "Without a cent of restitution",
-          "zh": "承受不住一分的债务",
+          "zh": "一分钱赔偿都拿不到",
           "note": "Without a cent of restitution = 一分钱赔偿都拿不到。restitution 赔偿。"
         },
         {
@@ -942,7 +942,7 @@ window.MUSICAL_SONGS["alexander-hamilton"] = {
         {
           "id": "l45",
           "text": "The bow of a ship headed for a new land",
-          "zh": "一艘航船，驶向新大陆的海港",
+          "zh": "一艘驶向新大陆的船",
           "note": "the bow 读 /baʊ/，船头；headed for = 驶向。",
           "words": [
             {
@@ -1035,13 +1035,13 @@ window.MUSICAL_SONGS["alexander-hamilton"] = {
         {
           "id": "l56",
           "text": "We are waiting in the wings for you(Waiting in the wings for you)",
-          "zh": "我们在岸上等你到来 （在岸上等你到来 ）",
+          "zh": "我们在幕后等你登场 （在岸上等你到来 ）",
           "note": "in the wings 本指舞台侧幕，引申「在幕后等待上场」。"
         },
         {
           "id": "l57",
           "text": "You could never back down",
-          "zh": "你永远都停不下自己的脚步",
+          "zh": "你从不肯退让认输",
           "note": "back down = 退让、认输；could never = 从来没能。",
           "phrases": [
             {
@@ -1085,7 +1085,7 @@ window.MUSICAL_SONGS["alexander-hamilton"] = {
         {
           "id": "l61",
           "text": "Will they know what you overcame?",
-          "zh": "他们可知你所经历的这些？",
+          "zh": "他们可知你战胜了什么吗？",
           "note": "overcome 的过去式是 overcame；what you overcame 是宾语从句：你战胜了什么。"
         },
         {
@@ -1118,7 +1118,7 @@ window.MUSICAL_SONGS["alexander-hamilton"] = {
         {
           "id": "l65",
           "text": "See if you can spot him",
-          "zh": "看聚光灯是否已落于他身上",
+          "zh": "看看你能不能认出他",
           "note": "spot 作动词「认出、发现」；see if you can spot him = 看看你能不能认出他。",
           "words": [
             {
@@ -1417,9 +1417,9 @@ window.MUSICAL_SONGS["alexander-hamilton"] = {
     {
       "id": "question",
       "title": "为什么用问句开场",
-      "body": "灯光暗下。一个人走上前，没有自我介绍，而是问了一个问题：一个私生子、孤儿、妓女的儿子、苏格兰人的后代，怎么能长成英雄和学者？句子太长，跨了四行才说完。观众等着谓语，其实也在等汉密尔顿的未来。这个问题就是整部剧的论点：是出身决定你，还是你自己决定？Miranda 本可以从传记讲起，却选择了一个问句，因为问句会让观众前倾。",
+      "body": "灯光暗下。一个人走上前，没有自我介绍，而是问了一个问题：一个私生子、孤儿、妓女的儿子、苏格兰人的后代，怎么能长成英雄和学者？句子太长，在歌词排版中跨了四行才说完。观众等着谓语，其实也在等汉密尔顿的未来。这个问题常被视作整部剧的论点（也可说是一种解读）：是出身决定你，还是你自己决定？Miranda 本可以从传记讲起，却选择了一个问句，因为问句会让观众前倾。",
       "titleEn": "Why Open With a Question",
-      "bodyEn": "The lights go down. A man steps forward and does not introduce himself. He asks a question: how does a bastard, orphan, son of a whore and a Scotsman grow up to be a hero and a scholar? The sentence is so long that it takes four lines to finish. The audience waits for the main verb after the long subject, and in that wait they are already waiting for Hamilton’s future. That question is the thesis of the whole musical: does birth decide who you become, or do you decide? Miranda could have begun with a biography. He chose a question instead, because a question makes the audience lean forward.",
+      "bodyEn": "The lights go down. A man steps forward and does not introduce himself. He asks a question: how does a bastard, orphan, son of a whore and a Scotsman grow up to be a hero and a scholar? In the lyrics as printed, the sentence is so long that it takes four lines to finish. The audience waits for the main verb after the long subject, and in that wait they are already waiting for Hamilton’s future. That question is often read as the thesis of the whole musical (a critical reading rather than a factual claim): does birth decide who you become, or do you decide? Miranda could have begun with a biography. He chose a question instead, because a question makes the audience lean forward.",
       "glossary": [
         {
           "w": "thesis",

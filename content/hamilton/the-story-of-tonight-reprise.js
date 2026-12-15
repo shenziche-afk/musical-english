@@ -166,7 +166,7 @@ window.MUSICAL_SONGS["the-story-of-tonight-reprise"] = {
         {
           "id": "l15",
           "text": "To the newly not poor of us!",
-          "zh": "婚后，贫穷的我们将重生！",
+          "zh": "敬我们当中新近脱贫的人！",
           "note": "to the newly not poor of us = 敬我们当中「新近不再贫穷」的人。newly 修饰 not poor，语法上很调皮。"
         },
         {
@@ -272,7 +272,7 @@ window.MUSICAL_SONGS["the-story-of-tonight-reprise"] = {
         {
           "id": "l28",
           "text": "Ignore them. Congrats to you, Lieutenant Colonel",
-          "zh": "别踩这帮人。祝贺你，晋升中校啦！",
+          "zh": "别理这帮人。祝贺你，中校！",
           "note": "ignore them = 别理他们；lieutenant colonel = 中校，汉密尔顿当时的军衔。",
           "words": [
             {
@@ -287,7 +287,7 @@ window.MUSICAL_SONGS["the-story-of-tonight-reprise"] = {
         {
           "id": "l29",
           "text": "I wish I had your command instead of manning George’s journal",
-          "zh": "我希望能入你麾下，而不是给华盛顿当助手",
+          "zh": "我希望能拥有你那样的指挥权，而不是给华盛顿处理文书",
           "note": "I wish I had your command instead of manning George’s journal = 真希望我有你那样的指挥权，而不是给乔治（华盛顿）当文书。command 指军队指挥职位；man 作动词是「操作、值守」。",
           "words": [
             {
@@ -407,7 +407,7 @@ window.MUSICAL_SONGS["the-story-of-tonight-reprise"] = {
         {
           "id": "l43",
           "text": "Man…",
-          "zh": "啥呀",
+          "zh": "唉……",
           "note": "man = 无奈的口头语，相当于「唉、兄弟」。"
         },
         {
@@ -462,7 +462,7 @@ window.MUSICAL_SONGS["the-story-of-tonight-reprise"] = {
         {
           "id": "l49",
           "text": "She’s married to a British officer",
-          "zh": "嫁的是个英军官兵",
+          "zh": "她嫁的是一名英军军官",
           "note": "a British officer = 一名英军军官。在独立战争时期，这层身份格外敏感。"
         },
         {
@@ -638,7 +638,7 @@ window.MUSICAL_SONGS["the-story-of-tonight-reprise"] = {
       "title": "有夫之妇",
       "titleEn": "A Married Woman",
       "kind": "story",
-      "bodyEn": "Near the end of the wedding celebration, Burr admits that he has “a special someone on the side,” and then explains why he cannot bring her: she is married, and her husband is a British officer. The woman was Theodosia Bartow Prevost, ten years older than Burr. She lived at the Hermitage in Ho-Ho-Kus, New Jersey, with children from her marriage to James Marcus Prevost, a major in the British army’s 60th Regiment. While her husband was away, Burr visited, wrote, and waited. Prevost died in 1781, and in 1782 Burr married Theodosia. Their daughter, also named Theodosia, was born in 1783. In the musical, Burr’s caution is played for comedy. In the record, it was a patient courtship that ended in marriage once she was free.",
+      "bodyEn": "Near the end of the wedding celebration, Burr admits that he has “a special someone on the side,” and then explains why he cannot bring her: she is married, and her husband is a British officer. The woman was Theodosia Bartow Prevost, almost ten years older than Burr. She lived at the Hermitage in Ho-Ho-Kus, New Jersey, with children from her marriage to James Marcus Prevost, a major in the British army’s 60th Regiment who later rose to lieutenant colonel. While her husband was away, Burr visited, wrote, and waited. Prevost died in 1781, and in 1782 Burr married Theodosia. Their daughter, also named Theodosia, was born in 1783. In the musical, Burr’s caution is played for comedy. In the record, it was a patient courtship that ended in marriage once she was free.",
       "glossary": [
         {
           "w": "regiment",

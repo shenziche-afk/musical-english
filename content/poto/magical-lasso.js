@@ -70,7 +70,7 @@ window.MUSICAL_SONGS["magical-lasso"] = {
         {
           "id": "l4",
           "text": "Or he will catch you with his magical lasso",
-          "zh": "否则他会用魔法套索勒住你",
+          "zh": "否则他会用魔法套索套住你",
           "note": "警告落地：否则他会用「魔法套索」把你套走。语言点：or 在这里等于 otherwise（否则）；catch 与 lasso 搭配，套索是后台传说里的招牌道具。",
           "words": [
             {
@@ -99,13 +99,13 @@ window.MUSICAL_SONGS["magical-lasso"] = {
         {
           "id": "l6",
           "text": "Those who speak of what they know",
-          "zh": "吉莉夫人：那些爱乱嚼舌根的",
+          "zh": "吉里夫人：那些说出自己所知之事的人",
           "speaker": "MADAME GIRY",
-          "note": "吉莉夫人接过话头，语气从闲聊变成训诫。语言点：Those who...＝「……的那些人」，后面接定语从句，是格言体的标准开头。",
+          "note": "吉里夫人接过话头，语气从闲聊变成训诫。语言点：Those who...＝「……的那些人」，后面接定语从句，是格言体的标准开头。",
           "grammar": [
             {
               "t": "Those who… 格言句式",
-              "d": "Those who + 从句用来给「某一类人」下判断，常见于谚语和训诫；这里吉莉夫人用它警告全体后台人员。",
+              "d": "Those who + 从句用来给「某一类人」下判断，常见于谚语和训诫；这里吉里夫人用它警告全体后台人员。",
               "card": {
                 "front": "Those who talk too much learn the price of silence.",
                 "back": "话多的人终会懂得沉默的代价。"
@@ -116,7 +116,7 @@ window.MUSICAL_SONGS["magical-lasso"] = {
         {
           "id": "l7",
           "text": "find too late that prudent silence is wise",
-          "zh": "懂得沉默是金时 往往追悔莫及",
+          "zh": "发现审慎的沉默才算明智，却为时已晚",
           "note": "等明白「谨慎的沉默」才算聪明，已经太晚。语言点：find too late that...＝发现得太晚；prudent 比 careful 更书面，带「为自己打算」的意味。",
           "phrases": [
             {
@@ -140,7 +140,7 @@ window.MUSICAL_SONGS["magical-lasso"] = {
         {
           "id": "l8",
           "text": "Joseph Buquet, hold your tongue",
-          "zh": "闭嘴吧 乔瑟夫·布凯",
+          "zh": "闭嘴吧，约瑟夫·布凯",
           "note": "点名：约瑟夫·布凯，管好你的舌头。语言点：hold your tongue＝闭嘴、别多嘴，语气比 be quiet 重得多。",
           "phrases": [
             {
