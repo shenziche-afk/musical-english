@@ -361,6 +361,7 @@
     show: "hamilton",
     revealed: false,
     tab: "graph",
+    collapsed: false,
     selected: { hamilton: "alexander", poto: "phantom" },
     artwork: null,
     artworkTrigger: null,
@@ -368,6 +369,10 @@
   };
   var dialogEl = null;
   var booted = false;
+  var COLLAPSE_MIN_SCROLL = 28;
+  var RESTORE_UP_DELTA = 12;
+  var RECOLLAPSE_DOWN_DELTA = 16;
+  var scrollState = { lastTop: 0, peakTop: 0, resumeTop: 0, lastMax: null };
 
   function esc(s) {
     if (window.ME && typeof window.ME.esc === "function") return window.ME.esc(s);
@@ -447,10 +452,10 @@
 
   function tabsFor(show) {
     return [
-      { id: "graph", label: "人物关系" },
-      { id: "plot", label: "剧情时间线" },
-      { id: "history", label: "历史时间线" },
-      { id: "compare", label: show.id === "poto" ? "小说 vs 音乐剧" : "史实 vs 舞台" }
+      { id: "graph", label: "人物关系", shortLabel: "人物" },
+      { id: "plot", label: "剧情时间线", shortLabel: "剧情" },
+      { id: "history", label: "历史时间线", shortLabel: "历史" },
+      { id: "compare", label: show.id === "poto" ? "小说 vs 音乐剧" : "史实 vs 舞台", shortLabel: "对照" }
     ];
   }
 
@@ -974,7 +979,7 @@
     return '<div class="atlas-shell">' +
       '<header class="atlas-head">' +
         '<div class="atlas-head-title"><p class="atlas-kicker">剧目地图 · Atlas</p><h2 class="serif" id="atlasTitle"></h2><p class="atlas-sub" id="atlasSub"></p></div>' +
-        '<button type="button" class="atlas-close" data-atlas-action="close" aria-label="关闭剧目地图">关闭</button>' +
+        '<button type="button" class="atlas-close" data-atlas-action="close" aria-label="关闭剧目地图"><span class="atlas-close-label">关闭</span><span class="atlas-close-icon" aria-hidden="true">×</span></button>' +
       "</header>" +
       '<div class="atlas-controls">' +
         '<div class="atlas-showbar" id="atlasShowbar" role="group" aria-label="切换剧目"></div>' +
@@ -986,11 +991,19 @@
     "</div>";
   }
 
+  function bindAtlasBodyScroll(d) {
+    if (!d || !d.querySelector) return;
+    var body = d.querySelector("#atlasBody");
+    if (!body || !body.addEventListener || body._atlasScrollBound) return;
+    body._atlasScrollBound = true;
+    body.addEventListener("scroll", onAtlasBodyScroll, { passive: true });
+  }
+
   function ensureDialog() {
     if (dialogEl) return dialogEl;
     if (typeof document === "undefined" || !document.createElement || !document.body) return null;
     var existing = document.getElementById && document.getElementById("atlasDialog");
-    if (existing) { dialogEl = existing; return dialogEl; }
+    if (existing) { dialogEl = existing; bindAtlasBodyScroll(dialogEl); return dialogEl; }
     var d = document.createElement("dialog");
     d.id = "atlasDialog";
     d.className = "reader atlas-dialog";
@@ -1009,6 +1022,7 @@
       });
     }
     dialogEl = d;
+    bindAtlasBodyScroll(d);
     return d;
   }
 
@@ -1057,7 +1071,8 @@
       var active = t.id === state.tab;
       return '<button type="button" role="tab" class="atlas-tab' + (active ? " is-active" : "") + '" id="atlasTab-' + t.id +
         '" data-atlas-action="tab" data-tab="' + t.id + '" aria-controls="atlasPanel-' + t.id +
-        '" aria-selected="' + active + '" tabindex="' + (active ? "0" : "-1") + '">' + esc(t.label) + "</button>";
+        '" aria-label="' + esc(t.label) + '" aria-selected="' + active + '" tabindex="' + (active ? "0" : "-1") + '">' +
+        '<span class="atlas-tab-full">' + esc(t.label) + '</span><span class="atlas-tab-short" aria-hidden="true">' + esc(t.shortLabel || t.label) + "</span></button>";
     }).join("");
   }
 
@@ -1664,12 +1679,113 @@
     if (state.tab === "graph") centerGraphOnSelected();
   }
 
+  function isCompactViewport() {
+    if (typeof window === "undefined" || typeof window.matchMedia !== "function") return false;
+    try {
+      return !!window.matchMedia("(max-width: 560px)").matches ||
+        (!!window.matchMedia("(max-width: 900px)").matches && !!window.matchMedia("(max-height: 500px)").matches);
+    } catch (e) { return false; }
+  }
+
+  function moveFocusOutOfControls() {
+    if (!dialogEl || !dialogEl.querySelector || typeof document === "undefined") return;
+    var active = document.activeElement;
+    var controls = dialogEl.querySelector(".atlas-controls");
+    if (!active || !controls || !controls.contains || !controls.contains(active)) return;
+    var target = dialogEl.querySelector(".atlas-tab.is-active") || dialogEl.querySelector(".atlas-close");
+    if (target && target.focus) {
+      try { target.focus(); } catch (e) {}
+    }
+  }
+
+  function setCollapsed(next) {
+    next = !!next;
+    if (state.collapsed === next) return;
+    if (next) moveFocusOutOfControls();
+    state.collapsed = next;
+    if (dialogEl && dialogEl.setAttribute) dialogEl.setAttribute("data-atlas-collapsed", next ? "true" : "false");
+  }
+
+  function resetCompactScroll(body) {
+    state.collapsed = false;
+    scrollState.lastTop = 0;
+    scrollState.peakTop = 0;
+    scrollState.resumeTop = 0;
+    scrollState.lastMax = null;
+    if (dialogEl && dialogEl.setAttribute) dialogEl.setAttribute("data-atlas-collapsed", "false");
+    if (body && typeof body.scrollTop === "number" && body.scrollTop !== 0) {
+      try { body.scrollTop = 0; } catch (e) {}
+    }
+  }
+
+  function onAtlasBodyScroll() {
+    if (!state.open || !state.revealed || !isCompactViewport()) {
+      if (state.collapsed) setCollapsed(false);
+      return;
+    }
+    var body = part("#atlasBody");
+    if (!body) return;
+    var max = Math.max(0, (body.scrollHeight || 0) - (body.clientHeight || 0));
+    if (max <= 0) {
+      if (state.collapsed) setCollapsed(false);
+      scrollState.lastTop = 0;
+      scrollState.peakTop = 0;
+      scrollState.resumeTop = 0;
+      scrollState.lastMax = 0;
+      return;
+    }
+    var rawTop = body.scrollTop || 0;
+    var top = Math.max(0, Math.min(max, rawTop));
+    var prevTop = scrollState.lastTop;
+    var prevMax = scrollState.lastMax;
+    scrollState.lastTop = top;
+    scrollState.lastMax = max;
+    if (!state.collapsed) {
+      if (top < COLLAPSE_MIN_SCROLL) {
+        scrollState.resumeTop = 0;
+        return;
+      }
+      if (prevMax !== null && max < prevMax - 1) return;
+      if (top > prevTop && top >= scrollState.resumeTop + RECOLLAPSE_DOWN_DELTA) {
+        scrollState.peakTop = top;
+        setCollapsed(true);
+      }
+    } else {
+      if (prevMax !== null && max < prevMax - 1) {
+        scrollState.peakTop = Math.min(scrollState.peakTop, max);
+      }
+      if (top > scrollState.peakTop) scrollState.peakTop = top;
+      if (top <= 2 || top <= scrollState.peakTop - RESTORE_UP_DELTA) {
+        scrollState.resumeTop = top;
+        scrollState.peakTop = top;
+        setCollapsed(false);
+      }
+    }
+  }
+
+  function onAtlasResize() {
+    if (!state.open) return;
+    if (!isCompactViewport()) {
+      if (state.collapsed) setCollapsed(false);
+      return;
+    }
+    if (state.collapsed) {
+      var body = part("#atlasBody");
+      if (body && (body.scrollHeight || 0) <= (body.clientHeight || 0)) setCollapsed(false);
+    }
+  }
+
   function renderAll() {
     var d = ensureDialog();
     if (!d) return;
     var show = ATLAS[state.show] || ATLAS.hamilton;
     if (TABS.indexOf(state.tab) < 0) state.tab = "graph";
-    if (d.setAttribute) d.setAttribute("data-atlas-show", show.id);
+    state.collapsed = false;
+    if (d.setAttribute) {
+      d.setAttribute("data-atlas-show", show.id);
+      d.setAttribute("data-atlas-revealed", state.revealed ? "true" : "false");
+      d.setAttribute("data-atlas-collapsed", "false");
+    }
     var title = part("#atlasTitle");
     if (title) title.textContent = show.zh + " · 剧目地图";
     var sub = part("#atlasSub");
@@ -1678,6 +1794,7 @@
     renderSpoiler(show);
     renderTabs(show);
     renderBody(show);
+    resetCompactScroll(part("#atlasBody"));
   }
 
   function updateGraphSelection() {
@@ -1990,6 +2107,9 @@
       document.addEventListener("click", onDocumentClick);
       document.addEventListener("keydown", onDocumentKeydown);
     }
+    if (typeof window !== "undefined" && window.addEventListener) {
+      try { window.addEventListener("resize", onAtlasResize); } catch (e) {}
+    }
     if (queryAtlasWanted()) {
       open(queryShow() || currentShow());
     }
@@ -2012,6 +2132,7 @@
         show: state.show,
         revealed: state.revealed,
         tab: state.tab,
+        collapsed: state.collapsed,
         artwork: state.artwork,
         selected: { hamilton: state.selected.hamilton, poto: state.selected.poto }
       };

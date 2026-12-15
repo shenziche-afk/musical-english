@@ -451,6 +451,34 @@ check("atlas.css 桌面人物索引默认一行摘要、可展开且限制高度
 check("atlas.js 切换人物时重置详情滚动到顶部并切换 graph 滚动模式",
   /detail\.scrollTop\s*=\s*0/.test(atlasJs) &&
   /classList\.toggle\("is-graph"/.test(atlasJs));
+check("atlas.css 手机顶栏两行紧凑布局：修复剧透区纵向 flex-basis 撑开并兼容横屏/安全区",
+  /@media \(max-width: 560px\), \(max-width: 900px\) and \(max-height: 500px\)/.test(css) &&
+  /\.atlas-dialog\[data-atlas-revealed="true"\] \.atlas-spoiler\.is-mini\s*\{[^}]*flex:\s*0\s+0\s+auto/s.test(css) &&
+  /\.atlas-dialog\[data-atlas-revealed="true"\] \.atlas-spoiler\.is-mini\s*\{[^}]*position[^}]*\}|@media[\s\S]*?\.atlas-dialog\[data-atlas-revealed="true"\] \.atlas-spoiler\.is-mini \.atlas-spoiler-text\s*\{[^}]*clip-path:\s*inset\(50%\)/s.test(css) &&
+  /@media \(max-width: 560px\), \(max-width: 900px\) and \(max-height: 500px\)[\s\S]*?\.atlas-head-title\s*\{[^}]*clip-path:\s*inset\(50%\)/s.test(css) &&
+  /@media \(max-width: 560px\), \(max-width: 900px\) and \(max-height: 500px\)[\s\S]*?\.atlas-close-icon\s*\{[^}]*display:\s*inline-block/s.test(css) &&
+  /@media \(max-width: 560px\), \(max-width: 900px\) and \(max-height: 500px\)[\s\S]*?\.atlas-tabs\s*\{[^}]*grid-template-columns:\s*repeat\(4,\s*minmax\(0,\s*1fr\)\)/s.test(css) &&
+  /@media \(max-width: 560px\), \(max-width: 900px\) and \(max-height: 500px\)[\s\S]*?env\(safe-area-inset-top\)/s.test(css) &&
+  /@media \(max-width: 560px\), \(max-width: 900px\) and \(max-height: 500px\)[\s\S]*?env\(safe-area-inset-left\)/s.test(css));
+check("atlas.js 关闭按钮含无障碍标签与 × 图标结构，并同步显示剧透状态属性",
+  /aria-label="关闭剧目地图"><span class="atlas-close-label">关闭<\/span><span class="atlas-close-icon" aria-hidden="true">×<\/span>/.test(atlasJs) &&
+  /setAttribute\("data-atlas-revealed"/.test(atlasJs));
+check("atlas.css 手机滚动折叠态一行四栏目+关闭，320 可切换短栏目字样",
+  /\.atlas-tab-short\s*\{[^}]*display:\s*none/s.test(css) &&
+  /\.atlas-tab-full\s*\{[^}]*display:\s*none/s.test(css) &&
+  /@media \(max-width: 360px\)[\s\S]*?\.atlas-tab-short\s*\{[^}]*display:\s*inline/s.test(css) &&
+  /@media \(max-width: 560px\), \(max-width: 900px\) and \(max-height: 500px\)[\s\S]*?\.atlas-dialog\[data-atlas-revealed="true"\]\[data-atlas-collapsed="true"\] \.atlas-controls\s*\{[^}]*display:\s*none/s.test(css) &&
+  /@media \(max-width: 560px\), \(max-width: 900px\) and \(max-height: 500px\)[\s\S]*?\.atlas-dialog\[data-atlas-revealed="true"\]\[data-atlas-collapsed="true"\] \.atlas-tabs\s*\{[^}]*padding:[^}]*safe-area-inset-right/s.test(css) &&
+  /\.atlas-dialog\[data-atlas-revealed="true"\]\[data-atlas-collapsed="true"\] \.atlas-head\s*\{[^}]*top:\s*calc\(1\.5px/s.test(css));
+check("atlas.js 手机滚动折叠阈值/防抖/恢复/焦点与重置逻辑",
+  /COLLAPSE_MIN_SCROLL\s*=\s*28/.test(atlasJs) && /RESTORE_UP_DELTA\s*=\s*12/.test(atlasJs) &&
+  /RECOLLAPSE_DOWN_DELTA\s*=\s*16/.test(atlasJs) &&
+  /addEventListener\("scroll",\s*onAtlasBodyScroll,\s*\{\s*passive:\s*true\s*\}\)/.test(atlasJs) &&
+  /moveFocusOutOfControls/.test(atlasJs) && /\.atlas-controls/.test(atlasJs) &&
+  /data-atlas-collapsed/.test(atlasJs) &&
+  /if \(max <= 0\)/.test(atlasJs) && /isCompactViewport/.test(atlasJs) &&
+  /resetCompactScroll\(part\("#atlasBody"\)\)/.test(atlasJs) &&
+  /aria-label="' \+ esc\(t\.label\)/.test(atlasJs) && /atlas-tab-short/.test(atlasJs));
 
 /* ---------- 4. 无清单回退、旧入口与对话框交互 ---------- */
 const oldOpenBtn = new El("atlasOpen", "button");
@@ -464,6 +492,11 @@ check("点击旧 #atlasOpen 入口打开 dialog.reader 对话框", !!dlg && dlg.
 check("对话框具备可访问名称、模态标记与当前剧目主题",
   dlg.getAttribute("aria-labelledby") === "atlasTitle" && dlg.getAttribute("aria-modal") === "true" &&
   dlg.getAttribute("data-atlas-show") === "hamilton" && els.get("atlasTitle").textContent.includes("汉密尔顿"));
+check("对话框关闭按钮保留可访问标签并提供移动端 × 图标结构",
+  /aria-label="关闭剧目地图"/.test(dlg.innerHTML) && /class="atlas-close-label">关闭</.test(dlg.innerHTML) &&
+  /class="atlas-close-icon" aria-hidden="true">×</.test(dlg.innerHTML));
+check("对话框打开与展开时同步 data-atlas-revealed 状态",
+  dlg.getAttribute("data-atlas-revealed") === "false");
 check("打开时同步 atlas=1 到地址栏且不重复注入 CSS",
   locationObj.search.includes("atlas=1") &&
   document.head.children.filter((c) => c.id === "atlasStyles").length === 1);
@@ -485,7 +518,7 @@ function clickAction(attrs) {
 }
 clickAction({ "data-atlas-action": "reveal" });
 let state = api.getState();
-check("展开剧透后显示标签栏与人物关系图", state.revealed === true && tabsEl.hidden === false &&
+check("展开剧透后显示标签栏与人物关系图", state.revealed === true && dlg.getAttribute("data-atlas-revealed") === "true" && tabsEl.hidden === false &&
   /role="tab"/.test(tabsEl.innerHTML) && /aria-selected="true"/.test(tabsEl.innerHTML) &&
   /class="atlas-graph"/.test(bodyEl.innerHTML) &&
   /data-atlas-node="alexander"/.test(bodyEl.innerHTML) && /tabindex="0" role="button"/.test(bodyEl.innerHTML));
@@ -1068,6 +1101,56 @@ const deepEsc = { key: "Escape", preventDefault() { this.prevented = true; } };
 fireDoc("keydown", deepEsc);
 check("直接链接对话框仍可用 Escape 关闭并清理 atlas 参数",
   deepApi.isOpen() === false && !/atlas=1/.test(locationObj.search) && /show=poto/.test(locationObj.search));
+
+/* ---------- 10. 手机滚动折叠状态机（DOM 桩 + matchMedia 模拟） ---------- */
+(function () {
+  const prevMatchMedia = win.matchMedia;
+  win.matchMedia = function () { return { matches: true }; };
+  const collapseApi = resetEnv("?show=hamilton&view=home&atlas=1", "hamilton");
+  const collapseDlg = els.get("atlasDialog");
+  const collapseBody = els.get("atlasBody");
+  collapseBody.scrollHeight = 2000;
+  collapseBody.clientHeight = 700;
+  collapseApi.revealSpoilers();
+  check("手机显示剧透后初始未折叠且 data-atlas-collapsed=false",
+    collapseApi.getState().collapsed === false && collapseDlg.getAttribute("data-atlas-collapsed") === "false");
+  collapseBody.scrollTop = 20;
+  collapseBody.dispatch("scroll");
+  check("小于折叠阈值不触发折叠", collapseApi.getState().collapsed === false);
+  collapseBody.scrollTop = 60;
+  collapseBody.dispatch("scroll");
+  check("向下超过阈值折叠为一行并设置 data-atlas-collapsed=true",
+    collapseApi.getState().collapsed === true && collapseDlg.getAttribute("data-atlas-collapsed") === "true");
+  collapseBody.scrollTop = 54;
+  collapseBody.dispatch("scroll");
+  check("折叠后小幅回滑抖动（<6px）不恢复", collapseApi.getState().collapsed === true);
+  collapseBody.scrollTop = 40;
+  collapseBody.dispatch("scroll");
+  check("往回滑一小段（≥12px）立即恢复两行且无需回到顶部",
+    collapseApi.getState().collapsed === false && collapseBody.scrollTop > 0 && collapseDlg.getAttribute("data-atlas-collapsed") === "false");
+  collapseBody.scrollTop = 200;
+  collapseBody.dispatch("scroll");
+  collapseApi.selectTab("plot", false);
+  check("切换栏目恢复两行并把正文滚动重置到顶部",
+    collapseApi.getState().collapsed === false && collapseBody.scrollTop === 0 && collapseDlg.getAttribute("data-atlas-collapsed") === "false");
+  collapseBody.scrollTop = 120;
+  collapseBody.dispatch("scroll");
+  collapseApi.selectShow("poto");
+  check("切换剧目回到门禁且不保留折叠状态",
+    collapseApi.getState().revealed === false && collapseApi.getState().collapsed === false && collapseDlg.getAttribute("data-atlas-collapsed") === "false");
+  collapseBody.scrollTop = 120;
+  collapseBody.dispatch("scroll");
+  check("未确认剧透时滚动不折叠", collapseApi.getState().collapsed === false && collapseDlg.getAttribute("data-atlas-collapsed") === "false");
+  collapseApi.revealSpoilers();
+  collapseBody.scrollHeight = 680;
+  collapseBody.clientHeight = 700;
+  collapseBody.scrollTop = 100;
+  collapseBody.dispatch("scroll");
+  check("短内容无法滚动时不折叠", collapseApi.getState().collapsed === false);
+  collapseApi.close();
+  if (prevMatchMedia === undefined) delete win.matchMedia;
+  else win.matchMedia = prevMatchMedia;
+})();
 
 console.log("\n通过 " + passed + " 项");
 if (fails.length) {
