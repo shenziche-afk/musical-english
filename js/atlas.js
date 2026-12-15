@@ -32,6 +32,7 @@
   ];
 
   var KIND_LABELS = {
+    background: "时代背景 / 阵营关系（虚线，非私人对立）",
     ally: "盟友/合作",
     rival: "对立/竞争",
     love: "爱情/婚姻",
@@ -111,8 +112,8 @@
             bio: "伊莱莎的姐姐，1780年已嫁给英国国会议员约翰·丘奇。音乐剧把她写成与汉密尔顿智识相当的知己，并用《Satisfied》虚构了一段她为妹妹退让的内心独白。",
             tracks: [5, 11, 26, 38],
             sourceIds: ["h_angelica_oup", "h_angelica_nysm"] },
-          { id: "washington", name: "乔治·华盛顿", nameEn: "George Washington", short: "华盛顿", role: "总司令 · 导师与政治靠山", group: "政治", x: 580, y: 170,
-            bio: "大陆军总司令、美国首任总统。汉密尔顿自1777年起担任他的副官，两人既有深厚信任也有冲突；音乐剧用《History Has Its Eyes on You》和《One Last Time》写出他对继承者的告诫与退出。",
+          { id: "washington", name: "乔治·华盛顿", nameEn: "George Washington", short: "华盛顿", role: "大陆军总司令与首任总统 · 汉密尔顿的统帅与总统", group: "政治", x: 590, y: 135,
+            bio: "大陆军总司令、美国首任总统。1777 年，汉密尔顿成为大陆军总司令华盛顿的副官。1789 年，华盛顿出任总统，任命汉密尔顿为首任财政部长。两人既有深厚信任也有分歧；音乐剧用《History Has Its Eyes on You》和《One Last Time》写出他对继承者的告诫与退出。",
             tracks: [8, 19, 32],
             sourceIds: ["h_wash", "h_farewell"] },
           { id: "jefferson", name: "托马斯·杰斐逊", nameEn: "Thomas Jefferson", short: "杰斐逊", role: "国务卿 · 财政政策的政敌", group: "政治", x: 700, y: 54,
@@ -123,8 +124,8 @@
             bio: "美国宪法的重要设计者，与汉密尔顿、杰伊合写《联邦党人文集》。1790年代他与汉密尔顿在国债与首都问题上达成妥协，随后又在财政与外交政策上成为对手。",
             tracks: [23, 25, 28, 31, 42],
             sourceIds: ["h_madison", "h_fed"] },
-          { id: "king", name: "乔治三世", nameEn: "King George III", short: "乔治三世", role: "英国国王 · 殖民地的宗主", group: "政治", x: 710, y: 172,
-            bio: "北美殖民地独立前的英国君主。音乐剧把北美独立战争与英美关系写成他反复出现的独唱抒情曲《You'll Be Back》，以流行情歌戏仿失恋与失落的帝国。",
+          { id: "king", name: "乔治三世", nameEn: "King George III", short: "乔治三世", role: "英国国王 · 英国王权的舞台化身", group: "政治", x: 705, y: 255,
+            bio: "北美殖民地独立前的英国君主，英国王权的舞台化身。音乐剧用《You'll Be Back》《What Comes Next?》《I Know Him》三首独唱，以失恋口吻讲述北美独立，把英美关系戏仿成一段“分手”；他与北美独立运动构成阵营层面的时代背景，并非与汉密尔顿的私人恩怨或个人对立。",
             tracks: [7, 21, 33],
             sourceIds: ["h_king_royal", "h_king_loc"] },
           { id: "lafayette", name: "拉法叶侯爵", nameEn: "Marquis de Lafayette", short: "拉法叶", role: "法国志愿军官 · 战友", group: "革命", x: 630, y: 292,
@@ -153,7 +154,7 @@
           { from: "alexander", to: "eliza", kind: "love", label: "夫妻", shortLabel: "夫妻", note: "1780年相识并结婚。音乐剧用《Helpless》写相遇、《That Would Be Enough》写家庭，再用《Burn》《It's Quiet Uptown》写裂痕与宽恕。", tracks: [10, 17, 38, 41], sourceIds: ["h_eliza", "h_morristown"] },
           { from: "alexander", to: "angelica", kind: "complex", label: "姻亲与知己", shortLabel: "知己/姻亲", note: "安吉莉卡是伊莱莎的姐姐，也是汉密尔顿长期通信的知己。《Satisfied》把她对汉密尔顿的欣赏写成舞台上的内心独白，但史实中没有依据表明她曾为妹妹让出婚约。", tracks: [11, 26], sourceIds: ["h_angelica_oup", "h_angelica_nysm"] },
           { from: "eliza", to: "angelica", kind: "kin", label: "姐妹", shortLabel: "姐妹", note: "斯凯勒家的姐妹，安吉莉卡与伊莱莎一生保持亲密通信；《The Schuyler Sisters》把她们与佩吉一同带上街头。", tracks: [5, 11], sourceIds: ["h_eliza", "h_angelica_nysm"] },
-          { from: "alexander", to: "washington", kind: "mentor", label: "上下级与政治伙伴", shortLabel: "上下级", note: "汉密尔顿任华盛顿副官多年，后来成为其内阁财政部长。两人因战争指挥方式发生过冲突，但政治上彼此倚重。", tracks: [8, 16, 19, 32], sourceIds: ["h_wash"] },
+          { from: "alexander", to: "washington", kind: "mentor", label: "副官与统帅 · 财政部长与总统", shortLabel: "副官与统帅", note: "1777 年，汉密尔顿成为大陆军总司令华盛顿的副官。1789 年，华盛顿出任总统，任命汉密尔顿为首任财政部长。", tracks: [8, 16, 19, 32], sourceIds: ["h_wash"] },
           { from: "alexander", to: "jefferson", kind: "rival", label: "政敌", shortLabel: "政敌", note: "围绕国债、银行、外交与中央政府权力，两人在华盛顿内阁中针锋相对；《Cabinet Battle #1》《#2》把他们的辩论写成说唱对决。", tracks: [25, 30, 31], sourceIds: ["h_jefferson", "h_house_bank"] },
           { from: "jefferson", to: "madison", kind: "ally", label: "政治盟友", shortLabel: "盟友", note: "杰斐逊与麦迪逊共同反对汉密尔顿的财政政策，并在1790年代逐步组织起民主共和党。", tracks: [24, 28, 31], sourceIds: ["h_jefferson", "h_madison"] },
           { from: "alexander", to: "madison", kind: "complex", label: "合著者与政敌", shortLabel: "合作/对立", note: "两人曾与杰伊合写《联邦党人文集》，又在1790年围绕国债与首都选址达成政治妥协，随后成为政敌。", tracks: [23, 28, 31], sourceIds: ["h_fed", "h_compromise"] },
@@ -161,7 +162,7 @@
           { from: "alexander", to: "laurens", kind: "ally", label: "挚友与战友", shortLabel: "挚友", note: "劳伦斯是汉密尔顿最亲近的朋友之一，两人都反对奴隶制；《The Story of Tonight》与《My Shot》写出他们的共同理想。", tracks: [3, 4, 14], sourceIds: ["h_laurens"] },
           { from: "laurens", to: "lafayette", kind: "ally", label: "战友", shortLabel: "战友", note: "劳伦斯与拉法叶在革命战争中并肩作战，也都是汉密尔顿年轻朋友圈的一员。", tracks: [4, 18], sourceIds: ["h_laurens", "h_lafayette"] },
           { from: "alexander", to: "mulligan", kind: "ally", label: "革命同伴", shortLabel: "同伴", note: "穆里根是汉密尔顿在纽约的革命同伴；音乐剧把两人与劳伦斯、拉法叶放在同一首举杯歌里。", tracks: [3, 4], sourceIds: ["h_mulligan"] },
-          { from: "alexander", to: "king", kind: "rival", label: "殖民地与宗主国", shortLabel: "对立", note: "北美殖民地与英国王权的冲突构成全剧历史背景；乔治三世的三首歌从英王视角戏仿这段“分手”。", tracks: [7, 21, 33], sourceIds: ["h_king_royal", "h_king_loc"] },
+          { from: "alexander", to: "king", kind: "background", label: "时代背景 · 英王与独立运动阵营", shortLabel: "时代背景", note: "汉密尔顿投身北美独立运动，乔治三世在剧中代表英国王权。虚线标出这场政治冲突的背景，不表示两人有私人恩怨。", tracks: [7, 21, 33], sourceIds: ["h_king_royal", "h_king_loc"] },
           { from: "alexander", to: "philip", kind: "kin", label: "父子", shortLabel: "父子", note: "汉密尔顿对长子寄予厚望；菲利普1801年决斗身亡后，他在《It's Quiet Uptown》中陷入悲痛。", tracks: [22, 39, 40, 41], sourceIds: ["h_philip"] },
           { from: "eliza", to: "philip", kind: "kin", label: "母子", shortLabel: "母子", note: "伊莱莎在儿子临终前与汉密尔顿一同守在床边；《Stay Alive (Reprise)》把家庭悲剧推向顶点。", tracks: [40, 41], sourceIds: ["h_eliza", "h_philip"] },
           { from: "alexander", to: "maria", kind: "complex", label: "婚外情与丑闻", shortLabel: "丑闻", note: "玛丽亚·雷诺兹与丈夫詹姆斯借曝光私情勒索汉密尔顿；汉密尔顿在1797年自行公开小册子，以私德换取政治清白。", tracks: [27, 37], sourceIds: ["h_maria_founders", "h_maria_pbs"] }
@@ -975,8 +976,10 @@
         '<div class="atlas-head-title"><p class="atlas-kicker">剧目地图 · Atlas</p><h2 class="serif" id="atlasTitle"></h2><p class="atlas-sub" id="atlasSub"></p></div>' +
         '<button type="button" class="atlas-close" data-atlas-action="close" aria-label="关闭剧目地图">关闭</button>' +
       "</header>" +
-      '<div class="atlas-showbar" id="atlasShowbar" role="group" aria-label="切换剧目"></div>' +
-      '<div class="atlas-spoiler" id="atlasSpoiler" role="status" aria-live="polite"></div>' +
+      '<div class="atlas-controls">' +
+        '<div class="atlas-showbar" id="atlasShowbar" role="group" aria-label="切换剧目"></div>' +
+        '<div class="atlas-spoiler" id="atlasSpoiler" role="status" aria-live="polite"></div>' +
+      "</div>" +
       '<div class="atlas-tabs" id="atlasTabs" role="tablist" aria-label="剧目地图栏目"></div>' +
       '<div class="atlas-body" id="atlasBody"></div>' +
       '<div class="atlas-artwork-view" id="atlasArtwork" hidden></div>' +
@@ -1070,15 +1073,26 @@
     "</div>";
   }
 
-  function charIndexHtml(show) {
+  function isNarrowViewport() {
+    if (typeof window !== "undefined" && typeof window.matchMedia === "function") {
+      try { return !!window.matchMedia("(max-width: 900px)").matches; } catch (e) {}
+    }
+    return false;
+  }
+
+  function charIndexHtml(show, hintHtml) {
     var sel = selectedId(show);
-    return '<div class="atlas-char-index" role="group" aria-label="人物索引">' +
-      '<span class="atlas-index-label">人物索引</span>' +
-      show.graph.nodes.map(function (n) {
-        return '<button type="button" class="atlas-char-btn' + (n.id === sel ? " is-active" : "") +
-          '" data-atlas-action="char" data-atlas-index="' + n.id + '" data-char="' + n.id +
-          '" aria-pressed="' + (n.id === sel) + '">' + esc(englishName(n)) + "</button>";
-      }).join("") + "</div>";
+    var openAttr = isNarrowViewport() ? " open" : "";
+    return '<details class="atlas-index-details"' + openAttr + '>' +
+      '<summary class="atlas-index-summary"><span class="atlas-index-summary-label">人物索引 · ' + show.graph.nodes.length +
+        ' 人</span><span class="atlas-index-summary-state" aria-hidden="true">展开</span></summary>' +
+      '<div class="atlas-char-index" role="group" aria-label="人物索引">' +
+        show.graph.nodes.map(function (n) {
+          return '<button type="button" class="atlas-char-btn' + (n.id === sel ? " is-active" : "") +
+            '" data-atlas-action="char" data-atlas-index="' + n.id + '" data-char="' + n.id +
+            '" aria-pressed="' + (n.id === sel) + '">' + esc(englishName(n)) + "</button>";
+        }).join("") +
+      "</div>" + (hintHtml || "") + "</details>";
   }
 
   function safeExternalUrl(url) {
@@ -1093,14 +1107,16 @@
         ? '<a class="atlas-credit-url" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' + esc(portraitLinkLabel(p)) + "</a>"
         : esc(url || "—");
       return '<div class="atlas-detail-block atlas-credit" data-atlas-credit="portrait">' +
-        '<h4>原画与馆藏信息</h4>' +
-        '<dl class="atlas-credit-list">' +
-          '<div><dt>artist</dt><dd>' + esc(p.artist || "—") + "</dd></div>" +
-          '<div><dt>date</dt><dd>' + esc(p.date || "—") + "</dd></div>" +
-          '<div><dt>museum</dt><dd>' + esc(p.museum || "—") + "</dd></div>" +
-          '<div><dt>url</dt><dd>' + urlHtml + "</dd></div>" +
-          '<div><dt>license</dt><dd>' + esc(p.license || "—") + "</dd></div>" +
-        "</dl>" +
+        '<details class="atlas-credit-details">' +
+          '<summary class="atlas-credit-summary"><span class="atlas-credit-heading">原画与馆藏信息</span><span class="atlas-credit-toggle" aria-hidden="true"></span></summary>' +
+          '<dl class="atlas-credit-list">' +
+            '<div><dt>artist</dt><dd>' + esc(p.artist || "—") + "</dd></div>" +
+            '<div><dt>date</dt><dd>' + esc(p.date || "—") + "</dd></div>" +
+            '<div><dt>museum</dt><dd>' + esc(p.museum || "—") + "</dd></div>" +
+            '<div><dt>url</dt><dd>' + urlHtml + "</dd></div>" +
+            '<div><dt>license</dt><dd>' + esc(p.license || "—") + "</dd></div>" +
+          "</dl>" +
+        "</details>" +
         '<button type="button" class="atlas-btn atlas-btn-art" data-atlas-action="artwork" data-char="' + node.id + '">查看原画</button>' +
       "</div>";
     }
@@ -1250,38 +1266,113 @@
     return len;
   }
 
-  function routeEdgePath(t, nameBoxes) {
+  function polylineClearForEdge(points, obstacles, fromId, toId) {
+    for (var i = 0; i < points.length - 1; i++) {
+      var a = points[i], b = points[i + 1];
+      for (var j = 0; j < obstacles.length; j++) {
+        var ob = obstacles[j];
+        if (ob.nodeId === fromId && ob.type === "avatar" && i === 0) continue;
+        if (ob.nodeId === toId && ob.type === "avatar" && i === points.length - 2) continue;
+        if (segmentHitsBox(a.x, a.y, b.x, b.y, ob)) return false;
+      }
+    }
+    return true;
+  }
+
+  function pointInsideObstacle(p, obstacles) {
+    for (var i = 0; i < obstacles.length; i++) {
+      var b = obstacles[i];
+      if (p.x > b.left + 0.5 && p.x < b.right - 0.5 && p.y > b.top + 0.5 && p.y < b.bottom - 0.5) return true;
+    }
+    return false;
+  }
+
+  function cornerPoints(obstacles, margin) {
+    var pts = [], seen = {};
+    obstacles.forEach(function (b) {
+      var left = Math.max(4, b.left - margin), right = Math.min(796, b.right + margin);
+      var top = Math.max(4, b.top - margin), bottom = Math.min(476, b.bottom + margin);
+      [[left, top], [right, top], [left, bottom], [right, bottom]].forEach(function (xy) {
+        var key = xy[0].toFixed(1) + "|" + xy[1].toFixed(1);
+        if (!seen[key]) { seen[key] = true; pts.push({ x: xy[0], y: xy[1] }); }
+      });
+    });
+    return pts;
+  }
+
+  function segmentAllowedForRoute(a, b, ia, ib, nodeCount, obstacles, fromId, toId) {
+    for (var j = 0; j < obstacles.length; j++) {
+      var ob = obstacles[j];
+      if (ob.nodeId === fromId && ob.type === "avatar" && ia === 0) continue;
+      if (ob.nodeId === toId && ob.type === "avatar" && ib === nodeCount - 1) continue;
+      if (segmentHitsBox(a.x, a.y, b.x, b.y, ob)) return false;
+    }
+    return true;
+  }
+
+  function shortestVisibilityPath(start, end, corners, obstacles, fromId, toId) {
+    var nodes = [start].concat(corners, [end]);
+    var n = nodes.length;
+    var dist = new Array(n), prev = new Array(n), used = new Array(n);
+    for (var i = 0; i < n; i++) { dist[i] = Infinity; prev[i] = -1; used[i] = false; }
+    dist[0] = 0;
+    for (var iter = 0; iter < n; iter++) {
+      var u = -1, bestD = Infinity;
+      for (var k = 0; k < n; k++) {
+        if (!used[k] && dist[k] < bestD) { bestD = dist[k]; u = k; }
+      }
+      if (u < 0) break;
+      if (u === n - 1) break;
+      used[u] = true;
+      for (var v = 0; v < n; v++) {
+        if (used[v] || v === u) continue;
+        if (!segmentAllowedForRoute(nodes[u], nodes[v], u, v, n, obstacles, fromId, toId)) continue;
+        var dx = nodes[u].x - nodes[v].x, dy = nodes[u].y - nodes[v].y;
+        var nd = dist[u] + Math.sqrt(dx * dx + dy * dy);
+        if (nd < dist[v]) { dist[v] = nd; prev[v] = u; }
+      }
+    }
+    if (prev[n - 1] < 0) return null;
+    var path = [], cur = n - 1;
+    while (cur >= 0) { path.unshift(nodes[cur]); cur = prev[cur]; }
+    return path;
+  }
+
+  function routeEdgePath(t, obstacles, fromId, toId) {
     var start = { x: t.x1, y: t.y1 };
     var end = { x: t.x2, y: t.y2 };
     var straight = [start, end];
-    if (polylineClear(straight, nameBoxes)) return straight;
-    var hits = nameBoxes.filter(function (b) { return segmentHitsBox(start.x, start.y, end.x, end.y, b); });
-    var cands = [];
-    var margin = 5;
-    hits.forEach(function (b) {
-      var l = Math.max(6, b.left - margin), r = Math.min(794, b.right + margin);
-      var tp = Math.max(6, b.top - margin), bt = Math.min(474, b.bottom + margin);
-      cands.push({ x: l, y: tp }, { x: r, y: tp }, { x: l, y: bt }, { x: r, y: bt });
+    if (polylineClearForEdge(straight, obstacles, fromId, toId)) return straight;
+    var hits = obstacles.filter(function (b) {
+      if ((b.nodeId === fromId || b.nodeId === toId) && b.type === "avatar") return false;
+      return segmentHitsBox(start.x, start.y, end.x, end.y, b);
     });
+    var cands = cornerPoints(hits, 5).filter(function (p) { return !pointInsideObstacle(p, obstacles); });
+    if (!cands.length) cands = cornerPoints(obstacles, 5).filter(function (p) { return !pointInsideObstacle(p, obstacles); });
     var best = null, bestLen = Infinity;
     cands.forEach(function (w) {
       var pts = [start, w, end];
-      if (!polylineClear(pts, nameBoxes)) return;
+      if (!polylineClearForEdge(pts, obstacles, fromId, toId)) return;
       var len = pathLength(pts);
       if (len < bestLen) { bestLen = len; best = pts; }
     });
     if (best) return best;
-    for (var i = 0; i < cands.length; i++) {
-      for (var j = 0; j < cands.length; j++) {
-        var p1 = cands[i], p2 = cands[j];
-        if (p1.x === p2.x && p1.y === p2.y) continue;
-        var pts2 = [start, p1, p2, end];
-        if (!polylineClear(pts2, nameBoxes)) continue;
-        var len2 = pathLength(pts2);
-        if (len2 < bestLen) { bestLen = len2; best = pts2; }
+    if (cands.length <= 24) {
+      for (var i = 0; i < cands.length; i++) {
+        for (var j = 0; j < cands.length; j++) {
+          var p1 = cands[i], p2 = cands[j];
+          if (p1.x === p2.x && p1.y === p2.y) continue;
+          var pts2 = [start, p1, p2, end];
+          if (!polylineClearForEdge(pts2, obstacles, fromId, toId)) continue;
+          var len2 = pathLength(pts2);
+          if (len2 < bestLen) { bestLen = len2; best = pts2; }
+        }
       }
     }
-    return best || straight;
+    if (best) return best;
+    var allCorners = cornerPoints(obstacles, 5).filter(function (p) { return !pointInsideObstacle(p, obstacles); });
+    var vis = shortestVisibilityPath(start, end, allCorners, obstacles, fromId, toId);
+    return vis || straight;
   }
 
   function pathD(points) {
@@ -1321,7 +1412,8 @@
     return '<g class="' + cls + '" data-atlas-action="char" data-atlas-node="' + node.id + '" data-char="' + node.id +
       '" tabindex="0" role="button" aria-label="' + esc(aria) + '" aria-pressed="' + isSel + '">' +
       '<title>' + esc(englishName(node)) + (p ? "" : " · 原创矢量剪影") + "</title>" +
-      art + outline + label + "</g>";
+      art + '<ellipse class="atlas-node-hit" cx="' + x + '" cy="' + y + '" rx="' + PORTRAIT_ELLIPSE.rx + '" ry="' + PORTRAIT_ELLIPSE.ry + '"></ellipse>' +
+      outline + label + "</g>";
   }
 
   function graphDefs(show) {
@@ -1340,69 +1432,100 @@
   function labelPixelWidth(text) {
     var w = 0;
     String(text || "").split("").forEach(function (ch) {
-      w += ch.charCodeAt(0) > 255 ? 10.4 : 5.7;
+      w += ch.charCodeAt(0) > 255 ? 11.0 : 6.3;
     });
     return w;
   }
 
   function edgeObstacles(show) {
-    return show.graph.nodes.map(function (n) {
-      var lines = wrapName(englishName(n));
-      var maxChars = 0;
-      lines.forEach(function (line) { if (line.length > maxChars) maxChars = line.length; });
-      var halfW = Math.max(37, (labelPixelWidth(lines.join(" ")) / Math.max(1, lines.length)) / 2 + 4);
-      return {
-        left: n.x - halfW,
-        right: n.x + halfW,
-        top: n.y - 42,
-        bottom: n.y + 51 + 12.5 * (lines.length - 1) + 4
-      };
+    var list = [];
+    show.graph.nodes.forEach(function (n) {
+      var portrait = !!portraitFor(n);
+      var ax = portrait ? PORTRAIT_ELLIPSE.rx : 40;
+      var ay = portrait ? PORTRAIT_ELLIPSE.ry : 44;
+      list.push({
+        nodeId: n.id, type: "avatar",
+        left: n.x - ax, right: n.x + ax, top: n.y - ay, bottom: n.y + ay
+      });
+      var lb = nodeLabelBox(n, 0);
+      list.push({
+        nodeId: n.id, type: "label",
+        left: lb.left, right: lb.right, top: lb.top, bottom: lb.bottom
+      });
     });
+    return list;
   }
 
   function overlapBox(a, b, pad) {
     return a.left < b.right + pad && b.left < a.right + pad && a.top < b.bottom + pad && b.top < a.bottom + pad;
   }
 
-  function placeEdgeLabel(t, label, obstacles, placed) {
-    var w = labelPixelWidth(label) + 4;
-    var h = 11;
-    var ts = [0.5, 0.42, 0.58, 0.34, 0.66, 0.26, 0.74, 0.18, 0.82];
-    var offsets = [-5, -16, 7, -27, 18, -38, 29];
-    var best = null, bestScore = Infinity;
-    for (var ti = 0; ti < ts.length; ti++) {
-      var tt = ts[ti];
-      var lx = t.x1 + (t.x2 - t.x1) * tt;
-      var ly = t.y1 + (t.y2 - t.y1) * tt;
+  function routeAtFraction(points, frac) {
+    var segs = [], total = 0;
+    for (var i = 0; i < points.length - 1; i++) {
+      var a = points[i], b = points[i + 1];
+      var dx = b.x - a.x, dy = b.y - a.y;
+      var len = Math.sqrt(dx * dx + dy * dy);
+      if (len > 0.01) {
+        segs.push({ a: a, dx: dx, dy: dy, len: len, start: total });
+        total += len;
+      }
+    }
+    if (!segs.length) return null;
+    var target = total * frac;
+    var seg = segs[segs.length - 1];
+    for (var k = 0; k < segs.length; k++) {
+      if (target <= segs[k].start + segs[k].len) { seg = segs[k]; break; }
+    }
+    var local = Math.max(0, Math.min(seg.len, target - seg.start));
+    var ratio = local / seg.len;
+    return {
+      x: seg.a.x + seg.dx * ratio,
+      y: seg.a.y + seg.dy * ratio,
+      ux: seg.dx / seg.len,
+      uy: seg.dy / seg.len
+    };
+  }
+
+  function placeEdgeLabel(points, label, obstacles, placed) {
+    var w = labelPixelWidth(label) + 8;
+    var h = 15;
+    var fracs = [0.5, 0.42, 0.58, 0.34, 0.66, 0.26, 0.74, 0.18, 0.82, 0.9, 0.1, 0.95, 0.05];
+    var offsets = [0, 11, -11, 17, -17, 23, -23, 29, -29, 35, -35, 41, -41, 47, -47, 53, -53];
+    var best = null, bestScore = Infinity, bestHard = null, bestHardScore = Infinity;
+    for (var fi = 0; fi < fracs.length; fi++) {
+      var frac = fracs[fi];
+      var pt = routeAtFraction(points, frac);
+      if (!pt) continue;
+      var nx = -pt.uy, ny = pt.ux;
       for (var oi = 0; oi < offsets.length; oi++) {
-        var by = ly + offsets[oi];
-        var box = { left: lx - w / 2, right: lx + w / 2, top: by - h + 2, bottom: by + 2 };
-        var score = 0;
-        obstacles.forEach(function (ob) {
-          if (overlapBox(box, ob, 2.5)) {
-            score += 4 + Math.abs(tt - 0.5) * 4 + Math.abs(offsets[oi]) * 0.05;
-          }
-        });
-        placed.forEach(function (ob) {
-          if (overlapBox(box, ob, 2)) {
-            score += 3 + Math.abs(offsets[oi]) * 0.04;
-          }
-        });
-        if (score === 0) {
-          placed.push(box);
-          return { x: lx, y: by, box: box };
+        var off = offsets[oi];
+        var cx = pt.x + nx * off;
+        var cy = pt.y + ny * off;
+        var box = { left: cx - w / 2, right: cx + w / 2, top: cy - h / 2, bottom: cy + h / 2 };
+        var hard = false;
+        var score = Math.abs(frac - 0.5) * 2 + Math.abs(off) * 0.03;
+        if (box.left < 4 || box.right > 796 || box.top < 4 || box.bottom > 476) { hard = true; score += 50; }
+        for (var a = 0; a < obstacles.length; a++) {
+          if (overlapBox(box, obstacles[a], 2.5)) { hard = true; score += 40; }
         }
-        if (score < bestScore) {
-          bestScore = score;
-          best = { x: lx, y: by, box: box };
+        for (var b = 0; b < placed.length; b++) {
+          if (overlapBox(box, placed[b], 2.5)) { hard = true; score += 60; }
+        }
+        if (!hard) {
+          if (score < bestScore) {
+            bestScore = score;
+            best = { x: cx, y: cy + 3.6, box: box };
+          }
+        } else if (score < bestHardScore) {
+          bestHardScore = score;
+          bestHard = { x: cx, y: cy + 3.6, box: box };
         }
       }
     }
-    if (best && bestScore < 2) {
-      placed.push(best.box);
-      return best;
-    }
-    return null;
+    var chosen = best || bestHard;
+    if (chosen) placed.push(chosen.box);
+    return chosen;
   }
 
   function graphPanelHtml(show) {
@@ -1410,15 +1533,18 @@
     var neighbors = neighborsOf(show, sel);
     var map = nodeMap(show);
     var obstacles = edgeObstacles(show);
-    var nameBoxes = show.graph.nodes.map(function (n) { return nodeLabelBox(n, 3); });
     var placedLabels = [];
-    var edges = show.graph.relations.map(function (r) {
+    var routedEdges = show.graph.relations.map(function (r) {
       var a = map[r.from], b = map[r.to];
-      if (!a || !b) return "";
-      var active = r.from === sel || r.to === sel;
+      if (!a || !b) return null;
       var t = trimEdge(a, b);
-      var pts = routeEdgePath(t, nameBoxes);
-      var lp = placeEdgeLabel(t, r.shortLabel || r.label, obstacles, placedLabels);
+      var pts = routeEdgePath(t, obstacles, r.from, r.to);
+      return { r: r, pts: pts, active: r.from === sel || r.to === sel };
+    });
+    var edges = routedEdges.map(function (item) {
+      if (!item) return "";
+      var r = item.r, pts = item.pts, active = item.active;
+      var lp = placeEdgeLabel(pts, r.shortLabel || r.label, obstacles, placedLabels);
       return '<g class="atlas-edge-group' + (active ? " is-active" : " is-dim") + '">' +
         '<path class="atlas-edge kind-' + r.kind + (active ? " is-active" : " is-dim") + '" data-atlas-edge="' + r.from + "|" + r.to +
         '" data-edge-kind="' + r.kind + '" d="' + pathD(pts) + '"></path>' +
@@ -1428,13 +1554,13 @@
     }).join("");
     var nodes = show.graph.nodes.map(function (n) { return nodeSvg(show, n, sel, neighbors); }).join("");
     var hasPortraits = show.graph.nodes.some(function (n) { return !!portraitFor(n); });
+    var hintHtml = '<p class="atlas-hint">点选人物肖像节点，或使用下方英文索引与键盘方向键，查看人物关系、相关曲目、原画出处与馆藏信息。' +
+      '<span class="atlas-hint-mobile"> 可左右滑动查看完整关系图。</span>' +
+      (hasPortraits ? "" : " 当前未加载馆藏肖像清单，人物均以原创时代服饰矢量剪影呈现。") + "</p>";
     return '<div class="atlas-graph-layout">' +
       '<div class="atlas-graph-main">' +
-        '<p class="atlas-hint">点选人物肖像节点，或使用下方英文索引与键盘方向键，查看人物关系、相关曲目、原画出处与馆藏信息。' +
-          '<span class="atlas-hint-mobile"> 可左右滑动查看完整关系图。</span>' +
-          (hasPortraits ? "" : " 当前未加载馆藏肖像清单，人物均以原创时代服饰矢量剪影呈现。") + "</p>" +
         '<div class="atlas-graph-scroll" tabindex="0" role="region" aria-label="人物关系图，可横向滚动查看">' +
-          '<svg class="atlas-graph" viewBox="0 0 800 480" role="img" aria-labelledby="atlasGraphTitle atlasGraphDesc">' +
+          '<svg class="atlas-graph" viewBox="0 0 800 480" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="atlasGraphTitle atlasGraphDesc">' +
             '<title id="atlasGraphTitle">' + esc(show.zh) + "人物关系图</title>" +
             '<desc id="atlasGraphDesc">' + esc("展示《" + show.zh + "》主要人物的英文原名、肖像或原创矢量剪影及其关系。选中人物后在右侧或下方查看详细说明。") + "</desc>" +
             "<defs>" + graphDefs(show) + "</defs>" +
@@ -1442,8 +1568,10 @@
             '<g class="atlas-nodes">' + nodes + "</g>" +
           "</svg>" +
         "</div>" +
-        graphLegendHtml(show) +
-        charIndexHtml(show) +
+        '<div class="atlas-graph-extra">' +
+          graphLegendHtml(show) +
+          charIndexHtml(show, hintHtml) +
+        "</div>" +
       "</div>" +
       '<aside class="atlas-detail" id="atlasDetail" aria-live="polite" aria-atomic="true">' + detailHtml(show) + "</aside>" +
     "</div>";
@@ -1511,6 +1639,7 @@
   function renderBody(show) {
     var body = part("#atlasBody");
     if (!body) return;
+    if (body.classList) body.classList.toggle("is-graph", state.revealed && state.tab === "graph");
     if (!state.revealed) {
       body.innerHTML = '<div class="atlas-gate-card">' +
         '<h3 class="serif">先确认：本页包含剧透</h3>' +
@@ -1597,7 +1726,10 @@
       if (el.setAttribute) el.setAttribute("aria-pressed", String(id === sel));
     });
     var detail = part("#atlasDetail");
-    if (detail) detail.innerHTML = detailHtml(show);
+    if (detail) {
+      detail.innerHTML = detailHtml(show);
+      detail.scrollTop = 0;
+    }
   }
 
   /* ---------------- 原画查看层 ---------------- */

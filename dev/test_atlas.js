@@ -245,7 +245,7 @@ const contentTracks = {
   hamilton: tracksFromContent("hamilton"),
   poto: tracksFromContent("poto")
 };
-const kindsAllowed = ["ally", "rival", "love", "kin", "mentor", "complex"];
+const kindsAllowed = ["ally", "rival", "love", "kin", "mentor", "complex", "background"];
 for (const showId of ["hamilton", "poto"]) {
   const show = DATA[showId];
   const ct = contentTracks[showId];
@@ -359,6 +359,38 @@ check("歌剧魅影对照明确区分勒鲁小说与韦伯音乐剧",
   DATA.poto.compare.rows.some((r) => /Il Muto/.test(r.stage)));
 check("两剧均为四栏：人物关系/剧情时间线/历史时间线/改编对照",
   api.tabs.join(",") === "graph,plot,history,compare");
+
+/* ---------- 2b. 汉密尔顿关键关系语义与错位布局 ---------- */
+(function () {
+  const h = DATA.hamilton;
+  const map = {};
+  h.graph.nodes.forEach((n) => { map[n.id] = n; });
+  const wash = map.washington, king = map.king, alex = map.alexander;
+  const washRel = h.graph.relations.find((r) => [r.from, r.to].sort().join("|") === "alexander|washington");
+  const kingRel = h.graph.relations.find((r) => [r.from, r.to].sort().join("|") === "alexander|king");
+  check("Hamilton 与 Washington 节点错位分开且两条关键边不共线",
+    !!wash && !!king && !!alex && Math.abs(wash.y - king.y) >= 80 && Math.abs(wash.x - king.x) >= 60 &&
+    Math.abs((wash.y - alex.y) * (king.x - alex.x) - (wash.x - alex.x) * (king.y - alex.y)) > 4000,
+    JSON.stringify({ alex: [alex.x, alex.y], wash: [wash.x, wash.y], king: [king.x, king.y] }));
+  check("Hamilton-Washington 关系标签与说明写明副官/统帅、财政部长/总统",
+    !!washRel && washRel.kind === "mentor" &&
+    /副官与统帅/.test(washRel.label) && /财政部长与总统/.test(washRel.label) &&
+    washRel.note === "1777 年，汉密尔顿成为大陆军总司令华盛顿的副官。1789 年，华盛顿出任总统，任命汉密尔顿为首任财政部长。" &&
+    wash.bio.includes("1777 年，汉密尔顿成为大陆军总司令华盛顿的副官。") &&
+    wash.bio.includes("1789 年，华盛顿出任总统，任命汉密尔顿为首任财政部长。") &&
+    /统帅与总统/.test(wash.role),
+    JSON.stringify(washRel && { label: washRel.label, note: washRel.note }));
+  check("King George III 角色为英国王权舞台化身，三首独唱以失恋口吻讲北美独立，关系说明排除私人恩怨",
+    !!kingRel && kingRel.kind === "background" &&
+    /时代背景/.test(kingRel.label) && /英王与独立运动阵营/.test(kingRel.label) &&
+    kingRel.note === "汉密尔顿投身北美独立运动，乔治三世在剧中代表英国王权。虚线标出这场政治冲突的背景，不表示两人有私人恩怨。" &&
+    king.role === "英国国王 · 英国王权的舞台化身" &&
+    ["《You'll Be Back》", "《What Comes Next?》", "《I Know Him》"].every((t) => king.bio.includes(t)) &&
+    /三首独唱/.test(king.bio) && /失恋口吻/.test(king.bio) && /北美独立/.test(king.bio) &&
+    /并非与汉密尔顿的私人恩怨/.test(king.bio) && !/反复出现的独唱抒情曲/.test(king.bio) &&
+    !h.graph.relations.some((r) => r.kind === "rival" && [r.from, r.to].includes("king")),
+    JSON.stringify(kingRel && { kind: kingRel.kind, label: kingRel.label, note: kingRel.note }));
+})();
 check("数据含具体可靠机构来源（NPS/LoC/Gutenberg/Palais Garnier/官方）",
   Object.values(DATA.hamilton.sources).some((s) => /nps\.gov/.test(s.url)) &&
   Object.values(DATA.hamilton.sources).some((s) => /loc\.gov/.test(s.url)) &&
@@ -395,6 +427,30 @@ check("atlas.css 保留矢量剪影与图例样式，移除旧肖像人形/渐�
   /\.atlas-legend-fallback/.test(css) &&
   !/\.atlas-node-backdrop/.test(css) && !/\.atlas-node-halo/.test(css) &&
   !/\.atlas-node-dot/.test(css));
+check("atlas.css 为时代背景关系提供虚线边与虚线图例样式",
+  /\.atlas-edge\.kind-background\s*\{[^}]*stroke-dasharray:\s*5\s+4/s.test(css) &&
+  /\.atlas-swatch\.kind-background\s*\{[^}]*border-top-style:\s*dashed/s.test(css) &&
+  /\.atlas-rel-kind\.kind-text-background\s*\{/.test(css));
+check("atlas.css 桌面紧凑顶栏、右栏独立滚动与地图固定布局规则",
+  /\.atlas-head\s*\{[^}]*padding:\s*7px\s+18px\s+6px/s.test(css) &&
+  /\.atlas-body\.is-graph\s*\{[^}]*overflow:\s*hidden/s.test(css) &&
+  /\.atlas-body\.is-graph\s+\.atlas-detail\s*\{[^}]*overflow-y:\s*auto/s.test(css) &&
+  /\.atlas-body\.is-graph\s+\.atlas-graph-extra\s*\{[^}]*overflow-y:\s*auto/s.test(css));
+check("atlas.css 馆藏原画信息为可折叠 details/summary 并保留焦点样式",
+  /\.atlas-credit-summary\s*\{[^}]*cursor:\s*pointer/s.test(css) &&
+  /\.atlas-credit-details\[open\]\s+\.atlas-credit-toggle/.test(css) &&
+  /\.atlas-dialog summary:focus-visible/.test(css));
+check("atlas.css 桌面左栏 SVG 等比适配可用高度并去掉 min-width 裁切冲突",
+  /\.atlas-body\.is-graph\s+\.atlas-graph-scroll\s*\{[^}]*position:\s*relative[^}]*flex:\s*1\s+1\s+0[^}]*overflow:\s*hidden/s.test(css) &&
+  /\.atlas-body\.is-graph\s+\.atlas-graph\s*\{[^}]*position:\s*absolute[^}]*width:\s*100%[^}]*height:\s*100%[^}]*min-width:\s*0/s.test(css) &&
+  /@media \(max-width: 900px\)[\s\S]*?\.atlas-body\.is-graph\s+\.atlas-graph\s*\{[^}]*position:\s*static[^}]*height:\s*auto[^}]*min-width:\s*620px/s.test(css));
+check("atlas.css 桌面人物索引默认一行摘要、可展开且限制高度不挤掉地图",
+  /\.atlas-index-summary\s*\{[^}]*min-height:\s*28px[^}]*cursor:\s*pointer/s.test(css) &&
+  /\.atlas-index-details\[open\]\s+\.atlas-index-summary-state/s.test(css) &&
+  /\.atlas-body\.is-graph\s+\.atlas-graph-extra\s*\{[^}]*max-height:\s*46%/s.test(css));
+check("atlas.js 切换人物时重置详情滚动到顶部并切换 graph 滚动模式",
+  /detail\.scrollTop\s*=\s*0/.test(atlasJs) &&
+  /classList\.toggle\("is-graph"/.test(atlasJs));
 
 /* ---------- 4. 无清单回退、旧入口与对话框交互 ---------- */
 const oldOpenBtn = new El("atlasOpen", "button");
@@ -480,6 +536,23 @@ check("无清单时详情标明原创矢量剪影并列出 artist/date/museum/ur
 check("人物关系图含图例、人物索引与关系说明", /class="atlas-legend"/.test(bodyEl.innerHTML) &&
   /data-atlas-index="burr"/.test(bodyEl.innerHTML) && /人物关系/.test(bodyEl.innerHTML) &&
   /亦敌亦友/.test(bodyEl.innerHTML));
+check("桌面人物索引默认折叠为一行 details/summary 且包含全部人物按钮",
+  /<details class="atlas-index-details"><summary class="atlas-index-summary">/.test(bodyEl.innerHTML) &&
+  /人物索引 · 13 人/.test(bodyEl.innerHTML) &&
+  /<span class="atlas-index-summary-state" aria-hidden="true">展开<\/span>/.test(bodyEl.innerHTML) &&
+  countMatches(bodyEl.innerHTML, /class="atlas-char-btn/g) === DATA.hamilton.graph.nodes.length &&
+  /<div class="atlas-char-index" role="group" aria-label="人物索引">/.test(bodyEl.innerHTML));
+check("人物关系图例含时代背景虚线说明且国王连线为 background 虚线",
+  /class="atlas-swatch kind-background"/.test(bodyEl.innerHTML) &&
+  /时代背景 \/ 阵营关系（虚线，非私人对立）/.test(bodyEl.innerHTML) &&
+  /class="atlas-edge kind-background[^"]*" data-atlas-edge="alexander\|king" data-edge-kind="background"/.test(bodyEl.innerHTML) &&
+  /<text class="atlas-edge-label[^"]*" data-atlas-edge-label="alexander\|king"[^>]*>时代背景<\/text>/.test(bodyEl.innerHTML));
+check("Hamilton 详情关系条目标注副官/统帅、财政部长/总统与时代背景阵营，并采用精简说明",
+  /副官与统帅 · 财政部长与总统/.test(bodyEl.innerHTML) &&
+  /时代背景 · 英王与独立运动阵营/.test(bodyEl.innerHTML) &&
+  /1777 年，汉密尔顿成为大陆军总司令华盛顿的副官。1789 年，华盛顿出任总统，任命汉密尔顿为首任财政部长。/.test(bodyEl.innerHTML) &&
+  /汉密尔顿投身北美独立运动，乔治三世在剧中代表英国王权。虚线标出这场政治冲突的背景，不表示两人有私人恩怨。/.test(bodyEl.innerHTML) &&
+  /英国国王 · 英国王权的舞台化身/.test(bodyEl.innerHTML));
 check("图中曲目链接可跳转到指定剧目与曲目", /href="\?show=hamilton&amp;n=1&amp;view=study"/.test(bodyEl.innerHTML) &&
   /href="\?show=hamilton&amp;n=10&amp;view=study"/.test(bodyEl.innerHTML) &&
   api.trackHref("poto", 21) === "?show=poto&n=21&view=study");
@@ -714,6 +787,57 @@ check("汉密尔顿有图节点无剪影/描边/光圈/渐隐/渐变底，选中
   !/<linearGradient\b/.test(bodyEl.innerHTML));
 check("人物关系线不穿过英文姓名标签", edgesAvoidNodeNames("hamilton", bodyEl.innerHTML).length === 0,
   edgesAvoidNodeNames("hamilton", bodyEl.innerHTML).join(","));
+check("汉密尔顿渲染后的连线不穿过无关人物头像椭圆且无共线重合边",
+  (function () {
+    const show = DATA.hamilton;
+    const nodeMap = {};
+    show.graph.nodes.forEach((n) => { nodeMap[n.id] = n; });
+    const paths = [...bodyEl.innerHTML.matchAll(/<path class="atlas-edge[^"]*" data-atlas-edge="([^"]+)" data-edge-kind="[^"]*" d="([^"]+)"/g)].map((m) => {
+      const nums = (m[2].match(/-?\d+(?:\.\d+)?/g) || []).map(Number);
+      const pts = [];
+      for (let i = 0; i + 1 < nums.length; i += 2) pts.push({ x: nums[i], y: nums[i + 1] });
+      return { key: m[1], pts };
+    });
+    const hits = [];
+    paths.forEach((p) => {
+      const ends = p.key.split("|");
+      for (let i = 0; i < p.pts.length - 1; i++) {
+        const a = p.pts[i], b = p.pts[i + 1];
+        show.graph.nodes.forEach((n) => {
+          if (ends.includes(n.id) || n.id === "mulligan") return; // mulligan 无馆藏肖像；头像椭圆检查针对有图节点
+          const rx = 29, ry = 36, cx = n.x, cy = n.y;
+          const ax = (a.x - cx) / rx, ay = (a.y - cy) / ry, bx = (b.x - cx) / rx, by = (b.y - cy) / ry;
+          const dx = bx - ax, dy = by - ay, l2 = dx * dx + dy * dy;
+          let t = l2 < 1e-9 ? 0 : -(ax * dx + ay * dy) / l2;
+          t = Math.max(0, Math.min(1, t));
+          const px = ax + dx * t, py = ay + dy * t;
+          if (px * px + py * py <= 1.0) hits.push(p.key + "×" + n.id);
+        });
+      }
+    });
+    const overlaps = [];
+    for (let i = 0; i < paths.length; i++) {
+      for (let j = i + 1; j < paths.length; j++) {
+        for (let a = 0; a < paths[i].pts.length - 1; a++) {
+          for (let b = 0; b < paths[j].pts.length - 1; b++) {
+            const p1 = paths[i].pts[a], p2 = paths[i].pts[a + 1], q1 = paths[j].pts[b], q2 = paths[j].pts[b + 1];
+            const ux = p2.x - p1.x, uy = p2.y - p1.y, vx = q2.x - q1.x, vy = q2.y - q1.y;
+            const ul = Math.hypot(ux, uy), vl = Math.hypot(vx, vy);
+            if (ul < 1 || vl < 1) continue;
+            if (Math.abs(ux * vy - uy * vx) / (ul * vl) > 0.035) continue;
+            const distLine = (pt) => Math.abs((pt.x - p1.x) * uy - (pt.y - p1.y) * ux) / ul;
+            if (Math.max(distLine(q1), distLine(q2)) > 1.5) continue;
+            const ux1 = ux / ul, uy1 = uy / ul;
+            const proj = (pt) => (pt.x - p1.x) * ux1 + (pt.y - p1.y) * uy1;
+            const lo = Math.max(0, Math.min(proj(q1), proj(q2))), hi = Math.min(ul, Math.max(proj(q1), proj(q2)));
+            if (hi - lo > 3) overlaps.push(paths[i].key + "×" + paths[j].key);
+          }
+        }
+      }
+    }
+    return hits.length === 0 && overlaps.length === 0 && paths.length === show.graph.relations.length &&
+      paths.some((p) => p.key === "alexander|king") && paths.some((p) => p.key === "alexander|washington");
+  })());
 check("每个有图节点的椭圆 clipPath 各不相同，无图节点保留矢量剪影 clipPath",
   (function () {
     const ellipses = [...bodyEl.innerHTML.matchAll(/<clipPath id="atlas-clip-hamilton-([^"]+)" clipPathUnits="userSpaceOnUse"><ellipse /g)].map((m) => m[1]);
@@ -745,6 +869,22 @@ check("汉密尔顿详情列出 artist/date/museum/url/license 且原画按钮�
       !/class="atlas-credit-url"[^>]*>https?:/.test(detailHtml) &&
       /data-atlas-action="artwork" data-char="alexander"/.test(detailHtml) &&
       /查看原画/.test(detailHtml);
+  })());
+check("汉密尔顿有图人物馆藏信息包在可折叠 details/summary 中，原画按钮仍在外部可点",
+  (function () {
+    const detailHtml = els.get("atlasDetail").innerHTML;
+    return /<details class="atlas-credit-details">/.test(detailHtml) &&
+      /<summary class="atlas-credit-summary"><span class="atlas-credit-heading">原画与馆藏信息<\/span>/.test(detailHtml) &&
+      /<\/details><button type="button" class="atlas-btn atlas-btn-art" data-atlas-action="artwork" data-char="alexander">查看原画<\/button>/.test(detailHtml);
+  })());
+check("换人时详情滚动位置回到顶部",
+  (function () {
+    const detailEl = els.get("atlasDetail");
+    detailEl.scrollTop = 240;
+    clickAction({ "data-atlas-action": "char", "data-char": "washington" });
+    const after = detailEl.scrollTop === 0;
+    clickAction({ "data-atlas-action": "char", "data-char": "alexander" });
+    return after && detailEl.scrollTop === 0;
   })());
 clickAction({ "data-atlas-action": "char", "data-char": "mulligan" });
 check("矢量剪影人物详情明确标注原创剪影与无可靠馆藏原图",

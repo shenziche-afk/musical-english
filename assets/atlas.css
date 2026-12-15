@@ -35,9 +35,12 @@
   --atlas-vector-line: rgb(226, 194, 132);
   --atlas-vector-detail: rgba(226, 194, 132, 0.7);
   --atlas-shadow: rgba(0, 0, 0, 0.72);
-  width: min(1180px, calc(100vw - 32px));
+  width: min(1240px, calc(100vw - 24px));
   max-width: none;
-  max-height: min(94vh, 980px);
+  height: min(calc(100vh - 16px), 980px);
+  height: min(calc(100dvh - 16px), 980px);
+  max-height: min(calc(100vh - 16px), 980px);
+  max-height: min(calc(100dvh - 16px), 980px);
   margin: auto;
   padding: 0;
   border: 1px solid var(--atlas-line-strong);
@@ -141,6 +144,7 @@
   display: flex;
   flex-direction: column;
   width: 100%;
+  height: 100%;
   min-height: 0;
   max-height: inherit;
 }
@@ -148,10 +152,10 @@
 .atlas-head {
   flex: none;
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   justify-content: space-between;
-  gap: 16px;
-  padding: 18px 24px 12px;
+  gap: 12px;
+  padding: 7px 18px 6px;
   border-bottom: 1px solid var(--atlas-line-soft);
   background:
     radial-gradient(900px 190px at 8% 0%, rgba(var(--atlas-metal-rgb), 0.1), transparent 70%),
@@ -164,11 +168,19 @@
     linear-gradient(180deg, var(--atlas-surface), transparent);
 }
 
+.atlas-head-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 10px;
+  min-width: 0;
+}
+
 .atlas-kicker {
   margin: 0;
   color: var(--atlas-metal);
-  font-size: 11px;
-  letter-spacing: 0.16em;
+  font-size: 10px;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
 }
 
@@ -177,28 +189,28 @@
 }
 
 .atlas-head h2 {
-  margin: 3px 0 0;
-  font-size: 26px;
+  margin: 0;
+  font-size: 19px;
   font-weight: 500;
   line-height: 1.22;
   letter-spacing: 0.01em;
 }
 
 .atlas-sub {
-  margin: 4px 0 0;
+  margin: 0;
   color: var(--atlas-muted);
-  font-size: 12.5px;
+  font-size: 11.5px;
 }
 
 .atlas-close {
   flex: none;
-  min-height: 38px;
-  padding: 7px 15px;
+  min-height: 30px;
+  padding: 4px 12px;
   border: 1px solid var(--atlas-line-strong);
   border-radius: 999px;
   background: var(--atlas-surface);
   color: var(--atlas-body);
-  font-size: 13px;
+  font-size: 12px;
   transition: color 0.16s ease, border-color 0.16s ease, background 0.16s ease;
 }
 
@@ -209,25 +221,34 @@
   background: rgba(var(--atlas-metal-rgb), 0.09);
 }
 
+.atlas-controls {
+  flex: none;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  padding: 6px 18px 0;
+}
+
 .atlas-showbar {
   flex: none;
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  padding: 12px 24px 2px;
+  gap: 6px;
+  padding: 0;
 }
 
 .atlas-show-btn {
   display: inline-flex;
   align-items: baseline;
-  gap: 8px;
-  min-height: 36px;
-  padding: 5px 13px;
+  gap: 7px;
+  min-height: 30px;
+  padding: 3px 10px;
   border: 1px solid var(--atlas-line);
   border-radius: 999px;
   background: var(--atlas-surface-2);
   color: var(--atlas-body);
-  font-size: 13px;
+  font-size: 12px;
   transition: border-color 0.16s ease, color 0.16s ease, background 0.16s ease;
 }
 
@@ -265,9 +286,9 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 14px;
-  margin: 12px 24px 0;
-  padding: 13px 15px;
+  gap: 10px;
+  margin: 0;
+  padding: 8px 12px;
   border: 1px solid rgba(var(--atlas-metal-rgb), 0.42);
   border-radius: 13px;
   background: rgba(var(--atlas-metal-rgb), 0.07);
@@ -278,10 +299,49 @@
   background: linear-gradient(100deg, rgba(var(--atlas-accent-rgb), 0.17), rgba(var(--atlas-metal-rgb), 0.04));
 }
 
+.atlas-controls .atlas-spoiler.is-gate {
+  flex: 1 1 100%;
+  min-width: 0;
+}
+
+.atlas-controls .atlas-spoiler.is-gate .atlas-spoiler-title {
+  font-size: 13px;
+  margin-bottom: 2px !important;
+}
+
+.atlas-controls .atlas-spoiler.is-gate p {
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.atlas-controls .atlas-spoiler.is-gate .atlas-spoiler-sub {
+  font-size: 11.5px;
+}
+
+.atlas-controls .atlas-spoiler.is-gate .atlas-btn {
+  min-height: 34px;
+  padding: 5px 12px;
+  font-size: 12.5px;
+}
+
 .atlas-spoiler.is-mini {
-  padding: 8px 13px;
+  flex: 1 1 320px;
+  min-width: 0;
+  padding: 4px 9px;
+  gap: 8px;
   border-color: var(--atlas-line);
   background: var(--atlas-surface-2);
+}
+
+.atlas-spoiler.is-mini .atlas-spoiler-text {
+  font-size: 11.5px;
+  line-height: 1.45;
+}
+
+.atlas-spoiler.is-mini .atlas-btn {
+  min-height: 28px;
+  padding: 3px 10px;
+  font-size: 12px;
 }
 
 .atlas-spoiler p {
@@ -302,7 +362,7 @@
 
 .atlas-spoiler.is-mini .atlas-spoiler-text {
   color: var(--atlas-muted);
-  font-size: 12.5px;
+  font-size: 11.5px;
 }
 
 .atlas-spoiler.is-mini strong {
@@ -363,8 +423,8 @@
 .atlas-tabs {
   flex: none;
   display: flex;
-  gap: 4px;
-  margin: 12px 24px 0;
+  gap: 2px;
+  margin: 4px 18px 0;
   border-bottom: 1px solid var(--atlas-line);
   overflow-x: auto;
   scrollbar-width: thin;
@@ -372,13 +432,13 @@
 
 .atlas-tab {
   flex: none;
-  min-height: 41px;
-  padding: 8px 14px;
+  min-height: 32px;
+  padding: 5px 12px;
   border: 0;
   border-bottom: 2px solid transparent;
   background: transparent;
   color: var(--atlas-muted);
-  font-size: 13.5px;
+  font-size: 12.5px;
   white-space: nowrap;
   transition: color 0.16s ease, border-color 0.16s ease;
 }
@@ -405,12 +465,17 @@
   min-height: 0;
   overflow-y: auto;
   overscroll-behavior: contain;
-  padding: 15px 24px 24px;
+  padding: 10px 18px 12px;
   scrollbar-color: var(--atlas-line-strong) transparent;
+}
+
+.atlas-body.is-graph {
+  overflow: hidden;
 }
 
 .atlas-dialog button:focus-visible,
 .atlas-dialog a:focus-visible,
+.atlas-dialog summary:focus-visible,
 .atlas-dialog [tabindex]:focus-visible {
   outline: 2px solid var(--atlas-metal);
   outline-offset: 2px;
@@ -484,10 +549,10 @@
 
 /* ---------- 人物关系图 ---------- */
 .atlas-hint {
-  margin: 0 0 9px;
+  margin: 5px 0 0;
   color: var(--atlas-muted);
-  font-size: 12.5px;
-  line-height: 1.6;
+  font-size: 11.5px;
+  line-height: 1.55;
 }
 
 .atlas-hint-mobile {
@@ -496,13 +561,43 @@
 
 .atlas-graph-layout {
   display: grid;
-  grid-template-columns: minmax(0, 1.58fr) minmax(300px, 1fr);
-  gap: 17px;
+  grid-template-columns: minmax(0, 1.6fr) minmax(300px, 1fr);
+  gap: 14px;
   align-items: start;
+}
+
+.atlas-body.is-graph .atlas-panel {
+  height: 100%;
+  min-height: 0;
+}
+
+.atlas-body.is-graph .atlas-graph-layout {
+  height: 100%;
+  min-height: 0;
+  align-items: stretch;
 }
 
 .atlas-graph-main {
   min-width: 0;
+}
+
+.atlas-body.is-graph .atlas-graph-main {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.atlas-body.is-graph .atlas-graph-extra {
+  flex: 0 0 auto;
+  max-height: 46%;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding-right: 2px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--atlas-line-strong) transparent;
 }
 
 .atlas-graph-scroll {
@@ -513,6 +608,23 @@
     radial-gradient(520px 260px at 50% 42%, rgba(var(--atlas-metal-rgb), 0.065), transparent 72%),
     var(--atlas-surface-2);
   -webkit-overflow-scrolling: touch;
+}
+
+.atlas-body.is-graph .atlas-graph-scroll {
+  position: relative;
+  flex: 1 1 0;
+  min-height: 0;
+  overflow: hidden;
+  display: block;
+}
+
+.atlas-body.is-graph .atlas-graph {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
 }
 
 .atlas-dialog[data-atlas-show="poto"] .atlas-graph-scroll {
@@ -544,6 +656,7 @@
   transition: opacity 0.18s ease, stroke-width 0.18s ease, stroke 0.18s ease;
 }
 
+.atlas-edge.kind-background { stroke: var(--atlas-complex); stroke-dasharray: 5 4; }
 .atlas-edge.kind-ally { stroke: var(--atlas-ally); }
 .atlas-edge.kind-rival { stroke: var(--atlas-rival); }
 .atlas-edge.kind-love { stroke: var(--atlas-love); }
@@ -607,6 +720,12 @@
   pointer-events: none;
 }
 
+.atlas-node-hit {
+  fill: transparent;
+  stroke: none;
+  pointer-events: all;
+}
+
 .atlas-node-outline {
   fill: none;
   stroke: var(--atlas-line-strong);
@@ -627,7 +746,8 @@
   stroke: var(--atlas-surface-2);
   stroke-width: 3.4px;
   stroke-linejoin: round;
-  pointer-events: none;
+  pointer-events: auto;
+  cursor: pointer;
   user-select: none;
   -webkit-user-select: none;
 }
@@ -702,10 +822,11 @@
 .atlas-legend {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px 13px;
-  margin: 10px 0 8px;
+  gap: 2px 10px;
+  margin: 1px 0 5px;
   color: var(--atlas-muted);
-  font-size: 11.5px;
+  font-size: 11px;
+  line-height: 1.4;
 }
 
 .atlas-legend-item {
@@ -725,6 +846,7 @@
   display: inline-block;
 }
 
+.atlas-swatch.kind-background { width: 18px; border-top-style: dashed; border-color: var(--atlas-complex); }
 .atlas-swatch.kind-ally { border-color: var(--atlas-ally); }
 .atlas-swatch.kind-rival { border-color: var(--atlas-rival); }
 .atlas-swatch.kind-love { border-color: var(--atlas-love); }
@@ -732,12 +854,76 @@
 .atlas-swatch.kind-mentor { border-color: var(--atlas-mentor); }
 .atlas-swatch.kind-complex { border-color: var(--atlas-complex); }
 
+.atlas-index-details {
+  margin: 0;
+}
+
+.atlas-index-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 28px;
+  padding: 3px 9px;
+  border: 1px solid var(--atlas-line);
+  border-radius: 8px;
+  background: var(--atlas-surface-2);
+  color: var(--atlas-muted);
+  font-size: 11.5px;
+  line-height: 1.4;
+  list-style: none;
+  cursor: pointer;
+}
+
+.atlas-index-summary::-webkit-details-marker {
+  display: none;
+}
+
+.atlas-index-summary-label {
+  min-width: 0;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+.atlas-index-summary-state {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--atlas-metal-dim);
+  font-size: 11px;
+}
+
+.atlas-index-summary-state::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(45deg) translateY(-1px);
+  transition: transform 0.16s ease;
+}
+
+.atlas-index-details[open] .atlas-index-summary-state {
+  font-size: 0;
+}
+
+.atlas-index-details[open] .atlas-index-summary-state::before {
+  content: "收起";
+  font-size: 11px;
+}
+
+.atlas-index-details[open] .atlas-index-summary-state::after {
+  transform: rotate(-135deg) translateY(-1px);
+}
+
 .atlas-char-index {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 6px;
-  margin-top: 8px;
+  gap: 5px 6px;
+  margin-top: 5px;
+  padding: 0 1px;
 }
 
 .atlas-index-label {
@@ -783,12 +969,22 @@
 
 .atlas-detail {
   min-width: 0;
-  padding: 15px;
+  padding: 12px 14px;
   border: 1px solid var(--atlas-line);
   border-radius: 14px;
   background:
     linear-gradient(160deg, rgba(var(--atlas-metal-rgb), 0.04), transparent 42%),
     var(--atlas-surface);
+}
+
+.atlas-body.is-graph .atlas-detail {
+  height: 100%;
+  max-height: 100%;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--atlas-line-strong) transparent;
 }
 
 .atlas-dialog[data-atlas-show="poto"] .atlas-detail {
@@ -836,6 +1032,50 @@
   color: var(--atlas-muted);
   font-size: 11.5px;
   letter-spacing: 0.08em;
+}
+
+.atlas-credit-details {
+  margin: 0 0 8px;
+}
+
+.atlas-credit-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 3px 0;
+  list-style: none;
+  cursor: pointer;
+  color: var(--atlas-muted);
+  font-size: 11.5px;
+  letter-spacing: 0.08em;
+}
+
+.atlas-credit-summary::-webkit-details-marker {
+  display: none;
+}
+
+.atlas-credit-heading {
+  font-weight: 600;
+}
+
+.atlas-credit-toggle {
+  flex: none;
+  width: 7px;
+  height: 7px;
+  margin-right: 3px;
+  border-right: 1.5px solid var(--atlas-metal-dim);
+  border-bottom: 1.5px solid var(--atlas-metal-dim);
+  transform: rotate(45deg);
+  transition: transform 0.16s ease;
+}
+
+.atlas-credit-details[open] .atlas-credit-toggle {
+  transform: rotate(-135deg);
+}
+
+.atlas-credit-details .atlas-credit-list {
+  margin-top: 4px;
 }
 
 .atlas-credit-list {
@@ -948,6 +1188,7 @@
   font-size: 11.5px;
 }
 
+.atlas-rel-kind.kind-text-background { color: var(--atlas-complex); }
 .atlas-rel-kind.kind-text-ally { color: var(--atlas-ally); }
 .atlas-rel-kind.kind-text-rival { color: var(--atlas-rival); }
 .atlas-rel-kind.kind-text-love { color: var(--atlas-love); }
@@ -1322,6 +1563,43 @@
   .atlas-graph-layout {
     grid-template-columns: minmax(0, 1fr);
   }
+  .atlas-body.is-graph {
+    overflow-y: auto;
+  }
+  .atlas-body.is-graph .atlas-panel {
+    height: auto;
+  }
+  .atlas-body.is-graph .atlas-graph-layout {
+    height: auto;
+  }
+  .atlas-body.is-graph .atlas-graph-main {
+    display: block;
+    overflow: visible;
+  }
+  .atlas-body.is-graph .atlas-graph-scroll {
+    position: static;
+    flex: none;
+    display: block;
+    overflow-x: auto;
+    overflow-y: hidden;
+  }
+  .atlas-body.is-graph .atlas-graph {
+    position: static;
+    width: 100%;
+    height: auto;
+    min-width: 620px;
+  }
+  .atlas-body.is-graph .atlas-graph-extra {
+    max-height: none;
+    flex: none;
+    overflow: visible;
+    padding-right: 0;
+  }
+  .atlas-body.is-graph .atlas-detail {
+    height: auto;
+    max-height: none;
+    overflow-y: visible;
+  }
   .atlas-graph {
     min-width: 620px;
   }
@@ -1351,7 +1629,12 @@
     max-height: 100dvh;
   }
   .atlas-head {
+    align-items: flex-start;
+    gap: 10px;
     padding: 12px 14px 9px;
+  }
+  .atlas-head-title {
+    display: block;
   }
   .atlas-head h2 {
     font-size: 20px;
@@ -1363,8 +1646,14 @@
     min-height: 40px;
     padding: 6px 13px;
   }
+  .atlas-controls {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    padding: 8px 14px 0;
+  }
   .atlas-showbar {
-    padding: 9px 14px 0;
+    padding: 0;
     gap: 6px;
   }
   .atlas-show-btn {
@@ -1379,12 +1668,23 @@
     flex-direction: column;
     align-items: stretch;
     gap: 9px;
-    margin: 8px 14px 0;
+    margin: 0;
     padding: 11px 12px;
+  }
+  .atlas-controls .atlas-spoiler.is-gate {
+    flex: none;
+    padding: 11px 12px;
+  }
+  .atlas-controls .atlas-spoiler.is-gate p {
+    font-size: 12.5px;
+  }
+  .atlas-controls .atlas-spoiler.is-gate .atlas-btn {
+    min-height: 42px;
   }
   .atlas-spoiler.is-mini {
     flex-direction: row;
     align-items: center;
+    padding: 8px 10px;
   }
   .atlas-spoiler .atlas-btn {
     min-height: 42px;
@@ -1419,6 +1719,11 @@
   }
   .atlas-node-label {
     font-size: 11.5px;
+  }
+  .atlas-index-summary {
+    min-height: 38px;
+    padding: 6px 10px;
+    font-size: 12.5px;
   }
   .atlas-char-index {
     gap: 7px;
