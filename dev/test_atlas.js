@@ -20,6 +20,30 @@ function check(name, cond, extra) {
 /* ---------- 轻量 DOM 桩 ---------- */
 const els = new Map();
 const docListeners = {};
+let parsedEls = [];
+
+function parseAttrs(str) {
+  const attrs = {};
+  const re = /([\w:-]+)="([^"]*)"/g;
+  let m;
+  while ((m = re.exec(String(str || "")))) attrs[m[1]] = m[2];
+  return attrs;
+}
+function matchOne(el, sel) {
+  sel = String(sel || "").trim();
+  if (!sel) return false;
+  if (sel[0] === "#") return el.id === sel.slice(1);
+  if (sel[0] === ".") return el._cls.has(sel.slice(1));
+  const am = /^\[([\w:-]+)(?:="([^"]*)")?\]$/.exec(sel);
+  if (am) {
+    const v = el._attrs[am[1]];
+    if (am[2] === undefined) return v !== undefined;
+    return String(v) === am[2];
+  }
+  if (sel === "button") return el.tagName === "BUTTON";
+  if (sel === "a[href]") return el.tagName === "A" && el._attrs.href !== undefined;
+  return false;
+}
 
 class El {
   constructor(id, tag) {
@@ -38,6 +62,8 @@ class El {
     this._local = new Map();
     this._cls = new Set();
     this.focusCount = 0;
+    this.parentNode = null;
+    this._owner = null;
     const self = this;
     Object.defineProperty(this, "className", {
       get() { return Array.from(self._cls).join(" "); },
@@ -58,12 +84,31 @@ class El {
   set innerHTML(v) {
     this._html = String(v);
     this._local = new Map();
-    const re = /id="([^"]+)"/g;
-    let m;
-    while ((m = re.exec(this._html))) {
-      const stub = new El(m[1]);
-      this._local.set(m[1], stub);
-      els.set(m[1], stub);
+    parsedEls = parsedEls.filter((e) => e._owner !== this);
+    const tagRe = /<([a-zA-Z][\w:-]*)([^>]*)>/g;
+    let tm;
+    while ((tm = tagRe.exec(this._html))) {
+      const tag = tm[1];
+      const attrs = parseAttrs(tm[2]);
+      const id = attrs.id || "";
+      const needsStub = !!id || attrs["data-atlas-node"] !== undefined || attrs["data-atlas-edge"] !== undefined ||
+        attrs["data-atlas-index"] !== undefined || (attrs["class"] && attrs["class"].split(/\s+/).includes("atlas-edge-label"));
+      if (!needsStub) continue;
+      const stub = new El(id, tag);
+      Object.keys(attrs).forEach((k) => {
+        if (k === "class") stub.className = attrs[k];
+        else stub._attrs[k] = attrs[k];
+      });
+      if (id) {
+        this._local.set(id, stub);
+        els.set(id, stub);
+      }
+      if (attrs["data-atlas-node"] !== undefined || attrs["data-atlas-edge"] !== undefined ||
+        attrs["data-atlas-index"] !== undefined || (attrs["class"] && attrs["class"].split(/\s+/).includes("atlas-edge-label"))) {
+        stub._owner = this;
+        stub.parentNode = { classList: { toggle() {}, add() {}, remove() {} } };
+        parsedEls.push(stub);
+      }
     }
   }
   querySelector(sel) {
@@ -74,9 +119,14 @@ class El {
       if (els.has(id)) return els.get(id);
       return null;
     }
-    return null;
+    const all = this.querySelectorAll(sel);
+    return all.length ? all[0] : null;
   }
-  querySelectorAll() { return []; }
+  querySelectorAll(sel) {
+    if (!sel) return [];
+    const sels = String(sel).split(",").map((s) => s.trim());
+    return parsedEls.filter((e) => sels.some((s) => matchOne(e, s)));
+  }
   addEventListener(t, f) { (this._l[t] = this._l[t] || []).push(f); }
   dispatch(t, e) { (this._l[t] || []).forEach((f) => f.call(this, e || {})); }
   setAttribute(k, v) {
@@ -91,11 +141,8 @@ class El {
   }
   closest(sel) {
     if (!sel) return null;
-    if (sel[0] === "#" && this.id === sel.slice(1)) return this;
-    if (sel === "[data-atlas-action]" && this._attrs["data-atlas-action"] !== undefined) return this;
-    if (sel === "[data-atlas-track]" && this._attrs["data-atlas-track"] !== undefined) return this;
-    if (sel === "[data-atlas-node]" && this._attrs["data-atlas-node"] !== undefined) return this;
-    if (sel === ".atlas-tab" && this._cls.has("atlas-tab")) return this;
+    const sels = String(sel).split(",").map((s) => s.trim());
+    if (sels.some((s) => matchOne(this, s))) return this;
     return null;
   }
   showModal() {
@@ -134,11 +181,24 @@ const document = {
   addEventListener(t, f) { (docListeners[t] = docListeners[t] || []).push(f); }
 };
 
+const locationObj = { protocol: "http:", href: "http://127.0.0.1:8765/", pathname: "/", search: "", hash: "" };
+const historyObj = {
+  state: null,
+  replaceState(state, title, url) {
+    historyObj.state = state;
+    if (typeof url === "string") {
+      const qi = url.indexOf("?");
+      const hi = url.indexOf("#");
+      locationObj.search = qi >= 0 ? url.slice(qi, hi > qi ? hi : undefined) : "";
+    }
+  }
+};
 const win = {
   console, JSON, Math, Date, Object, Array, String, Number, Boolean, RegExp, Set, Map, Error,
-  parseInt, parseFloat, isNaN, encodeURIComponent, decodeURIComponent,
+  parseInt, parseFloat, isNaN, encodeURIComponent, decodeURIComponent, URLSearchParams,
   document,
-  location: { protocol: "http:", href: "http://127.0.0.1:8765/", pathname: "/", search: "" },
+  location: locationObj,
+  history: historyObj,
   MUSICAL_CURRENT_SHOW: "hamilton"
 };
 win.window = win;
@@ -308,31 +368,61 @@ check("数据含具体可靠机构来源（NPS/LoC/Gutenberg/Palais Garnier/官�
 
 /* ---------- 3. CSS 静态检查 ---------- */
 const css = fs.readFileSync(path.join(ROOT, "assets", "atlas.css"), "utf8");
+const atlasJs = fs.readFileSync(path.join(ROOT, "js", "atlas.js"), "utf8");
 check("atlas.css 含移动端断点、全屏对话框与减少动态效果",
   /@media \(max-width: 560px\)/.test(css) && /height: 100dvh/.test(css) &&
   /prefers-reduced-motion/.test(css) && /\.atlas-graph-scroll/.test(css));
 check("atlas.css 使用焦点可见样式且未写死 hex 颜色",
   /:focus-visible/.test(css) && !/#[0-9a-fA-F]{3,8}\b/.test(css));
+check("atlas.css 定义 Hamilton 古金与 Phantom 哥特暗红银两套主题变量",
+  /\.atlas-dialog\[data-atlas-show="hamilton"\]\s*\{[\s\S]*?--atlas-accent-rgb:\s*210,\s*174,\s*92/.test(css) &&
+  /\.atlas-dialog\[data-atlas-show="poto"\]\s*\{[\s\S]*?--atlas-accent-rgb:\s*168,\s*42,\s*56/.test(css) &&
+  /\.atlas-dialog\[data-atlas-show="poto"\]\s*\{[\s\S]*?--atlas-metal-rgb:\s*203,\s*210,\s*222/.test(css));
+check("atlas.css 选中仅高亮姓名与关系线，不含肖像描边光晕",
+  /\.atlas-node\.is-selected\s+\.atlas-node-label\s*\{[^}]*fill:\s*var\(--atlas-accent\)/s.test(css) &&
+  /\[data-atlas-show="poto"\]\s+\.atlas-node\.is-selected\s+\.atlas-node-label\s*\{[^}]*fill:\s*var\(--atlas-metal\)/s.test(css) &&
+  /\.atlas-edge\.is-active\s*\{[^}]*stroke:\s*var\(--atlas-accent\)/s.test(css) &&
+  /\[data-atlas-show="poto"\]\s+\.atlas-edge\.is-active\s*\{[^}]*stroke:\s*var\(--atlas-metal\)/s.test(css) &&
+  !/\.atlas-node\.is-selected\s+\.atlas-node-outline/.test(css) &&
+  !/\.atlas-node-halo/.test(css) && !/\.atlas-node-backdrop/.test(css));
+check("atlas.css 的移动端规则覆盖关系图、详情与原画查看层",
+  /@media \(max-width: 560px\)[\s\S]*?\.atlas-graph\s*\{[^}]*min-width:/s.test(css) &&
+  /@media \(max-width: 560px\)[\s\S]*?\.atlas-detail\s*\{/s.test(css) &&
+  /@media \(max-width: 560px\)[\s\S]*?\.atlas-artwork-img\s*\{[^}]*max-height:/s.test(css));
+check("atlas.css 保留矢量剪影与图例样式，移除旧肖像人形/渐变底样式",
+  /\.atlas-swatch-fallback/.test(css) && /\.atlas-vec-garment/.test(css) &&
+  /\.atlas-vec-accent/.test(css) && /\.atlas-node-portrait/.test(css) &&
+  /\.atlas-legend-fallback/.test(css) &&
+  !/\.atlas-node-backdrop/.test(css) && !/\.atlas-node-halo/.test(css) &&
+  !/\.atlas-node-dot/.test(css));
 
-/* ---------- 4. 动态 #atlasOpen 与对话框交互 ---------- */
-const openBtn = new El("atlasOpen", "button");
-els.set("atlasOpen", openBtn);
+/* ---------- 4. 无清单回退、旧入口与对话框交互 ---------- */
+const oldOpenBtn = new El("atlasOpen", "button");
+els.set("atlasOpen", oldOpenBtn);
 let prevented = false;
-fireDoc("click", { target: openBtn, preventDefault() { prevented = true; } });
+fireDoc("click", { target: oldOpenBtn, preventDefault() { prevented = true; } });
 const dlg = els.get("atlasDialog");
-check("点击动态 #atlasOpen 打开 dialog.reader 对话框", !!dlg && dlg.tagName === "DIALOG" &&
-  dlg.classList.contains("reader") && dlg.hasAttribute("open") && api.isOpen() && api.getState().show === "hamilton");
-check("对话框具备可访问名称与模态标记", dlg.getAttribute("aria-labelledby") === "atlasTitle" &&
-  dlg.getAttribute("aria-modal") === "true" && els.get("atlasTitle").textContent.includes("汉密尔顿"));
-check("再次打开不重复注入 CSS", document.head.children.filter((c) => c.id === "atlasStyles").length === 1);
+check("点击旧 #atlasOpen 入口打开 dialog.reader 对话框", !!dlg && dlg.tagName === "DIALOG" &&
+  dlg.classList.contains("reader") && dlg.hasAttribute("open") && api.isOpen() &&
+  api.getState().show === "hamilton" && prevented === true);
+check("对话框具备可访问名称、模态标记与当前剧目主题",
+  dlg.getAttribute("aria-labelledby") === "atlasTitle" && dlg.getAttribute("aria-modal") === "true" &&
+  dlg.getAttribute("data-atlas-show") === "hamilton" && els.get("atlasTitle").textContent.includes("汉密尔顿"));
+check("打开时同步 atlas=1 到地址栏且不重复注入 CSS",
+  locationObj.search.includes("atlas=1") &&
+  document.head.children.filter((c) => c.id === "atlasStyles").length === 1);
 
 const spoiler = els.get("atlasSpoiler");
 const bodyEl = els.get("atlasBody");
 const tabsEl = els.get("atlasTabs");
-check("初次打开先显示剧透提示与展开按钮", api.getState().revealed === false &&
+check("初次打开先显示剧透提示与展开按钮",
+  api.getState().revealed === false &&
   /剧透提示/.test(spoiler.innerHTML) && /显示含剧透内容/.test(spoiler.innerHTML) &&
-  /先确认：本页包含剧透/.test(bodyEl.innerHTML) && tabsEl.hidden === true && !/atlas-graph/.test(bodyEl.innerHTML));
-check("对话框壳包含 tablist 与 live region", /role="tablist"/.test(dlg.innerHTML) && /role="status"/.test(dlg.innerHTML));
+  /先确认：本页包含剧透/.test(bodyEl.innerHTML) && tabsEl.hidden === true &&
+  !/atlas-graph/.test(bodyEl.innerHTML) && !/data-atlas-node=/.test(bodyEl.innerHTML));
+check("对话框壳包含 tablist、live region 与原画查看宿主",
+  /role="tablist"/.test(dlg.innerHTML) && /role="status"/.test(dlg.innerHTML) &&
+  /id="atlasArtwork"/.test(dlg.innerHTML));
 
 function clickAction(attrs) {
   fireDoc("click", { target: actionEl(attrs), preventDefault() {} });
@@ -342,8 +432,51 @@ let state = api.getState();
 check("展开剧透后显示标签栏与人物关系图", state.revealed === true && tabsEl.hidden === false &&
   /role="tab"/.test(tabsEl.innerHTML) && /aria-selected="true"/.test(tabsEl.innerHTML) &&
   /class="atlas-graph"/.test(bodyEl.innerHTML) &&
-  /data-atlas-node="alexander"/.test(bodyEl.innerHTML) && /tabindex="0" role="button"/.test(bodyEl.innerHTML) &&
-  /亚历山大·汉密尔顿/.test(bodyEl.innerHTML));
+  /data-atlas-node="alexander"/.test(bodyEl.innerHTML) && /tabindex="0" role="button"/.test(bodyEl.innerHTML));
+check("人物节点不再使用圆圈，无肖像清单时全部使用原创矢量剪影并用图例统一说明",
+  !/atlas-node-dot/.test(bodyEl.innerHTML) && !/<circle[^>]*r="30"/.test(bodyEl.innerHTML) &&
+  !/class="atlas-node-portrait"/.test(bodyEl.innerHTML) &&
+  countMatches(bodyEl.innerHTML, /is-vector-fallback/g) === DATA.hamilton.graph.nodes.length &&
+  countMatches(bodyEl.innerHTML, /atlas-node-vector-mark/g) === 0 &&
+  !/<text[^>]*>矢量剪影<\/text>/.test(bodyEl.innerHTML) &&
+  countMatches(bodyEl.innerHTML, /atlas-legend-fallback/g) === 1 &&
+  /矢量剪影（无馆藏原画）/.test(bodyEl.innerHTML) &&
+  /class="atlas-vec atlas-vec-gown"/.test(bodyEl.innerHTML) &&
+  /class="atlas-vec atlas-vec-king"/.test(bodyEl.innerHTML) &&
+  /clip-path="url\(#atlas-clip-hamilton-alexander\)"/.test(bodyEl.innerHTML));
+check("图上与索引使用英文原名，中文译名只出现在详情",
+  (function () {
+    const svg = (bodyEl.innerHTML.match(/<svg class="atlas-graph"[\s\S]*?<\/svg>/) || [""])[0];
+    const labels = [...svg.matchAll(/<text class="atlas-node-label"[^>]*>([\s\S]*?)<\/text>/g)]
+      .map((m) => m[1].replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim());
+    const nodeNames = DATA.hamilton.graph.nodes.map((n) => n.nameEn.replace(/\s+/g, " ").trim());
+    const indexBox = (bodyEl.innerHTML.match(/<div class="atlas-char-index"[\s\S]*?<\/div>/) || [""])[0];
+    const indexNames = [...indexBox.matchAll(/<button[^>]*>([^<]+)<\/button>/g)].map((m) => m[1]);
+    return labels.length === nodeNames.length &&
+      labels.every((l) => !/[\u4e00-\u9fff]/.test(l)) &&
+      labels.some((l) => l.replace(/\s/g, "") === "AlexanderHamilton") &&
+      labels.some((l) => l.replace(/\s/g, "") === "ElizabethSchuylerHamilton") &&
+      indexNames.length === nodeNames.length &&
+      indexNames.every((n) => nodeNames.includes(n)) &&
+      !/[\u4e00-\u9fff]/.test(indexNames.join(""));
+  })());
+check("长英文姓名在图上换行且详情显示英文原名与中文译名",
+  /<tspan[^>]*>Elizabeth<\/tspan><tspan[^>]*>Schuyler Hamilton<\/tspan>/.test(bodyEl.innerHTML) &&
+  /<h3 class="serif atlas-detail-name">Alexander Hamilton<\/h3>/.test(bodyEl.innerHTML) &&
+  /<p class="atlas-detail-zh">亚历山大·汉密尔顿<\/p>/.test(bodyEl.innerHTML));
+check("关系列表人名使用英文原名",
+  (function () {
+    const detail = bodyEl.innerHTML;
+    const names = [...detail.matchAll(/class="atlas-rel-other"[^>]*>([^<]+)</g)].map((m) => m[1]);
+    return names.length > 0 && names.every((n) => !/[\u4e00-\u9fff]/.test(n)) &&
+      names.includes("Aaron Burr") && names.includes("George Washington");
+  })());
+check("无清单时详情标明原创矢量剪影并列出 artist/date/museum/url/license 字段",
+  (function () {
+    const detail = bodyEl.innerHTML;
+    return /data-atlas-credit="fallback"/.test(detail) && /原创矢量剪影/.test(detail) &&
+      ["artist", "date", "museum", "url", "license"].every((k) => new RegExp("<dt>" + k + "</dt>").test(detail));
+  })());
 check("人物关系图含图例、人物索引与关系说明", /class="atlas-legend"/.test(bodyEl.innerHTML) &&
   /data-atlas-index="burr"/.test(bodyEl.innerHTML) && /人物关系/.test(bodyEl.innerHTML) &&
   /亦敌亦友/.test(bodyEl.innerHTML));
@@ -353,22 +486,35 @@ check("图中曲目链接可跳转到指定剧目与曲目", /href="\?show=hamil
 check("图中出处链接为新标签页 https 链接", /target="_blank" rel="noopener noreferrer"/.test(bodyEl.innerHTML) &&
   /href="https:\/\/www\.nps\.gov\//.test(bodyEl.innerHTML) && /href="https:\/\/www\.britannica\.com\//.test(bodyEl.innerHTML));
 
+const nodeEls = () => dlg.querySelectorAll("[data-atlas-node]");
+const edgeEls = () => dlg.querySelectorAll("[data-atlas-edge]");
+check("默认选中人物轮廓与关系线处于高亮状态",
+  nodeEls().find((n) => n.getAttribute("data-atlas-node") === "alexander").classList.contains("is-selected") &&
+  edgeEls().filter((e) => e.getAttribute("data-atlas-edge").split("|").includes("alexander")).every((e) => e.classList.contains("is-active")));
 clickAction({ "data-atlas-action": "char", "data-char": "burr" });
 state = api.getState();
 const detail = els.get("atlasDetail");
-check("点选人物节点更新选中状态与详情面板", state.selected.hamilton === "burr" &&
-  /阿龙·伯尔/.test(detail.innerHTML) && /亦敌亦友/.test(detail.innerHTML) &&
-  /Aaron Burr/.test(detail.innerHTML) && /data-atlas-source=/.test(detail.innerHTML));
+check("点选人物节点更新选中状态、轮廓与关系线高亮以及详情面板", state.selected.hamilton === "burr" &&
+  /<h3 class="serif atlas-detail-name">Aaron Burr<\/h3>/.test(detail.innerHTML) &&
+  /<p class="atlas-detail-zh">阿龙·伯尔<\/p>/.test(detail.innerHTML) &&
+  /Alexander Hamilton/.test(detail.innerHTML) && /亦敌亦友/.test(detail.innerHTML) &&
+  /data-atlas-source=/.test(detail.innerHTML) &&
+  nodeEls().find((n) => n.getAttribute("data-atlas-node") === "burr").classList.contains("is-selected") &&
+  !nodeEls().find((n) => n.getAttribute("data-atlas-node") === "alexander").classList.contains("is-selected") &&
+  edgeEls().find((e) => e.getAttribute("data-atlas-edge") === "eliza|philip").classList.contains("is-dim") &&
+  edgeEls().find((e) => e.getAttribute("data-atlas-edge") === "alexander|burr").classList.contains("is-active"));
 
-const nodeEl = actionEl({ "data-atlas-node": "eliza", "data-char": "eliza" });
-const keyEvt = { key: "Enter", target: nodeEl, preventDefault() { this.prevented = true; } };
+const nodeKeyEl = actionEl({ "data-atlas-node": "eliza", "data-char": "eliza" });
+const keyEvt = { key: "Enter", target: nodeKeyEl, preventDefault() { this.prevented = true; } };
 fireDoc("keydown", keyEvt);
 check("键盘 Enter 可选择人物节点", keyEvt.prevented === true &&
-  api.getState().selected.hamilton === "eliza" && /伊莱莎/.test(els.get("atlasDetail").innerHTML));
+  api.getState().selected.hamilton === "eliza" &&
+  /<h3 class="serif atlas-detail-name">Elizabeth Schuyler Hamilton<\/h3>/.test(els.get("atlasDetail").innerHTML) &&
+  /伊莱莎·斯凯勒·汉密尔顿/.test(els.get("atlasDetail").innerHTML));
 const spaceEvt = { key: " ", target: actionEl({ "data-atlas-node": "washington", "data-char": "washington" }), preventDefault() {} };
 fireDoc("keydown", spaceEvt);
 check("键盘空格可选择人物节点", api.getState().selected.hamilton === "washington" &&
-  /乔治·华盛顿/.test(els.get("atlasDetail").innerHTML));
+  /George Washington/.test(els.get("atlasDetail").innerHTML));
 
 clickAction({ "data-atlas-action": "tab", "data-tab": "plot" });
 state = api.getState();
@@ -377,7 +523,6 @@ check("切换到汉密尔顿剧情时间线并含曲目跳转",
   countMatches(bodyEl.innerHTML, /class="atlas-tl-item"/g) === DATA.hamilton.plot.items.length &&
   /href="\?show=hamilton&amp;n=46&amp;view=study"/.test(bodyEl.innerHTML) &&
   /<button[^>]*id="atlasTab-plot"[^>]*aria-selected="true"/.test(tabsEl.innerHTML));
-
 const arrowEvt = {
   key: "ArrowRight",
   target: actionEl({ "data-tab": "plot" }, ["atlas-tab"]),
@@ -391,7 +536,6 @@ check("标签栏方向键切换并聚焦历史时间线",
   countMatches(bodyEl.innerHTML, /class="atlas-tl-item"/g) === DATA.hamilton.history.items.length &&
   /1787/.test(bodyEl.innerHTML) && /1804/.test(bodyEl.innerHTML) &&
   /<button[^>]*id="atlasTab-history"[^>]*aria-selected="true"/.test(tabsEl.innerHTML));
-
 clickAction({ "data-atlas-action": "tab", "data-tab": "compare" });
 state = api.getState();
 check("汉密尔顿对照栏呈现传记史实 vs 舞台并给出具体出处",
@@ -403,64 +547,387 @@ check("汉密尔顿对照栏呈现传记史实 vs 舞台并给出具体出处",
 /* ---------- 5. 切换剧目、魅影内容与剧透重置 ---------- */
 clickAction({ "data-atlas-action": "show", "data-show": "poto" });
 state = api.getState();
-check("在对话框内切换到歌剧魅影并重新隐藏剧透", state.show === "poto" &&
+check("在对话框内切换到歌剧魅影、切换主题并重新隐藏剧透", state.show === "poto" &&
+  dlg.getAttribute("data-atlas-show") === "poto" &&
   state.revealed === false && tabsEl.hidden === true && /歌剧魅影/.test(bodyEl.innerHTML) &&
   /剧透提示/.test(spoiler.innerHTML));
-
 clickAction({ "data-atlas-action": "reveal" });
 state = api.getState();
-check("魅影人物关系图正常渲染且曲目跳转指向 poto",
+check("魅影人物关系图无清单时正常渲染矢量剪影且曲目跳转指向 poto",
   state.revealed === true && /data-atlas-node="phantom"/.test(bodyEl.innerHTML) &&
-  /克里斯汀·达埃/.test(bodyEl.innerHTML) && /href="\?show=poto&amp;n=21&amp;view=study"/.test(bodyEl.innerHTML) &&
+  countMatches(bodyEl.innerHTML, /is-vector-fallback/g) === DATA.poto.graph.nodes.length &&
+  /class="atlas-vec atlas-vec-phantom"/.test(bodyEl.innerHTML) &&
+  /class="atlas-vec atlas-vec-diva"/.test(bodyEl.innerHTML) &&
+  /href="\?show=poto&amp;n=21&amp;view=study"/.test(bodyEl.innerHTML) &&
   /href="https:\/\/www\.gutenberg\.org\/ebooks\/175"/.test(bodyEl.innerHTML));
-
+check("魅影图上与索引为英文原名，详情保留中文译名",
+  (function () {
+    const svg = (bodyEl.innerHTML.match(/<svg class="atlas-graph"[\s\S]*?<\/svg>/) || [""])[0];
+    const labels = [...svg.matchAll(/<text class="atlas-node-label"[^>]*>([\s\S]*?)<\/text>/g)]
+      .map((m) => m[1].replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim());
+    const detailHtml = bodyEl.innerHTML;
+    return labels.length === DATA.poto.graph.nodes.length &&
+      labels.every((l) => !/[\u4e00-\u9fff]/.test(l)) &&
+      labels.some((l) => l.replace(/\s/g, "") === "ChristineDaaé") &&
+      /<h3 class="serif atlas-detail-name">The Phantom \/ Erik<\/h3>/.test(detailHtml) &&
+      /<p class="atlas-detail-zh">魅影（埃里克）<\/p>/.test(detailHtml);
+  })());
 clickAction({ "data-atlas-action": "char", "data-char": "christine" });
 check("魅影人物点选更新详情并关联到小说/舞台出处", api.getState().selected.poto === "christine" &&
-  /克里斯汀·达埃/.test(els.get("atlasDetail").innerHTML) &&
-  /魅影（埃里克）/.test(els.get("atlasDetail").innerHTML) &&
+  /Christine Daaé/.test(els.get("atlasDetail").innerHTML) &&
+  /The Phantom \/ Erik/.test(els.get("atlasDetail").innerHTML) &&
   /gutenberg\.org/.test(els.get("atlasDetail").innerHTML));
-
 clickAction({ "data-atlas-action": "tab", "data-tab": "plot" });
 check("魅影剧情时间线含序幕至终局曲目",
   /data-atlas-item="pp1"/.test(bodyEl.innerHTML) && /data-atlas-item="pp9"/.test(bodyEl.innerHTML) &&
   countMatches(bodyEl.innerHTML, /class="atlas-tl-item"/g) === DATA.poto.plot.items.length &&
   /href="\?show=poto&amp;n=21&amp;view=study"/.test(bodyEl.innerHTML));
-
 clickAction({ "data-atlas-action": "tab", "data-tab": "history" });
 check("魅影历史时间线区分真实剧院史、小说出版与音乐剧首演",
   /data-atlas-item="ph1"/.test(bodyEl.innerHTML) && /data-atlas-item="ph6"/.test(bodyEl.innerHTML) &&
   /1875/.test(bodyEl.innerHTML) && /1896/.test(bodyEl.innerHTML) && /1910/.test(bodyEl.innerHTML) &&
   /1986\.10\.9|1986年10月9日/.test(bodyEl.innerHTML) && /palaisgarnier\.paris/.test(bodyEl.innerHTML));
-
 clickAction({ "data-atlas-action": "tab", "data-tab": "compare" });
 check("魅影对照栏区分勒鲁小说与1986音乐剧",
   /勒鲁小说（1910）/.test(bodyEl.innerHTML) && /韦伯音乐剧（1986）/.test(bodyEl.innerHTML) &&
   /Erik is dead/.test(bodyEl.innerHTML) && /data-atlas-compare="pc9"/.test(bodyEl.innerHTML) &&
   countMatches(bodyEl.innerHTML, /class="atlas-compare-row"/g) === DATA.poto.compare.rows.length);
-
 clickAction({ "data-atlas-action": "hide" });
 check("可重新隐藏剧透并回到门禁状态", api.getState().revealed === false &&
   tabsEl.hidden === true && /先确认：本页包含剧透/.test(bodyEl.innerHTML));
 
+/* ---------- 6. 馆藏肖像、矢量遮罩、详情元数据与原画查看 ---------- */
+load("assets/portraits/catalog.js");
+check("肖像清单脚本加载后提供 window.ATLAS_PORTRAITS 及固定宽高", !!win.ATLAS_PORTRAITS &&
+  win.ATLAS_PORTRAITS.alexander && win.ATLAS_PORTRAITS.phantom &&
+  Object.values(win.ATLAS_PORTRAITS).every((p) => p.width > 0 && p.height > 0));
+
+const PORTRAIT_FRAME_TEST = {
+  alexander: [49, 32, 120], burr: [50, 52, 146], eliza: [46, 28, 210],
+  angelica: [37, 35, 296], washington: [48, 32, 110], jefferson: [54, 36, 132],
+  madison: [44, 34, 104], king: [54, 24, 338], lafayette: [49, 36, 128],
+  laurens: [52, 34, 96], phantom: [33, 37, 408], christine: [62, 43, 396],
+  raoul: [49, 68, 392]
+};
+const PORTRAIT_ELLIPSE_TEST = { rx: 29, ry: 36, targetY: -6 };
+function checkPortraitFrames(showId, markup) {
+  const show = DATA[showId];
+  const map = {};
+  show.graph.nodes.forEach((n) => { map[n.id] = n; });
+  const re = /<image class="atlas-node-portrait" data-atlas-portrait="([^"]+)" href="[^"]+" x="([^"]+)" y="([^"]+)" width="([^"]+)" height="([^"]+)"[^>]*clip-path="url\(#([^"]+)\)"/g;
+  const imgs = [...markup.matchAll(re)];
+  const expected = show.graph.nodes.filter((n) => win.ATLAS_PORTRAITS[n.id]);
+  let ok = imgs.length === expected.length;
+  for (const m of imgs) {
+    const id = m[1], x = Number(m[2]), y = Number(m[3]), w = Number(m[4]), h = Number(m[5]), clip = m[6];
+    const f = PORTRAIT_FRAME_TEST[id], p = win.ATLAS_PORTRAITS[id], n = map[id];
+    if (!f || !p || !n) { ok = false; continue; }
+    const expH = f[2], expW = expH * (p.width / p.height);
+    if (Math.abs(h - expH) > 0.03 || Math.abs(w - expW) > 0.03) ok = false;
+    if (Math.abs((w / h) - (p.width / p.height)) > 0.0005) ok = false;
+    if (Math.abs((x + w * f[0] / 100) - n.x) > 0.03) ok = false;
+    if (Math.abs((y + h * f[1] / 100) - (n.y + PORTRAIT_ELLIPSE_TEST.targetY)) > 0.03) ok = false;
+    if (x > n.x - PORTRAIT_ELLIPSE_TEST.rx + 0.01 || x + w < n.x + PORTRAIT_ELLIPSE_TEST.rx - 0.01) ok = false;
+    if (y > n.y - PORTRAIT_ELLIPSE_TEST.ry + 0.01 || y + h < n.y + PORTRAIT_ELLIPSE_TEST.ry - 0.01) ok = false;
+    if (clip !== "atlas-clip-" + showId + "-" + id) ok = false;
+    const ellipseRe = new RegExp('<clipPath id="atlas-clip-' + showId + '-' + id + '" clipPathUnits="userSpaceOnUse"><ellipse cx="' + n.x + '" cy="' + n.y + '" rx="29" ry="36"/></clipPath>');
+    if (!ellipseRe.test(markup)) ok = false;
+  }
+  if (/<image[^>]*class="atlas-node-portrait"[^>]*mask=/.test(markup)) ok = false;
+  return ok;
+}
+function checkPortraitNodesClean(showId, markup) {
+  const show = DATA[showId];
+  const expected = show.graph.nodes.filter((n) => win.ATLAS_PORTRAITS[n.id]).map((n) => n.id);
+  const groups = [...markup.matchAll(/<g class="atlas-node has-portrait[^"]*" data-atlas-action="char" data-atlas-node="([^"]+)"[\s\S]*?<\/g>/g)];
+  if (groups.length !== expected.length) return false;
+  return groups.every((m) => expected.includes(m[1]) &&
+    /class="atlas-node-portrait"/.test(m[0]) &&
+    !/atlas-node-silhouette|atlas-node-outline|atlas-node-halo|atlas-node-backdrop|atlas-node-portrait-fade|mask="url/.test(m[0]));
+}
+function segIntersectsBox(x1, y1, x2, y2, b) {
+  const dx = x2 - x1, dy = y2 - y1;
+  let tmin = 0, tmax = 1;
+  const ps = [-dx, dx, -dy, dy];
+  const qs = [x1 - b.left, b.right - x1, y1 - b.top, b.bottom - y1];
+  for (let i = 0; i < 4; i++) {
+    if (ps[i] === 0) { if (qs[i] < 0) return false; continue; }
+    const t = qs[i] / ps[i];
+    if (ps[i] < 0) { if (t > tmax) return false; if (t > tmin) tmin = t; }
+    else { if (t < tmin) return false; if (t < tmax) tmax = t; }
+  }
+  return tmin <= tmax;
+}
+function edgesAvoidNodeNames(showId, markup) {
+  const show = DATA[showId];
+  const nodeBoxes = show.graph.nodes.map((n) => {
+    const lines = wrapNameForTest(n.nameEn);
+    const maxW = Math.max(...lines.map((l) => labelPixelWidthForTest(l)));
+    const halfW = Math.max(34, maxW / 2 + 3) - 0.5;
+    return {
+      id: n.id,
+      left: n.x - halfW, right: n.x + halfW,
+      top: n.y + 41 + 0.5,
+      bottom: n.y + 51 + 12.5 * (lines.length - 1) + 4 - 0.5
+    };
+  });
+  const lines = [...markup.matchAll(/<path class="atlas-edge[^"]*" data-atlas-edge="([^"]+)"[^>]* d="([^"]+)"/g)];
+  const hits = [];
+  for (const m of lines) {
+    const nums = (m[2].match(/-?\d+(?:\.\d+)?/g) || []).map(Number);
+    for (let i = 0; i + 3 < nums.length; i += 2) {
+      const x1 = nums[i], y1 = nums[i + 1], x2 = nums[i + 2], y2 = nums[i + 3];
+      nodeBoxes.forEach((b) => {
+        if (segIntersectsBox(x1, y1, x2, y2, b)) hits.push(m[1] + "×" + b.id);
+      });
+    }
+  }
+  return hits;
+}
+function labelPixelWidthForTest(text) {
+  let w = 0;
+  String(text || "").split("").forEach((ch) => { w += ch.charCodeAt(0) > 255 ? 10.4 : 5.7; });
+  return w;
+}
+clickAction({ "data-atlas-action": "show", "data-show": "hamilton" });
+clickAction({ "data-atlas-action": "reveal" });
+const portraitCount = DATA.hamilton.graph.nodes.filter((n) => win.ATLAS_PORTRAITS[n.id]).length;
+const fallbackCount = DATA.hamilton.graph.nodes.length - portraitCount;
+check("汉密尔顿有图人物使用椭圆 clipPath 与馆藏原图 href",
+  countMatches(bodyEl.innerHTML, /class="atlas-node-portrait"/g) === portraitCount &&
+  countMatches(bodyEl.innerHTML, /is-vector-fallback/g) === fallbackCount &&
+  /href="assets\/portraits\/hamilton_alexander\.jpg"/.test(bodyEl.innerHTML) &&
+  /clip-path="url\(#atlas-clip-hamilton-alexander\)"/.test(bodyEl.innerHTML) &&
+  /<clipPath id="atlas-clip-hamilton-alexander" clipPathUnits="userSpaceOnUse"><ellipse cx="385" cy="170" rx="29" ry="36"\/><\/clipPath>/.test(bodyEl.innerHTML) &&
+  !/atlas-mask-/.test(bodyEl.innerHTML) &&
+  !/atlas-node-dot/.test(bodyEl.innerHTML) &&
+  !/<circle[^>]*r="30"/.test(bodyEl.innerHTML));
+check("汉密尔顿肖像逐个按原图比例与脸中心三元组定位并覆盖整个椭圆（含 Laurens）",
+  checkPortraitFrames("hamilton", bodyEl.innerHTML) &&
+  countMatches(bodyEl.innerHTML, /<clipPath id="atlas-clip-hamilton-[^"]+" clipPathUnits="userSpaceOnUse"><ellipse cx="[^"]+" cy="[^"]+" rx="29" ry="36"\/><\/clipPath>/g) === portraitCount);
+check("汉密尔顿有图节点无剪影/描边/光圈/渐隐/渐变底，选中仅姓名与关系线",
+  checkPortraitNodesClean("hamilton", bodyEl.innerHTML) &&
+  countMatches(bodyEl.innerHTML, /atlas-node-silhouette/g) === fallbackCount &&
+  countMatches(bodyEl.innerHTML, /atlas-node-outline/g) === fallbackCount &&
+  countMatches(bodyEl.innerHTML, /atlas-node-backdrop|atlas-node-portrait-fade|atlas-fade|atlas-backdrop/g) === 0 &&
+  !/<mask\b/.test(bodyEl.innerHTML) &&
+  !/<linearGradient\b/.test(bodyEl.innerHTML));
+check("人物关系线不穿过英文姓名标签", edgesAvoidNodeNames("hamilton", bodyEl.innerHTML).length === 0,
+  edgesAvoidNodeNames("hamilton", bodyEl.innerHTML).join(","));
+check("每个有图节点的椭圆 clipPath 各不相同，无图节点保留矢量剪影 clipPath",
+  (function () {
+    const ellipses = [...bodyEl.innerHTML.matchAll(/<clipPath id="atlas-clip-hamilton-([^"]+)" clipPathUnits="userSpaceOnUse"><ellipse /g)].map((m) => m[1]);
+    const paths = [...bodyEl.innerHTML.matchAll(/<clipPath id="atlas-clip-hamilton-([^"]+)" clipPathUnits="userSpaceOnUse"><path d="M [^"]+"\/><\/clipPath>/g)].map((m) => m[1]);
+    return ellipses.length === portraitCount && new Set(ellipses).size === ellipses.length &&
+      paths.length === fallbackCount && new Set(paths).size === paths.length;
+  })());
+check("地图移动端提示可左右滑动",
+  /class="atlas-hint-mobile"[^>]*>[^<]*可左右滑动/.test(bodyEl.innerHTML) &&
+  /@media \(max-width: 560px\)[\s\S]*?\.atlas-hint-mobile\s*\{[^}]*display:\s*inline/s.test(css));
+check("无馆藏肖像的人物（如 Mulligan）继续保留原创矢量剪影与轮廓",
+  /data-atlas-portrait="mulligan"/.test(bodyEl.innerHTML) === false &&
+  /data-atlas-node="mulligan"/.test(bodyEl.innerHTML) &&
+  /clip-path="url\(#atlas-clip-hamilton-mulligan\)"/.test(bodyEl.innerHTML) &&
+  /<clipPath id="atlas-clip-hamilton-mulligan" clipPathUnits="userSpaceOnUse"><path d="M [^"]+"\/><\/clipPath>/.test(bodyEl.innerHTML) &&
+  /class="atlas-vec atlas-vec-tailor"/.test(bodyEl.innerHTML) &&
+  /data-atlas-node="mulligan"[\s\S]*?atlas-node-silhouette/.test(bodyEl.innerHTML) &&
+  /data-atlas-node="mulligan"[\s\S]*?atlas-node-outline/.test(bodyEl.innerHTML));
+clickAction({ "data-atlas-action": "char", "data-char": "alexander" });
+check("汉密尔顿详情列出 artist/date/museum/url/license 且原画按钮可查看",
+  (function () {
+    const detailHtml = els.get("atlasDetail").innerHTML;
+    const p = win.ATLAS_PORTRAITS.alexander;
+    return /data-atlas-credit="portrait"/.test(detailHtml) &&
+      ["artist", "date", "museum", "url", "license"].every((k) => new RegExp("<dt>" + k + "</dt>").test(detailHtml)) &&
+      detailHtml.includes(p.artist) && detailHtml.includes(p.date) && detailHtml.includes(p.museum) &&
+      detailHtml.includes(p.license) && detailHtml.includes('href="' + p.url + '"') &&
+      /class="atlas-credit-url"[^>]*>National Portrait Gallery<\/a>/.test(detailHtml) &&
+      !/class="atlas-credit-url"[^>]*>https?:/.test(detailHtml) &&
+      /data-atlas-action="artwork" data-char="alexander"/.test(detailHtml) &&
+      /查看原画/.test(detailHtml);
+  })());
+clickAction({ "data-atlas-action": "char", "data-char": "mulligan" });
+check("矢量剪影人物详情明确标注原创剪影与无可靠馆藏原图",
+  /data-atlas-credit="fallback"/.test(els.get("atlasDetail").innerHTML) &&
+  /原创矢量剪影 · 暂无可靠馆藏原图/.test(els.get("atlasDetail").innerHTML) &&
+  !/data-atlas-action="artwork"/.test(els.get("atlasDetail").innerHTML));
+clickAction({ "data-atlas-action": "char", "data-char": "alexander" });
+const artTrigger = actionEl({ "data-atlas-action": "artwork", "data-char": "alexander" });
+document.activeElement = artTrigger;
+fireDoc("click", { target: artTrigger, preventDefault() {} });
+check("点击查看原画打开馆藏原画层并展示未裁切原图与元数据",
+  api.getState().artwork === "alexander" &&
+  els.get("atlasArtwork").hidden === false &&
+  /<img class="atlas-artwork-img" src="assets\/portraits\/hamilton_alexander\.jpg"/.test(els.get("atlasArtwork").innerHTML) &&
+  /John Trumbull/.test(els.get("atlasArtwork").innerHTML) &&
+  /National Portrait Gallery/.test(els.get("atlasArtwork").innerHTML) &&
+  /CC0 1\.0/.test(els.get("atlasArtwork").innerHTML) &&
+  /id="atlasArtworkClose"/.test(els.get("atlasArtwork").innerHTML) &&
+  document.activeElement && document.activeElement.id === "atlasArtworkClose");
+const artCloseEvt = { key: "Escape", preventDefault() { this.prevented = true; } };
+fireDoc("keydown", artCloseEvt);
+check("Escape 先关闭原画层并把焦点还给查看原画按钮，对话框仍打开",
+  artCloseEvt.prevented === true && api.getState().artwork === null &&
+  api.isOpen() === true && els.get("atlasArtwork").hidden === true &&
+  document.activeElement === artTrigger && artTrigger.focusCount >= 1);
+clickAction({ "data-atlas-action": "artwork", "data-char": "alexander" });
+const artCloseBtn = actionEl({ "data-atlas-action": "artwork-close" });
+fireDoc("click", { target: artCloseBtn, preventDefault() {} });
+check("原画层关闭按钮可关闭原画层", api.getState().artwork === null && els.get("atlasArtwork").hidden === true);
+
+clickAction({ "data-atlas-action": "show", "data-show": "poto" });
+clickAction({ "data-atlas-action": "reveal" });
+check("魅影有清单时主角使用椭圆馆藏原图，未收录人物使用矢量剪影",
+  /href="assets\/portraits\/poto_phantom\.jpg"/.test(bodyEl.innerHTML) &&
+  /clip-path="url\(#atlas-clip-poto-phantom\)"/.test(bodyEl.innerHTML) &&
+  /<clipPath id="atlas-clip-poto-phantom" clipPathUnits="userSpaceOnUse"><ellipse cx="420" cy="170" rx="29" ry="36"\/><\/clipPath>/.test(bodyEl.innerHTML) &&
+  /href="assets\/portraits\/poto_christine\.jpg"/.test(bodyEl.innerHTML) &&
+  /href="assets\/portraits\/poto_raoul\.jpg"/.test(bodyEl.innerHTML) &&
+  /clip-path="url\(#atlas-clip-poto-carlotta\)"/.test(bodyEl.innerHTML) &&
+  /class="atlas-vec atlas-vec-diva"/.test(bodyEl.innerHTML));
+clickAction({ "data-atlas-action": "char", "data-char": "phantom" });
+check("魅影肖像逐个按原图比例与脸中心三元组定位，有图节点无剪影/渐隐",
+  checkPortraitFrames("poto", bodyEl.innerHTML) &&
+  checkPortraitNodesClean("poto", bodyEl.innerHTML) &&
+  countMatches(bodyEl.innerHTML, /class="atlas-node-backdrop|atlas-node-portrait-fade/g) === 0 &&
+  !/<mask\b/.test(bodyEl.innerHTML) &&
+  edgesAvoidNodeNames("poto", bodyEl.innerHTML).length === 0,
+  edgesAvoidNodeNames("poto", bodyEl.innerHTML).join(","));
+check("魅影主角详情列出馆藏元数据并可打开原画",
+  (function () {
+    const detailHtml = els.get("atlasDetail").innerHTML;
+    const p = win.ATLAS_PORTRAITS.phantom;
+    return /data-atlas-credit="portrait"/.test(detailHtml) &&
+      detailHtml.includes(p.artist) && detailHtml.includes(p.date) &&
+      detailHtml.includes(p.museum) && detailHtml.includes(p.license) && detailHtml.includes(p.url) &&
+      /data-atlas-action="artwork"/.test(detailHtml);
+  })());
+clickAction({ "data-atlas-action": "char", "data-char": "carlotta" });
+check("魅影未收录人物详情标明原创矢量剪影", /data-atlas-credit="fallback"/.test(els.get("atlasDetail").innerHTML) &&
+  /原创矢量剪影/.test(els.get("atlasDetail").innerHTML));
+
+/* ---------- 7. 布局防遮挡与长名换行（两剧） ---------- */
+function wrapNameForTest(name) {
+  const s = String(name).replace(/\s+/g, " ").trim();
+  if (s.length <= 14) return [s];
+  const words = s.split(" ");
+  let best = null;
+  for (let i = 1; i < words.length; i++) {
+    const a = words.slice(0, i).join(" ");
+    const b = words.slice(i).join(" ");
+    const score = Math.max(a.length, b.length) * 100 + Math.abs(a.length - b.length);
+    if (!best || score < best.score) best = { lines: [a, b], score };
+  }
+  return best ? best.lines : [s];
+}
+for (const showId of ["hamilton", "poto"]) {
+  const show = DATA[showId];
+  const boxes = show.graph.nodes.map((n) => {
+    const lines = wrapNameForTest(n.nameEn);
+    const maxChars = Math.max(...lines.map((l) => l.length));
+    const halfW = Math.max(36, (maxChars * 5.9) / 2);
+    return {
+      id: n.id,
+      left: n.x - halfW,
+      right: n.x + halfW,
+      top: n.y - 39,
+      bottom: n.y + 51 + 12.5 * (lines.length - 1) + 4,
+      lines
+    };
+  });
+  let inside = true, overlap = false;
+  for (let i = 0; i < boxes.length; i++) {
+    const a = boxes[i];
+    if (a.left < 0 || a.right > 800 || a.top < 0 || a.bottom > 480) inside = false;
+    for (let j = i + 1; j < boxes.length; j++) {
+      const b = boxes[j];
+      if (a.left < b.right && b.left < a.right && a.top < b.bottom && b.top < a.bottom) overlap = true;
+    }
+  }
+  check(show.zh + " 人物肖像与姓名标注均在 800×480 画布内且互不遮挡", inside && !overlap,
+    boxes.filter((b) => b.left < 0 || b.right > 800 || b.top < 0 || b.bottom > 480).map((b) => b.id).join(","));
+  check(show.zh + " 长英文姓名拆为不超过两行", boxes.every((b) => b.lines.length <= 2) &&
+    boxes.some((b) => b.lines.length === 2));
+}
+
+/* ---------- 8. 曲目跳转、关闭、新主导航与焦点返回 ---------- */
+clickAction({ "data-atlas-action": "show", "data-show": "poto" });
 clickAction({ "data-atlas-action": "reveal" });
 const trackEl = actionEl({ "data-atlas-track": "poto:21", "data-show": "poto", "data-n": "21" });
 fireDoc("click", { target: trackEl, preventDefault() {} });
-check("点击曲目链接前关闭对话框", api.isOpen() === false && dlg.hidden === true && !dlg.hasAttribute("open"));
+check("点击曲目链接前关闭对话框并清理 atlas 参数", api.isOpen() === false &&
+  dlg.hidden === true && !dlg.hasAttribute("open") && !/[?&]atlas=1/.test(locationObj.search));
 
-/* ---------- 6. 关闭、焦点返回与重开 ---------- */
-document.activeElement = openBtn;
+const newOpenBtn = actionEl({ "data-open-atlas": "" }, ["tab", "tab-atlas"]);
+document.activeElement = newOpenBtn;
 win.MUSICAL_CURRENT_SHOW = "poto";
-fireDoc("click", { target: openBtn, preventDefault() {} });
-check("重新打开会回到当前剧目并显示剧透门禁", api.isOpen() && api.getState().show === "poto" &&
-  api.getState().revealed === false && els.get("atlasSpoiler").innerHTML.includes("剧透提示"));
+fireDoc("click", { target: newOpenBtn, preventDefault() {} });
+check("监听新 [data-open-atlas] 主导航入口并回到当前剧目门禁",
+  newOpenBtn.closest && api.isOpen() && api.getState().show === "poto" &&
+  api.getState().revealed === false && els.get("atlasSpoiler").innerHTML.includes("剧透提示") &&
+  locationObj.search.includes("atlas=1"));
 const escEvt = { key: "Escape", preventDefault() { this.prevented = true; } };
 fireDoc("keydown", escEvt);
-check("Escape 关闭对话框并把焦点还给触发按钮", escEvt.prevented === true && api.isOpen() === false &&
-  dlg.hidden === true && document.activeElement === openBtn && openBtn.focusCount >= 1);
-
-fireDoc("click", { target: openBtn, preventDefault() {} });
+check("Escape 关闭对话框并把焦点还给触发按钮",
+  escEvt.prevented === true && api.isOpen() === false && dlg.hidden === true &&
+  document.activeElement === newOpenBtn && newOpenBtn.focusCount >= 1 &&
+  !/[?&]atlas=1/.test(locationObj.search));
+fireDoc("click", { target: oldOpenBtn, preventDefault() {} });
 clickAction({ "data-atlas-action": "close" });
 check("关闭按钮可关闭对话框", api.isOpen() === false && dlg.hidden === true && !dlg.hasAttribute("open"));
+
+/* ---------- 9. 直接链接 atlas=1（两剧） ---------- */
+function resetEnv(search, currentShow) {
+  els.clear();
+  parsedEls = [];
+  Object.keys(docListeners).forEach((k) => { docListeners[k] = []; });
+  document.body = new El("body", "body");
+  document.head = new El("head", "head");
+  document.activeElement = null;
+  document.documentElement._attrs["data-show"] = currentShow;
+  locationObj.search = search;
+  historyObj.state = null;
+  win.MUSICAL_CURRENT_SHOW = currentShow;
+  delete win.MUSICAL_ATLAS;
+  load("js/atlas.js");
+  return win.MUSICAL_ATLAS;
+}
+let deepApi = resetEnv("?show=hamilton&view=home&atlas=1", "hamilton");
+let deepDlg = els.get("atlasDialog");
+check("直接链接 ?show=hamilton&view=home&atlas=1 自动打开汉密尔顿地图",
+  deepApi.isOpen() === true && deepApi.getState().show === "hamilton" &&
+  deepApi.getState().revealed === false && deepDlg.getAttribute("data-atlas-show") === "hamilton" &&
+  /汉密尔顿/.test(els.get("atlasTitle").textContent) &&
+  /剧透提示/.test(els.get("atlasSpoiler").innerHTML) &&
+  /atlas=1/.test(locationObj.search));
+deepApi.revealSpoilers();
+check("直接链接在无肖像清单时也可展开并显示矢量剪影",
+  deepApi.getState().revealed === true && /is-vector-fallback/.test(els.get("atlasBody").innerHTML) &&
+  /矢量剪影/.test(els.get("atlasBody").innerHTML));
+deepApi.close();
+check("关闭直接链接对话框后从 URL 移除 atlas 参数并保留 show/view",
+  deepApi.isOpen() === false && !/atlas=1/.test(locationObj.search) &&
+  /show=hamilton/.test(locationObj.search) && /view=home/.test(locationObj.search));
+
+const catalogSandbox = {};
+catalogSandbox.window = catalogSandbox;
+vm.runInNewContext(fs.readFileSync(path.join(ROOT, "assets/portraits/catalog.js"), "utf8"), catalogSandbox, { filename: "catalog.js" });
+win.ATLAS_PORTRAITS = catalogSandbox.ATLAS_PORTRAITS;
+deepApi = resetEnv("?show=poto&view=home&atlas=1", "hamilton");
+deepDlg = els.get("atlasDialog");
+check("直接链接 ?show=poto&view=home&atlas=1 自动打开歌剧魅影地图并采用当前链接剧目",
+  deepApi.isOpen() === true && deepApi.getState().show === "poto" &&
+  deepDlg.getAttribute("data-atlas-show") === "poto" &&
+  /歌剧魅影/.test(els.get("atlasTitle").textContent) &&
+  /atlas=1/.test(locationObj.search));
+deepApi.revealSpoilers();
+check("魅影直接链接展开后组合馆藏原图与矢量剪影",
+  /href="assets\/portraits\/poto_phantom\.jpg"/.test(els.get("atlasBody").innerHTML) &&
+  /is-vector-fallback/.test(els.get("atlasBody").innerHTML));
+const deepEsc = { key: "Escape", preventDefault() { this.prevented = true; } };
+fireDoc("keydown", deepEsc);
+check("直接链接对话框仍可用 Escape 关闭并清理 atlas 参数",
+  deepApi.isOpen() === false && !/atlas=1/.test(locationObj.search) && /show=poto/.test(locationObj.search));
 
 console.log("\n通过 " + passed + " 项");
 if (fails.length) {

@@ -1695,9 +1695,11 @@
       .map(function (b) {
         var tags = b.level ? [] : bgTags(b);
         var baseKind = b.kind === "craft" ? "创作手记" : SHOW_ID === "poto" ? "剧目背景" : "历史故事";
-        var kindText = b.level ? b.level+" · 分层阅读" : tags.length
-          ? tags.map(function (t) { return '<span class="bg-tag">' + ME.esc(t) + "</span>"; }).join("")
-          : baseKind;
+        var kindHtml = b.level
+          ? '<span class="bg-kind-label">' + ME.esc(b.level + " · 分层阅读") + "</span>"
+          : tags.length
+            ? tags.map(function (t) { return '<span class="bg-tag">' + ME.esc(t) + "</span>"; }).join("")
+            : '<span class="bg-kind-label">' + ME.esc(baseKind) + "</span>";
         var sources =
           b.sources && b.sources.length
             ? '<div class="bg-sources"><span>参考</span>' +
@@ -1715,7 +1717,7 @@
           '<article class="bg-card" id="bg-' +
           ME.esc(b.id) +
           '"><p class="bg-kind">' +
-          kindText +
+          kindHtml +
           '</p><h3 class="serif">' +
           ME.esc(b.titleEn || b.title) +
           "</h3>" +
@@ -3124,7 +3126,9 @@
   document.getElementById("tabs").addEventListener("click", function (e) {
     var tab = e.target.closest(".tab");
     if (!tab) return;
-    switchView(tab.getAttribute("data-view"));
+    var tabView = tab.getAttribute("data-view");
+    if (!tabView) return;
+    switchView(tabView);
   });
 
   document.getElementById("subtabs").addEventListener("click", function (e) {

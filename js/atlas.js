@@ -95,55 +95,55 @@
       },
       graph: {
         nodes: [
-          { id: "alexander", name: "亚历山大·汉密尔顿", nameEn: "Alexander Hamilton", short: "汉密尔顿", role: "核心人物 · 移民、孤儿与首任财政部长", group: "核心", x: 390, y: 240,
+          { id: "alexander", name: "亚历山大·汉密尔顿", nameEn: "Alexander Hamilton", short: "汉密尔顿", role: "核心人物 · 移民、孤儿与首任财政部长", group: "核心", x: 385, y: 170,
             bio: "生于加勒比海尼维斯岛，少年时靠写作获得资助前往北美。独立战争中担任华盛顿副官，战后成为律师、制宪推动者与首任财政部长。音乐剧以他的笔与野心串起美国建国初期。",
             tracks: [1, 3, 23, 36, 45],
             sourceIds: ["h_brit", "h_nps", "h_gilder_ham"] },
-          { id: "burr", name: "阿龙·伯尔", nameEn: "Aaron Burr", short: "伯尔", role: "旁白者 · 政敌与决斗对手", group: "核心", x: 400, y: 80,
+          { id: "burr", name: "阿龙·伯尔", nameEn: "Aaron Burr", short: "伯尔", role: "旁白者 · 政敌与决斗对手", group: "核心", x: 305, y: 50,
             bio: "普林斯顿毕业生、律师与政治家，革命战争时期曾任军官。音乐剧中他既是叙述者，也是汉密尔顿一生的镜像：谨慎、等待、渴望权力，最终在1804年决斗中开枪击中汉密尔顿。",
             tracks: [2, 13, 22, 42, 43, 45],
             sourceIds: ["h_burr", "h_duel"] },
-          { id: "eliza", name: "伊莱莎·斯凯勒·汉密尔顿", nameEn: "Elizabeth Schuyler Hamilton", short: "伊莱莎", role: "妻子 · 遗产的讲述者", group: "核心", x: 205, y: 315,
+          { id: "eliza", name: "伊莱莎·斯凯勒·汉密尔顿", nameEn: "Elizabeth Schuyler Hamilton", short: "伊莱莎", role: "妻子 · 遗产的讲述者", group: "核心", x: 205, y: 292,
             bio: "纽约州政治家菲利普·斯凯勒之女，1780年与汉密尔顿结婚。音乐剧把她从一见钟情的少女写到独撑家庭、最终整理丈夫遗产的讲述者；历史上她长期致力于孤儿慈善与保存汉密尔顿的文件。",
             tracks: [10, 17, 23, 38, 41, 46],
             sourceIds: ["h_eliza", "h_eliza_smith"] },
-          { id: "angelica", name: "安吉莉卡·斯凯勒·丘奇", nameEn: "Angelica Schuyler Church", short: "安吉莉卡", role: "姐姐 · 知己与政治对话者", group: "家人", x: 95, y: 195,
+          { id: "angelica", name: "安吉莉卡·斯凯勒·丘奇", nameEn: "Angelica Schuyler Church", short: "安吉莉卡", role: "姐姐 · 知己与政治对话者", group: "家人", x: 95, y: 172,
             bio: "伊莱莎的姐姐，1780年已嫁给英国国会议员约翰·丘奇。音乐剧把她写成与汉密尔顿智识相当的知己，并用《Satisfied》虚构了一段她为妹妹退让的内心独白。",
             tracks: [5, 11, 26, 38],
             sourceIds: ["h_angelica_oup", "h_angelica_nysm"] },
-          { id: "washington", name: "乔治·华盛顿", nameEn: "George Washington", short: "华盛顿", role: "总司令 · 导师与政治靠山", group: "政治", x: 560, y: 160,
+          { id: "washington", name: "乔治·华盛顿", nameEn: "George Washington", short: "华盛顿", role: "总司令 · 导师与政治靠山", group: "政治", x: 580, y: 170,
             bio: "大陆军总司令、美国首任总统。汉密尔顿自1777年起担任他的副官，两人既有深厚信任也有冲突；音乐剧用《History Has Its Eyes on You》和《One Last Time》写出他对继承者的告诫与退出。",
             tracks: [8, 19, 32],
             sourceIds: ["h_wash", "h_farewell"] },
-          { id: "jefferson", name: "托马斯·杰斐逊", nameEn: "Thomas Jefferson", short: "杰斐逊", role: "国务卿 · 财政政策的政敌", group: "政治", x: 690, y: 90,
+          { id: "jefferson", name: "托马斯·杰斐逊", nameEn: "Thomas Jefferson", short: "杰斐逊", role: "国务卿 · 财政政策的政敌", group: "政治", x: 700, y: 54,
             bio: "美国第三任总统，1790年代任国务卿。他反对汉密尔顿的联邦财政计划与强势中央政府，音乐剧用两场《Cabinet Battle》呈现两人截然不同的国家愿景。",
             tracks: [24, 25, 28, 30, 31, 42],
             sourceIds: ["h_jefferson", "h_parties"] },
-          { id: "madison", name: "詹姆斯·麦迪逊", nameEn: "James Madison", short: "麦迪逊", role: "制宪者 · 合作者与政敌", group: "政治", x: 585, y: 45,
+          { id: "madison", name: "詹姆斯·麦迪逊", nameEn: "James Madison", short: "麦迪逊", role: "制宪者 · 合作者与政敌", group: "政治", x: 505, y: 50,
             bio: "美国宪法的重要设计者，与汉密尔顿、杰伊合写《联邦党人文集》。1790年代他与汉密尔顿在国债与首都问题上达成妥协，随后又在财政与外交政策上成为对手。",
             tracks: [23, 25, 28, 31, 42],
             sourceIds: ["h_madison", "h_fed"] },
-          { id: "king", name: "乔治三世", nameEn: "King George III", short: "乔治三世", role: "英国国王 · 殖民地的宗主", group: "政治", x: 755, y: 190,
+          { id: "king", name: "乔治三世", nameEn: "King George III", short: "乔治三世", role: "英国国王 · 殖民地的宗主", group: "政治", x: 710, y: 172,
             bio: "北美殖民地独立前的英国君主。音乐剧把北美独立战争与英美关系写成他反复出现的独唱抒情曲《You'll Be Back》，以流行情歌戏仿失恋与失落的帝国。",
             tracks: [7, 21, 33],
             sourceIds: ["h_king_royal", "h_king_loc"] },
-          { id: "lafayette", name: "拉法叶侯爵", nameEn: "Marquis de Lafayette", short: "拉法叶", role: "法国志愿军官 · 战友", group: "革命", x: 690, y: 310,
+          { id: "lafayette", name: "拉法叶侯爵", nameEn: "Marquis de Lafayette", short: "拉法叶", role: "法国志愿军官 · 战友", group: "革命", x: 630, y: 292,
             bio: "法国贵族出身的志愿军官，在北美独立战争中成为华盛顿麾下的重要将领，也是汉密尔顿与劳伦斯的朋友。音乐剧把他写成充满激情的年轻盟友，并以《Guns and Ships》展示他的说唱速度。",
             tracks: [18, 20],
             sourceIds: ["h_lafayette", "h_alliance"] },
-          { id: "laurens", name: "约翰·劳伦斯", nameEn: "John Laurens", short: "劳伦斯", role: "南卡军官 · 挚友", group: "革命", x: 565, y: 365,
+          { id: "laurens", name: "约翰·劳伦斯", nameEn: "John Laurens", short: "劳伦斯", role: "南卡军官 · 挚友", group: "革命", x: 575, y: 410,
             bio: "南卡罗来纳军官与政治家，主张招募黑人士兵并废除奴隶制，是汉密尔顿的密友。1782年在南卡的一次小规模冲突中阵亡；音乐剧把他压缩进汉密尔顿的战争岁月。",
             tracks: [3, 4, 14, 18],
             sourceIds: ["h_laurens"] },
-          { id: "mulligan", name: "赫拉克勒斯·穆里根", nameEn: "Hercules Mulligan", short: "穆里根", role: "纽约裁缝 · 革命同伴", group: "革命", x: 410, y: 425,
+          { id: "mulligan", name: "赫拉克勒斯·穆里根", nameEn: "Hercules Mulligan", short: "穆里根", role: "纽约裁缝 · 革命同伴", group: "革命", x: 390, y: 410,
             bio: "纽约裁缝，与汉密尔顿在独立战争前后往来密切。音乐剧把他写成革命朋友圈的一员，用《The Story of Tonight》表现几位年轻人举杯相认的情谊。",
             tracks: [3, 4],
             sourceIds: ["h_mulligan"] },
-          { id: "philip", name: "菲利普·汉密尔顿", nameEn: "Philip Hamilton", short: "菲利普", role: "长子 · 1801年决斗身亡", group: "家人", x: 220, y: 425,
+          { id: "philip", name: "菲利普·汉密尔顿", nameEn: "Philip Hamilton", short: "菲利普", role: "长子 · 1801年决斗身亡", group: "家人", x: 160, y: 410,
             bio: "汉密尔顿与伊莱莎的长子。1801年，他因维护父亲名誉与乔治·伊克决斗而重伤身亡，年仅十九岁。音乐剧用《Blow Us All Away》《Stay Alive (Reprise)》《It's Quiet Uptown》把这一打击写成全剧情感转折。",
             tracks: [22, 39, 40, 41],
             sourceIds: ["h_philip", "h_duel"] },
-          { id: "maria", name: "玛丽亚·雷诺兹", nameEn: "Maria Reynolds", short: "玛丽亚", role: "婚外情事件当事人", group: "其他", x: 300, y: 105,
+          { id: "maria", name: "玛丽亚·雷诺兹", nameEn: "Maria Reynolds", short: "玛丽亚", role: "婚外情事件当事人", group: "其他", x: 100, y: 52,
             bio: "1791年夏在费城与汉密尔顿发生婚外情，其丈夫詹姆斯·雷诺兹随后以曝光相威胁索取钱财。1797年汉密尔顿公开小册子承认私情，音乐剧以《Say No to This》与《The Reynolds Pamphlet》呈现这一丑闻。",
             tracks: [27, 35, 37],
             sourceIds: ["h_maria_founders", "h_maria_pbs"] }
@@ -244,47 +244,47 @@
       },
       graph: {
         nodes: [
-          { id: "phantom", name: "魅影（埃里克）", nameEn: "The Phantom / Erik", short: "魅影", role: "核心人物 · 歌剧院幽灵与作曲家", group: "核心", x: 400, y: 220,
+          { id: "phantom", name: "魅影（埃里克）", nameEn: "The Phantom / Erik", short: "魅影", role: "核心人物 · 歌剧院幽灵与作曲家", group: "核心", x: 420, y: 170,
             bio: "戴面具的神秘人，住在歌剧院地下，声音与作曲才华令克里斯汀着迷。小说给出他的名字“埃里克”和更完整的过去；音乐剧保留面具、地下湖与音乐天才，却让他的身世更神秘。",
             tracks: [1, 6, 7, 16, 20, 21],
             sourceIds: ["p_gutenberg", "p_alw", "p_opera_australia"] },
-          { id: "christine", name: "克里斯汀·达埃", nameEn: "Christine Daaé", short: "克里斯汀", role: "核心人物 · 年轻女高音", group: "核心", x: 240, y: 270,
+          { id: "christine", name: "克里斯汀·达埃", nameEn: "Christine Daaé", short: "克里斯汀", role: "核心人物 · 年轻女高音", group: "核心", x: 165, y: 170,
             bio: "瑞典小提琴手之女，父亲去世后由瓦莱里乌斯夫妇带到法国。她相信父亲许诺的“音乐天使”，在魅影的教导下成为歌剧院新星，也在拉乌尔的爱情与魅影的控制之间挣扎。",
             tracks: [3, 4, 5, 6, 7, 13, 18, 20, 21],
             sourceIds: ["p_gutenberg", "p_opera_australia"] },
-          { id: "raoul", name: "拉乌尔·德·夏尼子爵", nameEn: "Vicomte Raoul de Chagny", short: "拉乌尔", role: "核心人物 · 童年玩伴与恋人", group: "核心", x: 165, y: 145,
+          { id: "raoul", name: "拉乌尔·德·夏尼子爵", nameEn: "Vicomte Raoul de Chagny", short: "拉乌尔", role: "核心人物 · 童年玩伴与恋人", group: "核心", x: 88, y: 50,
             bio: "克里斯汀童年时的玩伴，长大后成为法国贵族军官。他认出舞台上的克里斯汀并追求她，在屋顶向她许诺保护，也在终局中与魅影正面对峙。",
             tracks: [3, 4, 5, 12, 13, 14, 21],
             sourceIds: ["p_gutenberg", "p_opera_australia"] },
-          { id: "carlotta", name: "卡洛塔·朱迪切利", nameEn: "Carlotta Giudicelli", short: "卡洛塔", role: "歌剧院首席女高音", group: "歌剧院", x: 95, y: 315,
+          { id: "carlotta", name: "卡洛塔·朱迪切利", nameEn: "Carlotta Giudicelli", short: "卡洛塔", role: "歌剧院首席女高音", group: "歌剧院", x: 95, y: 292,
             bio: "歌剧院的首席女高音，脾气与嗓音同样突出。魅影要求由克里斯汀接替她出演《Il Muto》主角，卡洛塔愤而罢演，却在随后演出中遭遇魅影的报复。",
             tracks: [3, 10, 11],
             sourceIds: ["p_gutenberg", "p_opera_australia"] },
-          { id: "piangi", name: "乌巴尔多·皮昂吉", nameEn: "Ubaldo Piangi", short: "皮昂吉", role: "歌剧院首席男高音", group: "歌剧院", x: 160, y: 425,
+          { id: "piangi", name: "乌巴尔多·皮昂吉", nameEn: "Ubaldo Piangi", short: "皮昂吉", role: "歌剧院首席男高音", group: "歌剧院", x: 220, y: 410,
             bio: "歌剧院的首席男高音，卡洛塔的舞台搭档。在《唐璜的胜利》首演中，他被魅影杀害并取代，成为终局追杀与悲剧的导火索之一。",
             tracks: [10, 11, 20, 21],
             sourceIds: ["p_opera_australia", "p_alw"] },
-          { id: "giry", name: "吉里夫人", nameEn: "Madame Giry", short: "吉里夫人", role: "芭蕾教师 · 知情者与引路人", group: "歌剧院", x: 555, y: 320,
+          { id: "giry", name: "吉里夫人", nameEn: "Madame Giry", short: "吉里夫人", role: "芭蕾教师 · 知情者与引路人", group: "歌剧院", x: 620, y: 170,
             bio: "歌剧院芭蕾教师，知晓魅影的过去并在他与剧院之间传递指示。小说中她原是五号包厢的引座员，音乐剧则把她改为芭蕾教师，并在终局带拉乌尔深入地下。",
             tracks: [4, 9, 10, 17, 21],
             sourceIds: ["p_gutenberg", "p_opera_australia"] },
-          { id: "meg", name: "梅格·吉里", nameEn: "Meg Giry", short: "梅格", role: "芭蕾舞者 · 克里斯汀的同伴", group: "歌剧院", x: 660, y: 420,
+          { id: "meg", name: "梅格·吉里", nameEn: "Meg Giry", short: "梅格", role: "芭蕾舞者 · 克里斯汀的同伴", group: "歌剧院", x: 655, y: 292,
             bio: "吉里夫人之女，歌剧院芭蕾舞团成员，也是克里斯汀的舞伴与朋友。小说与音乐剧都保留了她与克里斯汀的同伴关系。",
             tracks: [4, 5, 9],
             sourceIds: ["p_gutenberg", "p_opera_australia"] },
-          { id: "firmin", name: "菲尔曼先生", nameEn: "Monsieur Firmin", short: "菲尔曼", role: "歌剧院新任经理之一", group: "歌剧院", x: 565, y: 110,
+          { id: "firmin", name: "菲尔曼先生", nameEn: "Monsieur Firmin", short: "菲尔曼", role: "歌剧院新任经理之一", group: "歌剧院", x: 490, y: 50,
             bio: "接掌歌剧院的经理之一，与安德烈共同收到署名 O.G. 的神秘来信和魅影的种种要求，在《Notes / Prima Donna》中焦头烂额。",
             tracks: [10, 17],
             sourceIds: ["p_gutenberg", "p_opera_australia"] },
-          { id: "andre", name: "安德烈先生", nameEn: "Monsieur André", short: "安德烈", role: "歌剧院新任经理之一", group: "歌剧院", x: 710, y: 220,
+          { id: "andre", name: "安德烈先生", nameEn: "Monsieur André", short: "安德烈", role: "歌剧院新任经理之一", group: "歌剧院", x: 700, y: 52,
             bio: "歌剧院的另一位新任经理，与菲尔曼共同应对魅影的索函、票房与演出安排；两人常以喜剧二重唱的方式出现。",
             tracks: [10, 17],
             sourceIds: ["p_gutenberg", "p_opera_australia"] },
-          { id: "buquet", name: "约瑟夫·布凯", nameEn: "Joseph Buquet", short: "布凯", role: "舞台工人 · 传闻的讲述者", group: "歌剧院", x: 350, y: 400,
+          { id: "buquet", name: "约瑟夫·布凯", nameEn: "Joseph Buquet", short: "布凯", role: "舞台工人 · 传闻的讲述者", group: "歌剧院", x: 330, y: 292,
             bio: "歌剧院舞台工人，向年轻舞者讲述歌剧院幽灵的传闻；随后被发现吊死在后台。他的死让“幽灵”从传闻变成剧院里的恐惧。",
             tracks: [9],
             sourceIds: ["p_gutenberg", "p_opera_australia"] },
-          { id: "daroga", name: "达洛加（波斯人）", nameEn: "The Persian / Daroga", short: "达洛加", role: "仅小说 · 追查者与叙述者", group: "原著小说", x: 290, y: 70,
+          { id: "daroga", name: "达洛加（波斯人）", nameEn: "The Persian / Daroga", short: "达洛加", role: "仅小说 · 追查者与叙述者", group: "原著小说", x: 285, y: 50,
             bio: "小说中的重要人物：曾任波斯警察的达洛加熟悉埃里克的过去，在巴黎暗中调查歌剧院幽灵，并在终局带拉乌尔进入地下迷宫。音乐剧删去了这个角色，其部分引路功能由吉里夫人承担。",
             tracks: [19, 21],
             sourceIds: ["p_gutenberg", "p_opera_australia"] }
@@ -361,6 +361,8 @@
     revealed: false,
     tab: "graph",
     selected: { hamilton: "alexander", poto: "phantom" },
+    artwork: null,
+    artworkTrigger: null,
     lastFocus: null
   };
   var dialogEl = null;
@@ -386,6 +388,49 @@
       id = document.body.getAttribute("data-show");
     }
     return ATLAS[id] ? id : "hamilton";
+  }
+
+  function getURLSearchParams() {
+    if (typeof window !== "undefined" && window.URLSearchParams) return window.URLSearchParams;
+    if (typeof URLSearchParams !== "undefined") return URLSearchParams;
+    return null;
+  }
+
+  function readQuery() {
+    var USP = getURLSearchParams();
+    if (!USP || typeof window === "undefined" || !window.location) return null;
+    try { return new USP(window.location.search || ""); } catch (e) { return null; }
+  }
+
+  function queryAtlasWanted() {
+    var q = readQuery();
+    if (!q) return false;
+    var v = q.get("atlas");
+    return v === "1" || v === "true";
+  }
+
+  function queryShow() {
+    var q = readQuery();
+    if (!q) return null;
+    var s = q.get("show");
+    return s && ATLAS[s] ? s : null;
+  }
+
+  function syncUrl(isOpen) {
+    if (typeof window === "undefined" || !window.location) return;
+    var USP = getURLSearchParams();
+    if (!USP) return;
+    var q;
+    try { q = new USP(window.location.search || ""); } catch (e) { return; }
+    if (isOpen) q.set("atlas", "1");
+    else q.delete("atlas");
+    var qs = q.toString();
+    var path = window.location.pathname || "";
+    var hash = window.location.hash || "";
+    var url = path + (qs ? "?" + qs : "") + hash;
+    if (window.history && typeof window.history.replaceState === "function") {
+      try { window.history.replaceState(window.history.state || null, "", url); } catch (e) {}
+    }
   }
 
   function ensureStyles() {
@@ -469,6 +514,461 @@
     return '<div class="atlas-src-row"><span class="atlas-src-label">出处</span>' + links.join("") + "</div>";
   }
 
+  function englishName(node) {
+    return (node && (node.nameEn || node.name)) || "";
+  }
+
+  function wrapName(name) {
+    var s = String(name || "").replace(/\s+/g, " ").trim();
+    if (s.length <= 14) return [s];
+    var words = s.split(" ");
+    if (words.length === 1) return [s];
+    var best = null;
+    for (var i = 1; i < words.length; i++) {
+      var a = words.slice(0, i).join(" ");
+      var b = words.slice(i).join(" ");
+      var score = Math.max(a.length, b.length) * 100 + Math.abs(a.length - b.length);
+      if (!best || score < best.score) best = { lines: [a, b], score: score };
+    }
+    return best ? best.lines : [s];
+  }
+
+  /* ---------------- 馆藏肖像与矢量剪影 ---------------- */
+
+  function portraitFor(node) {
+    if (!node || !node.id) return null;
+    var map = (typeof window !== "undefined" && window.ATLAS_PORTRAITS) || null;
+    if (!map || typeof map !== "object") return null;
+    var p = map[node.id];
+    if (!p || typeof p !== "object") return null;
+    var src = typeof p.src === "string" ? p.src.trim() : "";
+    if (!src || /^\s*javascript:/i.test(src)) return null;
+    return p;
+  }
+
+  function hashStr(str) {
+    var h = 2166136261;
+    for (var i = 0; i < str.length; i++) {
+      h ^= str.charCodeAt(i);
+      h = (h * 16777619) >>> 0;
+    }
+    return h;
+  }
+
+  var SILHOUETTE_OVERRIDES = {
+    alexander: { head: 14.6, shoulder: 31.2, hair: 0.4, crown: 0.8, collar: 0.4 },
+    burr: { head: 14.9, shoulder: 30.4, hair: 0.3, crown: 0.3, collar: 0.3 },
+    eliza: { head: 14.2, shoulder: 27.4, hair: 1.5, crown: 1.4, collar: 0.1 },
+    angelica: { head: 14.4, shoulder: 28.2, hair: 1.7, crown: 1.7, collar: 0.1 },
+    washington: { head: 15.0, shoulder: 33.8, hair: 0.7, crown: 0.6, collar: 0.9 },
+    jefferson: { head: 15.1, shoulder: 32.0, hair: 0.9, crown: 0.7, collar: 0.5 },
+    madison: { head: 14.4, shoulder: 28.6, hair: 0.5, crown: 0.4, collar: 0.3 },
+    king: { head: 15.0, shoulder: 33.0, hair: 0.6, crown: 1.4, collar: 1.0 },
+    lafayette: { head: 14.7, shoulder: 32.8, hair: 0.9, crown: 0.8, collar: 0.5 },
+    laurens: { head: 14.9, shoulder: 31.8, hair: 0.6, crown: 0.5, collar: 0.4 },
+    mulligan: { head: 15.1, shoulder: 33.0, hair: 0.6, crown: 0.6, collar: 0.4 },
+    philip: { head: 14.1, shoulder: 28.4, hair: 0.5, crown: 0.4, collar: 0.2 },
+    maria: { head: 14.1, shoulder: 26.6, hair: 1.9, crown: 1.6, collar: 0.1 },
+    phantom: { head: 14.8, shoulder: 33.4, hair: 0.2, crown: 1.2, collar: 1.5, asym: 0.7 },
+    christine: { head: 14.0, shoulder: 27.6, hair: 1.8, crown: 1.2, collar: 0.1 },
+    raoul: { head: 14.8, shoulder: 32.2, hair: 0.7, crown: 0.6, collar: 0.6 },
+    carlotta: { head: 14.3, shoulder: 28.8, hair: 1.8, crown: 1.8, collar: 0.1 },
+    piangi: { head: 15.2, shoulder: 33.6, hair: 0.3, crown: 0.4, collar: 0.5 },
+    giry: { head: 14.2, shoulder: 28.0, hair: 0.7, crown: 1.0, collar: 1.0 },
+    meg: { head: 14.0, shoulder: 26.4, hair: 1.4, crown: 1.2, collar: 0.1 },
+    firmin: { head: 14.5, shoulder: 30.8, hair: 0.4, crown: 0.4, collar: 0.8 },
+    andre: { head: 14.8, shoulder: 31.6, hair: 0.3, crown: 0.3, collar: 0.7 },
+    buquet: { head: 14.6, shoulder: 31.8, hair: 0.2, crown: 1.0, collar: 0.3 },
+    daroga: { head: 14.7, shoulder: 31.2, hair: 0.3, crown: 1.1, collar: 0.8 }
+  };
+
+  function profileFor(node, show) {
+    var base = { head: 14.6, shoulder: 31.0, hair: 0.4, crown: 0.5, collar: 0.4, asym: 0 };
+    var over = SILHOUETTE_OVERRIDES[node.id] || {};
+    var h = hashStr((show && show.id ? show.id : "") + ":" + node.id);
+    var j1 = ((h % 11) - 5) * 0.06;
+    var j2 = (((h >> 4) % 11) - 5) * 0.08;
+    var j3 = (((h >> 8) % 9) - 4) * 0.05;
+    return {
+      head: (over.head || base.head) + j1,
+      shoulder: (over.shoulder || base.shoulder) + j2,
+      hair: (over.hair !== undefined ? over.hair : base.hair) + j3,
+      crown: (over.crown !== undefined ? over.crown : base.crown) + j1 * 0.5,
+      collar: (over.collar !== undefined ? over.collar : base.collar) + j2 * 0.3,
+      asym: (over.asym !== undefined ? over.asym : base.asym) + (((h >> 12) % 5) - 2) * 0.12
+    };
+  }
+
+  /* 每个人物的自然头肩轮廓：头部、发量、颈肩与衣领各有差异 */
+  function silhouettePath(show, node) {
+    var cx = node.x, cy = node.y;
+    var p = profileFor(node, show);
+    var hw = p.head;
+    var side = hw + p.hair;
+    var neck = 6.4 + p.collar * 0.6;
+    var baseY = 2.6 + p.collar;
+    var sh = p.shoulder;
+    var asym = p.asym;
+    var top = -36.4 - p.crown;
+    function X(v) { return (cx + v).toFixed(2); }
+    function Y(v) { return (cy + v).toFixed(2); }
+    return [
+      "M " + X(0) + " " + Y(top),
+      "C " + X(side * 0.62) + " " + Y(top) + " " + X(side) + " " + Y(top + 7.2) + " " + X(side) + " " + Y(-19.2),
+      "C " + X(side) + " " + Y(-11.8 + p.hair * 0.8) + " " + X(hw * 0.86) + " " + Y(-6.4) + " " + X(hw * 0.62) + " " + Y(-4.4),
+      "C " + X(neck) + " " + Y(-1.8) + " " + X(neck) + " " + Y(baseY - 0.5) + " " + X(neck + 2.8) + " " + Y(baseY + 1.8),
+      "C " + X(sh * 0.68) + " " + Y(baseY + 3.4 + p.collar * 0.6) + " " + X(sh) + " " + Y(baseY + 10.6) + " " + X(sh + asym) + " " + Y(39.2),
+      "L " + X(-sh + asym) + " " + Y(39.2),
+      "C " + X(-sh) + " " + Y(baseY + 10.6) + " " + X(-sh * 0.68) + " " + Y(baseY + 3.4 + p.collar * 0.6) + " " + X(-(neck + 2.8)) + " " + Y(baseY + 1.8),
+      "C " + X(-neck) + " " + Y(baseY - 0.5) + " " + X(-neck) + " " + Y(-1.8) + " " + X(-hw * 0.62) + " " + Y(-4.4),
+      "C " + X(-hw * 0.86) + " " + Y(-6.4) + " " + X(-side) + " " + Y(-11.8 + p.hair * 0.8) + " " + X(-side) + " " + Y(-19.2),
+      "C " + X(-side) + " " + Y(top + 7.2) + " " + X(-side * 0.62) + " " + Y(top) + " " + X(0) + " " + Y(top) + " Z"
+    ].join(" ");
+  }
+
+  function shapeId(show, node, kind) {
+    return "atlas-" + kind + "-" + show.id + "-" + node.id;
+  }
+
+  /* 干净椭圆取景：每个有图节点单独设定脸中心在原图中的百分比、整图渲染高度；
+   * 脸中心对准 node.x, node.y + targetY（默认 -6），不镜像；
+   * 原图宽高比在 assets/portraits/catalog.js 中以 sips 实测的 width/height 固定写入。 */
+  var PORTRAIT_ELLIPSE = { rx: 29, ry: 36 };
+
+  var PORTRAIT_FRAME = {
+    alexander: { faceX: 49, faceY: 32, height: 120 },
+    burr: { faceX: 50, faceY: 52, height: 146 },
+    eliza: { faceX: 46, faceY: 28, height: 210 },
+    angelica: { faceX: 37, faceY: 35, height: 296 },
+    washington: { faceX: 48, faceY: 32, height: 110 },
+    jefferson: { faceX: 54, faceY: 36, height: 132 },
+    madison: { faceX: 44, faceY: 34, height: 104 },
+    king: { faceX: 54, faceY: 24, height: 338 },
+    lafayette: { faceX: 49, faceY: 36, height: 128 },
+    laurens: { faceX: 52, faceY: 34, height: 96 },
+    phantom: { faceX: 33, faceY: 37, height: 408 },
+    christine: { faceX: 62, faceY: 43, height: 396 },
+    raoul: { faceX: 49, faceY: 68, height: 392 }
+  };
+
+  function portraitTargetY(frame) {
+    return frame && typeof frame.targetY === "number" ? frame.targetY : -6;
+  }
+
+  function portraitRect(node, p) {
+    var frame = PORTRAIT_FRAME[node.id];
+    var iw = Number(p && p.width), ih = Number(p && p.height);
+    if (!frame || !(iw > 0) || !(ih > 0)) return null;
+    var height = frame.height;
+    var width = height * (iw / ih);
+    var faceCenterY = node.y + portraitTargetY(frame);
+    return {
+      x: node.x - width * (frame.faceX / 100),
+      y: faceCenterY - height * (frame.faceY / 100),
+      width: width,
+      height: height
+    };
+  }
+
+  function portraitLinkLabel(p) {
+    var url = p && p.url ? String(p.url) : "";
+    if (/npg\.si\.edu/i.test(url)) return "National Portrait Gallery";
+    if (/metmuseum\.org/i.test(url)) return "The Metropolitan Museum of Art";
+    if (/commons\.wikimedia\.org/i.test(url)) return "Wikimedia Commons";
+    if (/nga\.gov/i.test(url)) return "National Gallery of Art";
+    if (/si\.edu/i.test(url)) return "Smithsonian Institution";
+    if (/royalcollection\.org/i.test(url)) return "Royal Collection Trust";
+    var host = url.replace(/^https?:\/\//i, "").split("/")[0].replace(/^www\./i, "");
+    return host || (p && p.museum) || "馆藏页面";
+  }
+
+  function vectorVariant(showId, node) {
+    var id = node.id;
+    if (showId === "hamilton") {
+      if (id === "king") return "king";
+      if (id === "washington") return "general";
+      if (id === "lafayette" || id === "laurens") return "soldier";
+      if (id === "mulligan") return "tailor";
+      if (id === "eliza" || id === "angelica" || id === "maria") return "gown";
+      if (id === "philip") return "youth";
+      return "statesman";
+    }
+    if (id === "phantom") return "phantom";
+    if (id === "christine") return "heroine";
+    if (id === "raoul") return "nobleman";
+    if (id === "carlotta") return "diva";
+    if (id === "piangi") return "tenor";
+    if (id === "giry") return "governess";
+    if (id === "meg") return "ballerina";
+    if (id === "firmin" || id === "andre") return "manager";
+    if (id === "buquet") return "worker";
+    if (id === "daroga") return "persian";
+    return "statesman";
+  }
+
+  function vecHead(hair) {
+    return '<ellipse class="atlas-vec-skin" cx="0" cy="-20.2" rx="11.3" ry="14.1"/>' +
+      '<path class="atlas-vec-skin" d="M-4.6 -8.4 L-5.2 2.2 L5.2 2.2 L4.6 -8.4 Z"/>' +
+      (hair || "");
+  }
+
+  function vecHairMale(extra) {
+    return '<path class="atlas-vec-hair" d="M-12.5 -19.6 C-14.2 -30.6 -7.4 -36.4 0 -36.4 C7.4 -36.4 14.2 -30.6 12.5 -19.6 C10.8 -26.2 6.3 -29.2 0 -29.2 C-6.3 -29.2 -10.8 -26.2 -12.5 -19.6 Z"/>' +
+      '<path class="atlas-vec-hair" d="M-12.5 -23 C-13.4 -17.4 -12.4 -12.4 -10.2 -9.8 C-11.1 -14.8 -11.2 -18.8 -10.6 -23.6 Z M12.5 -23 C13.4 -17.4 12.4 -12.4 10.2 -9.8 C11.1 -14.8 11.2 -18.8 10.6 -23.6 Z"/>' +
+      (extra || "");
+  }
+
+  function vecHairUpdo(extra) {
+    return '<path class="atlas-vec-hair" d="M-13.2 -21 C-15.4 -31.4 -8.2 -37.8 0 -37.8 C8.2 -37.8 15.4 -31.4 13.2 -21 C11.2 -28.2 6.2 -31.4 0 -31.4 C-6.2 -31.4 -11.2 -28.2 -13.2 -21 Z"/>' +
+      '<circle class="atlas-vec-hair" cx="0" cy="-33.6" r="5.6"/>' +
+      '<path class="atlas-vec-hair" d="M-13.4 -24 C-15.6 -18.4 -14.6 -12.8 -11.4 -9.8 C-12.3 -14.8 -12.4 -19.2 -11.4 -24.4 Z M13.4 -24 C15.6 -18.4 14.6 -12.8 11.4 -9.8 C12.3 -14.8 12.4 -19.2 11.4 -24.4 Z"/>' +
+      (extra || "");
+  }
+
+  function vecHairLong(extra) {
+    return '<path class="atlas-vec-hair" d="M-13.2 -20.4 C-15.8 -32.4 -8 -38.2 0 -38.2 C8 -38.2 15.8 -32.4 13.2 -20.4 C15.6 -10.4 16.8 -1.4 13.8 8.6 C10.4 1.8 10.2 -6.4 8.2 -13.4 C4.6 -25.4 -4.6 -25.4 -8.2 -13.4 C-10.2 -6.4 -10.4 1.8 -13.8 8.6 C-16.8 -1.4 -15.6 -10.4 -13.2 -20.4 Z"/>' +
+      (extra || "");
+  }
+
+  function vecCoat(extra) {
+    return '<path class="atlas-vec-garment" d="M-8.6 1 C-19.6 4.2 -28.4 11.6 -32 27.4 L-32 44 L32 44 L32 27.4 C28.4 11.6 19.6 4.2 8.6 1 Z"/>' +
+      '<path class="atlas-vec-garment-2" d="M-8.6 1 L0 12.4 L8.6 1 L13.6 7.4 L0 26.4 L-13.6 7.4 Z"/>' +
+      '<path class="atlas-vec-skin" d="M-3.8 1 L0 10.4 L3.8 1 Z"/>' +
+      '<path class="atlas-vec-accent" d="M-5.4 4.2 L0 6.8 L5.4 4.2 L3.6 10.4 L0 17.6 L-3.6 10.4 Z"/>' +
+      '<path class="atlas-vec-line" d="M0 26.6 L0 44"/>' +
+      '<circle class="atlas-vec-button" cx="-4.8" cy="24.4" r="1.15"/>' +
+      '<circle class="atlas-vec-button" cx="-4.8" cy="31.4" r="1.15"/>' +
+      '<circle class="atlas-vec-button" cx="-4.8" cy="38.4" r="1.15"/>' +
+      (extra || "");
+  }
+
+  function vecEpaulettes(scale) {
+    var s = scale || 1;
+    return '<path class="atlas-vec-accent" d="M-27 9.8 L-17.2 7.4 L-15.6 11.4 L-25.4 14.2 Z"/>' +
+      '<path class="atlas-vec-accent" d="M27 9.8 L17.2 7.4 L15.6 11.4 L25.4 14.2 Z"/>' +
+      '<path class="atlas-vec-detail" d="M-24.6 14.6 L-24.2 ' + (15.6 + s) + ' M-21.8 14.8 L-21.6 ' + (15.8 + s) + ' M-19.2 14.8 L-19 ' + (15.8 + s) + ' M24.6 14.6 L24.2 ' + (15.6 + s) + ' M21.8 14.8 L21.6 ' + (15.8 + s) + ' M19.2 14.8 L19 ' + (15.8 + s) + '"/>';
+  }
+
+  function vecSash() {
+    return '<path class="atlas-vec-accent" d="M-18.4 5.6 L-11.8 3.4 L18.4 44 L8.6 44 Z" opacity="0.78"/>';
+  }
+
+  function vecGown(node) {
+    var id = node.id;
+    var neck;
+    if (id === "maria") {
+      neck = '<path class="atlas-vec-skin" d="M-15.2 2.8 C-8.4 9.4 8.4 9.4 15.2 2.8 L11 12.6 C3.8 16.4 -3.8 16.4 -11 12.6 Z"/>';
+    } else if (id === "angelica") {
+      neck = '<path class="atlas-vec-skin" d="M-10.6 1.8 L10.6 1.8 L0 19.2 Z"/>';
+    } else {
+      neck = '<path class="atlas-vec-skin" d="M-9.8 1.8 L9.8 1.8 L8.6 12.2 L-8.6 12.2 Z"/>';
+    }
+    var trim = id === "maria"
+      ? '<path class="atlas-vec-detail" d="M-15 3.4 C-8 9.8 8 9.8 15 3.4"/>'
+      : id === "angelica"
+        ? '<path class="atlas-vec-detail" d="M-10.6 2.4 L0 19.2 L10.6 2.4"/>'
+        : '<path class="atlas-vec-detail" d="M-9.8 2.4 L-8.6 12.4 L8.6 12.4 L9.8 2.4"/>';
+    var pearls = '<circle class="atlas-vec-accent" cx="-6.4" cy="14.8" r="0.9"/><circle class="atlas-vec-accent" cx="0" cy="16.4" r="0.9"/><circle class="atlas-vec-accent" cx="6.4" cy="14.8" r="0.9"/>';
+    var sash = id === "angelica"
+      ? '<path class="atlas-vec-accent" d="M-22 15 L-17 12.6 L7 44 L-3 44 Z" opacity="0.72"/>'
+      : "";
+    return vecHead(vecHairUpdo()) +
+      '<path class="atlas-vec-skin" d="M-13.4 1.4 C-21.4 3.2 -29.2 12 -32 27.8 L-32 44 L32 44 L32 27.8 C29.2 12 21.4 3.2 13.4 1.4 Z"/>' +
+      '<path class="atlas-vec-garment" d="M-13.4 2.6 C-21 6.4 -27 15.4 -30 31 L-30 44 L30 44 L30 31 C27 15.4 21 6.4 13.4 2.6 L4 10.4 L0 18.6 L-4 10.4 Z"/>' +
+      neck + trim + pearls + sash +
+      '<path class="atlas-vec-detail" d="M-9 22 C-5 29 -5 35 -7 44 M9 22 C5 29 5 35 7 44 M-18 17 C-22 25 -23 34 -22 44 M18 17 C22 25 23 34 22 44"/>';
+  }
+
+  function vecKing() {
+    return vecHead(vecHairMale()) +
+      '<path class="atlas-vec-accent" d="M-10.4 -29.2 L-12.2 -36.8 L-5.4 -32.8 L0 -37.6 L5.4 -32.8 L12.2 -36.8 L10.4 -29.2 Z"/>' +
+      '<path class="atlas-vec-line" d="M-10.4 -29.2 L10.4 -29.2 M-4 -33 L-4 -29.2 M4 -33 L4 -29.2"/>' +
+      '<path class="atlas-vec-garment" d="M-8.6 1 C-20.4 4.4 -30.2 12.4 -33.4 28 L-33.4 44 L33.4 44 L33.4 28 C30.2 12.4 20.4 4.4 8.6 1 Z"/>' +
+      '<path class="atlas-vec-fur" d="M-16.8 1.8 C-24.8 11.4 -28.8 24.6 -30.6 44 L-19.4 44 C-18.2 27.4 -14.2 13.6 -7 5 Z M16.8 1.8 C24.8 11.4 28.8 24.6 30.6 44 L19.4 44 C18.2 27.4 14.2 13.6 7 5 Z"/>' +
+      '<path class="atlas-vec-line" d="M-8.6 1.6 L0 13.2 L8.6 1.6 L14 8.4 L0 28.4 L-14 8.4 Z"/>' +
+      '<path class="atlas-vec-accent" d="M-5.2 4.6 L0 7.2 L5.2 4.6 L3.4 11 L0 18.4 L-3.4 11 Z"/>' +
+      '<circle class="atlas-vec-accent" cx="-20.6" cy="17.8" r="1.2"/><circle class="atlas-vec-accent" cx="-23.8" cy="27.6" r="1.2"/><circle class="atlas-vec-accent" cx="-25.6" cy="37.4" r="1.2"/>' +
+      '<circle class="atlas-vec-accent" cx="20.6" cy="17.8" r="1.2"/><circle class="atlas-vec-accent" cx="23.8" cy="27.6" r="1.2"/><circle class="atlas-vec-accent" cx="25.6" cy="37.4" r="1.2"/>' +
+      '<path class="atlas-vec-accent" d="M-9.4 22 L9.4 22 L10.6 28 L-10.6 28 Z" opacity="0.75"/>';
+  }
+
+  function vecGeneral() {
+    return vecHead(vecHairMale()) +
+      vecCoat(vecEpaulettes(2.2) + vecSash() +
+        '<path class="atlas-vec-accent" d="M12.4 10.2 L14.8 12.6 L12.4 15 L10 12.6 Z M16.2 14.2 L18.6 16.6 L16.2 19 L13.8 16.6 Z"/>' +
+        '<path class="atlas-vec-detail" d="M-12 31 L-5 31 M-12 34.4 L-5 34.4"/>');
+  }
+
+  function vecSoldier() {
+    return vecHead(vecHairMale()) +
+      vecCoat(vecEpaulettes(1.4) +
+        '<path class="atlas-vec-line" d="M-13 6.4 L-27 20 M13 6.4 L27 20"/>' +
+        '<path class="atlas-vec-accent" d="M-29.4 17.4 L-26.4 20.4 L-28.4 22.4 L-31.4 19.4 Z"/>');
+  }
+
+  function vecTailor() {
+    return vecHead(vecHairMale()) +
+      vecHeadTailorExtra() +
+      vecCoat('<path class="atlas-vec-detail" d="M-10 28 L-12.4 44 M10 28 L12.4 44"/>' +
+        '<path class="atlas-vec-line" d="M4.8 31.4 C10 33.4 14 35.8 18 40"/>' +
+        '<circle class="atlas-vec-accent" cx="-5.4" cy="17.6" r="1.2"/>');
+  }
+
+  function vecHeadTailorExtra() {
+    return "";
+  }
+
+  function vecYouth() {
+    return vecHead(vecHairMale()) +
+      vecCoat('<path class="atlas-vec-detail" d="M-11.4 26.4 C-8 31.4 -8 37.4 -9.6 44 M11.4 26.4 C8 31.4 8 37.4 9.6 44"/>' +
+        '<circle class="atlas-vec-accent" cx="4.6" cy="18.4" r="1.05"/>');
+  }
+
+  function vecStatesman() {
+    return vecHead(vecHairMale()) +
+      vecCoat('<path class="atlas-vec-detail" d="M-11.4 26.4 C-8 31.4 -8 37.4 -9.6 44 M11.4 26.4 C8 31.4 8 37.4 9.6 44"/>' +
+        '<path class="atlas-vec-line" d="M-6 18.4 L6 18.4"/>');
+  }
+
+  function vecPhantom() {
+    return vecHead(vecHairMale()) +
+      '<path class="atlas-vec-mask" d="M0 -29.8 C6.4 -29.8 11.4 -25.8 11.4 -19.6 C11.4 -13.4 6.2 -10.4 0 -11.4 Z"/>' +
+      '<path class="atlas-vec-line" d="M3.2 -22 L8.2 -21.2"/>' +
+      '<path class="atlas-vec-garment-2" d="M-35 44 L-35 22 C-32 10 -25 2 -15 -2 L-24 -16 L-6 -2 L0 3 L6 -2 L24 -16 L15 -2 C25 2 32 10 35 22 L35 44 Z"/>' +
+      '<path class="atlas-vec-garment" d="M-8.4 2 C-18.4 6 -24.4 14.4 -26.4 29 L-26.4 44 L26.4 44 L26.4 29 C24.4 14.4 18.4 6 8.4 2 Z"/>' +
+      '<path class="atlas-vec-accent" d="M-12.8 1.2 L0 7.8 L12.8 1.2 L9.4 5.4 L0 10.8 L-9.4 5.4 Z"/>' +
+      '<path class="atlas-vec-fur" d="M-4.4 4.4 L0 7.4 L4.4 4.4 L3.2 14.4 L0 25.4 L-3.2 14.4 Z"/>' +
+      '<path class="atlas-vec-line" d="M0 25.4 L0 44"/>' +
+      '<circle class="atlas-vec-accent" cx="-4.2" cy="27.4" r="1.05"/><circle class="atlas-vec-accent" cx="-4.2" cy="34.4" r="1.05"/>' +
+      '<path class="atlas-vec-detail" d="M-20 17 C-17 19.4 -15 23 -14.4 27 M20 17 C17 19.4 15 23 14.4 27"/>';
+  }
+
+  function vecHeroine() {
+    return vecHead(vecHairLong()) +
+      '<path class="atlas-vec-skin" d="M-12 1.4 C-19 4 -25 12 -27 27 L-27 44 L27 44 L27 27 C25 12 19 4 12 1.4 Z"/>' +
+      '<path class="atlas-vec-garment" d="M-12 3 C-19 7.4 -23 16 -25 30 L-25 44 L25 44 L25 30 C23 16 19 7.4 12 3 L5.4 9.4 L0 15.6 L-5.4 9.4 Z"/>' +
+      '<path class="atlas-vec-skin" d="M-9 2 L9 2 L0 15.4 Z"/>' +
+      '<path class="atlas-vec-accent" d="M-10.4 2.4 L0 15.8 L10.4 2.4 L8.2 16 L0 19.6 L-8.2 16 Z"/>' +
+      '<path class="atlas-vec-accent" d="M-17 19.4 L17 19.4 L18.4 23.4 L-18.4 23.4 Z"/>' +
+      '<path class="atlas-vec-detail" d="M-7 27 C-4 33 -4 38 -5.4 44 M7 27 C4 33 4 38 5.4 44 M-15 25 C-18 31 -18.4 37 -17.4 44 M15 25 C18 31 18.4 37 17.4 44"/>' +
+      '<circle class="atlas-vec-accent" cx="0" cy="19.4" r="1.8"/>';
+  }
+
+  function vecNobleman() {
+    return vecHead(vecHairMale()) +
+      vecCoat(vecEpaulettes(1.0) + vecSash() +
+        '<path class="atlas-vec-line" d="M-6 18.4 L6 18.4"/>');
+  }
+
+  function vecDiva() {
+    return vecHead(vecHairUpdo(
+        '<path class="atlas-vec-accent" d="M7.8 -34.4 C16.4 -43.4 23.4 -43.4 27 -37.4 C20.6 -37.6 16.4 -33.4 13.4 -28.2 Z"/>' +
+        '<path class="atlas-vec-accent" d="M-8.4 -35 L-8.4 -39.4 L-5.4 -37.2 L-2.4 -40.6 L0.6 -37.2 L3.6 -40.6 L6.6 -37.2 L9.4 -39.4 L9.4 -35 Z"/>'
+      )) +
+      '<path class="atlas-vec-skin" d="M-14.6 1.6 C-23 4 -30.6 13 -33 28.4 L-33 44 L33 44 L33 28.4 C30.6 13 23 4 14.6 1.6 Z"/>' +
+      '<path class="atlas-vec-garment" d="M-14.6 3.4 C-22 7.4 -27.4 16.4 -30.4 31.4 L-30.4 44 L30.4 44 L30.4 31.4 C27.4 16.4 22 7.4 14.6 3.4 L8 10.4 L6 20 L-6 20 L-8 10.4 Z"/>' +
+      '<path class="atlas-vec-skin" d="M-12.6 2 L12.6 2 C9.4 10.4 5 15 0 17.4 C-5 15 -9.4 10.4 -12.6 2 Z"/>' +
+      '<path class="atlas-vec-accent" d="M-13 2.2 C-9.4 11.4 -5 16.4 0 18.8 C5 16.4 9.4 11.4 13 2.2"/>' +
+      '<path class="atlas-vec-detail" d="M-13 2.2 C-9.4 11.4 -5 16.4 0 18.8 C5 16.4 9.4 11.4 13 2.2"/>' +
+      '<circle class="atlas-vec-accent" cx="-7.4" cy="18" r="1"/><circle class="atlas-vec-accent" cx="0" cy="21.4" r="1"/><circle class="atlas-vec-accent" cx="7.4" cy="18" r="1"/>' +
+      '<path class="atlas-vec-detail" d="M-8.4 25 C-4.8 32 -4.8 38 -6.2 44 M8.4 25 C4.8 32 4.8 38 6.2 44 M-19 18 C-22.4 25 -23 34 -22 44 M19 18 C22.4 25 23 34 22 44"/>' +
+      '<path class="atlas-vec-line" d="M-27 29 C-21 33 -17 37 -13 44"/>';
+  }
+
+  function vecTenor() {
+    return vecHead(vecHairMale()) +
+      vecCoat(vecEpaulettes(1.9) + vecSash() +
+        '<path class="atlas-vec-detail" d="M-12 31.4 L-4.6 31.4 M-12 34.6 L-4.6 34.6 M4.6 31.4 L12 31.4 M4.6 34.6 L12 34.6"/>' +
+        '<path class="atlas-vec-accent" d="M-11 7.4 L-8.6 5 L-6.2 7.4 L-8.6 9.8 Z M11 7.4 L8.6 5 L6.2 7.4 L8.6 9.8 Z"/>');
+  }
+
+  function vecGoverness() {
+    return vecHead(vecHairUpdo()) +
+      '<path class="atlas-vec-garment" d="M-8.4 0.4 C-19.6 3.8 -29 11.8 -32.4 27.6 L-32.4 44 L32.4 44 L32.4 27.6 C29 11.8 19.6 3.8 8.4 0.4 Z"/>' +
+      '<path class="atlas-vec-garment-2" d="M-8.4 0.6 L0 10.6 L8.4 0.6 L14 6.6 L0 23.6 L-14 6.6 Z"/>' +
+      '<path class="atlas-vec-accent" d="M-6.4 3.4 L0 7.4 L6.4 3.4 L4.4 9.4 L0 15.4 L-4.4 9.4 Z"/>' +
+      '<path class="atlas-vec-line" d="M0 24.4 L0 44"/>' +
+      '<circle class="atlas-vec-button" cx="-4.4" cy="24.4" r="1.05"/><circle class="atlas-vec-button" cx="-4.4" cy="31.4" r="1.05"/><circle class="atlas-vec-button" cx="-4.4" cy="38.4" r="1.05"/>' +
+      '<path class="atlas-vec-line" d="M8.4 20.4 L8.4 32.4 M6 20.8 C9 19.4 11.6 21 11.4 23.4"/>' +
+      '<circle class="atlas-vec-accent" cx="8.4" cy="33.4" r="1.5"/><circle class="atlas-vec-accent" cx="0" cy="15.4" r="1.4"/>';
+  }
+
+  function vecBallerina() {
+    return vecHead(vecHairUpdo()) +
+      '<path class="atlas-vec-skin" d="M-13 1.6 C-19 4 -24 11 -26 24 L-26 44 L26 44 L26 24 C24 11 19 4 13 1.6 Z"/>' +
+      '<path class="atlas-vec-garment" d="M-13 2.6 C-18 6.4 -21 13 -22 22 L-22 30 L22 30 L22 22 C21 13 18 6.4 13 2.6 L6.4 9 L0 14 L-6.4 9 Z"/>' +
+      '<path class="atlas-vec-skin" d="M-9 2 L9 2 L0 14 Z"/>' +
+      '<path class="atlas-vec-accent" d="M-10.4 2.6 L0 14.4 L10.4 2.6 L8.4 14.6 L0 18 L-8.4 14.6 Z"/>' +
+      '<path class="atlas-vec-accent" d="M-17.4 19 L17.4 19 L18 22.4 L-18 22.4 Z"/>' +
+      '<path class="atlas-vec-garment-2" d="M-15 26 L15 26 L24 34 L10 36 L0 33 L-10 36 L-24 34 Z"/>' +
+      '<path class="atlas-vec-garment-2" d="M-19 31 L19 31 L27 40 L12 41.4 L0 38 L-12 41.4 L-27 40 Z"/>' +
+      '<path class="atlas-vec-detail" d="M-15 26.4 L-22 34 M15 26.4 L22 34 M-10 36.4 L-19 40 M10 36.4 L19 40"/>' +
+      '<path class="atlas-vec-accent" d="M-8.4 19 L-5.4 15.6 L-2.4 19 L-5.4 22.4 Z M8.4 19 L5.4 15.6 L2.4 19 L5.4 22.4 Z"/>';
+  }
+
+  function vecManager() {
+    return vecHead(vecHairMale()) +
+      vecCoat('<path class="atlas-vec-garment-2" d="M-4 13 L0 14.8 L4 13 L2.8 17.2 L0 20 L-2.8 17.2 Z"/>' +
+        '<path class="atlas-vec-accent" d="M-4.4 3.4 L0 7 L4.4 3.4 L3 7.4 L0 10.4 L-3 7.4 Z"/>' +
+        '<path class="atlas-vec-line" d="M-10 24.4 C-5 27.4 2 26.4 6 23.4"/>' +
+        '<circle class="atlas-vec-accent" cx="6.4" cy="23.2" r="1.1"/>' +
+        '<path class="atlas-vec-detail" d="M-10 28 C-7 32 -7 38 -8.4 44 M10 28 C7 32 7 38 8.4 44"/>');
+  }
+
+  function vecWorker() {
+    return vecHead(vecHairMale()) +
+      '<path class="atlas-vec-garment-2" d="M-13.4 -24.4 C-12.8 -34.4 -6.8 -38.4 0 -38.4 C7.2 -38.4 13 -34.4 13.4 -24.4 Z"/>' +
+      '<path class="atlas-vec-accent" d="M-15.8 -24.4 C-6 -27.4 6 -27.4 15.8 -24.4 L15.8 -22.2 C6 -24.8 -6 -24.8 -15.8 -22.2 Z"/>' +
+      '<path class="atlas-vec-garment" d="M-9 1.6 C-19.6 5 -28 12.6 -31.4 27.4 L-31.4 44 L31.4 44 L31.4 27.4 C28 12.6 19.6 5 9 1.6 Z"/>' +
+      '<path class="atlas-vec-garment-2" d="M-12.4 4.6 C-19.4 8.6 -23.4 16 -24.4 29 L-24.4 44 L24.4 44 L24.4 29 C23.4 16 19.4 8.6 12.4 4.6 L0 17.4 Z"/>' +
+      '<path class="atlas-vec-skin" d="M-4.6 1.6 L0 8.4 L4.6 1.6 Z"/>' +
+      '<path class="atlas-vec-accent" d="M-7.4 4.6 L0 8.4 L7.4 4.6 L5.4 10.4 L0 17.6 L-5.4 10.4 Z"/>' +
+      '<path class="atlas-vec-line" d="M0 18.4 L0 44"/>' +
+      '<circle class="atlas-vec-button" cx="-4.6" cy="25.4" r="1.1"/><circle class="atlas-vec-button" cx="-4.6" cy="32.4" r="1.1"/>' +
+      '<path class="atlas-vec-detail" d="M-19.4 15.4 L-21.4 22.4 M19.4 15.4 L21.4 22.4"/>';
+  }
+
+  function vecPersian() {
+    return vecHead(vecHairMale()) +
+      '<path class="atlas-vec-garment-2" d="M-13.8 -26.4 C-13.2 -34.8 -7 -38.6 0 -38.6 C7 -38.6 13.2 -34.8 13.8 -26.4 Z"/>' +
+      '<path class="atlas-vec-detail" d="M-11 -31 L11 -31 M-12 -28 L12 -28"/>' +
+      '<path class="atlas-vec-garment" d="M-8.8 1 C-20.4 4.4 -30.2 12.4 -33.4 28 L-33.4 44 L33.4 44 L33.4 28 C30.2 12.4 20.4 4.4 8.8 1 Z"/>' +
+      '<path class="atlas-vec-garment-2" d="M-8.8 1 L0 13.4 L8.8 1 L15 7.4 L0 30 L-15 7.4 Z"/>' +
+      '<path class="atlas-vec-skin" d="M-4 1 L0 9.4 L4 1 Z"/>' +
+      '<path class="atlas-vec-accent" d="M-17.4 20 L17.4 20 L18.4 24.4 L-18.4 24.4 Z" opacity="0.86"/>' +
+      '<path class="atlas-vec-detail" d="M-5.4 30 L0 34.4 L5.4 30 M-5.4 36.4 L0 40.8 L5.4 36.4"/>' +
+      '<circle class="atlas-vec-accent" cx="-12" cy="17" r="1"/><circle class="atlas-vec-accent" cx="12" cy="17" r="1"/><circle class="atlas-vec-accent" cx="0" cy="9.4" r="1.5"/>';
+  }
+
+  function vectorArt(show, node) {
+    var variant = vectorVariant(show.id, node);
+    var body;
+    if (variant === "king") body = vecKing();
+    else if (variant === "general") body = vecGeneral();
+    else if (variant === "soldier") body = vecSoldier();
+    else if (variant === "tailor") body = vecTailor();
+    else if (variant === "youth") body = vecYouth();
+    else if (variant === "gown") body = vecGown(node);
+    else if (variant === "phantom") body = vecPhantom();
+    else if (variant === "heroine") body = vecHeroine();
+    else if (variant === "nobleman") body = vecNobleman();
+    else if (variant === "diva") body = vecDiva();
+    else if (variant === "tenor") body = vecTenor();
+    else if (variant === "governess") body = vecGoverness();
+    else if (variant === "ballerina") body = vecBallerina();
+    else if (variant === "manager") body = vecManager();
+    else if (variant === "worker") body = vecWorker();
+    else if (variant === "persian") body = vecPersian();
+    else body = vecStatesman();
+    return '<g class="atlas-vec atlas-vec-' + variant + '" transform="translate(' + node.x + " " + node.y + ')">' +
+      '<rect class="atlas-vec-bg" x="-40" y="-44" width="80" height="88"/>' +
+      '<circle class="atlas-vec-glow" cx="0" cy="-8" r="28"/>' +
+      body +
+      "</g>";
+  }
+
+  /* ---------------- 弹层与内容 ---------------- */
+
   function shellHtml() {
     return '<div class="atlas-shell">' +
       '<header class="atlas-head">' +
@@ -479,6 +979,7 @@
       '<div class="atlas-spoiler" id="atlasSpoiler" role="status" aria-live="polite"></div>' +
       '<div class="atlas-tabs" id="atlasTabs" role="tablist" aria-label="剧目地图栏目"></div>' +
       '<div class="atlas-body" id="atlasBody"></div>' +
+      '<div class="atlas-artwork-view" id="atlasArtwork" hidden></div>' +
     "</div>";
   }
 
@@ -525,7 +1026,7 @@
       var s = ATLAS[id];
       return '<button type="button" class="atlas-show-btn' + (id === show.id ? " is-active" : "") +
         '" data-atlas-action="show" data-show="' + id + '" aria-pressed="' + (id === show.id) + '">' +
-        '<span class="atlas-show-zh">' + esc(s.zh) + "</span><span class=\"atlas-show-en\">" + esc(s.title) + "</span></button>";
+        '<span class="atlas-show-zh">' + esc(s.zh) + '</span><span class="atlas-show-en">' + esc(s.title) + "</span></button>";
     }).join("");
   }
 
@@ -560,10 +1061,13 @@
   function graphLegendHtml(show) {
     var kinds = {};
     show.graph.relations.forEach(function (r) { kinds[r.kind] = true; });
+    var hasFallback = show.graph.nodes.some(function (n) { return !portraitFor(n); });
     return '<div class="atlas-legend" aria-label="关系类型图例">' +
       Object.keys(KIND_LABELS).filter(function (k) { return kinds[k]; }).map(function (k) {
         return '<span class="atlas-legend-item"><span class="atlas-swatch kind-' + k + '" aria-hidden="true"></span>' + esc(KIND_LABELS[k]) + "</span>";
-      }).join("") + "</div>";
+      }).join("") +
+      (hasFallback ? '<span class="atlas-legend-item atlas-legend-fallback"><span class="atlas-swatch atlas-swatch-fallback" aria-hidden="true"></span>矢量剪影（无馆藏原画）</span>' : "") +
+    "</div>";
   }
 
   function charIndexHtml(show) {
@@ -573,8 +1077,45 @@
       show.graph.nodes.map(function (n) {
         return '<button type="button" class="atlas-char-btn' + (n.id === sel ? " is-active" : "") +
           '" data-atlas-action="char" data-atlas-index="' + n.id + '" data-char="' + n.id +
-          '" aria-pressed="' + (n.id === sel) + '">' + esc(n.short || n.name) + "</button>";
+          '" aria-pressed="' + (n.id === sel) + '">' + esc(englishName(n)) + "</button>";
       }).join("") + "</div>";
+  }
+
+  function safeExternalUrl(url) {
+    return typeof url === "string" && /^https?:\/\//i.test(url.trim());
+  }
+
+  function creditHtml(show, node) {
+    var p = portraitFor(node);
+    if (p) {
+      var url = p.url ? String(p.url) : "";
+      var urlHtml = safeExternalUrl(url)
+        ? '<a class="atlas-credit-url" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' + esc(portraitLinkLabel(p)) + "</a>"
+        : esc(url || "—");
+      return '<div class="atlas-detail-block atlas-credit" data-atlas-credit="portrait">' +
+        '<h4>原画与馆藏信息</h4>' +
+        '<dl class="atlas-credit-list">' +
+          '<div><dt>artist</dt><dd>' + esc(p.artist || "—") + "</dd></div>" +
+          '<div><dt>date</dt><dd>' + esc(p.date || "—") + "</dd></div>" +
+          '<div><dt>museum</dt><dd>' + esc(p.museum || "—") + "</dd></div>" +
+          '<div><dt>url</dt><dd>' + urlHtml + "</dd></div>" +
+          '<div><dt>license</dt><dd>' + esc(p.license || "—") + "</dd></div>" +
+        "</dl>" +
+        '<button type="button" class="atlas-btn atlas-btn-art" data-atlas-action="artwork" data-char="' + node.id + '">查看原画</button>' +
+      "</div>";
+    }
+    return '<div class="atlas-detail-block atlas-credit is-fallback" data-atlas-credit="fallback">' +
+      '<h4>肖像与素材</h4>' +
+      '<p class="atlas-credit-fallback">原创矢量剪影 · 暂无可靠馆藏原图</p>' +
+      '<p class="atlas-credit-note">依据时代服饰原创绘制的 SVG 矢量剪影，仅作人物示意，并非历史肖像。</p>' +
+      '<dl class="atlas-credit-list">' +
+        '<div><dt>artist</dt><dd>原创矢量剪影（本站绘制）</dd></div>' +
+        '<div><dt>date</dt><dd>—</dd></div>' +
+        '<div><dt>museum</dt><dd>—</dd></div>' +
+        '<div><dt>url</dt><dd>—</dd></div>' +
+        '<div><dt>license</dt><dd>原创示意绘制</dd></div>' +
+      "</dl>" +
+    "</div>";
   }
 
   function detailHtml(show) {
@@ -589,7 +1130,7 @@
       if (!other) return "";
       return '<li class="atlas-rel-item">' +
         '<div class="atlas-rel-head"><button type="button" class="atlas-rel-other" data-atlas-action="char" data-char="' + other.id +
-        '">' + esc(other.name) + '</button><span class="atlas-rel-kind kind-text-' + r.kind + '">' + esc(r.label) + "</span></div>" +
+        '">' + esc(englishName(other)) + '</button><span class="atlas-rel-kind kind-text-' + r.kind + '">' + esc(r.label) + "</span></div>" +
         "<p>" + esc(r.note) + "</p>" +
         trackRow(show.id, r.tracks) +
         sourceInline(show, r.sourceIds) +
@@ -597,47 +1138,308 @@
     }).join("");
     return '<div class="atlas-detail-head">' +
         '<p class="atlas-detail-role">' + esc(node.role) + "</p>" +
-        '<h3 class="serif">' + esc(node.name) + '</h3>' +
-        (node.nameEn ? '<p class="atlas-detail-en">' + esc(node.nameEn) + "</p>" : "") +
+        '<h3 class="serif atlas-detail-name">' + esc(englishName(node)) + "</h3>" +
+        '<p class="atlas-detail-zh">' + esc(node.name) + "</p>" +
         '<p class="atlas-detail-bio">' + esc(node.bio) + "</p>" +
       "</div>" +
+      creditHtml(show, node) +
       '<div class="atlas-detail-block"><h4>人物关系</h4><ul class="atlas-rel-list">' + relHtml + "</ul></div>" +
       '<div class="atlas-detail-block"><h4>人物关联曲目</h4>' + trackRow(show.id, node.tracks) + "</div>" +
       '<div class="atlas-detail-block">' + sourceInline(show, node.sourceIds) + "</div>";
+  }
+
+  function nodeLabelBox(node, pad) {
+    var lines = wrapName(englishName(node));
+    var maxW = 0;
+    lines.forEach(function (line) { maxW = Math.max(maxW, labelPixelWidth(line)); });
+    var halfW = Math.max(34, maxW / 2 + 3);
+    var p = pad || 0;
+    var bottom = node.y + 51 + 12.5 * (lines.length - 1) + 4;
+    return {
+      left: node.x - halfW - p,
+      right: node.x + halfW + p,
+      top: node.y + 41 - p,
+      bottom: bottom + p
+    };
+  }
+
+  function rayRectExit(ox, oy, ux, uy, rect) {
+    var tmin = -Infinity, tmax = Infinity;
+    if (Math.abs(ux) < 1e-9) {
+      if (ox < rect.left || ox > rect.right) return -1;
+    } else {
+      var tx1 = (rect.left - ox) / ux, tx2 = (rect.right - ox) / ux;
+      if (tx1 > tx2) { var tmp = tx1; tx1 = tx2; tx2 = tmp; }
+      tmin = Math.max(tmin, tx1);
+      tmax = Math.min(tmax, tx2);
+    }
+    if (Math.abs(uy) < 1e-9) {
+      if (oy < rect.top || oy > rect.bottom) return -1;
+    } else {
+      var ty1 = (rect.top - oy) / uy, ty2 = (rect.bottom - oy) / uy;
+      if (ty1 > ty2) { var tmp2 = ty1; ty1 = ty2; ty2 = tmp2; }
+      tmin = Math.max(tmin, ty1);
+      tmax = Math.min(tmax, ty2);
+    }
+    if (tmax < 0 || tmin > tmax) return -1;
+    return tmax;
+  }
+
+  function trimDistance(node, ux, uy) {
+    var rx = PORTRAIT_ELLIPSE.rx + 1, ry = PORTRAIT_ELLIPSE.ry + 1;
+    var dist = 1 / Math.sqrt(Math.pow(ux / rx, 2) + Math.pow(uy / ry, 2));
+    var rectExit = rayRectExit(node.x, node.y, ux, uy, nodeLabelBox(node, 2));
+    if (rectExit > dist) dist = rectExit;
+    return dist;
+  }
+
+  function trimEdge(a, b) {
+    var dx = b.x - a.x, dy = b.y - a.y;
+    var len = Math.sqrt(dx * dx + dy * dy) || 1;
+    var ux = dx / len, uy = dy / len;
+    var da = trimDistance(a, ux, uy);
+    var db = trimDistance(b, -ux, -uy);
+    if (da + db > len - 6) {
+      var k = Math.max(0, (len - 6) / Math.max(1, da + db));
+      da *= k; db *= k;
+    }
+    return {
+      x1: a.x + ux * da, y1: a.y + uy * da,
+      x2: b.x - ux * db, y2: b.y - uy * db
+    };
+  }
+
+  function segmentHitsBox(x1, y1, x2, y2, box) {
+    var dx = x2 - x1, dy = y2 - y1;
+    var tmin = 0, tmax = 1;
+    var ps = [-dx, dx, -dy, dy];
+    var qs = [x1 - box.left, box.right - x1, y1 - box.top, box.bottom - y1];
+    for (var i = 0; i < 4; i++) {
+      if (Math.abs(ps[i]) < 1e-9) {
+        if (qs[i] < 0) return false;
+        continue;
+      }
+      var t = qs[i] / ps[i];
+      if (ps[i] < 0) {
+        if (t > tmax) return false;
+        if (t > tmin) tmin = t;
+      } else {
+        if (t < tmin) return false;
+        if (t < tmax) tmax = t;
+      }
+    }
+    return tmin <= tmax;
+  }
+
+  function polylineClear(points, boxes) {
+    for (var i = 0; i < points.length - 1; i++) {
+      var a = points[i], b = points[i + 1];
+      for (var j = 0; j < boxes.length; j++) {
+        if (segmentHitsBox(a.x, a.y, b.x, b.y, boxes[j])) return false;
+      }
+    }
+    return true;
+  }
+
+  function pathLength(points) {
+    var len = 0;
+    for (var i = 0; i < points.length - 1; i++) {
+      var dx = points[i + 1].x - points[i].x, dy = points[i + 1].y - points[i].y;
+      len += Math.sqrt(dx * dx + dy * dy);
+    }
+    return len;
+  }
+
+  function routeEdgePath(t, nameBoxes) {
+    var start = { x: t.x1, y: t.y1 };
+    var end = { x: t.x2, y: t.y2 };
+    var straight = [start, end];
+    if (polylineClear(straight, nameBoxes)) return straight;
+    var hits = nameBoxes.filter(function (b) { return segmentHitsBox(start.x, start.y, end.x, end.y, b); });
+    var cands = [];
+    var margin = 5;
+    hits.forEach(function (b) {
+      var l = Math.max(6, b.left - margin), r = Math.min(794, b.right + margin);
+      var tp = Math.max(6, b.top - margin), bt = Math.min(474, b.bottom + margin);
+      cands.push({ x: l, y: tp }, { x: r, y: tp }, { x: l, y: bt }, { x: r, y: bt });
+    });
+    var best = null, bestLen = Infinity;
+    cands.forEach(function (w) {
+      var pts = [start, w, end];
+      if (!polylineClear(pts, nameBoxes)) return;
+      var len = pathLength(pts);
+      if (len < bestLen) { bestLen = len; best = pts; }
+    });
+    if (best) return best;
+    for (var i = 0; i < cands.length; i++) {
+      for (var j = 0; j < cands.length; j++) {
+        var p1 = cands[i], p2 = cands[j];
+        if (p1.x === p2.x && p1.y === p2.y) continue;
+        var pts2 = [start, p1, p2, end];
+        if (!polylineClear(pts2, nameBoxes)) continue;
+        var len2 = pathLength(pts2);
+        if (len2 < bestLen) { bestLen = len2; best = pts2; }
+      }
+    }
+    return best || straight;
+  }
+
+  function pathD(points) {
+    return points.map(function (p, i) {
+      return (i ? "L " : "M ") + p.x.toFixed(1) + " " + p.y.toFixed(1);
+    }).join(" ");
+  }
+
+  function nodeSvg(show, node, sel, neighbors) {
+    var p = portraitFor(node);
+    var x = node.x, y = node.y;
+    var lines = wrapName(englishName(node));
+    var isSel = node.id === sel;
+    var isNb = !!neighbors[node.id];
+    var cls = "atlas-node" + (p ? " has-portrait" : " is-vector-fallback") +
+      (isSel ? " is-selected" : "") + (isNb ? " is-neighbor" : "") + (!isSel && !isNb ? " is-dim" : "");
+    var clipId = shapeId(show, node, "clip");
+    var art = "";
+    var outline = "";
+    if (p) {
+      var rect = portraitRect(node, p) || { x: x - PORTRAIT_ELLIPSE.rx, y: y - PORTRAIT_ELLIPSE.ry, width: PORTRAIT_ELLIPSE.rx * 2, height: PORTRAIT_ELLIPSE.ry * 2 };
+      art = '<image class="atlas-node-portrait" data-atlas-portrait="' + node.id + '" href="' + esc(p.src) +
+        '" x="' + rect.x.toFixed(2) + '" y="' + rect.y.toFixed(2) +
+        '" width="' + rect.width.toFixed(2) + '" height="' + rect.height.toFixed(2) +
+        '" preserveAspectRatio="none" clip-path="url(#' + clipId + ')" />';
+    } else {
+      var d = silhouettePath(show, node);
+      art = '<path class="atlas-node-silhouette" d="' + d + '"></path>' +
+        '<g class="atlas-node-vector-clip" clip-path="url(#' + clipId + ')">' + vectorArt(show, node) + "</g>";
+      outline = '<path class="atlas-node-outline" d="' + d + '"></path>';
+    }
+    var label = '<text class="atlas-node-label" x="' + x + '" y="' + y + '" text-anchor="middle">' +
+      lines.map(function (line, i) {
+        return '<tspan x="' + x + '" dy="' + (i === 0 ? 51 : 12.5) + '">' + esc(line) + "</tspan>";
+      }).join("") + "</text>";
+    var aria = englishName(node) + "：" + node.role + (p ? "" : "（原创矢量剪影）");
+    return '<g class="' + cls + '" data-atlas-action="char" data-atlas-node="' + node.id + '" data-char="' + node.id +
+      '" tabindex="0" role="button" aria-label="' + esc(aria) + '" aria-pressed="' + isSel + '">' +
+      '<title>' + esc(englishName(node)) + (p ? "" : " · 原创矢量剪影") + "</title>" +
+      art + outline + label + "</g>";
+  }
+
+  function graphDefs(show) {
+    return show.graph.nodes.map(function (node) {
+      var p = portraitFor(node);
+      var cid = shapeId(show, node, "clip");
+      if (p) {
+        return '<clipPath id="' + cid + '" clipPathUnits="userSpaceOnUse"><ellipse cx="' + node.x + '" cy="' + node.y +
+          '" rx="' + PORTRAIT_ELLIPSE.rx + '" ry="' + PORTRAIT_ELLIPSE.ry + '"/></clipPath>';
+      }
+      var d = silhouettePath(show, node);
+      return '<clipPath id="' + cid + '" clipPathUnits="userSpaceOnUse"><path d="' + d + '"/></clipPath>';
+    }).join("");
+  }
+
+  function labelPixelWidth(text) {
+    var w = 0;
+    String(text || "").split("").forEach(function (ch) {
+      w += ch.charCodeAt(0) > 255 ? 10.4 : 5.7;
+    });
+    return w;
+  }
+
+  function edgeObstacles(show) {
+    return show.graph.nodes.map(function (n) {
+      var lines = wrapName(englishName(n));
+      var maxChars = 0;
+      lines.forEach(function (line) { if (line.length > maxChars) maxChars = line.length; });
+      var halfW = Math.max(37, (labelPixelWidth(lines.join(" ")) / Math.max(1, lines.length)) / 2 + 4);
+      return {
+        left: n.x - halfW,
+        right: n.x + halfW,
+        top: n.y - 42,
+        bottom: n.y + 51 + 12.5 * (lines.length - 1) + 4
+      };
+    });
+  }
+
+  function overlapBox(a, b, pad) {
+    return a.left < b.right + pad && b.left < a.right + pad && a.top < b.bottom + pad && b.top < a.bottom + pad;
+  }
+
+  function placeEdgeLabel(t, label, obstacles, placed) {
+    var w = labelPixelWidth(label) + 4;
+    var h = 11;
+    var ts = [0.5, 0.42, 0.58, 0.34, 0.66, 0.26, 0.74, 0.18, 0.82];
+    var offsets = [-5, -16, 7, -27, 18, -38, 29];
+    var best = null, bestScore = Infinity;
+    for (var ti = 0; ti < ts.length; ti++) {
+      var tt = ts[ti];
+      var lx = t.x1 + (t.x2 - t.x1) * tt;
+      var ly = t.y1 + (t.y2 - t.y1) * tt;
+      for (var oi = 0; oi < offsets.length; oi++) {
+        var by = ly + offsets[oi];
+        var box = { left: lx - w / 2, right: lx + w / 2, top: by - h + 2, bottom: by + 2 };
+        var score = 0;
+        obstacles.forEach(function (ob) {
+          if (overlapBox(box, ob, 2.5)) {
+            score += 4 + Math.abs(tt - 0.5) * 4 + Math.abs(offsets[oi]) * 0.05;
+          }
+        });
+        placed.forEach(function (ob) {
+          if (overlapBox(box, ob, 2)) {
+            score += 3 + Math.abs(offsets[oi]) * 0.04;
+          }
+        });
+        if (score === 0) {
+          placed.push(box);
+          return { x: lx, y: by, box: box };
+        }
+        if (score < bestScore) {
+          bestScore = score;
+          best = { x: lx, y: by, box: box };
+        }
+      }
+    }
+    if (best && bestScore < 2) {
+      placed.push(best.box);
+      return best;
+    }
+    return null;
   }
 
   function graphPanelHtml(show) {
     var sel = selectedId(show);
     var neighbors = neighborsOf(show, sel);
     var map = nodeMap(show);
+    var obstacles = edgeObstacles(show);
+    var nameBoxes = show.graph.nodes.map(function (n) { return nodeLabelBox(n, 3); });
+    var placedLabels = [];
     var edges = show.graph.relations.map(function (r) {
       var a = map[r.from], b = map[r.to];
       if (!a || !b) return "";
       var active = r.from === sel || r.to === sel;
-      var mx = (a.x + b.x) / 2;
-      var my = (a.y + b.y) / 2;
+      var t = trimEdge(a, b);
+      var pts = routeEdgePath(t, nameBoxes);
+      var lp = placeEdgeLabel(t, r.shortLabel || r.label, obstacles, placedLabels);
       return '<g class="atlas-edge-group' + (active ? " is-active" : " is-dim") + '">' +
-        '<line class="atlas-edge kind-' + r.kind + (active ? " is-active" : " is-dim") + '" data-atlas-edge="' + r.from + "|" + r.to +
-        '" x1="' + a.x + '" y1="' + a.y + '" x2="' + b.x + '" y2="' + b.y + '"></line>' +
-        '<text class="atlas-edge-label' + (active ? " is-active" : "") + '" x="' + mx + '" y="' + my + '" dy="-4">' + esc(r.shortLabel || r.label) + "</text></g>";
+        '<path class="atlas-edge kind-' + r.kind + (active ? " is-active" : " is-dim") + '" data-atlas-edge="' + r.from + "|" + r.to +
+        '" data-edge-kind="' + r.kind + '" d="' + pathD(pts) + '"></path>' +
+        (lp ? '<text class="atlas-edge-label' + (active ? " is-active" : "") + '" data-atlas-edge-label="' + r.from + "|" + r.to +
+          '" x="' + lp.x.toFixed(1) + '" y="' + lp.y.toFixed(1) +
+          '" text-anchor="middle">' + esc(r.shortLabel || r.label) + "</text>" : "") + "</g>";
     }).join("");
-    var nodes = show.graph.nodes.map(function (n) {
-      var isSel = n.id === sel;
-      var isNb = !!neighbors[n.id];
-      var cls = "atlas-node" + (isSel ? " is-selected" : "") + (isNb ? " is-neighbor" : "") + (!isSel && !isNb ? " is-dim" : "");
-      return '<g class="' + cls + '" data-atlas-action="char" data-atlas-node="' + n.id + '" data-char="' + n.id +
-        '" tabindex="0" role="button" aria-label="' + esc(n.name + "：" + n.role) + '" aria-pressed="' + isSel + '">' +
-        '<circle class="atlas-node-dot" cx="' + n.x + '" cy="' + n.y + '" r="30"></circle>' +
-        '<text class="atlas-node-label" x="' + n.x + '" y="' + n.y + '" dy="0.35em">' + esc(n.short || n.name) + "</text></g>";
-    }).join("");
+    var nodes = show.graph.nodes.map(function (n) { return nodeSvg(show, n, sel, neighbors); }).join("");
+    var hasPortraits = show.graph.nodes.some(function (n) { return !!portraitFor(n); });
     return '<div class="atlas-graph-layout">' +
       '<div class="atlas-graph-main">' +
-        '<p class="atlas-hint">点选人物节点，或用下方人物索引与键盘选择，查看人物关系、相关曲目与出处。</p>' +
+        '<p class="atlas-hint">点选人物肖像节点，或使用下方英文索引与键盘方向键，查看人物关系、相关曲目、原画出处与馆藏信息。' +
+          '<span class="atlas-hint-mobile"> 可左右滑动查看完整关系图。</span>' +
+          (hasPortraits ? "" : " 当前未加载馆藏肖像清单，人物均以原创时代服饰矢量剪影呈现。") + "</p>" +
         '<div class="atlas-graph-scroll" tabindex="0" role="region" aria-label="人物关系图，可横向滚动查看">' +
           '<svg class="atlas-graph" viewBox="0 0 800 480" role="img" aria-labelledby="atlasGraphTitle atlasGraphDesc">' +
             '<title id="atlasGraphTitle">' + esc(show.zh) + "人物关系图</title>" +
-            '<desc id="atlasGraphDesc">' + esc("展示《" + show.zh + "》主要人物及其关系。选中人物后在右侧或下方查看详细说明。") + "</desc>" +
-            edges + nodes +
+            '<desc id="atlasGraphDesc">' + esc("展示《" + show.zh + "》主要人物的英文原名、肖像或原创矢量剪影及其关系。选中人物后在右侧或下方查看详细说明。") + "</desc>" +
+            "<defs>" + graphDefs(show) + "</defs>" +
+            '<g class="atlas-edges">' + edges + "</g>" +
+            '<g class="atlas-nodes">' + nodes + "</g>" +
           "</svg>" +
         "</div>" +
         graphLegendHtml(show) +
@@ -649,7 +1451,7 @@
 
   function timelineHtml(show, kind) {
     var data = show[kind];
-    var items = data.items.map(function (it, i) {
+    var items = data.items.map(function (it) {
       var tag = it.tag || it.act || (kind === "plot" ? "剧情" : "历史");
       return '<li class="atlas-tl-item" data-atlas-item="' + esc(it.id) + '">' +
         '<span class="atlas-tl-dot" aria-hidden="true"></span>' +
@@ -691,6 +1493,21 @@
     '<div class="atlas-compare">' + rows + "</div>";
   }
 
+  function centerGraphOnSelected() {
+    if (!dialogEl || typeof dialogEl.querySelector !== "function") return;
+    var scroller = dialogEl.querySelector(".atlas-graph-scroll");
+    if (!scroller || !scroller.clientWidth || scroller.scrollWidth <= scroller.clientWidth) return;
+    var show = ATLAS[state.show];
+    if (!show) return;
+    var node = nodeMap(show)[selectedId(show)];
+    if (!node) return;
+    var target = (node.x / 800) * scroller.scrollWidth - scroller.clientWidth / 2;
+    var max = scroller.scrollWidth - scroller.clientWidth;
+    try {
+      scroller.scrollLeft = Math.max(0, Math.min(max, target));
+    } catch (e) {}
+  }
+
   function renderBody(show) {
     var body = part("#atlasBody");
     if (!body) return;
@@ -699,7 +1516,7 @@
         '<h3 class="serif">先确认：本页包含剧透</h3>' +
         '<p>展开后可查看《' + esc(show.zh) + '》的四类互动资料：</p>' +
         '<ul class="atlas-gate-list">' +
-          "<li><strong>人物关系</strong>：可点选的人物关系图、关系说明、相关曲目与出处。</li>" +
+          "<li><strong>人物关系</strong>：带馆藏原画或原创矢量剪影的人物关系图、关系说明、相关曲目与出处。</li>" +
           "<li><strong>剧情时间线</strong>：按演出顺序梳理的关键情节。</li>" +
           "<li><strong>历史时间线</strong>：" + (show.id === "poto" ? "真实剧院史、小说出版与音乐剧首演。" : "与舞台情节对照的真实历史事件。") + "</li>" +
           "<li><strong>" + (show.id === "poto" ? "小说 vs 音乐剧" : "史实 vs 舞台") + "</strong>：区分原著/史实与舞台改编。</li>" +
@@ -715,6 +1532,7 @@
     else content = compareHtml(show);
     body.innerHTML = '<section class="atlas-panel" id="atlasPanel-' + state.tab + '" role="tabpanel" aria-labelledby="atlasTab-' + state.tab + '" tabindex="0">' +
       content + "</section>";
+    if (state.tab === "graph") centerGraphOnSelected();
   }
 
   function renderAll() {
@@ -759,12 +1577,18 @@
         el.classList.toggle("is-active", active);
         el.classList.toggle("is-dim", !active);
       }
+      var group = el.parentNode;
+      if (group && group.classList) {
+        group.classList.toggle("is-active", active);
+        group.classList.toggle("is-dim", !active);
+      }
     });
     var labels = dialogEl.querySelectorAll ? dialogEl.querySelectorAll(".atlas-edge-label") : [];
-    Array.prototype.forEach.call(labels, function (el, i) {
-      var r = show.graph.relations[i];
-      var active = r && (r.from === sel || r.to === sel);
-      if (el.classList) el.classList.toggle("is-active", !!active);
+    Array.prototype.forEach.call(labels, function (el) {
+      var lkey = (el.getAttribute && el.getAttribute("data-atlas-edge-label")) || "";
+      var lparts = lkey.split("|");
+      var lactive = lparts[0] === sel || lparts[1] === sel;
+      if (el.classList) el.classList.toggle("is-active", lactive);
     });
     var idxBtns = dialogEl.querySelectorAll ? dialogEl.querySelectorAll("[data-atlas-index]") : [];
     Array.prototype.forEach.call(idxBtns, function (el) {
@@ -775,6 +1599,77 @@
     var detail = part("#atlasDetail");
     if (detail) detail.innerHTML = detailHtml(show);
   }
+
+  /* ---------------- 原画查看层 ---------------- */
+
+  function artworkFieldsHtml(p) {
+    var url = p.url ? String(p.url) : "";
+    var urlHtml = safeExternalUrl(url)
+      ? '<a class="atlas-credit-url" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' + esc(portraitLinkLabel(p)) + "</a>"
+      : esc(url || "—");
+    return '<dl class="atlas-credit-list">' +
+      '<div><dt>artist</dt><dd>' + esc(p.artist || "—") + "</dd></div>" +
+      '<div><dt>date</dt><dd>' + esc(p.date || "—") + "</dd></div>" +
+      '<div><dt>museum</dt><dd>' + esc(p.museum || "—") + "</dd></div>" +
+      '<div><dt>url</dt><dd>' + urlHtml + "</dd></div>" +
+      '<div><dt>license</dt><dd>' + esc(p.license || "—") + "</dd></div>" +
+    "</dl>";
+  }
+
+  function renderArtwork() {
+    var host = part("#atlasArtwork");
+    if (!host) return;
+    var show = ATLAS[state.show];
+    var node = state.artwork && show ? nodeMap(show)[state.artwork] : null;
+    var p = node ? portraitFor(node) : null;
+    if (!node || !p) {
+      host.hidden = true;
+      host.innerHTML = "";
+      return;
+    }
+    host.hidden = false;
+    host.innerHTML = '<div class="atlas-artwork-backdrop" data-atlas-action="artwork-close" aria-hidden="true"></div>' +
+      '<section class="atlas-artwork-card" role="dialog" aria-modal="true" aria-labelledby="atlasArtworkTitle">' +
+        '<header class="atlas-artwork-head">' +
+          '<div><p class="atlas-kicker">馆藏原画</p><h3 class="serif" id="atlasArtworkTitle">' + esc(englishName(node)) + "</h3>" +
+          '<p class="atlas-artwork-zh">' + esc(node.name) + "</p></div>" +
+          '<button type="button" class="atlas-close" id="atlasArtworkClose" data-atlas-action="artwork-close" aria-label="关闭原画">关闭</button>' +
+        "</header>" +
+        '<div class="atlas-artwork-stage"><img class="atlas-artwork-img" src="' + esc(p.src) + '" alt="' + esc(englishName(node) + " 馆藏原画") + '"></div>' +
+        '<div class="atlas-artwork-meta">' + artworkFieldsHtml(p) + "</div>" +
+      "</section>";
+  }
+
+  function openArtwork(id) {
+    var show = ATLAS[state.show];
+    if (!show || !nodeMap(show)[id]) return;
+    if (!portraitFor(nodeMap(show)[id])) return;
+    state.artworkTrigger = document.activeElement || null;
+    state.artwork = id;
+    renderArtwork();
+    focusPart("#atlasArtworkClose");
+  }
+
+  function closeArtwork(refocus) {
+    var trigger = state.artworkTrigger;
+    state.artwork = null;
+    state.artworkTrigger = null;
+    var host = part("#atlasArtwork");
+    if (host) {
+      host.hidden = true;
+      host.innerHTML = "";
+    }
+    if (refocus) {
+      if (trigger && trigger.focus) {
+        try { trigger.focus(); } catch (e) {}
+      } else {
+        var btn = dialogEl && dialogEl.querySelector ? dialogEl.querySelector('[data-atlas-action="artwork"]') : null;
+        if (btn && btn.focus) { try { btn.focus(); } catch (e) {} }
+      }
+    }
+  }
+
+  /* ---------------- 交互 ---------------- */
 
   function focusPart(sel) {
     var el = part(sel);
@@ -787,12 +1682,14 @@
     ensureStyles();
     var d = ensureDialog();
     if (!d) return api;
-    var id = showId && ATLAS[showId] ? showId : currentShow();
+    var id = showId && ATLAS[showId] ? showId : (queryShow() || currentShow());
     state.show = id;
     state.revealed = false;
     state.tab = "graph";
+    state.artwork = null;
+    state.artworkTrigger = null;
     state.open = true;
-    state.lastFocus = document.activeElement || null;
+    state.lastFocus = (typeof document !== "undefined" && document.activeElement) || null;
     if (d.hidden) d.hidden = false;
     if (d.open !== true && typeof d.showModal === "function") {
       try {
@@ -803,7 +1700,10 @@
     } else if (d.setAttribute && !(d.hasAttribute && d.hasAttribute("open"))) {
       d.setAttribute("open", "");
     }
+    var artworkHost = part("#atlasArtwork");
+    if (artworkHost) { artworkHost.hidden = true; artworkHost.innerHTML = ""; }
     renderAll();
+    syncUrl(true);
     focusPart('[data-atlas-action="reveal"]');
     return api;
   }
@@ -811,13 +1711,18 @@
   function close() {
     var d = dialogEl;
     state.open = false;
+    state.artwork = null;
+    state.artworkTrigger = null;
     if (d) {
+      var artworkHost = part("#atlasArtwork");
+      if (artworkHost) { artworkHost.hidden = true; artworkHost.innerHTML = ""; }
       try {
         if (d.open && typeof d.close === "function") d.close();
       } catch (e) {}
       if (d.removeAttribute) d.removeAttribute("open");
       d.hidden = true;
     }
+    syncUrl(false);
     if (state.lastFocus && state.lastFocus.focus) {
       try { state.lastFocus.focus(); } catch (e) {}
     }
@@ -826,6 +1731,7 @@
 
   function selectShow(id) {
     if (!ATLAS[id]) return;
+    if (state.artwork) closeArtwork(false);
     state.show = id;
     state.revealed = false;
     state.tab = "graph";
@@ -840,6 +1746,7 @@
   }
 
   function hideSpoilers() {
+    if (state.artwork) closeArtwork(false);
     state.revealed = false;
     renderAll();
     focusPart('[data-atlas-action="reveal"]');
@@ -847,6 +1754,7 @@
 
   function selectTab(tab, shouldFocus) {
     if (TABS.indexOf(tab) < 0) return;
+    if (state.artwork) closeArtwork(false);
     state.tab = tab;
     renderAll();
     if (shouldFocus) focusPart("#atlasTab-" + tab);
@@ -855,6 +1763,7 @@
   function selectCharacter(id) {
     var show = ATLAS[state.show];
     if (!show || !nodeMap(show)[id]) return;
+    if (state.artwork) closeArtwork(false);
     state.selected[show.id] = id;
     if (state.revealed && state.tab === "graph") updateGraphSelection();
   }
@@ -879,7 +1788,7 @@
   function onDocumentClick(e) {
     var t = e && e.target;
     if (!t || !t.closest) return;
-    var openBtn = t.closest("#atlasOpen");
+    var openBtn = t.closest("[data-open-atlas], #atlasOpen");
     if (openBtn) {
       if (e.preventDefault) e.preventDefault();
       open(currentShow());
@@ -900,14 +1809,34 @@
     else if (action === "show") selectShow(actionEl.getAttribute("data-show"));
     else if (action === "tab") selectTab(actionEl.getAttribute("data-tab"), true);
     else if (action === "char") selectCharacter(actionEl.getAttribute("data-char"));
+    else if (action === "artwork") openArtwork(actionEl.getAttribute("data-char") || state.selected[state.show]);
+    else if (action === "artwork-close") closeArtwork(true);
   }
 
   function onDocumentKeydown(e) {
     if (!state.open) return;
     if (e.key === "Escape") {
       if (e.preventDefault) e.preventDefault();
-      close();
+      if (state.artwork) closeArtwork(true);
+      else close();
       return;
+    }
+    if (state.artwork && e.key === "Tab" && dialogEl && dialogEl.querySelectorAll) {
+      var focusables = dialogEl.querySelectorAll('.atlas-artwork-view button, .atlas-artwork-view a[href]');
+      if (focusables && focusables.length) {
+        var list = Array.prototype.slice.call(focusables);
+        var first = list[0], last = list[list.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+          if (e.preventDefault) e.preventDefault();
+          if (last.focus) last.focus();
+          return;
+        }
+        if (!e.shiftKey && document.activeElement === last) {
+          if (e.preventDefault) e.preventDefault();
+          if (first.focus) first.focus();
+          return;
+        }
+      }
     }
     var t = e && e.target;
     if (!t || !t.closest) return;
@@ -929,6 +1858,9 @@
       document.addEventListener("click", onDocumentClick);
       document.addEventListener("keydown", onDocumentKeydown);
     }
+    if (queryAtlasWanted()) {
+      open(queryShow() || currentShow());
+    }
   }
 
   var api = {
@@ -948,6 +1880,7 @@
         show: state.show,
         revealed: state.revealed,
         tab: state.tab,
+        artwork: state.artwork,
         selected: { hamilton: state.selected.hamilton, poto: state.selected.poto }
       };
     },
