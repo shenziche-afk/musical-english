@@ -21,3 +21,7 @@
 
 /assets/*
   Cache-Control: public, max-age=3600
+
+# 原生 Service Worker：自身脚本不缓存，配合 updateViaCache: none 及时获取新构建
+/sw.js
+  Cache-Control: no-cache

@@ -4480,3 +4480,15 @@ progress::-webkit-progress-value { background:var(--gold); }
     letter-spacing: 0;
   }
 }
+
+/* 按需加载提示与失败重试（首页/正文/歌词/导读） */
+.load-error, .load-note {
+  margin: 12px 0; padding: 10px 12px; border: 1px solid var(--line-strong);
+  border-radius: 10px; background: var(--surface-a); color: var(--text-soft);
+  font-size: 13px; line-height: 1.6;
+}
+.load-error {
+  border-color: rgba(var(--gold-rgb), .45);
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+}
+.load-error .ghost-btn { margin-left: auto; }

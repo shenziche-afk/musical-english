@@ -44,6 +44,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             return
 
         size = os.path.getsize(path)
+        etag = '"%x-%x"' % (size, int(os.path.getmtime(path) * 1000))
         ctype = self.guess_type(path)
         if ctype.startswith("text/") or ctype in ("application/javascript", "application/json"):
             ctype += "; charset=utf-8"
@@ -51,6 +52,12 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         status = 200
 
         rng = self.headers.get("Range")
+        if not rng and self.headers.get("If-None-Match") == etag:
+            self.send_response(304)
+            self.send_header("ETag", etag)
+            self.send_header("Cache-Control", "no-cache")
+            self.end_headers()
+            return
         if rng:
             m = re.match(r"bytes=(\d*)-(\d*)$", rng.strip())
             if m and (m.group(1) or m.group(2)):
@@ -70,6 +77,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         self.send_response(status)
         self.send_header("Content-Type", ctype)
         self.send_header("Accept-Ranges", "bytes")
+        self.send_header("ETag", etag)
         self.send_header("Content-Length", str(end - start + 1))
         if status == 206:
             self.send_header("Content-Range", "bytes %d-%d/%d" % (start, end, size))
@@ -99,13 +107,21 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             self.send_error(404)
             return
         size = os.path.getsize(path)
+        etag = '"%x-%x"' % (size, int(os.path.getmtime(path) * 1000))
         ctype = self.guess_type(path)
         if ctype.startswith("text/") or ctype in ("application/javascript", "application/json"):
             ctype += "; charset=utf-8"
+        if self.headers.get("If-None-Match") == etag:
+            self.send_response(304)
+            self.send_header("ETag", etag)
+            self.send_header("Cache-Control", "no-cache")
+            self.end_headers()
+            return
         self.send_response(200)
         self.send_header("Content-Type", ctype)
         self.send_header("Content-Length", str(size))
         self.send_header("Accept-Ranges", "bytes")
+        self.send_header("ETag", etag)
         self.end_headers()
 
 

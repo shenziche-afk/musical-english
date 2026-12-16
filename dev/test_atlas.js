@@ -802,7 +802,7 @@ const fallbackCount = DATA.hamilton.graph.nodes.length - portraitCount;
 check("汉密尔顿有图人物使用椭圆 clipPath 与馆藏原图 href",
   countMatches(bodyEl.innerHTML, /class="atlas-node-portrait"/g) === portraitCount &&
   countMatches(bodyEl.innerHTML, /is-vector-fallback/g) === fallbackCount &&
-  /href="assets\/portraits\/hamilton_alexander\.jpg"/.test(bodyEl.innerHTML) &&
+  /href="assets\/portraits\/hamilton_alexander\.webp"/.test(bodyEl.innerHTML) &&
   /clip-path="url\(#atlas-clip-hamilton-alexander\)"/.test(bodyEl.innerHTML) &&
   /<clipPath id="atlas-clip-hamilton-alexander" clipPathUnits="userSpaceOnUse"><ellipse cx="385" cy="170" rx="29" ry="36"\/><\/clipPath>/.test(bodyEl.innerHTML) &&
   !/atlas-mask-/.test(bodyEl.innerHTML) &&
@@ -931,7 +931,7 @@ fireDoc("click", { target: artTrigger, preventDefault() {} });
 check("点击查看原画打开馆藏原画层并展示未裁切原图与元数据",
   api.getState().artwork === "alexander" &&
   els.get("atlasArtwork").hidden === false &&
-  /<img class="atlas-artwork-img" src="assets\/portraits\/hamilton_alexander\.jpg"/.test(els.get("atlasArtwork").innerHTML) &&
+  /<img class="atlas-artwork-img" src="assets\/portraits\/hamilton_alexander\.webp"/.test(els.get("atlasArtwork").innerHTML) &&
   /John Trumbull/.test(els.get("atlasArtwork").innerHTML) &&
   /National Portrait Gallery/.test(els.get("atlasArtwork").innerHTML) &&
   /CC0 1\.0/.test(els.get("atlasArtwork").innerHTML) &&
@@ -951,11 +951,11 @@ check("原画层关闭按钮可关闭原画层", api.getState().artwork === null
 clickAction({ "data-atlas-action": "show", "data-show": "poto" });
 clickAction({ "data-atlas-action": "reveal" });
 check("魅影有清单时主角使用椭圆馆藏原图，未收录人物使用矢量剪影",
-  /href="assets\/portraits\/poto_phantom\.jpg"/.test(bodyEl.innerHTML) &&
+  /href="assets\/portraits\/poto_phantom\.webp"/.test(bodyEl.innerHTML) &&
   /clip-path="url\(#atlas-clip-poto-phantom\)"/.test(bodyEl.innerHTML) &&
   /<clipPath id="atlas-clip-poto-phantom" clipPathUnits="userSpaceOnUse"><ellipse cx="420" cy="170" rx="29" ry="36"\/><\/clipPath>/.test(bodyEl.innerHTML) &&
-  /href="assets\/portraits\/poto_christine\.jpg"/.test(bodyEl.innerHTML) &&
-  /href="assets\/portraits\/poto_raoul\.jpg"/.test(bodyEl.innerHTML) &&
+  /href="assets\/portraits\/poto_christine\.webp"/.test(bodyEl.innerHTML) &&
+  /href="assets\/portraits\/poto_raoul\.webp"/.test(bodyEl.innerHTML) &&
   /clip-path="url\(#atlas-clip-poto-carlotta\)"/.test(bodyEl.innerHTML) &&
   /class="atlas-vec atlas-vec-diva"/.test(bodyEl.innerHTML));
 clickAction({ "data-atlas-action": "char", "data-char": "phantom" });
@@ -1095,7 +1095,7 @@ check("直接链接 ?show=poto&view=home&atlas=1 自动打开歌剧魅影地图�
   /atlas=1/.test(locationObj.search));
 deepApi.revealSpoilers();
 check("魅影直接链接展开后组合馆藏原图与矢量剪影",
-  /href="assets\/portraits\/poto_phantom\.jpg"/.test(els.get("atlasBody").innerHTML) &&
+  /href="assets\/portraits\/poto_phantom\.webp"/.test(els.get("atlasBody").innerHTML) &&
   /is-vector-fallback/.test(els.get("atlasBody").innerHTML));
 const deepEsc = { key: "Escape", preventDefault() { this.prevented = true; } };
 fireDoc("keydown", deepEsc);

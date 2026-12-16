@@ -73,7 +73,7 @@
   <section class="support" id="support" hidden>
     <h2>投喂</h2>
     <p>如果这个项目对你有帮助，欢迎投喂 🥺 我会继续努力更新。完全自愿，不影响任何功能。</p>
-    <img src="assets/support-qr.png" alt="微信赞赏码" width="150" height="150">
+    <img data-src="assets/support-qr.png" alt="微信赞赏码" width="150" height="150">
     <p class="support-note">微信扫码 · 感谢投喂</p>
   </section>
 
@@ -90,6 +90,7 @@
 
 <script src="js/core.js"></script>
 <script src="content/shows.js"></script>
+<script src="content/summary.js"></script>
 <script>
 (function () {
   var id = null;
@@ -118,26 +119,14 @@
   try {
     localStorage.setItem("musical-show", show.id);
   } catch (e) {}
-  var eagerPack = false;
-  show.files.forEach(function (src) {
-    // 核心数据（曲目 / 歌词 / 时间轴）全部预载；精读 pack 只预载第一首，
-    // 其余在打开某首歌时由 app.js 按需注入，首屏少下 ~1.8 MB。
-    var isCore = /(tracks|lyrics|times)\.js$/.test(src);
-    if (!isCore) {
-      if (eagerPack) return;
-      eagerPack = true;
-    }
-    document.write('<script src="' + src + '"><\/script>');
+  // 首页只同步曲目清单；歌词、时间轴、精读 pack、地图与音频由 app.js 按需加载。
+  var tracksSrc = "content/" + show.id + "/tracks.js";
+  (show.files || []).forEach(function (src) {
+    if (/\/tracks\.js$/.test(src)) tracksSrc = src;
   });
+  document.write('<script src="' + tracksSrc + '"><\/script>');
 })();
 </script>
-<script src="content/hamilton-guide.js"></script>
-<script src="content/poto-guide.js"></script>
-<script src="content/burn-readings.js"></script>
-<script src="js/journey.js"></script>
-<script src="js/desk.js"></script>
-<script src="assets/portraits/catalog.js"></script>
-<script src="js/atlas.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>

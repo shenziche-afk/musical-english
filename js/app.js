@@ -23,14 +23,188 @@
 
   document.documentElement && document.documentElement.setAttribute("data-show", SHOW_ID);
 
-  var SONGS = window.MUSICAL_SONGS || {};
+  window.MUSICAL_SONGS = window.MUSICAL_SONGS || {};
+  window.MUSICAL_LYRICS = window.MUSICAL_LYRICS || {};
+  window.MUSICAL_TIMES = window.MUSICAL_TIMES || {};
+  var SONGS = window.MUSICAL_SONGS;
   var ACTIVE_ID = null;
   var song = null;
 
   var TRACK_DATA = (window.MUSICAL_TRACKS || {})[SHOW_ID] || null;
   var TRACKS = (TRACK_DATA && TRACK_DATA.tracks) || [];
-  var LYRICS = (window.MUSICAL_LYRICS || {})[SHOW_ID] || {};
-  var TIMES = (window.MUSICAL_TIMES || {})[SHOW_ID] || {};
+  var LYRICS = window.MUSICAL_LYRICS[SHOW_ID] = window.MUSICAL_LYRICS[SHOW_ID] || {};
+  var TIMES = window.MUSICAL_TIMES[SHOW_ID] = window.MUSICAL_TIMES[SHOW_ID] || {};
+  var SUMMARY = (window.MUSICAL_SUMMARY && window.MUSICAL_SUMMARY.shows &&
+    window.MUSICAL_SUMMARY.shows[SHOW_ID]) || null;
+  var HAS_DOM = typeof document !== "undefined" && typeof document.readyState === "string";
+
+  /* ---------------- 离线缓存：原生 Service Worker（file: 不注册） ---------------- */
+  var swRegistration = null;
+  var swVisited = {};
+  var swFlushTimer = null;
+  var swUpdateWired = false;
+  var swReloadPending = false;
+
+  function swSupported() {
+    if (typeof location === "undefined") return false;
+    if (location.protocol !== "http:" && location.protocol !== "https:") return false;
+    return typeof navigator !== "undefined" && !!navigator.serviceWorker;
+  }
+
+  function swAbs(src) {
+    try { return new URL(src, location.href).href; } catch (e) { return null; }
+  }
+
+  function swCollectLoaded() {
+    try {
+      if (typeof location !== "undefined" && /^https?:/i.test(location.href)) {
+        var navAbs = swAbs(location.href);
+        if (navAbs) swVisited[navAbs] = true;
+      }
+      if (typeof document !== "undefined" && document.querySelectorAll) {
+        var nodes = document.querySelectorAll("script[src],link[rel='stylesheet'][href],img[src]");
+        for (var i = 0; i < nodes.length; i++) {
+          var ref = nodes[i].getAttribute("src") || nodes[i].getAttribute("href");
+          var abs = ref ? swAbs(ref) : null;
+          if (abs) swVisited[abs] = true;
+        }
+      }
+      if (typeof performance !== "undefined" && performance.getEntriesByType) {
+        performance.getEntriesByType("resource").forEach(function (e) {
+          if (!e || !e.name || !/^https?:/i.test(e.name)) return;
+          if (e.initiatorType === "fetch" || e.initiatorType === "xmlhttprequest" || e.initiatorType === "beacon") return;
+          var abs2 = swAbs(e.name);
+          if (abs2) swVisited[abs2] = true;
+        });
+      }
+    } catch (e) {}
+  }
+
+  function swFlushVisited() {
+    if (!swSupported() || !swRegistration) return;
+    swCollectLoaded();
+    var urls = Object.keys(swVisited);
+    if (!urls.length) return;
+    if (urls.length > 200) urls = urls.slice(0, 200);
+    function send(worker) {
+      if (!worker) return false;
+      try {
+        worker.postMessage({ type: "ME_CACHE_VISITED", urls: urls });
+        swVisited = {};
+        return true;
+      } catch (e) {
+        return false;
+      }
+    }
+    if (navigator.serviceWorker.controller) {
+      send(navigator.serviceWorker.controller);
+      return;
+    }
+    if (navigator.serviceWorker.ready && navigator.serviceWorker.ready.then) {
+      navigator.serviceWorker.ready.then(function (reg) {
+        if (!reg || !reg.active || !send(reg.active)) swScheduleVisited(600);
+      }).catch(function () {});
+    }
+  }
+
+  function swScheduleVisited(delay) {
+    if (!swSupported() || !swRegistration) return;
+    if (swFlushTimer) return;
+    swFlushTimer = setTimeout(function () {
+      swFlushTimer = null;
+      swFlushVisited();
+    }, delay || 300);
+  }
+
+  function swNoteVisited(src) {
+    if (!swSupported() || !swRegistration) return;
+    var abs = swAbs(src);
+    if (!abs) return;
+    swVisited[abs] = true;
+    swScheduleVisited(300);
+  }
+
+  function initServiceWorker() {
+    if (!swSupported() || swRegistration) return;
+    try {
+      var swUrl = new URL("sw.js", location.href);
+      var scopeUrl = new URL("./", swUrl);
+      var hadController = !!navigator.serviceWorker.controller;
+      var p = navigator.serviceWorker.register(swUrl.href, {
+        scope: scopeUrl.href,
+        updateViaCache: "none"
+      });
+      swRegistration = p;
+      /* 首次安装接管当前页不刷新；已有控制器被新版本替换时整页重载，避免新旧版本混用。 */
+      navigator.serviceWorker.addEventListener("controllerchange", function () {
+        if (!navigator.serviceWorker.controller) return;
+        if (!hadController) {
+          hadController = true;
+          swScheduleVisited(150);
+          return;
+        }
+        if (swReloadPending) return;
+        swReloadPending = true;
+        try { location.reload(); } catch (e) {}
+      });
+      p.then(function (reg) {
+        swRegistration = reg;
+        if (!swUpdateWired) {
+          swUpdateWired = true;
+          function checkUpdate() {
+            if (typeof document !== "undefined" && document.visibilityState === "hidden") return;
+            if (typeof navigator !== "undefined" && navigator.onLine === false) return;
+            try { reg.update(); } catch (e) {}
+          }
+          if (typeof document !== "undefined" && document.addEventListener) {
+            document.addEventListener("visibilitychange", checkUpdate);
+          }
+          if (typeof window !== "undefined" && window.addEventListener) {
+            window.addEventListener("online", checkUpdate);
+          }
+        }
+        if (typeof window !== "undefined" && window.addEventListener) {
+          window.addEventListener("pageshow", function () { swScheduleVisited(300); });
+        }
+        swScheduleVisited(200);
+      }).catch(function () {
+        swRegistration = null;
+      });
+    } catch (e) {
+      swRegistration = null;
+    }
+  }
+
+  /* 首次注册推迟到页面 load 后的空闲期：不抢占首页关键数据带宽，也不阻塞任何加载。 */
+  function scheduleServiceWorker() {
+    if (!swSupported()) return;
+    var started = false;
+    function start() {
+      if (started) return;
+      started = true;
+      initServiceWorker();
+    }
+    function afterLoad() {
+      if (typeof requestIdleCallback === "function") {
+        try {
+          requestIdleCallback(start, { timeout: 800 });
+          return;
+        } catch (e) {}
+      }
+      setTimeout(start, 150);
+    }
+    if (typeof document !== "undefined" && document.readyState === "complete") {
+      afterLoad();
+      return;
+    }
+    if (typeof window !== "undefined" && window.addEventListener) {
+      window.addEventListener("load", afterLoad, { once: true });
+    } else {
+      setTimeout(afterLoad, 0);
+    }
+  }
+
+  scheduleServiceWorker();
 
   /* 曲目号 → pack id（tracks.js 的 content 字段）。有 id 就代表这首有精读，
    * 但 pack 脚本可能还没加载——首屏只预载第一首，其余按需注入。 */
@@ -69,38 +243,208 @@
     return PACK_IDS[n] || null;
   }
 
-  /* 按需注入某一首的 pack 脚本；同一个 id 的并发请求合并成一次 */
+  /* 按需脚本加载器：成功结果留在内存中（同一资源不重复注入），失败会移除
+   * script 节点并允许下一次点击重试；并发请求合并到同一次加载。 */
+  var scriptCache = {};
+  function loadScript(src, cb, errCb) {
+    var rec = scriptCache[src];
+    if (rec && rec.state === "loaded") {
+      if (cb) cb();
+      return;
+    }
+    if (rec && rec.state === "loading") {
+      if (cb) rec.cbs.push(cb);
+      if (errCb) rec.errs.push(errCb);
+      return;
+    }
+    rec = scriptCache[src] = {
+      state: "loading",
+      cbs: cb ? [cb] : [],
+      errs: errCb ? [errCb] : [],
+      el: null
+    };
+    var s = document.createElement("script");
+    s.src = src;
+    s.async = true;
+    var settled = false;
+    function settle(ok) {
+      if (settled) return;
+      settled = true;
+      var cbs = rec.cbs.slice();
+      var errs = rec.errs.slice();
+      rec.cbs = [];
+      rec.errs = [];
+      rec.el = null;
+      if (ok) {
+        rec.state = "loaded";
+        swNoteVisited(src);
+      } else {
+        rec.state = "failed";
+        delete scriptCache[src];
+        try { if (s.parentNode) s.parentNode.removeChild(s); } catch (e) {}
+        try { if (s.remove) s.remove(); } catch (e2) {}
+      }
+      var list = ok ? cbs : errs;
+      list.forEach(function (fn) {
+        try { fn(); } catch (e) {}
+      });
+    }
+    s.onload = function () { settle(true); };
+    s.onerror = function () { settle(false); };
+    rec.el = s;
+    var host = document.head || document.body || document.documentElement;
+    if (!host || !host.appendChild) { settle(false); return; }
+    host.appendChild(s);
+  }
+
+  function hasGuide() {
+    return !!(SHOW_ID === "poto" ? window.POTO_GUIDES : window.HAM_GUIDES);
+  }
+  function ensureGuide(cb, errCb) {
+    if (hasGuide()) { if (cb) cb(); return; }
+    var src = "content/" + SHOW_ID + "-guide.js";
+    loadScript(src, function () {
+      if (hasGuide()) { if (cb) cb(); }
+      else { delete scriptCache[src]; if (errCb) errCb(); }
+    }, errCb);
+  }
+  function ensureBurn(cb, errCb) {
+    if (window.BURN_READINGS) { if (cb) cb(); return; }
+    var src = "content/burn-readings.js";
+    loadScript(src, function () {
+      if (window.BURN_READINGS) { if (cb) cb(); }
+      else { delete scriptCache[src]; if (errCb) errCb(); }
+    }, errCb);
+  }
+  function ensureJourneyAssets(cb, errCb) {
+    var remain = 2, failed = false;
+    function step() {
+      if (failed) return;
+      remain -= 1;
+      if (remain <= 0) { if (cb) cb(); }
+    }
+    function fail() {
+      if (failed) return;
+      failed = true;
+      if (errCb) errCb();
+    }
+    if (window.makeJourney) step(); else loadScript("js/journey.js", step, fail);
+    if (hasGuide()) step(); else ensureGuide(step, fail);
+  }
+
+  /* 按曲懒加载歌词 + 时间轴（content/<show>/lazy/<n>.js）；按需、可重试、
+   * 已加载数据留在全局对象里，切换视图不再重复请求。 */
+  var dataState = {};
+  function ensureTrackText(n, cb, errCb) {
+    var key = String(n);
+    if (LYRICS[key] && TIMES[key]) { dataState[key] = "loaded"; if (cb) cb(); return; }
+    var src = "content/" + SHOW_ID + "/lazy/" + key + ".js";
+    dataState[key] = dataState[key] === "failed" ? "loading" : (dataState[key] || "loading");
+    loadScript(src, function () {
+      if (LYRICS[key] && TIMES[key]) {
+        dataState[key] = "loaded";
+        if (cb) cb();
+      } else {
+        dataState[key] = "failed";
+        delete scriptCache[src];
+        if (errCb) errCb();
+      }
+    }, function () {
+      dataState[key] = "failed";
+      if (errCb) errCb();
+    });
+  }
+  function trackDataFailed(n) { return dataState[String(n)] === "failed"; }
+  function trackDataLoading(n) { return dataState[String(n)] === "loading"; }
+  function ensureSongData(n, force) {
+    var key = String(n);
+    if (!HAS_DOM) return;
+    if (!force && dataState[key] === "loading") return;
+    if (LYRICS[key] && TIMES[key]) { dataState[key] = "loaded"; return; }
+    if (!force && dataState[key] === "loaded") return;
+    ensureTrackText(n, function () {
+      if (ui.view === "study" && song && song.n === n) { renderStudy(); updateSongbar(); }
+      else if (ui.view === "lyrics" && ui.lyricsN === n) renderLyrics();
+      else if (ui.view === "journey" && song && song.n === n) renderJourneyView();
+    }, function () {
+      if (ui.view === "study" && song && song.n === n) { renderStudy(); updateSongbar(); }
+      else if (ui.view === "lyrics" && ui.lyricsN === n) renderLyrics();
+      else if (ui.view === "journey" && song && song.n === n) renderJourneyView();
+      toast("歌词与时间轴加载失败，请重试");
+    });
+  }
+
+  /* 按需注入某一首的 pack 脚本；并发请求合并，失败后删除加载态允许重试。 */
   var loading = {};
-  function loadPack(id, done) {
+  function loadPack(id, done, fail) {
     if (SONGS[id]) {
-      done();
+      if (done) done();
       return;
     }
     if (loading[id]) {
-      loading[id].push(done);
+      if (done) loading[id].cbs.push(done);
+      if (fail) loading[id].errs.push(fail);
       return;
     }
-    loading[id] = [done];
-    var s = document.createElement("script");
-    s.src = "content/" + SHOW_ID + "/" + id + ".js";
-    s.async = true;
-    s.onload = function () {
-      var ok = !!SONGS[id];
-      var cbs = loading[id] || [];
+    var entry = loading[id] = { cbs: done ? [done] : [], errs: fail ? [fail] : [] };
+    var src = "content/" + SHOW_ID + "/" + id + ".js";
+    loadScript(src, function () {
       delete loading[id];
-      if (!ok) {
+      if (!SONGS[id]) {
+        delete scriptCache[src];
         toast("曲目内容加载失败：" + id);
+        entry.errs.forEach(function (cb) { try { cb(); } catch (e) {} });
         return;
       }
-      cbs.forEach(function (cb) {
-        cb();
-      });
-    };
-    s.onerror = function () {
+      entry.cbs.forEach(function (cb) { try { cb(); } catch (e) {} });
+    }, function () {
       delete loading[id];
       toast("曲目内容加载失败：" + id);
-    };
-    document.head.appendChild(s);
+      entry.errs.forEach(function (cb) { try { cb(); } catch (e) {} });
+    });
+  }
+
+  function lineCountForTrack(t) {
+    if (SUMMARY && SUMMARY.lines && SUMMARY.lines[String(t.n)] != null) {
+      return Number(SUMMARY.lines[String(t.n)]) || 0;
+    }
+    var rows = LYRICS[String(t.n)];
+    return rows && rows.lines ? rows.lines.length : 0;
+  }
+  function cardsFromPack(pack) {
+    var keys = [], seen = {};
+    (pack && pack.sections || []).forEach(function (sec) {
+      (sec.lines || []).forEach(function (line) {
+        (line.words || []).forEach(function (w) {
+          var key = "w:" + w.w.toLowerCase();
+          if (seen[key]) return;
+          seen[key] = 1;
+          keys.push(key);
+        });
+        (line.phrases || []).forEach(function (p) {
+          var key = "p:" + p.p.toLowerCase();
+          if (seen[key]) return;
+          seen[key] = 1;
+          keys.push(key);
+        });
+        (line.grammar || []).forEach(function (g) {
+          if (!g.card) return;
+          var key = "g:" + (g.card.front || g.t).toLowerCase();
+          if (seen[key]) return;
+          seen[key] = 1;
+          keys.push(key);
+        });
+      });
+    });
+    return keys;
+  }
+  function cardKeysForTrack(t) {
+    var pid = t && t.content;
+    if (!pid) return null;
+    if (SUMMARY && SUMMARY.cards && SUMMARY.cards[pid]) return SUMMARY.cards[pid];
+    if (SONGS[pid]) return cardsFromPack(SONGS[pid]);
+    if (song && song.id === pid) return CARDS.map(function (c) { return c.key; });
+    return null;
   }
 
   function nextPack() {
@@ -155,21 +499,40 @@
   }
 
   var state = ME.loadState();
-  var desk = window.makeDesk && window.makeDesk(function () { return state; }, SHOW_ID, {
-    navigate: function (show, n, lineId) {
-      if (show && show !== SHOW_ID) {
-        try { localStorage.setItem("musical-show", show); } catch (e) {}
-        location.href = location.pathname + "?show=" + encodeURIComponent(show) +
-          "&n=" + encodeURIComponent(n) + "&view=study" +
-          (lineId ? "&line=" + encodeURIComponent(lineId) : "");
-        return;
-      }
-      var pid = packIdFor(n);
-      if (!pid) { toast("这首还没有精读内容"); return; }
-      switchStudy(pid, function () { if (lineId) jumpToLine(lineId); });
-    },
-    toast: toast
-  });
+  var desk = null;
+  function createDesk() {
+    if (desk) return desk;
+    if (!window.makeDesk) return null;
+    desk = window.makeDesk(function () { return state; }, SHOW_ID, {
+      navigate: function (show, n, lineId) {
+        if (show && show !== SHOW_ID) {
+          try { localStorage.setItem("musical-show", show); } catch (e) {}
+          location.href = location.pathname + "?show=" + encodeURIComponent(show) +
+            "&n=" + encodeURIComponent(n) + "&view=study" +
+            (lineId ? "&line=" + encodeURIComponent(lineId) : "");
+          return;
+        }
+        var pid = packIdFor(n);
+        if (!pid) { toast("这首还没有精读内容"); return; }
+        switchStudy(pid, function () { if (lineId) jumpToLine(lineId); });
+      },
+      toast: toast
+    });
+    return desk;
+  }
+  function ensureDesk(cb, errCb) {
+    if (desk || window.makeDesk) {
+      createDesk();
+      if (cb) cb();
+      return;
+    }
+    loadScript("js/desk.js", function () {
+      if (!createDesk()) { if (errCb) errCb(); return; }
+      if (cb) cb();
+    }, function () {
+      if (errCb) errCb();
+    });
+  }
   /* 启动时的地址栏参数要先存下来：后面 switchView 会把地址栏改写成当前视图 */
   var BOOT_QUERY = (typeof location !== "undefined" && location.search) || "";
 
@@ -529,36 +892,70 @@
     );
   }
 
-  var journey = window.makeJourney({
-    esc: ME.esc, shuffle: shuffle, save: ME.saveState, go: switchView, line: jumpToLine,
-    cue: function(s) { return (window.JOURNEY_CUES || {})[s.id]; },
-    duration: function(n) {return ME.formatClock(trackByN(n).seconds);},
-    pause: function(){stopSegment(true);},
-    play: function(n){
-      stopSegment(true);
-      var t = trackByN(n);
-      if (!audio.el || !t) return;
-      if (audio.track !== t) {
-        audio.track=t; audio.el.src=t.file; audio.ready=true;
+  var journey = null;
+  function getJourney() {
+    if (journey) return journey;
+    if (!window.makeJourney) return null;
+    journey = window.makeJourney({
+      esc: ME.esc, shuffle: shuffle, save: ME.saveState, go: switchView, line: jumpToLine,
+      cue: function(s) { return (window.JOURNEY_CUES || {})[s.id]; },
+      duration: function(n) {return ME.formatClock(trackByN(n).seconds);},
+      pause: function(){stopSegment(true);},
+      play: function(n){
+        stopSegment(true);
+        var t = trackByN(n);
+        if (!t) return;
+        ensureAudio();
+        if (!audio.el) return;
+        if (audio.track !== t) {
+          audio.track=t; audio.el.src=t.file; audio.ready=true;
+        }
+        ui.lastSeg=null;
+        /* 初听必须从头开始，取消切曲时挂起的旧进度恢复。 */
+        audio.el.__posToken=(audio.el.__posToken||0)+1;
+        audio.el.currentTime=0;
+        if (!audio.el.readyState) {
+          audio.el.addEventListener("loadedmetadata",function() {
+            if (audio.track===t && ui.view==="journey" && !ui.segment) audio.el.currentTime=0;
+          },{once:true});
+        }
+        audio.name="";
+        renderDock(); safePlay(audio.el); watchStall();
       }
-      ui.lastSeg=null;
-      /* 初听必须从头开始，取消切曲时挂起的旧进度恢复。 */
-      audio.el.__posToken=(audio.el.__posToken||0)+1;
-      audio.el.currentTime=0;
-      if (!audio.el.readyState) {
-        audio.el.addEventListener("loadedmetadata",function() {
-          if (audio.track===t && ui.view==="journey" && !ui.segment) audio.el.currentTime=0;
-        },{once:true});
-      }
-      audio.name="";
-      renderDock(); safePlay(audio.el); watchStall();
+    });
+    return journey;
+  }
+
+  function renderJourneyView() {
+    if (!song) return;
+    if (!HAS_DOM) {
+      var j0 = getJourney();
+      if (j0) j0.render(song, state);
+      return;
     }
-  });
+    if (window.makeJourney && hasGuide()) {
+      var jr = getJourney();
+      if (jr) jr.render(song, state);
+      return;
+    }
+    renderJourneyLoading(false);
+    var jsid = song.id;
+    ensureJourneyAssets(function () {
+      if (ui.view !== "journey" || !song || song.id !== jsid) return;
+      var j = getJourney();
+      if (j) j.render(song, state);
+      updateBrand();
+    }, function () {
+      if (ui.view !== "journey" || !song || song.id !== jsid) return;
+      renderJourneyLoading(true);
+    });
+  }
 
   function renderStudy() {
     if (!song) {
-      document.getElementById("view-study").innerHTML =
-        '<p class="empty">这个剧目还没有精读内容，先去「歌词」里读吧。</p>';
+      document.getElementById("view-study").innerHTML = ui.packError
+        ? '<div class="load-error" role="alert">曲目内容加载失败，请检查网络后重试。<button class="ghost-btn small" data-action="retry-pack">重试</button></div>'
+        : '<p class="empty">这个剧目还没有精读内容，先去「歌词」里读吧。</p>';
       return;
     }
     var rows = getRows();
@@ -587,7 +984,13 @@
       })
       .join("");
 
-    var html =
+    var dataBanner = "";
+    if (HAS_DOM && !(LYRICS[String(song.n)] && TIMES[String(song.n)])) {
+      dataBanner = trackDataFailed(song.n)
+        ? '<div class="load-error" role="alert">歌词与时间轴加载失败，单句播放暂不可用。<button class="ghost-btn small" data-action="retry-track-data" data-n="' + song.n + '">重试</button></div>'
+        : '<div class="load-note">正在载入歌词与时间轴…</div>';
+    }
+    var html = dataBanner +
       '<div class="song-head">' +
       '<h1 class="serif">' + ME.esc(song.title) + '</h1>' +
       '<details class="song-notes"' + (ui.notesOpen ? " open" : "") + '>' +
@@ -652,9 +1055,13 @@
   /* 曲库顶部的学习概览：掌握行数 / 今日到期 / 连续天数 */
   function libStats() {
     var total = 0;
-    Object.keys(LYRICS).forEach(function (n) {
-      total += ((LYRICS[n] && LYRICS[n].lines) || []).length;
-    });
+    if (SUMMARY && SUMMARY.lines) {
+      TRACKS.forEach(function (t) { total += lineCountForTrack(t); });
+    } else {
+      Object.keys(LYRICS).forEach(function (n) {
+        total += ((LYRICS[n] && LYRICS[n].lines) || []).length;
+      });
+    }
     var packIds = {};
     TRACKS.forEach(function (t) {
       var pid = packIdFor(t.n);
@@ -700,10 +1107,16 @@
   }
 
   function reviewSummary(t) {
-    if (!song || song.id !== t.content) return '<p>正在读取本曲卡片…</p>';
     var session = ui.session;
-    var active = session && session.idx < session.queue.length;
-    var keys = active ? session.queue.slice(session.idx) : reviewQueue();
+    var active = !!(session && session.idx < session.queue.length && song && song.id === t.content);
+    var keys = null;
+    if (active) {
+      keys = session.queue.slice(session.idx);
+    } else {
+      var pool = cardKeysForTrack(t);
+      if (!pool) return '<p>正在读取本曲卡片…</p>';
+      keys = reviewQueueForKeys(pool);
+    }
     var fresh = 0, due = 0;
     keys.forEach(function (key) {
       if (ME.isNew(state.srs[key])) fresh++;
@@ -741,7 +1154,10 @@
     var options = TRACKS.map(function (x) {
       return '<option value="' + x.n + '">' + String(x.n).padStart(2, "0") + '. ' + ME.esc(x.title) + '</option>';
     }).join("");
-    box.innerHTML =
+    var packErrorHtml = ui.packError
+      ? '<div class="load-error" role="alert">曲目内容加载失败，请检查网络后重试。<button class="ghost-btn small" data-action="retry-pack">重试</button></div>'
+      : '';
+    box.innerHTML = packErrorHtml +
       '<div class="home-heading"><div><h1 class="serif">今天学什么</h1><p class="home-motto">听懂一句歌词，读懂一场戏，走进一个时代。</p></div>' +
       '<div class="home-shows" role="group" aria-label="选择剧目">' + shows + '</div></div>' +
       '<section class="playbill ' + SHOW_ID + '">' +
@@ -764,14 +1180,7 @@
       '<button class="link-btn" data-action="tab" data-view="library">全部曲目 →</button></h2>' +
       rows + '</section></div>';
 
-    // 首页只需载入最近一首，预览卡片不计入学习记录。
-    if (t.content && (!song || song.id !== t.content)) {
-      loadPack(t.content, function () {
-        if (ui.view !== "home" || (recentTracks()[0] || TRACKS[0]) !== t) return;
-        setActiveSong(t.content);
-        renderHome();
-      });
-    }
+    // 首页只读取曲目清单与预生成摘要，不再同步下载 pack、全剧歌词/时间轴、地图或音频。
   }
 
   function renderLibrary(part) {
@@ -896,7 +1305,7 @@
 
   function trackProgress(t) {
     var pid = packIdFor(t.n);
-    var total = ((LYRICS[String(t.n)] && LYRICS[String(t.n)].lines) || []).length;
+    var total = lineCountForTrack(t);
     var done = 0;
     if (pid) {
       var pre = pid + ":";
@@ -1114,7 +1523,9 @@
   function playSegment(n, i, mode) {
     var t = lineTime(n, i);
     var track = trackByN(n);
-    if (!t || !track || !audio.el) return;
+    if (!t || !track) return;
+    ensureAudio();
+    if (!audio.el) return;
     var start = t[0];
     var next = lineTime(n, i + 1);
     var end = t[1];
@@ -1187,7 +1598,9 @@
     var t = TRACKS.filter(function (x) {
       return x.n === n;
     })[0];
-    if (!t || !audio.el) return;
+    if (!t) return;
+    ensureAudio();
+    if (!audio.el) return;
     /* 整首播放：退出单句循环 */
     clearSegmentTimer();
     ui.segment = null;
@@ -1224,8 +1637,18 @@
     var box = document.getElementById("view-lyrics");
     var n = ui.lyricsN || 1;
     var data = LYRICS[String(n)];
-    if (!data) {
-      box.innerHTML = '<p class="empty">这一首还没有歌词数据。</p>';
+    if (!data || !TIMES[String(n)]) {
+      if (HAS_DOM && trackDataFailed(n)) {
+        box.innerHTML = '<div class="page-head"><p class="kicker">歌词 · 第 ' + n + ' 首</p></div>' +
+          '<div class="load-error" role="alert">歌词与时间轴加载失败，请检查网络后重试。' +
+          '<button class="ghost-btn small" data-action="retry-track-data" data-n="' + n + '">重试</button></div>';
+      } else if (HAS_DOM && !data) {
+        box.innerHTML = '<div class="page-head"><p class="kicker">歌词 · 第 ' + n + ' 首</p></div><p class="empty">正在载入歌词…</p>';
+      } else if (HAS_DOM) {
+        box.innerHTML = '<div class="page-head"><p class="kicker">歌词 · 第 ' + n + ' 首</p></div><p class="empty">正在载入歌词与时间轴…</p>';
+      } else {
+        box.innerHTML = '<p class="empty">这一首还没有歌词数据。</p>';
+      }
       return;
     }
     ui.playingIdx = -1;
@@ -1763,23 +2186,23 @@
 
   /* ---------------- 复习 ---------------- */
 
-  function reviewQueue() {
+  function reviewQueueForKeys(allKeys) {
     var now = Date.now();
-    var due = CARDS.filter(function (c) {
-      return ME.isDue(state.srs[c.key], now);
-    }).sort(function (a, b) {
-      return state.srs[a.key].due - state.srs[b.key].due;
+    var due = [];
+    var fresh = [];
+    allKeys.forEach(function (key) {
+      var st = state.srs[key];
+      if (ME.isDue(st, now)) due.push({ key: key, due: st.due });
+      else if (ME.isNew(st)) fresh.push(key);
     });
-    var fresh = CARDS.filter(function (c) {
-      return ME.isNew(state.srs[c.key]);
-    });
+    due.sort(function (a, b) { return a.due - b.due; });
     var day = state.daily[ME.todayKey()] || { new: 0 };
     var allow = Math.max(0, (state.settings.newPerDay || 0) - (day.new || 0));
-    return due
-      .concat(fresh.slice(0, allow))
-      .map(function (c) {
-        return c.key;
-      });
+    return due.map(function (x) { return x.key; }).concat(fresh.slice(0, allow));
+  }
+
+  function reviewQueue() {
+    return reviewQueueForKeys(CARDS.map(function (c) { return c.key; }));
   }
 
   function renderReview() {
@@ -2345,6 +2768,11 @@
     }, 1600);
   }
 
+  function ensureAudio() {
+    if (!audio.el) setupAudio();
+    return audio.el;
+  }
+
   function setupAudio() {
     var a = new Audio();
     a.preload = "metadata";
@@ -2403,23 +2831,14 @@
       updateAudioUI();
     });
     window.addEventListener("pagehide", savePosNow);
-    var first = TRACKS[0];
-    if (first) {
-      a.src = first.file;
-      audio.track = first;
-    } else if (song && song.audioSrc) {
-      a.src = song.audioSrc;
-    }
     a.playbackRate = state.settings.rate || 1;
     audio.el = a;
-    if (first) restorePos(first, true);
-    /* ready 表示「有音源」，不再依赖 metadata 事件；否则 iOS 上 dock 会停在空状态 */
-    audio.ready = !!a.src;
-    if (a.readyState >= 1) audio.ready = true;
+    audio.ready = false;
   }
 
   function renderDock() {
     var d = document.getElementById("dock");
+    if (!d || !audio.el) return;
     if (!audio.ready) {
       var err = audio.el && audio.el.error ? audio.el.error.code : 0;
       var isFile = location.protocol === "file:";
@@ -2540,6 +2959,7 @@
   }
 
   function toggleAudio() {
+    ensureAudio();
     if (!audio.el) return;
     if (!audio.el.src && audio.track) {
       audio.el.src = audio.track.file;
@@ -2568,7 +2988,7 @@
     if (fill) fill.style.width = Math.round((done / total) * 100) + "%";
 
     var due = ui.session && ui.session.idx < ui.session.queue.length
-      ? ui.session.queue.length - ui.session.idx : reviewQueue().length;
+      ? ui.session.queue.length - ui.session.idx : (song ? reviewQueue().length : 0);
     var badge = document.getElementById("dueBadge");
     if (badge) {
       badge.title = "本曲剩余任务（含新卡）";
@@ -2607,10 +3027,10 @@
 
   /* 切到某首歌时，播放条跟着换；正在播时不动，免得突然打断 */
   function syncDockToSong(n) {
-    if (!audio.el || !audio.track) return;
+    if (!audio.el) return;
     var t = trackByN(n || (song && song.n));
     if (!t || !t.file) return;
-    if (audio.track.n === t.n) return;
+    if (audio.track && audio.track.n === t.n) return;
     if (audio.el.paused === false) return;
     clearSegmentTimer();
     ui.segment = null;
@@ -2625,21 +3045,57 @@
     renderDock();
   }
 
-  /* 切曲：pack 没加载过就先注入脚本，加载完再切 */
+  /* 切曲：pack 没加载过就先注入脚本，加载完再切；慢网竞态下只接受最后一次导航，
+   * 失败保留可重试入口。 */
+  var navSeq = 0;
   function switchStudy(id, done) {
     if (!id) return;
-    ui.routePush = true;
-    if (SONGS[id]) {
+    var seq = ++navSeq;
+    ui.packError = null;
+    function ready() {
+      if (seq !== navSeq) return;
       setActiveSong(id);
+      ui.routePush = true;
       switchView("study");
       if (done) done();
-      return;
     }
+    if (SONGS[id]) { ready(); return; }
     toast("正在载入曲目内容…");
-    loadPack(id, function () {
-      setActiveSong(id);
-      switchView("study");
-      if (done) done();
+    loadPack(id, ready, function () {
+      if (seq !== navSeq) return;
+      ui.packError = { id: id };
+      ui.retryPack = { id: id, done: done };
+      var activeView = HAS_DOM && document.querySelector ? document.querySelector(".view.is-active") : null;
+      if (!activeView && HAS_DOM) switchView("home");
+      else if (ui.view === "home") renderHome();
+      else if (ui.view === "study") renderStudy();
+      toast("曲目内容加载失败，请重试");
+    });
+  }
+
+  function renderJourneyLoading(failed) {
+    var box = document.getElementById("view-journey");
+    if (!box) return;
+    box.innerHTML = '<p class="empty">' + (failed
+      ? '导读加载失败，请检查网络后重试。 <button class="ghost-btn small" data-action="tab" data-view="journey">重试</button>'
+      : '正在载入导读…') + '</p>';
+  }
+  function renderStoryLoading(failed) {
+    var box = document.getElementById("view-story");
+    if (!box) return;
+    box.innerHTML = '<p class="empty">' + (failed
+      ? '背景阅读加载失败，请检查网络后重试。 <button class="ghost-btn small" data-action="tab" data-view="story">重试</button>'
+      : '正在载入背景阅读…') + '</p>';
+  }
+  var studyDeskLoading = false;
+  function ensureStudyDesk() {
+    if (!HAS_DOM || desk || studyDeskLoading) return;
+    studyDeskLoading = true;
+    ensureDesk(function () {
+      studyDeskLoading = false;
+      if (ui.view === "study" && song) renderStudy();
+    }, function () {
+      studyDeskLoading = false;
     });
   }
 
@@ -2734,14 +3190,26 @@
     }
     if (n && packIdFor(n)) {
       var pid = packIdFor(n);
+      var routeSeq = ++navSeq;
       var go = function () {
+        if (routeSeq !== navSeq) { routing = false; return; }
         setActiveSong(pid);
         switchView(view && SONG_VIEWS.indexOf(view) >= 0 ? view : "study");
         if (ui.view === "study" && LINE_BY_ID[q.get("line")]) jumpToLine(q.get("line"));
         routing = false;
       };
+      var fail = function () {
+        if (routeSeq !== navSeq) { routing = false; return; }
+        routing = false;
+        ui.packError = { id: pid };
+        ui.retryPack = { id: pid, done: function () {
+          if (view && SONG_VIEWS.indexOf(view) >= 0 && view !== "study") switchView(view);
+        } };
+        toast("曲目内容加载失败，请重试");
+        if (ui.view === "home") renderHome();
+      };
       if (SONGS[pid]) go();
-      else loadPack(pid, go);
+      else loadPack(pid, go, fail);
       return;
     }
     switchView(view || "home");
@@ -2749,6 +3217,7 @@
   }
 
   function switchView(name) {
+    navSeq += 1;
     ui.view = name;
     ["home", "journey", "study", "library", "lyrics", "phrases", "story", "review", "settings"].forEach(function (v) {
       var el = document.getElementById("view-" + v);
@@ -2767,6 +3236,7 @@
     if (name !== "lyrics") ui.focusLyrics = false;
     document.body.classList.toggle("focus-lyrics", !!ui.focusLyrics);
     document.body.setAttribute("data-view", name);
+    if ((inSong && song) || name === "lyrics") ensureAudio();
     if (inSong && song) {
       if (!state.recent[song.id] || ui.lastVisit !== song.id) {
         state.recent[song.id] = Date.now();
@@ -2779,14 +3249,40 @@
     }
     if (name === "lyrics") syncDockToSong(ui.lyricsN);
     if (name === "home") renderHome();
-    else if (name === "journey") journey.render(song,state);
-    else if (name === "study") renderStudy();
+    else if (name === "journey") renderJourneyView();
+    else if (name === "study") { renderStudy(); if (song) ensureSongData(song.n); ensureStudyDesk(); }
     else if (name === "library") renderLibrary();
-    else if (name === "lyrics") renderLyrics();
+    else if (name === "lyrics") { ensureSongData(ui.lyricsN); renderLyrics(); }
     else if (name === "phrases") renderPhrases();
-    else if (name === "story") renderStory();
+    else if (name === "story") {
+      var storyNeedsGuide = HAS_DOM && !hasGuide();
+      var storyNeedsBurn = HAS_DOM && song && song.id === "burn" && !window.BURN_READINGS;
+      if (!storyNeedsGuide && !storyNeedsBurn) {
+        renderStory();
+      } else {
+        renderStoryLoading(false);
+        var ssid = song && song.id;
+        var sremain = (storyNeedsGuide ? 1 : 0) + (storyNeedsBurn ? 1 : 0);
+        var sfailed = false;
+        function sdDone() {
+          if (sfailed) return;
+          sremain -= 1;
+          if (sremain <= 0 && ui.view === "story" && song && song.id === ssid) {
+            renderStory();
+            updateBrand();
+          }
+        }
+        function sdFail() {
+          if (sfailed) return;
+          sfailed = true;
+          if (ui.view === "story" && song && song.id === ssid) renderStoryLoading(true);
+        }
+        if (storyNeedsGuide) ensureGuide(sdDone, sdFail);
+        if (storyNeedsBurn) ensureBurn(sdDone, sdFail);
+      }
+    }
     else if (name === "review") renderReview();
-    else if (name === "settings") renderSettings();
+    else if (name === "settings") { renderSettings(); ensureSupport(); }
     updateBrand();
     if (audio.el) renderDock();
     renderProgress();
@@ -2855,8 +3351,18 @@
     if (!target) return;
     var action = target.getAttribute("data-action");
 
+    if (action === "retry-pack") {
+      var rp = ui.retryPack;
+      if (rp && rp.id) { ui.packError = null; switchStudy(rp.id, rp.done); }
+      return;
+    }
+    if (action === "retry-track-data") {
+      ensureSongData(Number(target.getAttribute("data-n")), true);
+      return;
+    }
     if (action.indexOf("journey-")===0 && song && ui.view==="journey") {
-      journey.handle(song,state,action.slice(8),target.getAttribute("data-v"));
+      var ja = getJourney();
+      if (ja) ja.handle(song,state,action.slice(8),target.getAttribute("data-v"));
     } else if (action === "open-journey") {
       switchStudy(packIdFor(Number(target.getAttribute("data-n"))),function(){switchView("journey");});
     } else if (action === "lib-filter") {
@@ -3202,18 +3708,103 @@
     }
   });
 
-  /* ---------------- 赞赏码（图片存在才显示） ---------------- */
-  (function initSupport() {
+  /* ---------------- 赞赏码（进入设置页才加载图片） ---------------- */
+  var supportLoading = false;
+  function ensureSupport() {
     var box = document.getElementById("support");
     if (!box) return;
-    var img = box.querySelector("img");
+    var img = box.querySelector && box.querySelector("img");
     if (!img) return;
-    var probe = new Image();
-    probe.onload = function () {
+    if (img.getAttribute("src")) { box.hidden = false; return; }
+    if (supportLoading) return;
+    var src = img.getAttribute("data-src") || img.getAttribute("src");
+    if (!src) return;
+    supportLoading = true;
+    img.addEventListener("load", function () {
+      supportLoading = false;
       box.hidden = false;
-    };
-    probe.src = img.getAttribute("src");
-  })();
+    });
+    img.addEventListener("error", function () {
+      supportLoading = false;
+      box.hidden = true;
+    });
+    img.src = src;
+  }
+
+  /* ---------------- 按需加载：学习工具（搜索/收藏/生词本）与剧目地图 ---------------- */
+  var deskOpening = false;
+  document.addEventListener("click", function (e) {
+    var t = e.target;
+    if (!t || !t.closest) return;
+    var finder = t.closest("#finder");
+    if (!finder || desk) return;
+    if (e.preventDefault) e.preventDefault();
+    if (e.stopPropagation) e.stopPropagation();
+    if (deskOpening) return;
+    deskOpening = true;
+    ensureDesk(function () {
+      deskOpening = false;
+      var d = createDesk();
+      if (d) d.open();
+    }, function () {
+      deskOpening = false;
+      toast("搜索与学习工具加载失败，请重试");
+    });
+  }, true);
+
+  var atlasLoading = false;
+  var atlasQueue = [];
+  var atlasOpenRequested = false;
+  function ensureAtlas(cb, errCb) {
+    if (window.MUSICAL_ATLAS) { if (cb) cb(); return; }
+    atlasQueue.push({ ok: cb, err: errCb });
+    if (atlasLoading) return;
+    atlasLoading = true;
+    function finish(failed) {
+      atlasLoading = false;
+      var queue = atlasQueue.slice();
+      atlasQueue = [];
+      queue.forEach(function (item) {
+        try {
+          if (failed) { if (item.err) item.err(); }
+          else if (item.ok) item.ok();
+        } catch (e) {}
+      });
+    }
+    function loadAtlas() {
+      loadScript("js/atlas.js", function () {
+        if (!window.MUSICAL_ATLAS) { delete scriptCache["js/atlas.js"]; finish(true); return; }
+        finish(false);
+      }, function () { finish(true); });
+    }
+    if (window.ATLAS_PORTRAITS) loadAtlas();
+    else loadScript("assets/portraits/catalog.js", loadAtlas, function () {
+      // 肖像清单失败不阻塞地图：atlas.js 自带矢量剪影回退
+      loadAtlas();
+    });
+  }
+  function requestAtlasOpen() {
+    if (window.MUSICAL_ATLAS) { window.MUSICAL_ATLAS.open(SHOW_ID); return; }
+    if (atlasOpenRequested) return;
+    atlasOpenRequested = true;
+    ensureAtlas(function () {
+      atlasOpenRequested = false;
+      if (window.MUSICAL_ATLAS) window.MUSICAL_ATLAS.open(SHOW_ID);
+    }, function () {
+      atlasOpenRequested = false;
+      toast("剧目地图加载失败，请重试");
+    });
+  }
+  document.addEventListener("click", function (e) {
+    var t = e.target;
+    if (!t || !t.closest) return;
+    var openBtn = t.closest("[data-open-atlas], #atlasOpen");
+    if (!openBtn) return;
+    if (window.MUSICAL_ATLAS) return;
+    if (e.preventDefault) e.preventDefault();
+    if (e.stopPropagation) e.stopPropagation();
+    requestAtlasOpen();
+  }, true);
 
   /* ---------------- 微信内置浏览器提示 ---------------- */
   (function wechatHint() {
@@ -3292,8 +3883,8 @@
 
   initShowSelect();
   initSongSelect();
-  setupAudio();
-  // 直达曲目时不预览历史歌曲，以免两个异步请求争用播放器。
+  // 首页不初始化音频元素；进入歌曲/歌词或点击播放时再按需创建。
+
   if (!/[?&]n=[1-9]/.test(BOOT_QUERY)) switchView("home");
   else renderDock();
 
@@ -3326,5 +3917,22 @@
     } else if (view) {
       switchView(view);
     }
+  })();
+
+  /* 只有显式带 atlas=1/true 的深链才在启动时按需载入地图资源 */
+  (function initAtlasDeepLink() {
+    var q;
+    try { q = new URLSearchParams(BOOT_QUERY); } catch (e) { return; }
+    var av = q.get("atlas");
+    if (av !== "1" && av !== "true") return;
+    ensureAtlas(function () {
+      var api = window.MUSICAL_ATLAS;
+      if (api && !api.isOpen()) {
+        var req = q.get("show");
+        api.open(req && api.data && api.data[req] ? req : SHOW_ID);
+      }
+    }, function () {
+      toast("剧目地图加载失败，请重试");
+    });
   })();
 })();
